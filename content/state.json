@@ -19115,6 +19115,20 @@
       "slug": "attenir-karte-data-leak",
       "url": "https://www.attenir.co.jp/news/pdf/news_20261126.pdf"
     },
+    "bd996bbc49bf3bcb": {
+      "at": "2026-11-29T20:50:25.028535+00:00",
+      "costUsd": 0.0041,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "daimaru-matsuzakaya-address-book-leak",
+      "url": "https://www.daimaru-matsuzakaya.com/assets/news/news_87.pdf"
+    },
     "bde4dc6b0406ce69": {
       "at": "2026-11-17T01:32:06.425226+00:00",
       "model": "anthropic-api:claude-haiku-5-5",
@@ -25200,57 +25214,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-11-28T04:03:28.558279+00:00",
-      "attempt": 0,
-      "id": "fbe633f3cfc12d92",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 92.5,
-        "avg_sentence": 34.4,
-        "long_share": 0.0,
-        "max_paragraph": 116,
-        "paragraphs": 13,
-        "sentences": 35
-      },
-      "score": 96,
-      "source": "rikuden",
-      "title": "電気料金燃料費調整単価(2027年１月分)および市場価格調整単価(2027年12月分)のお知らせ",
-      "warnings": [
-        "見出しが52字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "同じ数字が多い（「7,752円」が5回）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-11-28T04:03:57.666569+00:00",
-      "attempt": 1,
-      "id": "ad7b1ca5f603fd54",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "題名で料金・価格を約束しているのに、本文に金額（円・ドル・無料など）が無い。元記事の金額を書くか、題名から料金の話を外す"
-      ],
-      "readability": {
-        "avg_paragraph": 136.0,
-        "avg_sentence": 49.5,
-        "long_share": 0.227,
-        "max_paragraph": 178,
-        "paragraphs": 8,
-        "sentences": 22
-      },
-      "score": null,
-      "source": "tepco",
-      "title": "東京電力エナジーパートナー株式会社 電気・ガス料金支援の実施に伴う特別措置の認可について",
-      "warnings": [
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 49.5字・60字超の文が 23% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 136.0字・最長 178字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-11-28T04:05:03.940900+00:00",
@@ -32883,6 +32846,56 @@
         "初めて出たところで言い換えていない略語（DEX・IOSCO）",
         "読みやすさ: 文が長い（1文の平均 59.7字・60字超の文が 42% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 141.1字・最長 254字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-11-29T20:49:53.856352+00:00",
+      "attempt": 1,
+      "id": "bd996bbc49bf3bcb",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「再開時期はまだ決まっていません」→ 元記事は再開時期を記載していませんが、決定状況までは示しておらず、「決まっていない」とは確認できません。",
+        "「家族や知人、取引先の情報も含まれます」→ 元記事は依頼主・お届け先の情報が漏えいしたとしていますが、登録相手の関係性や用途までは特定していません。",
+        "「氏名、住所、電話番号がそろって漏れている」→ 元記事は漏えい対象の項目を列挙していますが、各レコードに3項目すべてがそろっているとは述べていません。"
+      ],
+      "readability": {
+        "avg_paragraph": 74.5,
+        "avg_sentence": 37.3,
+        "long_share": 0.045,
+        "max_paragraph": 134,
+        "paragraphs": 11,
+        "sentences": 22
+      },
+      "score": 87,
+      "source": "fast",
+      "title": "大丸松坂屋オンラインストアにおけるアドレス帳にご登録の個人情報漏えいに関するお詫びとお知らせ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（SMS）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-11-29T20:50:14.461291+00:00",
+      "attempt": 1,
+      "id": "bd996bbc49bf3bcb",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 70.0,
+        "avg_sentence": 36.7,
+        "long_share": 0.048,
+        "max_paragraph": 134,
+        "paragraphs": 11,
+        "sentences": 21
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "大丸松坂屋オンラインストアにおけるアドレス帳にご登録の個人情報漏えいに関するお詫びとお知らせ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（SMS）"
       ]
     }
   ],
