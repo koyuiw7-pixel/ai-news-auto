@@ -374,7 +374,7 @@
     "1251aacdc4ef1597684e77f27f745d463ff59a9c": 2,
     "126fc8b122020b0154707e4d51e99fd1a7087ec2": 2,
     "1270ad7e13e27746eaead51cbec650e2caea0111": 2,
-    "127ba34e353e612f6c8bf3ca00e216d76264a510": 1,
+    "127ba34e353e612f6c8bf3ca00e216d76264a510": 2,
     "12a9d5c0f1fa21916becfbf7c5277738e914df01": 2,
     "12ab944a0b33f275c490a81462186aa4696ce2be": 2,
     "12c2e2a5bce34ab7089dadf0dc7541626f3d9a7f": 2,
@@ -518,7 +518,7 @@
     "1b820884ab7a11709d7c7a82fdb600ce88a45711": 2,
     "1b9a7b7528522b2e2bb767ba6ac66bd2f266094c": 1,
     "1b9a98c2ba712285f90df7fce1ca676654ec4113": 2,
-    "1ba2f3457314f802a71aebde0fb303591543ec8b": 1,
+    "1ba2f3457314f802a71aebde0fb303591543ec8b": 2,
     "1bb4830dbd1d96adcf4873bfa9e65c9472afe9aa": 2,
     "1bb70503dfa3e1696c1cd740567d52f585147784": 2,
     "1bc3121aecb62165360a705cbcc1c18e9d1ca35e": 2,
@@ -2912,7 +2912,7 @@
     "ac3119bcf8f70e05724e68be9e6d2e52e5da9705": 2,
     "ac48d87ef95667af04c1cbabc60226197e281e8a": 2,
     "ac5a5cb75fb984ce669e1bc65349b5d6bf58f13f": 2,
-    "ac5f3704eca9bb6d9d55c6a9a68ab1fe834b0862": 1,
+    "ac5f3704eca9bb6d9d55c6a9a68ab1fe834b0862": 2,
     "ac69e0ca582ebef22228a2c87a62bb5738b284fa": 2,
     "ac6a7b6ba768a1effa9ba32dc676c2b9bffbb768": 2,
     "ac77078f9bb94b4c2cd8cb330a44997599296171": 2,
@@ -4318,6 +4318,14 @@
       "tries": 1,
       "url": "https://corporate.jp.sharp/news/261126-a.html"
     },
+    "9466ddc61d9a20f9": {
+      "first": "2026-11-29T01:41:02.914488+00:00",
+      "next": "2026-11-29T04:41:02.914488+00:00",
+      "reason": "記事の基準に足りない（自動で手直ししても残った）: 1.最初の3行で、だれに・どのくらい・いつから（最初の3行にだれにが無い）",
+      "title": "学校における校外活動の安全確保の徹底等に関するフォローアップ結果及びこれを踏まえた対応について（通知）",
+      "tries": 1,
+      "url": "https://www.mext.go.jp/a_menu/kenko/anzen/1417343_00067.htm"
+    },
     "9cc7d998659c52c7": {
       "first": "2026-11-28T04:15:03.448059+00:00",
       "next": "2026-11-28T07:15:03.448059+00:00",
@@ -4333,14 +4341,6 @@
       "title": "みんなの公共サイト運用ガイドライン改定に関する研究会（第3回）配布資料",
       "tries": 1,
       "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/info-accessibility-portal/02ryutsu06_04000265.html"
-    },
-    "c5956e6e11408eab": {
-      "first": "2026-11-28T22:12:45.165849+00:00",
-      "next": "2026-11-29T01:12:45.165849+00:00",
-      "reason": "記事の基準に足りない（自動で手直ししても残った）: 5.読者がすること（何を・どこで・期限）（することは書いてあるが、どこで（窓口・ページ）・いつまでが無い）",
-      "title": "インドへの販路開拓を目指す日本の中小企業とインド企業をマッチング、「インドCEO商談会」開幕",
-      "tries": 1,
-      "url": "https://j-net21.smrj.go.jp/news/bt5puv0000012ubm.html"
     },
     "c94634b96bac4125": {
       "first": "2026-11-28T10:00:12.186430+00:00",
@@ -7849,6 +7849,12 @@
       "skipped": true,
       "url": "https://www.docomo.ne.jp/binary/pdf/info/news_release/topics_261116_x1.pdf"
     },
+    "03500803637f13a9": {
+      "at": "2026-11-29T01:38:07.959353+00:00",
+      "reason": "prefilter: 扱わない話題（事件・ゴシップ・選挙・医療効果・噂）",
+      "skipped": true,
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01gyosei15_02000488.html"
+    },
     "035a55579ecf59eced53fd3b9d96096da891aee7": {
       "at": "2026-11-17T23:30:54.176575+00:00",
       "reason": "trend: 公式の発表で記事にした（ayumu-documentary-hirano-2026）",
@@ -7886,6 +7892,12 @@
       "reason": "trend: 公式の発表で記事にした（gerardone-koc-2026-global-buzz）",
       "skipped": true,
       "url": "https://news.yahoo.co.jp/articles/0482fa227dc26d9dccd2e557195920356c67a4ea"
+    },
+    "03f4e20d9092b3d4": {
+      "at": "2026-11-29T01:38:07.960854+00:00",
+      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
+      "skipped": true,
+      "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/ICT_services/02kiban18_02000525.html"
     },
     "03f5c72eb20ae4f3": {
       "at": "2026-11-16T10:55:12.389891+00:00",
@@ -8973,6 +8985,12 @@
       "reason": "trend: 公式の発表で記事にした（nissui-frozen-food-price-hike-2027）",
       "skipped": true,
       "url": "https://www.nikkei.com/article/DGXZQOUB242MN0U6A121C2000000/"
+    },
+    "16eb4e1a3fee9bd4": {
+      "at": "2026-11-29T01:38:07.965182+00:00",
+      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
+      "skipped": true,
+      "url": "https://www.env.go.jp/press/press_05861.html"
     },
     "175fb8bb701ba384": {
       "at": "2026-11-25T13:03:39.266557+00:00",
@@ -10162,6 +10180,13 @@
       "trendKeyword": "ソロモン諸島",
       "trendLane": true,
       "url": "https://news.yahoo.co.jp/articles/e4e59a1173172d02c4ff179a97ca11d80f63cff6"
+    },
+    "2a104f1b7f231e16": {
+      "at": "2026-11-29T01:38:07.942633+00:00",
+      "model": "openai-api:gpt-6.1-terra",
+      "reason": "followup quality: 「内閣府は2026年11月27日、…資料ページを公開しました」→ 元記事にページの公開日として11月27日は記載されていません。; 「開催案内では具体的な内容が示されていなかった」→ 元記事には以前の開催案内の記載内容がなく、この断定は確認できません。",
+      "skipped": true,
+      "url": "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/015/shiryou/index.html"
     },
     "2a482213d8f28f288e2b6c0aa8568c45c0dabced": {
       "at": "2026-11-16T20:04:27.777869+00:00",
@@ -13002,6 +13027,12 @@
       "skipped": true,
       "url": "https://news.yahoo.co.jp/articles/99ff794faeb0eeebb79d78f690f58c9cab723167"
     },
+    "588f6c52124f5f72": {
+      "at": "2026-11-29T01:38:07.971232+00:00",
+      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
+      "skipped": true,
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026112706"
+    },
     "58a13e19ddc133a8c72c0ea59ef6fc3251270f47": {
       "at": "2026-11-19T05:12:17.927781+00:00",
       "reason": "trend: 重複: 同じ言葉の記事がある（tetsuko-no-heya-guest-inoue-naoya）",
@@ -14265,11 +14296,23 @@
       "skipped": true,
       "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE42UmttbnZGOWtjYU5PQjdkOG5EYTdiWVZESDV3dS12dFhQWlVydm9ZTUVzYjlCNUZsZGYwdTM0SnNib20wQnBJT09EVnA?oc=5"
     },
+    "6f4279bf9226f49b": {
+      "at": "2026-11-29T01:38:07.966561+00:00",
+      "reason": "prefilter: 価値の薄いお知らせ（公募）",
+      "skipped": true,
+      "url": "https://www.digital.go.jp/news/10d55c63-b3e1-42b9-9cc5-93a06943ae0e"
+    },
     "6f95515ebe1e80229a10346d613619049df20ffd": {
       "at": "2026-11-26T12:03:55.201764+00:00",
       "reason": "trend: 重複: 同じ言葉の記事がある（emperor-cup-empress-cup-final-national-stadium）",
       "skipped": true,
       "url": "https://www.tokyo-np.co.jp/article/530728"
+    },
+    "6fad3864fa166271": {
+      "at": "2026-11-29T01:38:07.957937+00:00",
+      "reason": "prefilter: 価値の薄いお知らせ（公募）",
+      "skipped": true,
+      "url": "https://www.env.go.jp/press/press_05842.html"
     },
     "6fd41f064f2459fa": {
       "at": "2026-11-28T15:49:54.060772+00:00",
@@ -14445,6 +14488,12 @@
       "reason": "prefilter: 価値の薄いお知らせ（会議）",
       "skipped": true,
       "url": "https://www.env.go.jp/press/press_05878.html"
+    },
+    "71f91a3fb27e4bf1": {
+      "at": "2026-11-29T01:38:07.956377+00:00",
+      "reason": "prefilter: お知らせ・統計の転載（statistics）",
+      "skipped": true,
+      "url": "https://www.mext.go.jp/b_menu/houdou/2026/1422310_00005.htm"
     },
     "72013d8254e78716": {
       "at": "2026-11-15T16:54:17.363361+00:00",
@@ -15279,6 +15328,12 @@
       "skipped": true,
       "url": "https://gemini.google/us/subscriptions/?hl=en#entry-2026-11-27-0dc4aa"
     },
+    "7f7a0d3a62352f38": {
+      "at": "2026-11-29T01:38:07.967971+00:00",
+      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
+      "skipped": true,
+      "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/kakutei25/index.html"
+    },
     "7f828d7595429ed0": {
       "at": "2026-11-28T16:05:26.359443+00:00",
       "reason": "prefilter: 告知・お知らせ系",
@@ -15304,6 +15359,12 @@
       "reason": "trend: 公式の発表で記事にした（j2-monthly-awards-2026-10）",
       "skipped": true,
       "url": "https://www.consadole-sapporo.jp/news/2026/11/15982/"
+    },
+    "80ca927920e3608b": {
+      "at": "2026-11-29T01:38:07.969549+00:00",
+      "reason": "prefilter: 価値の薄いお知らせ（職員）",
+      "skipped": true,
+      "url": "https://www.digital.go.jp/news/2d69c287-2897-46d8-a28f-ea5a1fc9bce9"
     },
     "80d5e14bf1202719": {
       "at": "2026-11-19T21:09:45.971180+00:00",
@@ -15686,6 +15747,12 @@
       "slug": "jr-kyushu-kitakyushu-countdown-train",
       "url": "https://www.jrkyushu.co.jp/common/inc/news/newtopics/__icsFiles/afieldfile/2026/11/19/20261120_Kitakyushu_Countdown_Live_Special_Train.pdf"
     },
+    "87f88a5fbab63ca4": {
+      "at": "2026-11-29T01:38:07.972593+00:00",
+      "reason": "prefilter: 価値の薄いお知らせ（職員）",
+      "skipped": true,
+      "url": "https://www.digital.go.jp/news/fc155eba-e83d-4ecf-9c6a-a3c855e2e7b3"
+    },
     "87fd92b614893543821f5ea11437aea83f3a70c2": {
       "at": "2026-11-20T17:22:01.342261+00:00",
       "reason": "trend: 扱わない話題: 事件・被害者（関連報道2/3本に「判決」「逮捕」）",
@@ -15874,6 +15941,12 @@
       "section": "tech-gadget",
       "slug": "infobar-zero-kddi-release",
       "url": "https://newsroom.kddi.com/news/detail/kddi_nr-1245_4832.html"
+    },
+    "8ad5b9a7b7266ae9": {
+      "at": "2026-11-29T01:38:07.963609+00:00",
+      "reason": "prefilter: 価値の薄いお知らせ（委員会）",
+      "skipped": true,
+      "url": "https://www.soumu.go.jp/main_sosiki/singi/toukei/sangyou/kaigi/02shingi05_02000848.html"
     },
     "8b153fa722f36b78": {
       "at": "2026-11-16T04:06:43.085273+00:00",
@@ -17305,6 +17378,12 @@
       "skipped": true,
       "url": "https://openai.com/chatgpt/pricing/#entry-2026-11-26-3368ab"
     },
+    "a6c8b865eb010a5b": {
+      "at": "2026-11-29T01:38:07.962293+00:00",
+      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
+      "skipped": true,
+      "url": "https://www.env.go.jp/press/press_05880.html"
+    },
     "a6cab5708444e3fc": {
       "at": "2026-11-19T23:38:04.586854+00:00",
       "breaking": true,
@@ -18308,6 +18387,12 @@
       "skipped": true,
       "url": "https://www.lightreading.com/5g/ntt-docomo-s-network-glitches-twice-in-five-days"
     },
+    "ba881cd4c91a7ccc": {
+      "at": "2026-11-29T01:41:03.374036+00:00",
+      "reason": "prefilter: 価値の薄いお知らせ（出展）",
+      "skipped": true,
+      "url": "https://www.mhlw.go.jp/stf/newpage_77684.html"
+    },
     "bad4d613d9f1d97c": {
       "at": "2026-11-20T18:02:43.973876+00:00",
       "reason": "review: AdSense の審査の期間は海外の AI の発表を自動で記事にしない（速報だけ。scripts/news_mix.py review_ai_blocks）",
@@ -18913,6 +18998,14 @@
       "skipped": true,
       "url": "https://platform.claude.com/docs/en/about-claude/model-deprecations.md#entry-2026-11-19-1fb873"
     },
+    "c5956e6e11408eab": {
+      "at": "2026-11-29T01:37:43.094420+00:00",
+      "costUsd": 0.0476,
+      "model": "openai-api:gpt-6.1-terra",
+      "reason": "quality: 記事の基準に足りない（自動で手直ししても残った）: 5.読者がすること（何を・どこで・期限）（することは書いてあるが、どこで（窓口・ページ）・いつまでが無い）",
+      "skipped": true,
+      "url": "https://j-net21.smrj.go.jp/news/bt5puv0000012ubm.html"
+    },
     "c5962cdb243f63f1b75bbe282b6fa620060dc6db": {
       "at": "2026-11-16T08:14:28.563291+00:00",
       "reason": "trend: 公式の発表で記事にした（kirin-challenge-cup-2026-cancelled）",
@@ -19076,6 +19169,17 @@
       "section": "business",
       "slug": "toyota-dakar-rally-2027-fcev-hilux",
       "url": "https://toyotagazooracing.com/jp/dakar/release/2026/1119-01/"
+    },
+    "c7b7f420d07e3a6f": {
+      "at": "2026-11-29T01:41:52.332778+00:00",
+      "costUsd": 0.0077,
+      "intent": "query",
+      "mix": "other",
+      "model": "openai-api:gpt-6-luna",
+      "score": 99,
+      "section": "public",
+      "slug": "certified-electronic-signatures-list",
+      "url": "https://www.digital.go.jp/policies/digitalsign"
     },
     "c7fb70cecbc4f2a2a05222f2cc3c19c20e1b84db": {
       "at": "2026-11-27T16:43:24.546463+00:00",
@@ -24434,153 +24538,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-11-27T15:44:56.508011+00:00",
-      "attempt": 0,
-      "id": "3fedde09d891f163",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 84.1,
-        "avg_sentence": 39.6,
-        "long_share": 0.059,
-        "max_paragraph": 116,
-        "paragraphs": 8,
-        "sentences": 17
-      },
-      "score": 100,
-      "source": "nomura-re",
-      "title": "上目黒の街で約66年親しまれてきた銭湯を未来へつなぐ（野村不動産ソリューションズ）"
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-27T15:45:30.267663+00:00",
-      "attempt": 1,
-      "id": "4e505cf5ed90caa0",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 225.0,
-        "avg_sentence": 58.3,
-        "long_share": 0.407,
-        "max_paragraph": 286,
-        "paragraphs": 7,
-        "sentences": 27
-      },
-      "score": 100,
-      "source": "nintendo-topics",
-      "title": "『ピクロスS』が11月30日から期間限定で遊び放題。Nintendo Switch Online加入者限定イベント「いっせいトライアル」開催。",
-      "warnings": [
-        "見出しが59字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（CLIMAX）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-27T15:45:43.584531+00:00",
-      "attempt": 0,
-      "id": "4e505cf5ed90caa0",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 86.1,
-        "avg_sentence": 43.1,
-        "long_share": 0.139,
-        "max_paragraph": 132,
-        "paragraphs": 18,
-        "sentences": 36
-      },
-      "score": 100,
-      "source": "nintendo-topics",
-      "title": "『ピクロスS』が11月30日から期間限定で遊び放題。Nintendo Switch Online加入者限定イベント「いっせいトライアル」開催。",
-      "warnings": [
-        "見出しが59字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（CLIMAX）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-11-27T15:46:09.158428+00:00",
-      "attempt": 1,
-      "id": "983fe61fda22e5ec",
-      "kind": "ai",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "題名で「日本で使えるか」を約束しているのに、本文に日本での提供・使い方の説明が無い。答えるか、題名から外す"
-      ],
-      "readability": {
-        "avg_paragraph": 125.0,
-        "avg_sentence": 65.8,
-        "long_share": 0.632,
-        "max_paragraph": 230,
-        "paragraphs": 10,
-        "sentences": 19
-      },
-      "score": null,
-      "source": "sakana-ai",
-      "title": "Sakana Namazu Small",
-      "warnings": [
-        "見出しが68字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（GENIAC）",
-        "title の長さ（68字 / 目安 18〜64字）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-27T15:46:59.333057+00:00",
-      "attempt": 1,
-      "id": "983fe61fda22e5ec",
-      "kind": "ai",
-      "model": "strike:本文 1 文",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 127.9,
-        "avg_sentence": 63.9,
-        "long_share": 0.556,
-        "max_paragraph": 203,
-        "paragraphs": 9,
-        "sentences": 18
-      },
-      "score": 100,
-      "source": "sakana-ai",
-      "title": "Sakana Namazu Small",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "見出しが68字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（GENIAC）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-27T15:47:15.504889+00:00",
-      "attempt": 0,
-      "id": "983fe61fda22e5ec",
-      "kind": "ai",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 72.2,
-        "avg_sentence": 40.1,
-        "long_share": 0.074,
-        "max_paragraph": 121,
-        "paragraphs": 15,
-        "sentences": 27
-      },
-      "score": 98,
-      "source": "sakana-ai",
-      "title": "Sakana Namazu Small",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "見出しが68字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（NEDO・GENIAC）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-11-27T16:03:21.007410+00:00",
@@ -32053,6 +32010,130 @@
       "warnings": [
         "同じ数字が多い（「40件」が7回）",
         "本文が見出しで始まっている（最初の段落は見出しなしで、だれに関係するか・関係しない人はどうかを書く）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-11-29T01:37:21.394232+00:00",
+      "attempt": 1,
+      "id": "c5956e6e11408eab",
+      "kind": "broad",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 143.3,
+        "avg_sentence": 49.6,
+        "long_share": 0.192,
+        "max_paragraph": 211,
+        "paragraphs": 9,
+        "sentences": 26
+      },
+      "score": 100,
+      "source": "jnet21",
+      "title": "インドへの販路開拓を目指す日本の中小企業とインド企業をマッチング、「インドCEO商談会」開幕",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 49.6字・60字超の文が 19% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 143.3字・最長 211字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-11-29T01:37:43.091580+00:00",
+      "attempt": 0,
+      "id": "c5956e6e11408eab",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 74.6,
+        "avg_sentence": 35.3,
+        "long_share": 0.026,
+        "max_paragraph": 108,
+        "paragraphs": 18,
+        "sentences": 38
+      },
+      "score": 100,
+      "source": "jnet21",
+      "title": "インドへの販路開拓を目指す日本の中小企業とインド企業をマッチング、「インドCEO商談会」開幕"
+    },
+    {
+      "accepted": false,
+      "at": "2026-11-29T01:38:07.942493+00:00",
+      "attempt": 1,
+      "id": "2a104f1b7f231e16",
+      "kind": "update",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [
+        "「内閣府は2026年11月27日、…資料ページを公開しました」→ 元記事にページの公開日として11月27日は記載されていません。",
+        "「開催案内では具体的な内容が示されていなかった」→ 元記事には以前の開催案内の記載内容がなく、この断定は確認できません。"
+      ],
+      "score": 72,
+      "source": "cao",
+      "title": "第15回人工知能（AI）技術の利用と消費者問題に関する専門調査会【11月26日開催】"
+    },
+    {
+      "accepted": false,
+      "at": "2026-11-29T01:40:43.065467+00:00",
+      "attempt": 1,
+      "id": "9466ddc61d9a20f9",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [
+        "「文部科学省の通知は、各学校や設置者に周知されています」→ 元記事は関係機関に各学校などへの周知を求めており、周知が完了したとは確認できません。"
+      ],
+      "readability": {
+        "avg_paragraph": 93.8,
+        "avg_sentence": 42.1,
+        "long_share": 0.103,
+        "max_paragraph": 147,
+        "paragraphs": 13,
+        "sentences": 29
+      },
+      "score": 94,
+      "source": "mext",
+      "title": "学校における校外活動の安全確保の徹底等に関するフォローアップ結果及びこれを踏まえた対応について（通知）"
+    },
+    {
+      "accepted": true,
+      "at": "2026-11-29T01:41:02.911013+00:00",
+      "attempt": 1,
+      "id": "9466ddc61d9a20f9",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 94.2,
+        "avg_sentence": 42.2,
+        "long_share": 0.103,
+        "max_paragraph": 147,
+        "paragraphs": 13,
+        "sentences": 29
+      },
+      "score": 98,
+      "source": "mext",
+      "title": "学校における校外活動の安全確保の徹底等に関するフォローアップ結果及びこれを踏まえた対応について（通知）"
+    },
+    {
+      "accepted": true,
+      "at": "2026-11-29T01:41:52.299769+00:00",
+      "attempt": 1,
+      "id": "c7b7f420d07e3a6f",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 84.2,
+        "avg_sentence": 44.3,
+        "long_share": 0.105,
+        "max_paragraph": 114,
+        "paragraphs": 10,
+        "sentences": 19
+      },
+      "score": 99,
+      "source": "digital-agency",
+      "title": "電子署名に係る「電子署名法に基づく認定認証業務一覧」の資料を更新しました",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（TDB・PS・PLUS）"
       ]
     }
   ],
