@@ -81,6 +81,16 @@ export function readFileSync(p: string, encoding?: unknown): string | Buffer {
   return nodeFs.readFileSync(p, enc as BufferEncoding);
 }
 
+/**
+ * 読むだけのバイナリ（フォントなど）を、仮想 fs の中身を写さずに Buffer として返す（同じメモリを指す。書き換えないこと）。
+ * Workers のメモリは 128MB しかなく、12MB のフォントを読むたびに写すと描画の途中で超えていた（exceededMemory。2026-11-29）
+ */
+export function readFileShared(p: string): Buffer {
+  const data = readVirtual(p);
+  if (data === undefined) return nodeFs.readFileSync(p);
+  return typeof data === "string" ? Buffer.from(data) : Buffer.from(data.buffer, data.byteOffset, data.byteLength);
+}
+
 export const promises = {
   async readFile(p: string): Promise<Buffer> {
     const data = readVirtual(p);
@@ -89,5 +99,5 @@ export const promises = {
   },
 };
 
-const fs = { existsSync, readdirSync, readFileSync, promises };
+const fs = { existsSync, readdirSync, readFileSync, readFileShared, promises };
 export default fs;

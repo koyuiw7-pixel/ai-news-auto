@@ -1,5 +1,3 @@
-import { promises as fs } from "@/lib/content-fs";
-import path from "node:path";
 import { ImageResponse } from "next/og";
 import sharp from "sharp";
 import { getAllArticles, getArticle, PRERENDER_LIMIT } from "@/lib/articles";
@@ -7,6 +5,7 @@ import { fetchPhoto } from "@/lib/cover";
 import { aiCreditText } from "@/lib/image-credit";
 import { siteConfig } from "@/site.config";
 import { PHOTO_SHARE_HEIGHT as HEIGHT, PHOTO_SHARE_WIDTH as WIDTH, photoCover } from "@/lib/share-image";
+import { ogBoldFont } from "@/lib/og-fonts";
 
 /**
  * 表紙の写真の共有画像（1200×675・16:9。2026-11-10 Google Discover の準備）。
@@ -29,18 +28,11 @@ export function generateStaticParams() {
     .map((article) => ({ slug: article.slug }));
 }
 
-const FONT_DIR = path.join(process.cwd(), "assets", "fonts");
 const JPEG_QUALITY = 84;
 const CACHE_HEADERS = {
   "Content-Type": "image/jpeg",
   "Cache-Control": "public, max-age=604800, s-maxage=604800, stale-while-revalidate=86400, immutable",
 };
-
-let font: Promise<Buffer> | null = null;
-function loadFont() {
-  font ??= fs.readFile(path.join(FONT_DIR, "NotoSansJP-Bold.otf"));
-  return font;
-}
 
 /** 写真を 1200×675 に切り抜いた data URL（sharp が無い Workers では URL のまま敷く） */
 async function photoSource(url: string): Promise<string | null> {
@@ -84,7 +76,7 @@ async function renderPhoto(cover: string, label: string): Promise<Response | nul
         </div>
       </div>
     ),
-    { width: WIDTH, height: HEIGHT, fonts: [{ name: "Noto", data: await loadFont(), weight: 700 }] },
+    { width: WIDTH, height: HEIGHT, fonts: ogBoldFont() },
   );
   const png = await image.arrayBuffer();
   try {

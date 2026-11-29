@@ -14,6 +14,7 @@ import { serveVideo } from "./video";
 import { handleReview, type ReviewEnv } from "./review";
 import { articlePageSlug, edgeCacheKeyUrl, edgeHitDecision, isInternalRequest, isRecentArticlePath } from "./edge-cache";
 import { sharedLoad } from "./shared-load";
+import { isImageRenderPath, renderLimit } from "./render-limit";
 // @ts-ignore ビルド時に生成される（scripts/cf_content.mjs。JS・CSS のファイル名の組のハッシュ）
 import codeInfo from "../.open-next/saisoku-code.json";
 
@@ -423,6 +424,19 @@ function withTiming(response: Response, timing: string): Response {
   return out;
 }
 
+/**
+ * 画像（カバー・カード・朝のまとめのシェア画像）は、1つの isolate で同時に2枚までしか描かない（cloudflare/render-limit.ts）。
+ * クローラーが1分に何十枚も開いたときに、同時に描いて 128MB を超えていた（exceededMemory。2026-11-26〜29）。
+ * 10 秒待っても空かなければ待たずに描く。30 秒を過ぎた枠（取り消されて終わらなかった描画）は空いたものとみなす
+ */
+const imageRenders = renderLimit(2, 10_000, 30_000);
+
+/** 描く（画像は同時に描く数を絞る） */
+function renderLimited(request: Request, url: URL, env: Env, ctx: Ctx): Promise<Response> {
+  if (isImageRenderPath(url.pathname)) return imageRenders.run(() => render(request, url, env, ctx));
+  return render(request, url, env, ctx);
+}
+
 /** 記事 JSON などを先読みしてから OpenNext（Next）で描く */
 async function render(request: Request, url: URL, env: Env, ctx: Ctx): Promise<Response> {
   const started = Date.now();
@@ -518,7 +532,7 @@ export default {
       // 前のデプロイで描いたトップ・一覧・サイトマップ・フィード: 古い版は返さず、ここでその場で描き直す（新しい記事がすぐ載る）。
       // 描き直しが 5xx のときだけ、古い版を返す（エラーよりよい）
       if (hit && decision === "render") {
-        const response = await render(request, url, env, ctx);
+        const response = await renderLimited(request, url, env, ctx);
         if (response.status >= 500) {
           const out = new Response(hit.body, hit);
           out.headers.set("x-saisoku-edge", "stale-error");
@@ -538,7 +552,7 @@ export default {
         if (!fresh && !refreshing.has(cacheKey.url)) {
           refreshing.add(cacheKey.url);
           ctx.waitUntil(
-            render(new Request(request.url, { method: "GET", headers: request.headers }), url, env, ctx)
+            renderLimited(new Request(request.url, { method: "GET", headers: request.headers }), url, env, ctx)
               .then(async (response) => {
                 if (edgeCacheable(response)) await edge.put(cacheKey, forEdge(response, env));
               })
@@ -552,7 +566,7 @@ export default {
       }
     }
 
-    const response = await render(request, url, env, ctx);
+    const response = await renderLimited(request, url, env, ctx);
     if (edge && cacheKey && edgeCacheable(response)) {
       const timing = response.headers.get("server-timing");
       const cached = forEdge(response, env, isImmutableImage(url));

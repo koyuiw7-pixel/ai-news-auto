@@ -1,5 +1,3 @@
-import { promises as fs } from "@/lib/content-fs";
-import path from "node:path";
 import { loadDefaultJapaneseParser } from "budoux";
 import { ImageResponse } from "next/og";
 import sharp from "sharp";
@@ -12,6 +10,7 @@ import { renderCardDesign, type CardDesign } from "@/lib/card-designs";
 import { siteConfig } from "@/site.config";
 import { stripListNumber } from "@/lib/list-number";
 import { shareImageArticle, snsCardArticle } from "@/lib/sns-photo";
+import { ogFonts } from "@/lib/og-fonts";
 
 /**
  * どのカードを出すか。"tall" は今の縦長（見出し＋要点3つ）。
@@ -59,22 +58,10 @@ export function generateStaticParams() {
     .map((article) => ({ slug: article.slug }));
 }
 
-const FONT_DIR = path.join(process.cwd(), "assets", "fonts");
 const parser = loadDefaultJapaneseParser();
 
-let fonts: Promise<{ name: string; data: Buffer; weight: 400 | 700 | 900 }[]> | null = null;
-function loadFonts() {
-  fonts ??= Promise.all([
-    fs.readFile(path.join(FONT_DIR, "NotoSansJP-Black.otf")),
-    fs.readFile(path.join(FONT_DIR, "NotoSansJP-Bold.otf")),
-    fs.readFile(path.join(FONT_DIR, "DelaGothicOne-Regular.ttf")),
-  ]).then(([black, bold, dela]) => [
-    { name: "Noto", data: black, weight: 900 as const },
-    { name: "Noto", data: bold, weight: 700 as const },
-    { name: "Dela", data: dela, weight: 400 as const },
-  ]);
-  return fonts;
-}
+// フォントは画像の画面すべてで1組を使い回す（lib/og-fonts.ts。描画ごと・画面ごとに解析し直すと Workers のメモリを超える）
+const loadFonts = ogFonts;
 
 /** 文字幅のおおよその合計（全角=1、半角=0.56） */
 function emWidth(text: string): number {

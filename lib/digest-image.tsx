@@ -1,10 +1,9 @@
-import { promises as fs } from "@/lib/content-fs";
-import path from "node:path";
 import { loadDefaultJapaneseParser } from "budoux";
 import { ImageResponse } from "next/og";
 import type { ReactNode } from "react";
 import type { DigestDesign } from "@/lib/digest-design";
 import type { Digest, DigestStory } from "@/lib/digest";
+import { ogFonts } from "@/lib/og-fonts";
 
 /**
  * 朝のまとめのシェア画像（app/digest/[id]/share.png・card.png）。
@@ -25,22 +24,10 @@ const INK = "#0b1a33";
 const SHADOW = "0 2px 12px rgba(0,0,0,0.45)";
 const SHADE = "linear-gradient(to bottom, rgba(0,0,0,0) 36%, rgba(0,0,0,0.5) 64%, rgba(0,0,0,0.88) 100%)";
 
-const FONT_DIR = path.join(process.cwd(), "assets", "fonts");
 const parser = loadDefaultJapaneseParser();
 
-let fonts: Promise<{ name: string; data: Buffer; weight: 400 | 700 | 900 }[]> | null = null;
-function loadFonts() {
-  fonts ??= Promise.all([
-    fs.readFile(path.join(FONT_DIR, "NotoSansJP-Black.otf")),
-    fs.readFile(path.join(FONT_DIR, "NotoSansJP-Bold.otf")),
-    fs.readFile(path.join(FONT_DIR, "DelaGothicOne-Regular.ttf")),
-  ]).then(([black, bold, dela]) => [
-    { name: "Noto", data: black, weight: 900 as const },
-    { name: "Noto", data: bold, weight: 700 as const },
-    { name: "Dela", data: dela, weight: 400 as const },
-  ]);
-  return fonts;
-}
+// フォントは画像の画面すべてで1組を使い回す（lib/og-fonts.ts。描画ごと・画面ごとに解析し直すと Workers のメモリを超える）
+const loadFonts = ogFonts;
 
 /** 文字幅のおおよその合計（全角=1、半角=0.56） */
 function emWidth(text: string): number {

@@ -1,5 +1,3 @@
-import { promises as fs } from "@/lib/content-fs";
-import path from "node:path";
 import { loadDefaultJapaneseParser } from "budoux";
 import { ImageResponse } from "next/og";
 import sharp from "sharp";
@@ -18,6 +16,7 @@ import {
   toDataUrl,
   withBottomShade,
 } from "@/lib/cover";
+import { ogFonts } from "@/lib/og-fonts";
 
 /**
  * 記事ごとのカバー画像（1200×630）。
@@ -43,7 +42,6 @@ export function generateStaticParams() {
     .map((article) => ({ slug: article.slug }));
 }
 
-const FONT_DIR = path.join(process.cwd(), "assets", "fonts");
 const parser = loadDefaultJapaneseParser();
 
 const MARGIN = 56;
@@ -52,19 +50,8 @@ const BAR_GAP = 24;
 const TEXT_WIDTH = WIDTH - MARGIN * 2 - BAR - BAR_GAP;
 const SHADOW = "0 2px 14px rgba(0,0,0,0.35)";
 
-let fonts: Promise<{ name: string; data: Buffer; weight: 400 | 700 | 900 }[]> | null = null;
-function loadFonts() {
-  fonts ??= Promise.all([
-    fs.readFile(path.join(FONT_DIR, "NotoSansJP-Black.otf")),
-    fs.readFile(path.join(FONT_DIR, "NotoSansJP-Bold.otf")),
-    fs.readFile(path.join(FONT_DIR, "DelaGothicOne-Regular.ttf")),
-  ]).then(([black, bold, dela]) => [
-    { name: "Noto", data: black, weight: 900 as const },
-    { name: "Noto", data: bold, weight: 700 as const },
-    { name: "Dela", data: dela, weight: 400 as const },
-  ]);
-  return fonts;
-}
+// フォントは画像の画面すべてで1組を使い回す（lib/og-fonts.ts。描画ごと・画面ごとに解析し直すと Workers のメモリを超える）
+const loadFonts = ogFonts;
 
 /** 「製品名｜説明」の形か、見出しの補足（最初の全角の空白のあと。lib/headline.ts の splitHeadline）があれば、前を大見出し・後ろを小見出しに分ける */
 function splitTitle(title: string): { head: string; tail: string } | null {

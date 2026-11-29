@@ -1,5 +1,3 @@
-import { promises as fs } from "@/lib/content-fs";
-import path from "node:path";
 import { loadDefaultJapaneseParser } from "budoux";
 import { ImageResponse } from "next/og";
 import sharp from "sharp";
@@ -11,6 +9,7 @@ import { articleTitle, headOf } from "@/lib/headline";
 import { aiCreditText, officialCreditText } from "@/lib/image-credit";
 import { isFigureCover } from "@/lib/sns-photo";
 import { containRect, coverFit, cornerRect, DEFAULT_AR, focusOf, freeCorner as freeCornerOf, NOTE, NOTE_SMALL, overlap, photoOnlyLayout, TAG, TAG_SMALL, type Box, type Corner, type Rect } from "@/lib/card-geometry";
+import { ogFonts } from "@/lib/og-fonts";
 
 /**
  * SNS 投稿に添えるカード（2026-11 案）。縦長の「見出し＋要点3つ」をやめ、文字を見出し1本に絞る。
@@ -41,22 +40,10 @@ const RED = "#c8221a";
 const GRAY = "#5b6475";
 const PAPER = "#ffffff";
 
-const FONT_DIR = path.join(process.cwd(), "assets", "fonts");
 const parser = loadDefaultJapaneseParser();
 
-let fonts: Promise<{ name: string; data: Buffer; weight: 400 | 700 | 900 }[]> | null = null;
-function loadFonts() {
-  fonts ??= Promise.all([
-    fs.readFile(path.join(FONT_DIR, "NotoSansJP-Black.otf")),
-    fs.readFile(path.join(FONT_DIR, "NotoSansJP-Bold.otf")),
-    fs.readFile(path.join(FONT_DIR, "DelaGothicOne-Regular.ttf")),
-  ]).then(([black, bold, dela]) => [
-    { name: "Noto", data: black, weight: 900 as const },
-    { name: "Noto", data: bold, weight: 700 as const },
-    { name: "Dela", data: dela, weight: 400 as const },
-  ]);
-  return fonts;
-}
+// フォントは画像の画面すべてで1組を使い回す（lib/og-fonts.ts。描画ごと・画面ごとに解析し直すと Workers のメモリを超える）
+const loadFonts = ogFonts;
 
 /** 文字幅のおおよその合計（全角=1、半角=0.56） */
 function emWidth(text: string): number {
