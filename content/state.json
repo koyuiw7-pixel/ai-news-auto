@@ -284,7 +284,7 @@
     "0c5c5ff1fe3e8f0a43180a22c337720bfa7bb126": 2,
     "0c5ec5b37822d5211a42d01dfce1c9402e22fbcc": 2,
     "0c771332cbc6b065ee66c2e2f2dca2b9cb172814": 2,
-    "0c782e7757491e117efa5c59804def920fd3c516": 1,
+    "0c782e7757491e117efa5c59804def920fd3c516": 2,
     "0c79348f47c82938ff736e4c8d4dc5e4b8391ba1": 2,
     "0c834c930c945dd156ca97078ada4e2e0a002336": 2,
     "0c85d54f86c6d9edae2d022425a42f723c955aba": 2,
@@ -2076,6 +2076,7 @@
     "757a6ec18f48a1b320cd9e8f7f8fb15dc385b095": 2,
     "7585352107c1c117a8faab5fa0f311b495623a89": 2,
     "758c715b43aee7967a255acc83604dc2da3d7e3c": 2,
+    "759ef3f9f26cdcbad59a24de4d8642fc2158355f": 1,
     "75a6632526cc0962f755f5f56e07f570ac7f6426": 2,
     "75af438c1a9197f769a7fbac0c474ccb5699712b": 2,
     "75d7ecd5a1ea44280ef1e067a9f26c19cfcbcbcc": 2,
@@ -3459,6 +3460,7 @@
     "c911a278bf5283de425a1dda29564b842fed75be": 2,
     "c921112d3862ace24671ffe2655e0ec119455be8": 2,
     "c921c470aa182ec4c48eb1bd86fe41df03db75a4": 2,
+    "c921d7b5d13873e3a1141077ca6dba13d0e5910f": 1,
     "c92850a818058f3a7fdf6b84f8fd743aa02459ec": 3,
     "c93c6ae583378933cbc0bbce7dc64d42ebd6bc4c": 2,
     "c946e23a81d7f40099632701adaf89e77d0414ba": 2,
@@ -4464,14 +4466,6 @@
       "tries": 1,
       "url": "https://miraiz.chuden.co.jp/info/press/1218726_1938.html"
     },
-    "71762be115bdb6c6": {
-      "first": "2026-11-29T08:43:52.539863+00:00",
-      "next": "2026-11-29T11:43:52.539863+00:00",
-      "reason": "「令和8年11月には…BeyonBankに警告書を発出」→元記事が示すのは一覧の掲載年月が令和8年11月ということまでで、警告書の発出日が同月だったとは確認できません。; 「金融庁が警告」「令和8年11月に…警告書を発出」→一覧の更新・掲載時期と警告書の発出時期を結び付けており、発表内容と日付の取り違えです。; 「国内で登録済みの事業者を利用している人には直接の影響はありません」→元記事に利用者へ",
-      "title": "無登録で暗号資産交換業を行う者の名称等について更新しました。",
-      "tries": 1,
-      "url": "https://www.fsa.go.jp/ordinary/chuui/angoushisan_mutouroku.html"
-    },
     "9cc7d998659c52c7": {
       "first": "2026-11-28T04:15:03.448059+00:00",
       "next": "2026-11-28T07:15:03.448059+00:00",
@@ -4529,9 +4523,7 @@
       "url": "https://www.nitorihd.co.jp/news/items/f016af2b92b0baeebcc39097a545db79.pdf"
     }
   },
-  "major_tries": {
-    "5c11709d2016dcc9": 1
-  },
+  "major_tries": {},
   "pi_reopened": {
     "03f4e20d9092b3d4": "2026-11-29T01:51:01.338890+00:00",
     "0a7af0aaaf03eb86": "2026-11-27T16:00:57.403846+00:00",
@@ -14707,6 +14699,14 @@
       "slug": "aichi-visiting-care-subsidy-report-2026",
       "url": "https://www.pref.aichi.jp/soshiki/korei/homonkaigojiseki.html"
     },
+    "71762be115bdb6c6": {
+      "at": "2026-11-29T11:59:35.239799+00:00",
+      "costUsd": 0.0125,
+      "model": "gemini-3.5-flash-lite",
+      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（対象かどうかの確かめ方（型番・ロット・期間・確認のページ）が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "skipped": true,
+      "url": "https://www.fsa.go.jp/ordinary/chuui/angoushisan_mutouroku.html"
+    },
     "71a274d007ba0749": {
       "at": "2026-11-25T19:12:10.162679+00:00",
       "reason": "short text 487",
@@ -21927,19 +21927,6 @@
       "slug": "snowpeak-takibidai-mug-recall",
       "url": "https://www.snowpeak.co.jp/news/p20261116/"
     },
-    "ed4893ea038813a4": {
-      "at": "2026-11-15T11:57:10.942508+00:00",
-      "costUsd": 0.0069,
-      "intent": "breaking",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "breach",
-      "score": 88,
-      "section": "public",
-      "slug": "gfs-education-data-breach",
-      "url": "https://gfse.jp/incident-20261113-2/"
-    },
     "ed533e4a7db4a9bc5c0eed2c0abf3abb2a38632a": {
       "at": "2026-11-21T03:21:27.880829+00:00",
       "reason": "trend: 重複: 同じ言葉の記事がある（ishida-family-sleep-event）",
@@ -24982,84 +24969,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-11-28T01:37:48.009877+00:00",
-      "attempt": 0,
-      "id": "bedb3423e65b00f1",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 67.2,
-        "avg_sentence": 43.5,
-        "long_share": 0.176,
-        "max_paragraph": 143,
-        "paragraphs": 11,
-        "sentences": 17
-      },
-      "score": 96,
-      "source": "chusho",
-      "title": "「小規模事業者持続化補助金＜共同・協業型＞（第3回）」について、第3回公募の採択事業者を決定しました",
-      "warnings": [
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-11-28T01:38:45.267497+00:00",
-      "attempt": 1,
-      "id": "f798678edab8fc82",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「2025年の14.8%から2026年には20.8%へと7ポイント増加」→ 記載された割合の差は6.0ポイントで、7ポイントではありません（元記事の記述にも同じ算術上の不一致があります）。",
-        "「物価上昇の背景とともに変化がみられる」→ 物価上昇と消費意識の変化を結びつけるように読めますが、元記事は物価上昇が意識の変化をもたらしたとは言い切れないと留保しています。"
-      ],
-      "readability": {
-        "avg_paragraph": 116.2,
-        "avg_sentence": 73.2,
-        "long_share": 0.63,
-        "max_paragraph": 334,
-        "paragraphs": 17,
-        "sentences": 27
-      },
-      "score": 91,
-      "source": "nli-research",
-      "title": "COP31から考える、持続可能な消費を支える条件～４年間の消費者調査でみる、価格・品質・環境配慮意識の推移",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 73.2字・60字超の文が 63% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 116.2字・最長 334字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-11-28T01:40:10.745052+00:00",
-      "attempt": 1,
-      "id": "dd7e9812623e4017",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「占め、関連就業人口が5,57万人」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 110.2,
-        "avg_sentence": 67.8,
-        "long_share": 0.692,
-        "max_paragraph": 302,
-        "paragraphs": 8,
-        "sentences": 13
-      },
-      "score": null,
-      "source": "pref-aichi",
-      "title": "（変更）【知事会見】自動車諸税の抜本的な見直しに係る要請について",
-      "warnings": [
-        "見出しが59字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（JAF）",
-        "読みやすさ: 文が長い（1文の平均 67.8字・60字超の文が 69% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-11-28T01:42:01.426317+00:00",
@@ -32639,6 +32548,82 @@
       "warnings": [
         "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（TSI・KARTE・HYBES）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-11-29T11:58:53.644834+00:00",
+      "attempt": 1,
+      "id": "71762be115bdb6c6",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [
+        "「無登録の海外事業者は日本の法律による消費者保護の枠組みの対象外となるリスクがあります」→元記事は無登録業者のリストや登録確認を説明していますが、消費者保護の適用については述べておらず、根拠のない法的な補足です。"
+      ],
+      "readability": {
+        "avg_paragraph": 139.2,
+        "avg_sentence": 75.9,
+        "long_share": 0.636,
+        "max_paragraph": 268,
+        "paragraphs": 6,
+        "sentences": 11
+      },
+      "score": 92,
+      "source": "fsa",
+      "title": "無登録で暗号資産交換業を行う者の名称等について更新しました。",
+      "warnings": [
+        "見出しが52字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（MEXC・LBANK・IZAKA）",
+        "読みやすさ: 文が長い（1文の平均 75.9字・60字超の文が 64% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-11-29T11:59:13.442046+00:00",
+      "attempt": 1,
+      "id": "71762be115bdb6c6",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 130.0,
+        "avg_sentence": 78.0,
+        "long_share": 0.7,
+        "max_paragraph": 268,
+        "paragraphs": 6,
+        "sentences": 10
+      },
+      "score": 100,
+      "source": "fsa",
+      "title": "無登録で暗号資産交換業を行う者の名称等について更新しました。",
+      "warnings": [
+        "見出しが52字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（MEXC・LBANK・IZAKA）",
+        "読みやすさ: 文が長い（1文の平均 78.0字・60字超の文が 70% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-11-29T11:59:35.233176+00:00",
+      "attempt": 0,
+      "id": "71762be115bdb6c6",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 95.2,
+        "avg_sentence": 38.1,
+        "long_share": 0.0,
+        "max_paragraph": 137,
+        "paragraphs": 6,
+        "sentences": 15
+      },
+      "score": 100,
+      "source": "fsa",
+      "title": "無登録で暗号資産交換業を行う者の名称等について更新しました。",
+      "warnings": [
+        "見出しが52字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（MEXC・LBANK・IZAKA）"
       ]
     }
   ],
