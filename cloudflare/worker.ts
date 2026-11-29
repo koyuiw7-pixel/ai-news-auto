@@ -13,6 +13,7 @@ import { handleAff, type AffEnv } from "./aff";
 import { serveVideo } from "./video";
 import { handleReview, type ReviewEnv } from "./review";
 import { articlePageSlug, edgeCacheKeyUrl, edgeHitDecision, isInternalRequest, isRecentArticlePath } from "./edge-cache";
+import { sharedLoad } from "./shared-load";
 // @ts-ignore ビルド時に生成される（scripts/cf_content.mjs。JS・CSS のファイル名の組のハッシュ）
 import codeInfo from "../.open-next/saisoku-code.json";
 
@@ -30,8 +31,6 @@ const g = globalThis as { __SAISOKU_VFS__?: VirtualFs };
 const ORIGIN = "https://assets.local";
 const FULL_LIMIT = 200;
 
-let baseLoading: Promise<void> | null = null;
-let fontsLoading: Promise<void> | null = null;
 /** 本文まで読み込んだ記事（古いものから捨てる） */
 const fullSlugs: string[] = [];
 
@@ -39,38 +38,50 @@ async function asset(env: Env, pathname: string): Promise<Response> {
   return env.ASSETS.fetch(new Request(`${ORIGIN}${pathname}`));
 }
 
-function loadBase(env: Env): Promise<void> {
-  baseLoading ??= (async () => {
-    const res = await asset(env, "/_content/base.json");
-    if (!res.ok) throw new Error(`content assets missing: ${res.status}`);
-    const base = (await res.json()) as Base;
-    g.__SAISOKU_VFS__ = {
-      files: new Map(Object.entries(base.files)),
-      dirs: new Map(Object.entries(base.dirs)),
-      roots: ["content", "affiliate_links.json", "monetization.json", "assets/fonts"],
-    };
-  })().catch((error) => {
-    baseLoading = null;
-    throw error;
-  });
-  return baseLoading;
+/**
+ * 索引など（base.json）とカバー用フォントは isolate ごとに1回読む。読み込み中の Promise をリクエストをまたいで置かず、
+ * 読み終わった値だけを使い回す（cloudflare/shared-load.ts。読み込みを始めた先読みが取り消されると、
+ * 待っていた他のリクエストと、その isolate のその後の描画が全部 503 になっていた。2026-11-29）
+ */
+const baseShared = sharedLoad(async (env: Env): Promise<VirtualFs> => {
+  const res = await asset(env, "/_content/base.json");
+  if (!res.ok) {
+    await res.body?.cancel();
+    throw new Error(`content assets missing: ${res.status}`);
+  }
+  const base = (await res.json()) as Base;
+  return {
+    files: new Map(Object.entries(base.files)),
+    dirs: new Map(Object.entries(base.dirs)),
+    roots: ["content", "affiliate_links.json", "monetization.json", "assets/fonts"],
+  };
+});
+
+async function loadBase(env: Env): Promise<void> {
+  // 何度呼んでも同じ値（最初に読み終わったもの）なので、読み込んだ記事 JSON・フォントが消えることはない
+  g.__SAISOKU_VFS__ = await baseShared.get(env);
 }
 
-function loadFonts(env: Env): Promise<void> {
-  fontsLoading ??= (async () => {
-    const list = g.__SAISOKU_VFS__!.dirs.get("assets/fonts") ?? [];
-    await Promise.all(
-      list.map(async (name) => {
-        const res = await asset(env, `/_content/fonts/${name}`);
-        if (!res.ok) throw new Error(`font missing: ${name}`);
-        g.__SAISOKU_VFS__!.files.set(`assets/fonts/${name}`, new Uint8Array(await res.arrayBuffer()));
-      }),
-    );
-  })().catch((error) => {
-    fontsLoading = null;
-    throw error;
-  });
-  return fontsLoading;
+const fontsShared = sharedLoad(async (env: Env): Promise<Map<string, Uint8Array>> => {
+  const list = g.__SAISOKU_VFS__!.dirs.get("assets/fonts") ?? [];
+  const fonts = new Map<string, Uint8Array>();
+  await Promise.all(
+    list.map(async (name) => {
+      const res = await asset(env, `/_content/fonts/${name}`);
+      if (!res.ok) {
+        await res.body?.cancel();
+        throw new Error(`font missing: ${name}`);
+      }
+      fonts.set(`assets/fonts/${name}`, new Uint8Array(await res.arrayBuffer()));
+    }),
+  );
+  return fonts;
+});
+
+async function loadFonts(env: Env): Promise<void> {
+  const fonts = await fontsShared.get(env);
+  const files = g.__SAISOKU_VFS__!.files;
+  for (const [name, data] of fonts) if (!files.has(name)) files.set(name, data);
 }
 
 /** 記事ページ・カバーを描く前に、その記事の本文入り JSON を読み込む（無い記事は 404 のまま）。記事があれば true */
@@ -117,40 +128,46 @@ const ARTICLE_PAGE = /^\/articles\/([^/]+?)(?:\.rsc)?\/?$/;
  */
 type RetiredEntry = { reason: string; redirect?: string; redirectPath?: string };
 type RetiredLists = { articles: Map<string, RetiredEntry>; products: Map<string, RetiredEntry> };
-let retiredLoading: Promise<RetiredLists> | null = null;
+// 読めなければ空の一覧で続ける（失敗は置かず、次のリクエストでまた読む）。読み込み中の Promise はリクエストをまたいで置かない（cloudflare/shared-load.ts）
+const retiredShared = sharedLoad(async (env: Env): Promise<RetiredLists> => {
+  const res = await asset(env, "/_content/retired.json");
+  if (!res.ok) {
+    await res.body?.cancel();
+    return { articles: new Map(), products: new Map() };
+  }
+  const data = (await res.json()) as { articles?: Record<string, RetiredEntry>; products?: Record<string, RetiredEntry> };
+  return { articles: new Map(Object.entries(data.articles ?? {})), products: new Map(Object.entries(data.products ?? {})) };
+});
 
-function loadRetiredLists(env: Env): Promise<RetiredLists> {
-  const empty = (): RetiredLists => ({ articles: new Map(), products: new Map() });
-  retiredLoading ??= (async () => {
-    const res = await asset(env, "/_content/retired.json");
-    if (!res.ok) return empty();
-    const data = (await res.json()) as { articles?: Record<string, RetiredEntry>; products?: Record<string, RetiredEntry> };
-    return { articles: new Map(Object.entries(data.articles ?? {})), products: new Map(Object.entries(data.products ?? {})) };
-  })().catch((error) => {
-    retiredLoading = null;
+async function loadRetiredLists(env: Env): Promise<RetiredLists> {
+  try {
+    return await retiredShared.get(env);
+  } catch (error) {
     console.error("[worker] retired list failed", String(error));
-    return empty();
-  });
-  return retiredLoading;
+    return { articles: new Map(), products: new Map() };
+  }
 }
 
 /**
  * 載せた・直したばかりの記事の一覧（/_content/recent.json。scripts/cf_content.mjs が作る。slug → 時刻のミリ秒）。
  * 前の版の写しが見つかった記事ページのときだけ読む（isolate ごとに1回）。読めなければ今までどおり（古い版を返して裏で作り直す）
  */
-let recentLoading: Promise<Record<string, number>> | null = null;
+const recentShared = sharedLoad(async (env: Env): Promise<Record<string, number>> => {
+  const res = await asset(env, "/_content/recent.json");
+  if (!res.ok) {
+    await res.body?.cancel();
+    return {};
+  }
+  return ((await res.json()) as { articles?: Record<string, number> }).articles ?? {};
+});
 
-function loadRecent(env: Env): Promise<Record<string, number>> {
-  recentLoading ??= (async () => {
-    const res = await asset(env, "/_content/recent.json");
-    if (!res.ok) return {};
-    return ((await res.json()) as { articles?: Record<string, number> }).articles ?? {};
-  })().catch((error) => {
-    recentLoading = null;
+async function loadRecent(env: Env): Promise<Record<string, number>> {
+  try {
+    return await recentShared.get(env);
+  } catch (error) {
     console.error("[worker] recent list failed", String(error));
     return {};
-  });
-  return recentLoading;
+  }
 }
 
 async function loadRetired(env: Env): Promise<Map<string, RetiredEntry>> {
@@ -417,7 +434,7 @@ async function render(request: Request, url: URL, env: Env, ctx: Ctx): Promise<R
   if (!url.pathname.startsWith("/_next/static/")) {
     try {
       const baseAt = Date.now();
-      const cold = baseLoading === null;
+      const cold = !baseShared.ready();
       await loadBase(env);
       mark(cold ? "base-cold" : "base", baseAt);
       const page = ARTICLE_PAGE.exec(url.pathname);
@@ -442,7 +459,7 @@ async function render(request: Request, url: URL, env: Env, ctx: Ctx): Promise<R
       // 朝のまとめのシェア画像（app/digest/[id]/share.png・card.png）もカバーと同じフォントで描く
       if (url.pathname.startsWith("/cover/") || url.pathname.startsWith("/card/") || /^\/digest\/\d{8}\/(share|card)\.png$/.test(url.pathname)) await loadFonts(env);
     } catch (error) {
-      console.error("[worker] content preload failed", error);
+      console.error("[worker] content preload failed", url.pathname, String(error));
       return new Response("Service Unavailable", { status: 503, headers: { "Retry-After": "5" } });
     }
   }

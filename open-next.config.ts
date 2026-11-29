@@ -4,6 +4,8 @@ import staticAssetsIncrementalCache from "@opennextjs/cloudflare/overrides/incre
 
 import type { IncrementalCache, Queue } from "@opennextjs/aws/types/overrides.js";
 
+import { settlePending } from "./cloudflare/shared-load";
+
 /**
  * ISR のキャッシュ。実行時に作ったもの（再生成・初回アクセスの古い記事）は KV、
  * ビルド時に作ったものは静的アセット（scripts/cf_content.mjs が cdn-cgi/_next_cache へ写す）から読む。
@@ -21,7 +23,8 @@ import type { IncrementalCache, Queue } from "@opennextjs/aws/types/overrides.js
  */
 async function contentReady(): Promise<void> {
   const pending = (globalThis as { __SAISOKU_CONTENT_PENDING__?: Set<Promise<unknown>> }).__SAISOKU_CONTENT_PENDING__;
-  if (pending && pending.size > 0) await Promise.allSettled([...pending]);
+  // 終わったリクエストが始めた読み込みは「もう終われない」で失敗する。失敗したものは一覧から外す（cloudflare/shared-load.ts）
+  if (pending) await settlePending(pending);
 }
 
 /** 「無い」ページ（404）。描き直しの失敗などで一時的に出たものを ISR に残さない（デプロイまで 404 のままになるのを防ぐ） */
