@@ -63,9 +63,9 @@
   "newsType": "policy",
   "faq": [],
   "todayActions": [
-    "対象サイトの会員だった人は、会社やプレイドを装うメールのURLと添付ファイルを開かない",
-    "パスワードやカード情報の入力を求めるメールは、会社が送ることはないので返信しない",
-    "本件の経緯は、プレイドの案内ページ plaid.co.jp/notice/202611-faq/ で確認する"
+    "会員だった人は、TSI HOLDINGSの更新情報で漏えい項目と対象範囲を確かめる。",
+    "本件の原因や経緯を、株式会社プレイドの案内ページで確認する。",
+    "TSIやプレイドを名乗るメールで入力を求められても、応じない。"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -132,5 +132,100 @@
     "relevant": true,
     "at": "2026-11-29T13:24:10+00:00",
     "reused": true
-  }
+  },
+  "insight": [
+    {
+      "text": "漏えいが確認された項目は会員ごとに異なります。公表された項目のすべてが自分の情報に含まれるとは限らず、対象範囲も確認中です。",
+      "source": "https://www.tsi-holdings.com/topics/topics_detail004935.html"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "株式会社プレイド（本件の原因・経緯等の窓口）",
+      "url": "https://plaid.co.jp/notice/202611-faq/",
+      "source": "https://www.tsi-holdings.com/topics/topics_detail004935.html"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "会員だった人は、TSI HOLDINGSの更新情報で漏えい項目と対象範囲を確かめる。",
+      "source": "https://www.tsi-holdings.com/topics/topics_detail004935.html",
+      "steps": [
+        "TSI HOLDINGSの「トピックス」を開く",
+        "情報更新のお知らせを確認する"
+      ],
+      "url": "https://www.tsi-holdings.com/topics/topics_detail004935.html"
+    },
+    {
+      "action": "本件の原因や経緯を、株式会社プレイドの案内ページで確認する。",
+      "source": "https://www.tsi-holdings.com/topics/topics_detail004935.html",
+      "steps": [
+        "TSI HOLDINGSのお知らせを開く",
+        "「本件の原因・経緯等について」のURLを開く"
+      ],
+      "url": "https://plaid.co.jp/notice/202611-faq/"
+    },
+    {
+      "action": "TSIやプレイドを名乗るメールで入力を求められても、応じない。",
+      "source": "https://www.tsi-holdings.com/topics/topics_detail004935.html",
+      "steps": [
+        "心当たりのないメールを開く前に確認する",
+        "URLや添付ファイルを開かない",
+        "返信や個人情報の入力をしない"
+      ],
+      "url": "https://www.tsi-holdings.com/topics/topics_detail004935.html"
+    }
+  ],
+  "cause": {
+    "text": "株式会社プレイドが提供するサービス「KARTE」への不正アクセスにより、同サービスに保管されていた当社グループの情報の一部が漏えいしたとTSI HOLDINGSは説明しています。対象範囲の確認は続いています。",
+    "status": "stated",
+    "source": "https://www.tsi-holdings.com/topics/topics_detail004935.html"
+  },
+  "worries": [
+    {
+      "q": "漏えいした情報は会員全員で同じですか？",
+      "a": "漏えいが確認された項目は、氏名、カナ、電話番号、メールアドレス、生年月日、性別、年齢、都道府県、会員IDです。ただし、含まれる項目はお客様により異なります。",
+      "source": "https://www.tsi-holdings.com/topics/topics_detail004935.html",
+      "action": "公表された項目を確認し、自分の会員情報に当てはまるものがあるか把握してください。"
+    },
+    {
+      "q": "パスワードやカード情報の漏えいも確認された？",
+      "a": "2026年11月27日時点で、パスワード、クレジットカード情報、購入履歴は漏えいが確認されていないとTSI HOLDINGSが公表しています。対象範囲の確認は続いています。",
+      "source": "https://www.tsi-holdings.com/topics/topics_detail004935.html",
+      "action": "TSIやプレイドを名乗るメールで入力を求められても応じず、心当たりのないURLや添付ファイルは開かないでください。"
+    },
+    {
+      "q": "TSIやプレイドを名乗るメールは本物か見分けられる？",
+      "a": "警察庁によると、メールは送信元名称やメールアドレスを変更して実在企業になりすますことができます。表示された送信元だけで真偽を判断するのは困難です。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "メール内のリンクを使わず、公式サイトを自分で開くか、公式アプリから確認してください。",
+      "general": true
+    },
+    {
+      "q": "不審な画面にパスワードを入力してしまったら？",
+      "a": "警察庁は、フィッシングサイトに普段使うIDやパスワードを入力した場合、それらを利用しているすべてのサービスで速やかに変更するよう案内しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "入力したIDやパスワードを使っているすべてのサービスで、パスワードを速やかに変更してください。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "不審な画面にパスワードを入力したら？",
+      "situation": "普段使うIDやパスワードを入力した",
+      "recommend": "使っている全サービスで速やかに変更する",
+      "reason": "警察庁は、フィッシングサイトに普段使うIDやパスワードを入力した場合、それらを利用しているすべてのサービスで速やかに変更するよう案内しています。変更は入力済み情報の悪用を防ぐための対応です。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "general": true
+    }
+  ],
+  "depthHeadings": {
+    "insight": "会員によって漏えい項目は異なる",
+    "cause": "KARTEへの不正アクセスで何が起きた？",
+    "steps": "会員が今日確認できること",
+    "desk": "原因や経緯を確認する窓口",
+    "worries": "漏えい情報や不審な連絡が心配な人へ",
+    "guide": "入力してしまったときの対応"
+  },
+  "depthAt": "2026-11-29T13:38:08+00:00"
 }
