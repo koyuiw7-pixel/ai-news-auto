@@ -13460,6 +13460,21 @@
       "trendLane": true,
       "url": "https://www.police.pref.osaka.lg.jp/ochikakunokeisatsusho/keisatsushobetsujoho/1/2/seikatsuanzen/25220.html"
     },
+    "5c11709d2016dcc9": {
+      "at": "2026-11-29T13:23:40.145090+00:00",
+      "axisPass": true,
+      "costUsd": 0.0066,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "mix-tokyo-karte-data-leak",
+      "url": "https://www.tsi-holdings.com/topics/topics_detail004935.html"
+    },
     "5c323cbf2aee672a": {
       "at": "2026-11-19T02:23:04.101251+00:00",
       "costUsd": 0.0064,
@@ -24981,60 +24996,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-11-28T01:44:13.040600+00:00",
-      "attempt": 0,
-      "id": "01467cc3ed42055e",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 85.1,
-        "avg_sentence": 42.6,
-        "long_share": 0.167,
-        "max_paragraph": 141,
-        "paragraphs": 15,
-        "sentences": 30
-      },
-      "score": 97,
-      "source": "jst",
-      "title": "ニッケル錯体、酸化と還元で非対称な光応答～還元状態で吸収が長波長側に移り、酸化状態で吸収スペクトルの形が大きく変化～",
-      "warnings": [
-        "見出しが51字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（LUMO・HOMO・JST）",
-        "work_money（「仕事・お金にどう活かせる？」欄）が無い"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-11-28T01:45:07.629271+00:00",
-      "attempt": 1,
-      "id": "88a0df1a479d3653",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「すべての対象製品において…アップデートすることが唯一の解決策」→ 元記事は修正版への更新などを案内していますが、「唯一」とはしておらず、Node-REDの項目では認証設定や外部アクセス可否の確認を促しています。",
-        "「修正済みバージョンへの更新…が、各項目に示された基本的な対処」→ Node-REDの項目は設定状況の確認を促す内容で、各項目すべてに更新が対処法として示されているわけではありません。",
-        "「放置すると不正なコードの実行やサービス停止のリスク」→ こうした影響は一部の脆弱性について記載されていますが、掲載された全製品に共通するリスクのようにも読めます。"
-      ],
-      "readability": {
-        "avg_paragraph": 223.7,
-        "avg_sentence": 64.9,
-        "long_share": 0.387,
-        "max_paragraph": 411,
-        "paragraphs": 9,
-        "sentences": 31
-      },
-      "score": 86,
-      "source": "jpcert",
-      "title": "Weekly Report: 複数のPalo Alto Networks製品に脆弱性",
-      "warnings": [
-        "見出しが58字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（JPCERT・CC・ASUS）",
-        "読みやすさ: 文が長い（1文の平均 64.9字・60字超の文が 39% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-11-28T01:45:53.709255+00:00",
       "attempt": 1,
       "id": "88a0df1a479d3653",
@@ -32633,6 +32594,58 @@
       "title": "mix.tokyoの情報流出に関するお知らせ",
       "warnings": [
         "初めて出たところで言い換えていない略語（KARTE・TSI）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-11-29T13:22:56.557985+00:00",
+      "attempt": 1,
+      "id": "5c11709d2016dcc9",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "タイトルの「最大約453万件」→ 元記事は「約453万件」としており、最大値とは説明していません。",
+        "タイトルの「パスワードとカード情報は対象外」→ 元記事が示すのは「現時点で漏えいが確認されていない」ということで、対象外と断定していません。",
+        "「KARTEは、会員サイトの利用者情報を保管し、活用するためのサービス」→ 元記事にKARTEの機能説明はなく、「活用する」という機能を補っています。"
+      ],
+      "readability": {
+        "avg_paragraph": 88.7,
+        "avg_sentence": 39.9,
+        "long_share": 0.1,
+        "max_paragraph": 131,
+        "paragraphs": 9,
+        "sentences": 20
+      },
+      "score": 78,
+      "source": "fast",
+      "title": "mix.tokyoの情報流出に関するお知らせ",
+      "warnings": [
+        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（TSI・KARTE・HYBES）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-11-29T13:23:34.383962+00:00",
+      "attempt": 1,
+      "id": "5c11709d2016dcc9",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 84.6,
+        "avg_sentence": 40.1,
+        "long_share": 0.105,
+        "max_paragraph": 131,
+        "paragraphs": 9,
+        "sentences": 19
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "mix.tokyoの情報流出に関するお知らせ",
+      "warnings": [
+        "見出しが55字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（TSI・KARTE・HYBES）"
       ]
     }
   ],
