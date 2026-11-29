@@ -149,6 +149,9 @@ def image_problem(status: int, ctype: str, body: bytes) -> str | None:
     return None
 
 
+SCAN_WORKERS = 4
+
+
 def check_urls(urls: list[str], workers: int = 8) -> dict[str, str | None]:
     def one(url: str) -> tuple[str, str | None]:
         status, ctype, body = fetch(url)
@@ -261,7 +264,9 @@ def scan_articles(articles: dict[str, tuple[Path, dict]]) -> tuple[dict[str, str
             continue
         for url in thumb_urls(a.get("thumbnail") or ""):
             where[url].add(f"/articles/{slug}（サムネイル）")
-    return check_urls(sorted(where), workers=12), where
+    # 全記事のサムネイル（約 9,500 枚）は 4 本ずつ。12 本では本番に 2 分で 9,000 件を当て、エッジのキャッシュの空振り
+    # （Cache API の 504 と記録される）と KV の読み出しが一度に集中していた（2026-11-29 00:05 UTC）
+    return check_urls(sorted(where), workers=SCAN_WORKERS), where
 
 
 # --------------------------------------------------------------------------- #

@@ -73,5 +73,18 @@ class JudgeTest(unittest.TestCase):
         self.assertEqual(ci.internal("https://ai-tech-express.jp/a?x=1"), "https://ai-tech-express.jp/a?x=1&_internal=1")
 
 
+class GentleScanTest(unittest.TestCase):
+    def test_full_thumbnail_scan_uses_few_workers(self):
+        # 全記事のサムネイル（約 9,500 枚）を本番に一度に当てない（2026-11-29 00:05 UTC に 12 本で 2 分に 9,000 件）
+        seen = {}
+        original = ci.check_urls
+        try:
+            ci.check_urls = lambda urls, workers=8: seen.setdefault("workers", workers) and {}
+            ci.scan_articles({"a": (Path("a.json"), {"thumbnail": "https://ai-tech-express.jp/img/x-1234abcd.jpg"})})
+        finally:
+            ci.check_urls = original
+        self.assertLessEqual(seen["workers"], 4)
+
+
 if __name__ == "__main__":
     unittest.main()

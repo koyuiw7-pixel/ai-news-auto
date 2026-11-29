@@ -232,6 +232,21 @@ function connect(url) {
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
+export const UA_TAG = "saisoku-readability-check";
+let userAgentCache = null;
+
+/** この Chrome の UA の末尾に UA_TAG を足したもの（読めなければ空。そのときは UA を変えない） */
+async function readabilityUserAgent(cdp) {
+  if (userAgentCache !== null) return userAgentCache;
+  try {
+    const { userAgent } = await cdp.send("Browser.getVersion");
+    userAgentCache = userAgent && !userAgent.includes(UA_TAG) ? `${userAgent} ${UA_TAG}` : userAgent || "";
+  } catch {
+    userAgentCache = "";
+  }
+  return userAgentCache;
+}
+
 async function openPage(cdp, { viewport, theme }) {
   const { targetId } = await cdp.send("Target.createTarget", { url: "about:blank" });
   const { sessionId } = await cdp.send("Target.attachToTarget", { targetId, flatten: true });
@@ -240,6 +255,9 @@ async function openPage(cdp, { viewport, theme }) {
   await send("Runtime.enable");
   await send("Network.enable");
   await send("Network.setBlockedURLs", { urls: BLOCKED_URLS }).catch(() => {});
+  // 本番のアクセス記録で自社の見回りと分かるよう、Chrome の UA に印を足す（HeadlessChrome は残すので、訪問者の数には入らないまま）
+  const ua = await readabilityUserAgent(cdp);
+  if (ua) await send("Network.setUserAgentOverride", { userAgent: ua }).catch(() => {});
   await send("Page.bringToFront");
   await send("Emulation.setFocusEmulationEnabled", { enabled: true });
   await send("Emulation.setDeviceMetricsOverride", {
