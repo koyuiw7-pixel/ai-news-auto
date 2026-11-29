@@ -4529,7 +4529,9 @@
       "url": "https://www.nitorihd.co.jp/news/items/f016af2b92b0baeebcc39097a545db79.pdf"
     }
   },
-  "major_tries": {},
+  "major_tries": {
+    "5c11709d2016dcc9": 1
+  },
   "pi_reopened": {
     "03f4e20d9092b3d4": "2026-11-29T01:51:01.338890+00:00",
     "0a7af0aaaf03eb86": "2026-11-27T16:00:57.403846+00:00",
@@ -12294,17 +12296,6 @@
       "trendKeyword": "はやぶさ2",
       "trendLane": true,
       "url": "https://www.asahi.com/articles/ASVCJ3CHXVCJUTFL01QM.html"
-    },
-    "4900e4c5ca2e1aec": {
-      "at": "2026-11-15T11:40:09.159818+00:00",
-      "costUsd": 0.0142,
-      "intent": "neutral",
-      "mix": "other",
-      "model": "gemini-3.5-flash",
-      "score": 86,
-      "section": "public",
-      "slug": "physical-ai-government-strategy-2040",
-      "url": "https://www.kantei.go.jp/jp/105/actions/202611/12ikenkoukan.html"
     },
     "491494d6b0a983c4": {
       "at": "2026-11-23T18:41:35.625182+00:00",
@@ -24993,30 +24984,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-11-28T01:37:30.286431+00:00",
-      "attempt": 1,
-      "id": "bedb3423e65b00f1",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 103.6,
-        "avg_sentence": 60.4,
-        "long_share": 0.333,
-        "max_paragraph": 194,
-        "paragraphs": 7,
-        "sentences": 12
-      },
-      "score": 96,
-      "source": "chusho",
-      "title": "「小規模事業者持続化補助金＜共同・協業型＞（第3回）」について、第3回公募の採択事業者を決定しました",
-      "warnings": [
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 60.4字・60字超の文が 33% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-11-28T01:37:48.009877+00:00",
       "attempt": 0,
       "id": "bedb3423e65b00f1",
@@ -32646,6 +32613,32 @@
       "title": "「金融庁関係国家戦略特別区域法第二十六条に規定する政令等規制事業に係る内閣府令の特例に関する措置を定める内閣府令の一部を改正する内閣府令（案）」に対するパブリッ",
       "warnings": [
         "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-11-29T11:42:49.088386+00:00",
+      "attempt": 1,
+      "id": "5c11709d2016dcc9",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "元記事の文をそのまま書き写している（2文。例「- 「不正アクセスによる個人情報を含む可能性のある情報等の漏えいに関するお詫びとお知らせ」」）。自分の言葉で要約する"
+      ],
+      "readability": {
+        "avg_paragraph": 74.3,
+        "avg_sentence": 40.9,
+        "long_share": 0.15,
+        "max_paragraph": 130,
+        "paragraphs": 11,
+        "sentences": 20
+      },
+      "score": null,
+      "source": "fast",
+      "title": "mix.tokyoの情報流出に関するお知らせ",
+      "warnings": [
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（TSI・KARTE・HYBES）"
       ]
     }
   ],
