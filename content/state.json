@@ -802,7 +802,7 @@
     "294510f42c96eb5c7a4c132a410119cdfc24d6ad": 2,
     "2981a677e7637555740287135d8439b907a1c6a5": 2,
     "2996fb97f9f187f2a17be4e1508d8d83d6da7a65": 2,
-    "299a968f54f15ad9f2876116d157904c6dc6dc11": 1,
+    "299a968f54f15ad9f2876116d157904c6dc6dc11": 2,
     "29bc1937e09561c5e614d834fb41bac41dd62691": 2,
     "29c353dce7f9691d56d66205533b0cf340ae36fd": 2,
     "29d48b62c9a3b0005c4d3cd11f0477cd34ca5a8e": 2,
@@ -4140,6 +4140,7 @@
     "e2358f785f82ac76b05bb9a8e80ed204781bef44": 2,
     "e2548a46e0a4631366e43a69a8942f03cd87b61c": 2,
     "e25ca5021a767b2d1e6bcfcabb7112f87bc5ca50": 2,
+    "e27157e8f19e1e784e4489f177772bd771b08708": 1,
     "e27b48f83952995fb0feaa0df1079c90d6cc313f": 2,
     "e27b4e6838557095a968652012dba7eeee74d7b6": 2,
     "e27cc2f7704d2179a05e07e214a231d308807845": 2,
@@ -4859,14 +4860,6 @@
       "title": "東京電力エナジーパートナー株式会社 2027年1月分電気料金の燃料費調整等について",
       "tries": 1,
       "url": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261127j0201.pdf"
-    },
-    "e48ed8cbef722012": {
-      "first": "2026-11-30T07:05:45.241084+00:00",
-      "next": "2026-11-30T10:05:45.241084+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
-      "title": "【実績報告書提出について】令和8年度愛知県協働化・大規模化等による職場環境改善事業費補助金について",
-      "tries": 1,
-      "url": "https://www.pref.aichi.jp/soshiki/korei/kyoudouka-daikibokajiseki.html"
     },
     "f315f5493d7d2c6e": {
       "first": "2026-11-30T06:16:15.058853+00:00",
@@ -13364,6 +13357,21 @@
       "slug": "karaoke-joysound-switch2-update",
       "url": "https://www.nintendo.com/jp/topics/article/9e9fce02-b4d6-4f31-a6ad-efced93a24d7"
     },
+    "52e446d9c454456b": {
+      "at": "2026-11-30T10:16:50.628213+00:00",
+      "axisPass": true,
+      "costUsd": 0.0038,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 96,
+      "section": "lifestyle",
+      "slug": "clover-matcha-financier-recall",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036214"
+    },
     "530b4b089766cd07dde93698087b0dc06f3395af": {
       "at": "2026-11-20T06:40:35.752560+00:00",
       "kind": "trend",
@@ -16164,19 +16172,6 @@
       "skipped": true,
       "url": "https://www.mof.go.jp/policy/international_policy/reference/offshore/data/offshore.pdf"
     },
-    "7e5a61e8c8564b64": {
-      "at": "2026-11-16T10:13:12.679266+00:00",
-      "costUsd": 0.0022,
-      "intent": "breaking",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "breach",
-      "score": 95,
-      "section": "public",
-      "slug": "meetsmore-unauthorized-access-leak",
-      "url": "https://company.meetsmore.com/page/notice-20261116"
-    },
     "7eb1015e4a1da2bd": {
       "at": "2026-11-23T16:33:51.060557+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
@@ -17276,20 +17271,6 @@
       "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
       "skipped": true,
       "url": "https://openai.com/chatgpt/pricing/#entry-2026-11-30-3368ab"
-    },
-    "91e58e2ea930c2fa": {
-      "at": "2026-11-16T10:16:27.004848+00:00",
-      "breaking": true,
-      "costUsd": 0.1043,
-      "foreignAi": true,
-      "intent": "breaking",
-      "major": true,
-      "mix": "other",
-      "model": "anthropic-api:claude-sonnet-5-5",
-      "score": 92,
-      "section": "ai",
-      "slug": "lvmh-media-openai-partnership",
-      "url": "https://openai.com/index/lvmh-media-division-partnership"
     },
     "91f50f1dc9342187": {
       "at": "2026-11-17T07:00:33.422513+00:00",
@@ -22157,6 +22138,18 @@
       "skipped": true,
       "url": "https://www.mof.go.jp/about_mof/councils/study_on_chain/index.html"
     },
+    "e48ed8cbef722012": {
+      "at": "2026-11-30T10:19:47.329929+00:00",
+      "axisPass": true,
+      "costUsd": 0.0677,
+      "intent": "neutral",
+      "mix": "money",
+      "model": "openai-api:gpt-6.1-terra",
+      "score": 96,
+      "section": "public",
+      "slug": "aichi-care-subsidy-report",
+      "url": "https://www.pref.aichi.jp/soshiki/korei/kyoudouka-daikibokajiseki.html"
+    },
     "e4db9215a703c282": {
       "at": "2026-11-19T21:39:50.307028+00:00",
       "reason": "review: AdSense の審査の期間は海外の AI の発表を自動で記事にしない（速報だけ。scripts/news_mix.py review_ai_blocks）",
@@ -24235,14 +24228,6 @@
       "url": "https://i2fas.mhlw.go.jp/faspub/_link.do?i=IO_S020502&p=RCL202602983",
       "writer": "muse"
     },
-    "muse-27959b3f32": {
-      "at": "2026-11-16T10:02:02.472427+00:00",
-      "mix": "money",
-      "score": 93,
-      "slug": "tepco-electricity-bill-december-2026",
-      "url": "https://www4.tepco.co.jp/en/ep/about/newsroom/press/archives/2026/pdf/261029e0201.pdf",
-      "writer": "muse"
-    },
     "muse-2bb895411c": {
       "at": "2026-11-22T04:10:24.261622+00:00",
       "mix": "alert",
@@ -24761,14 +24746,6 @@
       "score": 100,
       "slug": "kashiwa-shirasu-product-recall",
       "url": "https://www.recall.caa.go.jp/index.php",
-      "writer": "muse"
-    },
-    "muse-816cdc53a3": {
-      "at": "2026-11-16T10:03:50.740848+00:00",
-      "mix": "money",
-      "score": 93,
-      "slug": "nagoya-child-flu-vaccine-subsidy-2026",
-      "url": "https://www.city.nagoya.jp/kodomo/kosodate/1009307/1035123/1037482.html",
       "writer": "muse"
     },
     "muse-824889a3c8": {
@@ -25371,14 +25348,6 @@
       "url": "https://www.nta.go.jp/users/gensen/nencho/index/shikata.htm",
       "writer": "muse"
     },
-    "muse-e4322ecc44": {
-      "at": "2026-11-16T10:14:17.152508+00:00",
-      "mix": "life",
-      "score": 93,
-      "slug": "yokohama-senior-flu-vaccine-2026",
-      "url": "https://www.city.yokohama.lg.jp/kenko-iryo-fukushi/kenko-iryo/yobosesshu/yobosesshu/adult/koureiinflu.html",
-      "writer": "muse"
-    },
     "muse-e4e9111c5e": {
       "at": "2026-11-16T22:00:18.651562+00:00",
       "mix": "other",
@@ -25417,14 +25386,6 @@
       "score": 93,
       "slug": "yokohama-child-allowance-dec-2026",
       "url": "https://www.city.yokohama.lg.jp/kosodate-kyoiku/oyakokenko/teate/teate/jite-gaiyou.html",
-      "writer": "muse"
-    },
-    "muse-efb90e9d41": {
-      "at": "2026-11-16T10:12:14.951040+00:00",
-      "mix": "money",
-      "score": 92,
-      "slug": "basic-deduction-104-man-2026-12",
-      "url": "https://www.nta.go.jp/users/gensen/2026kiso/index.htm",
       "writer": "muse"
     },
     "muse-f3a7d10b34": {
@@ -25551,136 +25512,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-11-28T23:28:41.928026+00:00",
-      "attempt": 1,
-      "id": "304ff76c5b4d9aa6",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "「12月分までは予備費の残り840億円で確保」「予備費の残り840億円を使って12月分までの予算が確保」→元記事は予備費の残額が840億円であることと、予備費の使用決定により12月までは規模を確保していることを述べていますが、残額840億円を使って12月分を確保したとは示していません。"
-      ],
-      "readability": {
-        "avg_paragraph": 124.2,
-        "avg_sentence": 57.3,
-        "long_share": 0.385,
-        "max_paragraph": 176,
-        "paragraphs": 6,
-        "sentences": 13
-      },
-      "score": 89,
-      "source": "mof",
-      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年11月27日(金曜日))",
-      "warnings": [
-        "答えになっていない見出し（「2026年12月分まで確保、2027年1月以降は未定」）。未定のことは「## まだ分からないこと」に1行で書き、章は作らない",
-        "読みやすさ: 文が長い（1文の平均 57.3字・60字超の文が 38% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 124.2字・最長 176字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-28T23:29:48.851624+00:00",
-      "attempt": 1,
-      "id": "304ff76c5b4d9aa6",
-      "kind": "broad",
-      "model": "strike:本文 1 文・よくある質問",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 119.8,
-        "avg_sentence": 51.4,
-        "long_share": 0.286,
-        "max_paragraph": 162,
-        "paragraphs": 6,
-        "sentences": 14
-      },
-      "score": 100,
-      "source": "mof",
-      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年11月27日(金曜日))",
-      "warnings": [
-        "答えになっていない見出し（「2026年12月分まで確保、2027年1月以降は未定」）。未定のことは「## まだ分からないこと」に1行で書き、章は作らない",
-        "読みやすさ: 文が長い（1文の平均 51.4字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-28T23:30:12.910060+00:00",
-      "attempt": 0,
-      "id": "304ff76c5b4d9aa6",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 63.0,
-        "avg_sentence": 31.5,
-        "long_share": 0.0,
-        "max_paragraph": 105,
-        "paragraphs": 12,
-        "sentences": 24
-      },
-      "score": 96,
-      "source": "mof",
-      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年11月27日(金曜日))",
-      "warnings": [
-        "答えになっていない見出し（「2026年12月分まで確保、2027年1月以降は未定」）。未定のことは「## まだ分からないこと」に1行で書き、章は作らない"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-11-28T23:31:01.806823+00:00",
-      "attempt": 1,
-      "id": "73c4b4ef2af9be49",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「12月1日に発売 料金は1万5,180円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 147.4,
-        "avg_sentence": 49.1,
-        "long_share": 0.296,
-        "max_paragraph": 290,
-        "paragraphs": 9,
-        "sentences": 27
-      },
-      "score": null,
-      "source": "ntt-news",
-      "title": "新たな弔慰用電報台紙プリザーブドフラワーDENPO「悠灯（ゆうとう）」の販売開始について",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（DENPO・MAIL）",
-        "読みやすさ: 文が長い（1文の平均 49.1字・60字超の文が 30% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 147.4字・最長 290字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-11-28T23:32:45.381950+00:00",
-      "attempt": 1,
-      "id": "40404107327c03a7",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「通常の経営環境にある企業には直接の変更はありません」→ 元記事は制度融資の限度額拡充などを発表していますが、通常の経営環境の企業を対象外とする条件は示していません。",
-        "「中央労働金庫や信用組合と連携する」→ 現行の発表には連携先の記載がなく、確認済みの文脈にあるのは前年の対策についての情報です。",
-        "「夜間や休日も含めて開設」「夜間や休日の特別相談」→ 資金繰り相談の12月22～28日は土日を除く平日で、休日も利用できるという記載はありません。",
-        "「従業員を抱える企業は、中小企業従業員融資の…生活安定の支援に役立てられます」→ 元記事が示すのは中小企業等で働く人向けの融資であり、企業が融資を利用して支援するかのような説明は対象を誤解させます。"
-      ],
-      "readability": {
-        "avg_paragraph": 110.6,
-        "avg_sentence": 71.6,
-        "long_share": 0.588,
-        "max_paragraph": 180,
-        "paragraphs": 11,
-        "sentences": 17
-      },
-      "score": 62,
-      "source": "tokyo-metro",
-      "title": "「年末特別」中小企業・雇用就業対策の実施について",
-      "warnings": [
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 71.6字・60字超の文が 59% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-11-28T23:33:14.081964+00:00",
@@ -33197,6 +33028,125 @@
         "要点の1つ目（「デジタル庁が2026年11月30日に介護現場の生…」）が一番のニュースになっていない。題名・リードの1文目と同じ中心の事実（2040・57・万人不足）を、リードとは違う言い方で1つ目に書く",
         "読みやすさ: 文が長い（1文の平均 68.9字・60字超の文が 53% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 106.5字・最長 321字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-11-30T10:16:16.726401+00:00",
+      "attempt": 1,
+      "id": "52e446d9c454456b",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "タイトルの「近鉄駅の6店」→ 元記事は6店舗の所在地を示していますが、すべてを近鉄駅内の店舗とは記載していません。",
+        "本文の「洋菓子工房clover（兵庫県西宮市）が作った」→ 元記事はcloverを連絡先として示していますが、製造者だとは明記していません。",
+        "要点の「店頭には案内看板が設置されている」→ 元記事が記載しているのは周知方法としての案内看板設置で、現在すでに設置済みかまでは確認できません。"
+      ],
+      "readability": {
+        "avg_paragraph": 83.3,
+        "avg_sentence": 35.7,
+        "long_share": 0.0,
+        "max_paragraph": 147,
+        "paragraphs": 9,
+        "sentences": 21
+      },
+      "score": 91,
+      "source": "caa-recall",
+      "title": "洋菓子工房clover「抹茶フィナンシェ」（カフェチャオプレッソで販売）のリコール（返金／回収）"
+    },
+    {
+      "accepted": true,
+      "at": "2026-11-30T10:16:41.261328+00:00",
+      "attempt": 1,
+      "id": "52e446d9c454456b",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [
+        "「公式ヘルプの手順を確認してください」→元記事は消費者庁のリコール情報サイトや事業者のサイト・電話で最新情報を確認するよう案内していますが、「公式ヘルプの手順」があるとは記載していません。"
+      ],
+      "readability": {
+        "avg_paragraph": 84.3,
+        "avg_sentence": 36.1,
+        "long_share": 0.0,
+        "max_paragraph": 147,
+        "paragraphs": 9,
+        "sentences": 21
+      },
+      "score": 96,
+      "source": "caa-recall",
+      "title": "洋菓子工房clover「抹茶フィナンシェ」（カフェチャオプレッソで販売）のリコール（返金／回収）"
+    },
+    {
+      "accepted": false,
+      "at": "2026-11-30T10:18:35.058649+00:00",
+      "attempt": 1,
+      "id": "e48ed8cbef722012",
+      "kind": "broad",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [
+        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「の場合、補助率による額は160万円」、「額は160万円、基準額は240万円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
+      ],
+      "readability": {
+        "avg_paragraph": 80.3,
+        "avg_sentence": 42.5,
+        "long_share": 0.176,
+        "max_paragraph": 241,
+        "paragraphs": 18,
+        "sentences": 34
+      },
+      "score": null,
+      "source": "pref-aichi",
+      "title": "【実績報告書提出について】令和8年度愛知県協働化・大規模化等による職場環境改善事業費補助金について",
+      "warnings": [
+        "読みやすさ: 段落が長い（平均 80.3字・最長 241字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-11-30T10:19:11.136953+00:00",
+      "attempt": 1,
+      "id": "e48ed8cbef722012",
+      "kind": "broad",
+      "model": "strike:かんたん版 1 文",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 80.3,
+        "avg_sentence": 42.5,
+        "long_share": 0.176,
+        "max_paragraph": 241,
+        "paragraphs": 18,
+        "sentences": 34
+      },
+      "score": 96,
+      "source": "pref-aichi",
+      "title": "【実績報告書提出について】令和8年度愛知県協働化・大規模化等による職場環境改善事業費補助金について",
+      "warnings": [
+        "読みやすさ: 段落が長い（平均 80.3字・最長 241字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-11-30T10:19:41.406451+00:00",
+      "attempt": 0,
+      "id": "e48ed8cbef722012",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「補助対象の支出が200万円なら補助額はいくらか」→対象経費200万円の場合の補助額を計算して示しておらず、見出しの問いに答えていません。"
+      ],
+      "readability": {
+        "avg_paragraph": 80.3,
+        "avg_sentence": 42.5,
+        "long_share": 0.176,
+        "max_paragraph": 241,
+        "paragraphs": 18,
+        "sentences": 34
+      },
+      "score": 96,
+      "source": "pref-aichi",
+      "title": "【実績報告書提出について】令和8年度愛知県協働化・大規模化等による職場環境改善事業費補助金について",
+      "warnings": [
+        "読みやすさ: 段落が長い（平均 80.3字・最長 241字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
       ]
     }
   ],
