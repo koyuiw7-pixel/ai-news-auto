@@ -1,0 +1,247 @@
+{
+  "slug": "swe-bench-deepswe-arm64-evaluation",
+  "sourceType": "web",
+  "sourceUrl": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000",
+  "sourceName": "SB Intuitions テックブログ",
+  "title": "「SWE-bench」をarm64で評価　500問中497問が動作",
+  "seoTitle": "SWE-benchのarm64対応とDeepSWEの検証結果",
+  "threadsPost": "AIの評価環境を作る開発者に、知っておいてほしい話です。\n\nSB Intuitionsは、arm64上で動く評価環境を検証しました。\nDeepSWEのテストでは、変換を使う実行は直接動かす場合の20倍以上かかりました。\n\n開発環境を選ぶとき、速度と再現性のどちらを重視しますか？",
+  "threadsHook": "callout",
+  "threadsQuestions": [
+    {
+      "pattern": "tradeoff",
+      "question": "開発環境を選ぶとき、速度と再現性のどちらを重視しますか？"
+    },
+    {
+      "pattern": "expert",
+      "question": "AIの性能を評価するとき、どんなテストを重視していますか？"
+    },
+    {
+      "pattern": "count",
+      "question": "開発環境の構築や修正に、普段どれくらい時間を使いますか？"
+    }
+  ],
+  "threadsStyle": 3,
+  "writingVoice": "senpai",
+  "lede": "AIによるコード修正を評価する「SWE-bench Verified」の500問中497問を、arm64の計算機で評価できる環境が作られました。SB Intuitionsの検証では、DeepSWE v1.1も113問すべてが判定の基準を満たしました。実際のAIを使った場合に、x86環境と同じ評価結果になるかは今後の課題です。",
+  "description": "SB IntuitionsがSWE-bench VerifiedとDeepSWEをarm64で動かした検証を解説。評価できた問題数、変換を介した実行との速度差、テストの修正内容と結果の比較に残る課題を整理します。",
+  "keywords": [
+    "SWE-bench Verified arm64",
+    "DeepSWE arm64",
+    "AIコーディング 評価",
+    "コーディングエージェント ベンチマーク",
+    "SWE-bench 評価環境",
+    "QEMU arm64 速度",
+    "NVIDIA Grace CPU",
+    "DeepSWE v1.1",
+    "AI 開発環境 再現性",
+    "SB Intuitions"
+  ],
+  "tags": [
+    "生成AI",
+    "SWE-bench Verified",
+    "DeepSWE",
+    "arm64",
+    "開発ツール"
+  ],
+  "highlights": [
+    "SWE-bench Verifiedはarm64で500問中497問を評価できる状態になりました。",
+    "DeepSWEの3種類のテストでは、変換を介した実行に直接実行の約20〜24倍の時間がかかりました。",
+    "正解パッチと変更なしの両方を検査しましたが、実際のAIによる環境間の比較は今後の課題です。"
+  ],
+  "timetable": [],
+  "verdict": {
+    "status": "demo",
+    "japan": "unknown",
+    "price": "不明",
+    "free": null,
+    "audience": "AI開発者",
+    "take": "arm64で評価環境を組むなら、実行時間だけでなく採点条件の違いも確認する必要があります。",
+    "judgedAt": "2026-11-30T18:09:40.738380+00:00"
+  },
+  "workMoney": {
+    "relevance": "medium",
+    "points": [
+      "AIの評価を担当する開発者は、arm64環境での実行時間と採点条件を見直す材料にできます。",
+      "x86の結果と比較する場合は、除外したテストや実際のAIでの未検証部分に注意が必要です。"
+    ]
+  },
+  "body": "arm64の計算機でAIのコード修正能力を調べる開発者向けの検証です。SB Intuitionsは、SWE-bench Verifiedの500問中497問を判定できる状態にしました。\n\n対象は、AIがプログラムの不具合修正などを進める能力を測るテストです。公開されている評価用の実行環境は、主に別の種類のCPUであるx86向けに作られています。\n\n## DeepSWEは113問すべてが判定基準を満たした\n\nSB Intuitionsの[テックブログ](https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000)によると、作業にはNVIDIA Grace CPUを搭載した計算機を使いました。arm64向けに直接動く環境を作り、次の結果を得ています。\n\n- SWE-bench Verified：500問中497問\n- DeepSWE v1.1：113問中113問\n\nこれはAIが問題を解いた数ではありません。正解の修正を適用したときに「解決」と判定され、何も変えないときに「解決」と判定されない問題の数です。\n\nVerifiedの残る3問は、テストの実行順や外部サービスへの依存などが原因で、正しく判定できませんでした。Djangoの2問はx86の公式環境でも同じ症状を再現しています。残るrequestsの1問はx86での再現を試していません。\n\n## DeepSWEのテストは変換を介すと約20〜24倍\n\nx86向けの環境をarm64で使う方法には、QEMUによるエミュレーション（別の種類の計算機の動作を再現する仕組み）があります。SB Intuitionsは、同じarm64の計算機で直接実行と比較しました。\n\n**今回の3テストでは、直接実行のほうが短時間でした。**\n\n| テスト | arm64で直接実行 | QEMUで実行 | 変化 |\n|---|---:|---:|---:|\n| DeepSWE returns（Python） | 4.4秒 | 105.9秒 | **約24倍** |\n| DeepSWE tengo（Go） | 9.7秒 | 198.0秒 | **約20倍** |\n| DeepSWE yjs（JavaScript） | 12.0秒 | 263.3秒 | **約22倍** |\n\n表の倍率は、直接実行に対してQEMUの実行にかかった時間です。これはx86の実機とarm64の実機を比べた結果ではありません。\n\n測定では各実行環境をCPU 2、メモリー8GBに制限し、タスクを順番に実行しました。QEMUは10.2.3、Dockerは27.2.0を使用しています。表のビルドとテストの値は、キャッシュを使わない各1回の実測です。\n\n## Verifiedは「正解あり」と「変更なし」の両方を検査\n\nSWE-bench Verifiedは、実在するソフトウェアの問題と修正を基にした評価用の問題集です。AIは問題文とプログラムを受け取り、修正内容を返します。\n\n採点では、修正前に失敗し、修正後に成功すべきテストを使います。もともと成功していて、修正後も壊してはいけないテストも通す必要があります。\n\n変更なしの検査は、判定が正常かを確かめるために欠かせません。正解を適用しなくても通る問題があると、不適切な修正も「解決」と判定されるためです。\n\nDeepSWEは、既存の問題報告ではなく、新しく作られた課題で構成されています。複数のプログラミング言語を対象とし、AIには採点用テストを見せずに、外から見た動作を確かめます。\n\n## arm64向けの部品と古い依存関係を調整\n\n移植で起きた問題には、arm64向けの部品がない場合と、時間の経過で依存するソフトの版が変わった場合がありました。後者はx86でも環境を作り直すと起こり得ます。\n\nVerifiedでは、arm64向けPythonに時刻関連の機能がなく、必要なテストが実行されずに飛ばされる問題がありました。SB Intuitionsは、その機能を補って判定できるようにしています。\n\n画像を比べるテストでは、計算時の丸め方の違いが結果に影響しました。画像の差を認める範囲を調整し、PDFの一部のテストは採点から外しています。テスト条件を変更した点は、結果を比較する際の前提になります。\n\nDeepSWEでは、x86向けの部品を取得する設定をarm64向けに変えました。また、公式のx86用イメージに残るパッケージの版情報を取り出し、arm64の環境構築に使いました。実行と採点自体はarm64上で行っています。\n\n## サイソクの見方：速度重視でも採点条件はそろえる\n\narm64で大量の評価を回すなら、今回のQEMUとの時間差は直接実行を検討する材料になります。一方、既存のx86結果と比較したいなら、除外したテストや許容誤差の違いを先に整理する必要があると考えられます。\n\n今回の合格件数は評価環境の確認結果です。AIモデルの性能差として扱うのではなく、同じ採点条件かどうかを確かめる出発点にするのが適切です。\n\n## まだ分からないこと\n\n- 実際のAIに問題を解かせた場合に、arm64とx86で同等の評価結果が得られるかは検証されていません。",
+  "easy": "## ひとことで言うと\n\nAIがプログラムを直せるかを調べる問題を、arm64という種類の計算機で動かした検証です。SB Intuitionsは、2種類の評価用の問題をほぼすべて判定できる状態にしました。\n\n## 速く動かすには環境の作り直しが必要\n\n別の種類の計算機向けに作られた環境を、変換しながら動かす方法もあります。ただし、今回のDeepSWEのテストでは、直接動かす場合より20倍以上の時間がかかりました。\n\n直接動かせるようにするには、使うソフトの版や計算結果の違いを調整する必要がありました。一部では、画像の比較条件を変えたり、テストを除外したりしています。\n\n## 実際のAIでの比較はこれから\n\n検証では、正しい修正を加えた場合と、何も変えない場合の判定を確かめました。実際のAIに問題を解かせ、別の計算機と同じ結果になるかは調べていません。",
+  "channel": "SB Intuitions テックブログ",
+  "channelId": "",
+  "channelSlug": "sbintuitions-blog",
+  "genre": "AI・テクノロジー",
+  "genreSlug": "ai",
+  "disclaimer": "本記事は公式発表の文章をもとにAIが要約・解説して自動生成したものです。誤りが含まれる可能性があるため、正確な仕様・料金は公式発表をご確認ください。",
+  "videoId": "",
+  "videoUrl": "",
+  "videoTitle": "SWE-bench Verified と DeepSWE を arm64 ネイティブで動かす",
+  "publishedAt": "2026-11-30T08:00:00+00:00",
+  "generatedAt": "2026-11-30T18:09:40.738370+00:00",
+  "thumbnail": "https://ai-tech-express.jp/img/swe-bench-deepswe-arm64-evaluation-da2e93eb.jpg",
+  "model": "openai-api:gpt-6.1-terra",
+  "affiliates": [],
+  "newsType": "product",
+  "faq": [
+    {
+      "q": "SWE-benchの環境構築でcondaの利用料はかかりますか？",
+      "a": "SB Intuitionsは、利用料のかからないconda-forgeを使いました。発表によると、Anacondaのdefaultsチャネルは、従業員200人以上の組織で使う場合に有償ライセンスが必要です。"
+    }
+  ],
+  "todayActions": [
+    "arm64移植後の各問題で、正解パッチと変更なしの両方を採点して判定を確かめる。",
+    "環境を作り直す前に、テスト実行時だけでなくビルド時の依存パッケージも確認する。",
+    "QEMUとarm64ネイティブの所要時間を、同じCPU・メモリー制限で比べる。"
+  ],
+  "qualityBar": {
+    "score": 5,
+    "missing": [
+      1,
+      5,
+      6
+    ],
+    "notes": {
+      "1": "最初の3行にだれに・どのくらい・いつからが無い",
+      "5": "することは書いてあるが、どこで（窓口・ページ）・いつまでが無い",
+      "6": "言い換えの無い略語（SB・QEMU）"
+    },
+    "checkedAt": "2026-11-30T18:10:11+00:00",
+    "before": [
+      1,
+      5,
+      6
+    ],
+    "repaired": false
+  },
+  "qualityScore": 98,
+  "sourcePublishedAt": "2026-11-30T08:00:00+00:00",
+  "detectedAt": "2026-11-30T18:01:05+00:00",
+  "layout": "noir",
+  "summaryLine": "SWE-bench Verifiedはarm64で500問中497問を評価できる状態になりました。",
+  "insight": [
+    {
+      "text": "公式の環境定義が固定するのはテスト実行環境までです。pip install -e . が作る一時的なビルド環境には別の版が入ることがあり、再現性を崩す原因になります。",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000"
+    },
+    {
+      "text": "defaults チャネルは、従業員 200 人以上の組織が使う場合、有償ライセンスが必要と説明されています。商用環境では、パッケージの取得先が費用にも関わります。",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000"
+    },
+    {
+      "text": "arm64 向け Python に time.tzset がないと、Django のタイムゾーン関連テストが失敗ではなく skip になり、判定の問題が表面化しないことがありました。",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "arm64移植後の各問題で、正解パッチと変更なしの両方を採点して判定を確かめる。",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000",
+      "steps": [
+        "正解パッチを適用して採点する",
+        "変更なしで採点する",
+        "それぞれの解決判定を確認する"
+      ],
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000"
+    },
+    {
+      "action": "環境を作り直す前に、テスト実行時だけでなくビルド時の依存パッケージも確認する。",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000",
+      "steps": [
+        "environment.ymlの依存の版を確認する",
+        "ビルド時に使われるパッケージを確認する",
+        "取得するチャネルとバージョン指定を記録する"
+      ],
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000"
+    },
+    {
+      "action": "QEMUとarm64ネイティブの所要時間を、同じCPU・メモリー制限で比べる。",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000",
+      "steps": [
+        "各コンテナをCPU 2・メモリー8GBに制限する",
+        "タスクを直列で実行する",
+        "ビルドとテストは--no-cacheで測る"
+      ],
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000"
+    }
+  ],
+  "cause": {
+    "text": "公開されている評価用コンテナイメージは、ほぼすべてx86（amd64）向けです。一方、AIの学習や推論に使う計算機ではarm64のCPUが使われることもあり、評価も同じ計算資源で行えれば、評価用にx86マシンを別に用意せずに済みます。",
+    "status": "background",
+    "source": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000"
+  },
+  "worries": [
+    {
+      "q": "497問が動いたなら、AIが497問を解いたということ？",
+      "a": "いいえ。正解パッチを当てると解決と判定され、変更なしでは解決と判定されないことを確認した問題数です。実際のAIが問題を解いた数ではありません。",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000",
+      "action": "各問題について、正解パッチを当てた場合と変更なしの場合の判定を分けて確認する。"
+    },
+    {
+      "q": "arm64で動けば、x86と同じモデル評価になる？",
+      "a": "実際のモデルに問題を解かせたとき、arm64とx86で同じ評価結果になるかは確認されていません。また、x86マシンとの並列比較も行われていません。",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000",
+      "action": "比較に使う前に、テスト除外や許容誤差など、評価条件の違いを整理する。"
+    },
+    {
+      "q": "残る3問はarm64に対応できなかった問題？",
+      "a": "公式ページでは、Verifiedの残り3問はarm64とは関係なく、ベンチマーク側の理由で正しく判定できない問題と説明されています。",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000",
+      "action": "残る問題をarm64固有の不具合と一括せず、問題ごとに原因を分けて扱う。"
+    },
+    {
+      "q": "エラーが出なければ、採点環境は正常と考えていい？",
+      "a": "そうとは限りません。arm64向けPythonにtime.tzsetがない場合、Djangoの関連テストが失敗ではなくskipになり、正解パッチなしでも解決と判定される問題がありました。",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000",
+      "action": "正解パッチで解決し、変更なしでは解決しないか、両方の判定を確かめる。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "arm64ではネイティブとQEMUのどちらで動かす？",
+      "situation": "arm64で評価を大量に回したい",
+      "recommend": "環境を用意できるならネイティブを検討する",
+      "reason": "同じarm64マシンでの3テストでは、QEMUはネイティブ実行の約20〜24倍の時間がかかりました。ただし、これはx86実機との比較ではありません。",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000"
+    },
+    {
+      "question": "497問の結果をモデルの評価に使ってよい？",
+      "situation": "arm64とx86でモデルの成績を比べたい",
+      "recommend": "同等性を確かめるまでは慎重に扱う",
+      "reason": "今回確かめたのは正解パッチで解決と判定され、変更なしでは解決と判定されないことです。実際のモデルを動かした結果がx86と一致するかは検証されていません。",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "採点を静かに狂わせる依存関係の落とし穴",
+    "cause": "評価環境をarm64で動かす理由",
+    "steps": "移植の判定と依存関係を確かめる",
+    "worries": "497問の意味やx86との比較が気になる",
+    "guide": "ネイティブ実行かQEMUか、選ぶ目安"
+  },
+  "depthAt": "2026-11-30T18:11:33+00:00",
+  "imageCredit": {
+    "kind": "official",
+    "org": "SB Intuitions テック",
+    "provider": "SB Intuitions テックブログ",
+    "sourceUrl": "https://www.sbintuitions.co.jp/blog/entry/2026/11/30/170000",
+    "original": "https://ogimage.blog.st-hatena.com/6801883189074249850/14729835035343789264/1796025603",
+    "width": 1200,
+    "height": 630,
+    "at": "2026-11-30T18:11:39+00:00",
+    "imageKind": "banner"
+  },
+  "heroOk": false,
+  "imageFocus": {
+    "x": 0.491,
+    "y": 0.613,
+    "box": [
+      0.184,
+      0.274,
+      0.797,
+      0.952
+    ],
+    "ar": 1.9048,
+    "src": "https://ai-tech-express.jp/img/swe-bench-deepswe-arm64-evaluation-da2e93eb.jpg"
+  }
+}
