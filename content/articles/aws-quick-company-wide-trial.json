@@ -1,0 +1,266 @@
+{
+  "slug": "aws-quick-company-wide-trial",
+  "sourceType": "web",
+  "sourceUrl": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/",
+  "sourceName": "AWS ブログ（日本）",
+  "title": "「AWS Quick」社員の9割以上が利用開始　約3週間で進めた全社試行",
+  "seoTitle": "AWS Quickの全社導入事例　社員の9割以上が利用開始",
+  "threadsPost": "社内でAI導入を進める人に、参考になる事例です。\n\n三菱電機デジタルイノベーションでは、ログイン作業の開始から約3週間で社員の9割以上がAWS Quickを使い始めました。\nまず普段使うメールや文書との接続を整えています。\n\n職場でAIを使うなら、メールの整理と資料作成のどちらから始めたいですか？",
+  "threadsHook": "callout",
+  "threadsQuestions": [
+    {
+      "pattern": "ab",
+      "question": "職場でAIを使うなら、メールの整理と資料作成のどちらから始めたいですか？"
+    },
+    {
+      "pattern": "line",
+      "question": "仕事の情報をAIに扱わせるなら、どこまでを任せたいですか？"
+    },
+    {
+      "pattern": "count",
+      "question": "普段の仕事で、生成AIを使う作業はいくつありますか？"
+    }
+  ],
+  "threadsStyle": 3,
+  "writingVoice": "honest",
+  "lede": "三菱電機デジタルイノベーションでは、社員の9割以上が2026年9月中旬までに「AWS Quick」の利用を始めました。ログイン作業の開始から約3週間で、9月末までの目標を前倒しで達成しています。AWSブログの寄稿では、日常的に使うメールや文書との接続を優先した進め方を紹介しています。",
+  "description": "三菱電機デジタルイノベーションがAWS Quickの全社試行で、社員の9割以上の利用開始を約3週間で達成。Microsoft 365との接続、国内でのデータ処理、経営判断と社内審査の進め方を紹介します。",
+  "keywords": [
+    "AWS Quick",
+    "AWS Quick 全社導入",
+    "AWS Quick 活用事例",
+    "三菱電機デジタルイノベーション AI",
+    "生成AI 社内導入",
+    "AI 全社展開",
+    "Microsoft 365 AI連携",
+    "AI セキュリティ 社内審査",
+    "AIエージェント 業務活用",
+    "AWS Quick 利用料金"
+  ],
+  "tags": [
+    "AWS Quick",
+    "生成AI",
+    "AIエージェント",
+    "企業導入",
+    "Microsoft 365"
+  ],
+  "highlights": [
+    "AWS Quickの全社試行では、社員の9割以上が目標の9月末を待たずに利用を開始しました。",
+    "Microsoft 365との接続を優先し、メールや予定、社内文書をAIに尋ねられる環境を整えました。",
+    "情報セキュリティなどの審査部門を当初からチームに加え、申請と作業準備を並行しました。"
+  ],
+  "timetable": [],
+  "verdict": null,
+  "workMoney": {
+    "relevance": "medium",
+    "points": [
+      "社内のAI導入担当者は、メールや文書を先につなぐ段階的な展開を参考にできます。",
+      "情報セキュリティの担当者は、審査部門を初めからプロジェクトに加えた進め方を確認できます。"
+    ]
+  },
+  "body": "今回の試行は、三菱電機デジタルイノベーションの社員が対象です。目標は社員の9割以上が2026年9月末までに利用を始めることで、9月中旬に達成しました。\n\nAWS Quickは、メールや文書、業務システムの情報をAIから横断して扱うためのサービスです。今回の寄稿は同社の導入事例であり、他社の利用条件を変更する発表ではありません。\n\n## まずMicrosoft 365を接続、部門のシステムはその後に\n\n同社は2026年7月末に全社試行を決めました。AWSブログへの寄稿によると、まずIT部門で使い、迷いやすい点を洗い出しています。その結果を手順書とFAQ（よくある質問）に反映し、対象を段階的に広げました。\n\n最初に整えたのはログインです。Microsoft Entra IDと連携し、普段の社内アカウントで利用できるようにしました。\n\n次に、日常的に使うOutlook、Microsoft Teams、SharePointを接続しました。社員は自分のメールや予定、社内文書についてAIに質問したり、要約を頼んだりできます。\n\n部門ごとのシステムは、その後に接続する順番です。今後はSalesforce、Megcloud、Serendie、SAP（業務システム）へ参照範囲を広げる計画です。\n\n## AIが参照できるのは本人の権限内\n\n同社がAWS Quickを選んだ理由は、社内に分かれた情報を一つの画面から扱える点です。Microsoft 365との接続は、自社で接続部分を開発・保守せず、設定と社内の確認で実現したとしています。\n\n入力内容や参照したデータは、AIモデルの学習に使われません。今回の設定では、データの保存とAIの処理を国内で行います。\n\nMicrosoft 365のデータは、利用者本人の権限の範囲で参照されます。操作の記録も残る仕組みです。同社はセキュリティ基準に沿うことを確認しながら、段階的に導入しています。\n\n## 社員が作ったAIの仕組みを共有\n\nAWS Quickでは、AIエージェント（自分で手順を進めるAI）をプログラムを書かずに作り、社員同士で共有できます。業務の手順をまとめた「Skills」も同様に作成できます。\n\n同社はすでに、社員からの問い合わせに答えるFAQエージェントを提供しています。社内の資料形式に沿った作成を助けるSkillsの開発も始めました。\n\nAWSは、AIエージェントの構成要素を整理した分類法も公開しています。詳しくは[Amazon QuickのAI設計に関する過去記事](/articles/aws-amazon-quick-agentic-primitives-taxonomy)で紹介しています（サイソクの過去記事、11/9確認）。\n\n## 判断する経営陣と審査部門を一つの体制に\n\n同社が難しかったと振り返るのは、製品の設定よりも、社内ルールに照らした合意形成です。社長をオーナーに置き、各部門との窓口をプロジェクトマネージャーに一本化しました。\n\n役員の判断が必要な事項は、週次の会議で論点と選択肢を示して決めました。AWSの担当者も論点整理や課題管理に参加しています。\n\n情報セキュリティ、Microsoft 365の運用、情報システムの各部門も、最初からプロジェクトに参加しました。申請と作業準備を並行し、ルールを守りながら作業を前倒ししたといいます。\n\n## サイソクの見方：利用開始率と業務効率は分けて見る\n\n全社導入を検討する担当者なら、まずMicrosoft 365のように多くの社員が使う情報への接続順を参考にできます。社内審査に時間がかかる場合は、審査部門を当初から加えた体制が検討の目安になります。\n\n一方、9割以上が利用を始めたことと、業務効率が上がったことは別です。同社の「業務効率2倍向上」は目標であり、利用開始の数字だけでは達成度を測れません。\n\n## まだ分からないこと\n\n- 今回の試行にかかった費用や、業務効率の実績は公表されていません。\n\nAWSブログの連載は全3回です。次回は認証基盤やMicrosoft 365との連携で直面した課題と解決策を紹介する予定です。[寄稿の第1回](https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/)で、今回の体制や進め方を確認できます。\n",
+  "easy": "## ひとことで言うと\n\n三菱電機デジタルイノベーションでは、社内の情報を横断して扱うAIの試行を全社に広げました。ログイン作業の開始から約3週間で、社員の9割以上が利用を始めています。\n\n## 普段使うメールや文書から接続\n\n同社は、まず社内アカウントで使える環境を整えました。そのうえで、メールや予定、社内文書をAIに尋ねられるようにしました。\n\n## 審査部門も最初から参加\n\n情報セキュリティなどの担当者は審査だけでなく、プロジェクトにも加わりました。申請と作業の準備を並行し、社内ルールを守って進めています。利用開始後の業務効率の向上幅はまだ公表されていません。",
+  "channel": "AWS ブログ（日本）",
+  "channelId": "",
+  "channelSlug": "aws-japan-blog",
+  "genre": "AI・テクノロジー",
+  "genreSlug": "ai",
+  "disclaimer": "本記事は公式発表の文章をもとにAIが要約・解説して自動生成したものです。誤りが含まれる可能性があるため、正確な仕様・料金は公式発表をご確認ください。",
+  "videoId": "",
+  "videoUrl": "",
+  "videoTitle": "寄稿：三菱電機デジタルイノベーションが挑む、AWS Quick全社活用（第1回）全員がAIで仕事を変える会社へ",
+  "publishedAt": "2026-11-29T23:30:59+00:00",
+  "generatedAt": "2026-11-30T02:04:22.225213+00:00",
+  "thumbnail": "https://ai-tech-express.jp/img/aws-quick-company-wide-trial-89e9115d.jpg",
+  "model": "openai-api:gpt-6.1-terra",
+  "affiliates": [],
+  "newsType": "product",
+  "faq": [
+    {
+      "q": "AWS Quickの導入事例の連載では、次に何を扱いますか？",
+      "a": "次回は認証基盤やMicrosoft 365との連携で直面した課題と解決策を紹介する予定です。第3回では、全社規模での活用を支える計画と実践を扱います。"
+    }
+  ],
+  "todayActions": [
+    "AI導入の審査部門を、申請先ではなく企画段階からのメンバーに含める案を作る。",
+    "全社展開の計画を、ログインと日常利用ツールから段階的に組み立てる。",
+    "先行利用で出たつまずきを手順書とFAQに反映してから、対象を広げる。"
+  ],
+  "relatedSlugs": [
+    "aws-amazon-quick-agentic-primitives-taxonomy",
+    "microsoft-copilot-cowork-scout-agentic-workflow"
+  ],
+  "qualityBar": {
+    "score": 7,
+    "missing": [
+      5
+    ],
+    "notes": {
+      "5": "することは書いてあるが、どこで（窓口・ページ）・いつまでが無い"
+    },
+    "checkedAt": "2026-11-30T02:05:26+00:00",
+    "before": [
+      5,
+      6,
+      7
+    ],
+    "repaired": true
+  },
+  "qualityScore": 100,
+  "factSources": [
+    {
+      "label": "過去記事",
+      "name": "サイソクの過去記事",
+      "url": "",
+      "checkedAt": "2026-11-09"
+    }
+  ],
+  "sourcePublishedAt": "2026-11-29T23:30:59+00:00",
+  "detectedAt": "2026-11-30T01:58:48+00:00",
+  "layout": "noir",
+  "summaryLine": "AWS Quickの全社試行では、社員の9割以上が目標の9月末を待たずに利用を開始しました。",
+  "sectionsPolishedAt": "2026-11-30T02:05:33+00:00",
+  "insight": [
+    {
+      "text": "審査部門だけでなく、三菱電機でAI活用による業務改革を推進するAXCも、申請先ではなく最初からプロジェクトメンバーに加わりました。審査は期限を区切って進めています。",
+      "source": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/"
+    },
+    {
+      "text": "社長をオーナー、取締役をエグゼクティブスポンサー、プロジェクトマネージャーを各部門の窓口に置き、役員判断は週次の定例会議でその場で決める体制にしていました。",
+      "source": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "AI導入の審査部門を、申請先ではなく企画段階からのメンバーに含める案を作る。",
+      "source": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/",
+      "steps": [
+        "情報セキュリティ部門を洗い出す",
+        "Microsoft 365の運用部門を加える",
+        "情報システム部門とAXCも候補にする"
+      ],
+      "url": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/"
+    },
+    {
+      "action": "全社展開の計画を、ログインと日常利用ツールから段階的に組み立てる。",
+      "source": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/",
+      "steps": [
+        "Entra IDとの連携を先に整える",
+        "Outlook、Teams、SharePointを接続する",
+        "部門ごとのシステムはその後に検討する"
+      ],
+      "url": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/"
+    },
+    {
+      "action": "先行利用で出たつまずきを手順書とFAQに反映してから、対象を広げる。",
+      "source": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/",
+      "steps": [
+        "まずIT部門で利用する",
+        "利用者が迷いそうな点を洗い出す",
+        "手順書とFAQを整えて対象を広げる"
+      ],
+      "url": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/"
+    }
+  ],
+  "cause": {
+    "text": "三菱電機グループは2026年5月に公表した新中期経営戦略で、AI活用による創造的時間・機会の確保を掲げました。同社はこれを「業務効率 2 倍向上」という目標に置き換え、社員全員がAIを使って仕事を変える必要があると考え、全社試行を進めました。",
+    "status": "background",
+    "source": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/"
+  },
+  "worries": [
+    {
+      "q": "入力した内容や参照した社内データはAIの学習に使われる？",
+      "a": "AWS Quickでは、入力した内容や参照したデータはAIモデルの学習に使われないと説明されています。今回の設定では、データの保存とAIの処理を国内のリージョンで行っています。",
+      "source": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/",
+      "action": "導入を検討する際は、学習利用の扱いとデータ処理の場所を社内の確認項目に入れる。"
+    },
+    {
+      "q": "AIから自分の権限を超えた社内情報まで見えてしまう？",
+      "a": "今回の設定では、Microsoft 365のデータは利用者本人の権限の範囲でしか参照されず、操作の記録も残ると説明されています。",
+      "source": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/",
+      "action": "接続前に、本人の権限内で参照されることと操作記録が残ることを確認項目にする。"
+    },
+    {
+      "q": "社員の9割以上が使い始めれば業務効率も上がったと言える？",
+      "a": "利用開始は「業務効率 2 倍向上」に向けた入口とされています。効果の大きい業務で成果を確かめ、得られた活用の型を広げていく方針で、利用開始率だけで目標の達成を示すものではありません。",
+      "source": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/",
+      "action": "利用開始率と業務の成果を分け、効果の大きい業務で成果を確かめる計画を立てる。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "社内システムを一度に全部つなぐべき？",
+      "situation": "全社試行の準備を始めたところ",
+      "recommend": "ログインと日常利用ツールから進める",
+      "reason": "事例では、まずEntra IDでログインを整え、次にOutlook、Teams、SharePointを接続し、部門ごとのシステムはその後にしました。先に毎日使う環境を整え、接続範囲は順に広げる進め方です。",
+      "source": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/"
+    },
+    {
+      "question": "審査部門には申請時に声をかければいい？",
+      "situation": "導入計画を作り始めた段階",
+      "recommend": "最初からプロジェクトに加える",
+      "reason": "事例では、情報セキュリティ、Microsoft 365の運用、情報システムなどの部門を初期メンバーにしました。目的を共有して申請と作業準備を並行でき、ルールを守りながら作業を前倒しできたとしています。",
+      "source": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/"
+    },
+    {
+      "question": "全員に案内する前にどこまで試すべき？",
+      "situation": "使い方の問い合わせが出そう",
+      "recommend": "IT部門で先行し、手順書とFAQを整える",
+      "reason": "事例では、まずIT部門で利用して迷いやすい点を洗い出し、手順書とFAQを整えてから対象を段階的に広げました。利用開始の目標を急ぐ場合も、先行利用で案内を整える工程を設けています。",
+      "source": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "審査部門を最初からチームに加える",
+    "cause": "全員でAIを使う目標の背景",
+    "steps": "審査参加と接続順を計画に反映する",
+    "worries": "AIの安全性や効果が気になるとき",
+    "guide": "どこからつなぎ、どう広げるか"
+  },
+  "depthAt": "2026-11-30T02:05:56+00:00",
+  "bodyImages": [
+    {
+      "src": "https://ai-tech-express.jp/img/aws-quick-company-wide-trial-fig1-7f705261.jpg",
+      "width": 1200,
+      "height": 689,
+      "kind": "dense",
+      "credit": "AWS",
+      "sourceUrl": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/",
+      "original": "https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/11/28/1-01-2.png"
+    },
+    {
+      "src": "https://ai-tech-express.jp/img/aws-quick-company-wide-trial-fig2-38d43cfb.jpg",
+      "width": 1200,
+      "height": 553,
+      "kind": "dense",
+      "credit": "AWS",
+      "sourceUrl": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/",
+      "original": "https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/11/28/1-02-2.png"
+    }
+  ],
+  "imageCredit": {
+    "kind": "official",
+    "org": "AWS",
+    "provider": "AWS ブログ（日本）",
+    "sourceUrl": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/",
+    "original": "https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/11/28/eye-catch-2-1124x630.png",
+    "width": 1124,
+    "height": 630,
+    "at": "2026-11-30T02:06:08+00:00",
+    "imageKind": "banner"
+  },
+  "heroOk": false,
+  "imageFocus": {
+    "x": 0.347,
+    "y": 0.5,
+    "box": [
+      0.0,
+      0.0,
+      0.694,
+      1.0
+    ],
+    "ar": 1.7841,
+    "src": "https://ai-tech-express.jp/img/aws-quick-company-wide-trial-89e9115d.jpg"
+  },
+  "discoverCandidate": true
+}
