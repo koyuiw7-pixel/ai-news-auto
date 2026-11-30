@@ -16796,6 +16796,20 @@
       "skipped": true,
       "url": "https://www.soumu.go.jp/main_sosiki/singi/toukei/sangyou/kaigi/02shingi05_02000848.html"
     },
+    "8b18b76e611b29e8": {
+      "at": "2026-11-30T23:20:21.898274+00:00",
+      "costUsd": 0.0066,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 96,
+      "section": "public",
+      "slug": "sbc-medical-unauthorized-access",
+      "url": "https://ir.sbc-holdings.com/ja/sbc-medical-group-reports-cybersecurity-incidents-in-japan/"
+    },
     "8b2e23ca8332eb5b": {
       "at": "2026-11-17T04:06:04.038070+00:00",
       "costUsd": 0.0062,
@@ -23458,6 +23472,21 @@
       "skipped": true,
       "url": "https://j-net21.smrj.go.jp/news/bt5puv0000012hxu.html"
     },
+    "fb88ff669d0413aa": {
+      "at": "2026-11-30T23:22:00.247470+00:00",
+      "axisPass": true,
+      "costUsd": 0.0073,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 94,
+      "section": "public",
+      "slug": "research-panel-data-leak-second-report",
+      "url": "https://research-panel.jp/faq/?mode=article_simple&genre_id=0&article_id=1743"
+    },
     "fb9729f73405b633": {
       "at": "2026-11-29T18:03:48.378925+00:00",
       "costUsd": 0.0049,
@@ -25291,108 +25320,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-11-29T08:43:39.262320+00:00",
-      "attempt": 1,
-      "id": "71762be115bdb6c6",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "「令和8年11月には…BeyonBankに警告書を発出」→元記事が示すのは一覧の掲載年月が令和8年11月ということまでで、警告書の発出日が同月だったとは確認できません。",
-        "「金融庁が警告」「令和8年11月に…警告書を発出」→一覧の更新・掲載時期と警告書の発出時期を結び付けており、発表内容と日付の取り違えです。",
-        "「国内で登録済みの事業者を利用している人には直接の影響はありません」→元記事に利用者への影響を断定する記述はありません。",
-        "「日本法に基づく利用者保護の枠組みに入っておらず」「出金停止や事業者消失…対処が困難」→無登録業者についての一般的なリスクとして述べていますが、元記事はこの保護の範囲や具体的な事態を説明していません。",
-        "「無登録営業への規制や注意喚起の対象に違いはありません」→元記事が説明しているのは法令上の呼称変更と旧掲載内容の表記であり、規制や注意喚起の対象に違いがないとの断定までは確認できません。"
-      ],
-      "readability": {
-        "avg_paragraph": 114.4,
-        "avg_sentence": 61.0,
-        "long_share": 0.4,
-        "max_paragraph": 183,
-        "paragraphs": 8,
-        "sentences": 15
-      },
-      "score": 74,
-      "source": "fsa",
-      "title": "無登録で暗号資産交換業を行う者の名称等について更新しました。",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 61.0字・60字超の文が 40% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-11-29T09:00:44.760604+00:00",
-      "attempt": 1,
-      "id": "6d198144e582669c",
-      "kind": "broad",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「弔電「悠灯」は台紙1万5,180円」、「NTT東日本での料金例は1万6,610円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 68.7,
-        "avg_sentence": 33.1,
-        "long_share": 0.037,
-        "max_paragraph": 116,
-        "paragraphs": 13,
-        "sentences": 27
-      },
-      "score": null,
-      "source": "ntt-news",
-      "title": "新たな弔慰用電報台紙プリザーブドフラワーＤＥＮＰＯ「悠灯（ゆうとう）」の販売開始について"
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-29T09:02:04.302179+00:00",
-      "attempt": 1,
-      "id": "a09176faa5488e5f",
-      "kind": "broad",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 69.0,
-        "avg_sentence": 42.2,
-        "long_share": 0.0,
-        "max_paragraph": 95,
-        "paragraphs": 11,
-        "sentences": 18
-      },
-      "score": 98,
-      "source": "ntt-news",
-      "title": "「エコロじいの森」10年間の活動で5,100本を植樹"
-    },
-    {
-      "accepted": false,
-      "at": "2026-11-29T10:13:13.989758+00:00",
-      "attempt": 1,
-      "id": "3966ebfc12a90581",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "リード「各金融機関でシステム改修に向けた動きが進む見通し」→ 元記事は報告書の公表を伝えるだけで、各社の改修予定や今後の動きを示していません。",
-        "要点「金融機関は…PQCへの移行準備が求められています」→ 元記事は移行の現状と課題を整理したと述べるにとどまり、金融機関に準備を求めていません。",
-        "「金融機関のシステム暗号更新…取り組みが順次進む見通し」「移行していくことになります」→ 金融機関が順次移行するとの見通しや確定事項は、元記事にありません。",
-        "かんたん版「現在使われている暗号技術が解読される危険」→ 元記事はサイバーリスクを分析したとしていますが、既存暗号が解読されるという具体的な説明はありません。",
-        "リード「個人の金融口座で今すぐ必要な手続きはありません」→ 発表が個人向け手続きを案内していないことは読み取れますが、口座利用者に必要な手続きがないとまでは元記事から確認できません。"
-      ],
-      "readability": {
-        "avg_paragraph": 151.4,
-        "avg_sentence": 58.9,
-        "long_share": 0.5,
-        "max_paragraph": 224,
-        "paragraphs": 7,
-        "sentences": 18
-      },
-      "score": 58,
-      "source": "fsa",
-      "title": "国際関係,証券監督者国際機構（IOSCO）による最終報告書「量子コンピューティングが金融市場に与える影響」について公表しました。",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "初めて出たところで言い換えていない略語（IOSCO・PQC）",
-        "かんたん版に決まった型の見出し（「自分に関係ある？」）。中身の言葉にするか見出しを消す"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-11-29T10:13:52.121952+00:00",
@@ -32888,6 +32815,106 @@
       "warnings": [
         "初めて出たところで言い換えていない略語（ABC・NEWS）",
         "要点の1つ目がリードの文の写し。一番のニュースを、リードとは違う言い方で書く"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-11-30T23:19:45.190708+00:00",
+      "attempt": 1,
+      "id": "8b18b76e611b29e8",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「SBCが経営を支援する医療機関を利用した人と、その職員が対象です」→ 元記事が対象としているのは「一部の医療機関」のお客さまと職員であり、支援先全体が対象であるかのように範囲を広げています。"
+      ],
+      "readability": {
+        "avg_paragraph": 83.3,
+        "avg_sentence": 39.7,
+        "long_share": 0.048,
+        "max_paragraph": 120,
+        "paragraphs": 20,
+        "sentences": 42
+      },
+      "score": 93,
+      "source": "fast",
+      "title": "SBC Medical Group、日本国内で発生した情報セキュリティ上のインシデントについてお知らせ - SBC Medical Group Holdings",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（SBC・SMS）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-11-30T23:20:21.853276+00:00",
+      "attempt": 1,
+      "id": "8b18b76e611b29e8",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 83.5,
+        "avg_sentence": 39.7,
+        "long_share": 0.048,
+        "max_paragraph": 120,
+        "paragraphs": 20,
+        "sentences": 42
+      },
+      "score": 96,
+      "source": "fast",
+      "title": "SBC Medical Group、日本国内で発生した情報セキュリティ上のインシデントについてお知らせ - SBC Medical Group Holdings",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（SBC・SMS）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-11-30T23:20:53.352543+00:00",
+      "attempt": 1,
+      "id": "fb88ff669d0413aa",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "元記事の文をそのまま書き写している（5文。例「- 【重要】リサーチパネルへの不正アクセスによる個人情報漏えいの可能性について（パスワード変更のお願」）。自分の言葉で要約する"
+      ],
+      "readability": {
+        "avg_paragraph": 90.8,
+        "avg_sentence": 36.8,
+        "long_share": 0.071,
+        "max_paragraph": 158,
+        "paragraphs": 17,
+        "sentences": 42
+      },
+      "score": null,
+      "source": "fast",
+      "title": "リサーチパネルの情報流出に関するお知らせ",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（EC）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-11-30T23:21:49.003429+00:00",
+      "attempt": 1,
+      "id": "fb88ff669d0413aa",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [
+        "「件名が上の3種類と違うメールや、リンク付きのメールは…開かない」→公式メールがその3種類に限られるとは元記事にありません。また、元記事の注意喚起は不審な連絡のリンクを開かないという内容で、リンク付きメール全般を開かないよう求めてはいません。"
+      ],
+      "readability": {
+        "avg_paragraph": 92.2,
+        "avg_sentence": 38.2,
+        "long_share": 0.098,
+        "max_paragraph": 158,
+        "paragraphs": 17,
+        "sentences": 41
+      },
+      "score": 94,
+      "source": "fast",
+      "title": "リサーチパネルの情報流出に関するお知らせ",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（EC）"
       ]
     }
   ],
