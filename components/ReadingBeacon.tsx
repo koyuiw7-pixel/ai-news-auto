@@ -42,6 +42,8 @@ export function installReading(slug: string, source: ReadingSource, send = (body
   let visibleSince = document.visibilityState === "visible" ? performance.now() : -1;
   let maxRatio = 0;
   let nextRead = false;
+  // 記事の終わり（本文の直後の印 [data-read-end]）が画面に出たか。見た目の A/B（lib/design-ab.ts）の「最後まで読んだ」に使う
+  let reachedEnd = false;
   const seen: string[] = [];
   // 得のカードの A/B のカードがある枠（data-ab-arm を含む data-aff-pos）。表示の数に使う（lib/reading.ts の k）
   const abSeen: string[] = [];
@@ -70,9 +72,17 @@ export function installReading(slug: string, source: ReadingSource, send = (body
     let arm: string | null = null;
     try { arm = document.documentElement.getAttribute("data-abc"); } catch { /* 計測は読む動きを止めない */ }
     const tested = normalizeAdPositions(abSeen);
+    // 見た目の A/B の arm は、A/B の対象の記事ページ（ノワール。[data-dz-page]）のときだけ送る
+    let design: string | null = null;
+    try { design = document.querySelector("[data-dz-page]") ? document.documentElement.getAttribute("data-dz") : null; } catch { /* 計測は読む動きを止めない */ }
+    // 同じ商品の広告の重なりの A/B の arm は、重なりのある記事（[data-adup-page]）のときだけ
+    let dup: string | null = null;
+    try { dup = document.querySelector("[data-adup-page]") ? document.documentElement.getAttribute("data-adup") : null; } catch { /* 計測は読む動きを止めない */ }
     const body = JSON.stringify({
       p: slug, s: source, d: depthBucket(maxRatio), t: timeBucket(ms / 1000), n: nextRead, a: normalizeAdPositions(seen), x: exit,
       ...((arm === "1" || arm === "2") && tested.length ? { b: arm, k: tested } : {}),
+      ...(design === "cur" || design === "ans" ? { z: design, e: reachedEnd } : {}),
+      ...(dup === "ad1" || dup === "ad2" ? { y: dup } : {}),
     });
     // 前回と同じ中身なら送らない（Worker は同じ人・同じ記事の記録を最新で上書きする）
     if (body === lastSent) return;
@@ -108,7 +118,8 @@ export function installReading(slug: string, source: ReadingSource, send = (body
       if (!entry.isIntersecting || document.visibilityState !== "visible") continue;
       const el = entry.target as HTMLElement;
       const pos = el.getAttribute("data-aff-pos");
-      if (pos) {
+      if (el.getAttribute("data-read-end") != null) reachedEnd = true;
+      else if (pos) {
         if (!seen.includes(pos)) seen.push(pos);
         if (typeof el.querySelector === "function" && el.querySelector("[data-ab-arm]") && !abSeen.includes(pos)) abSeen.push(pos);
       } else nextRead = true;
@@ -117,7 +128,7 @@ export function installReading(slug: string, source: ReadingSource, send = (body
   }, { threshold: 0.5 }) : null;
   const observe = () => {
     if (!io) return;
-    document.querySelectorAll("[data-aff-pos], section[aria-labelledby=\"next-read-heading\"]").forEach((el) => io.observe(el));
+    document.querySelectorAll("[data-aff-pos], section[aria-labelledby=\"next-read-heading\"], [data-read-end]").forEach((el) => io.observe(el));
   };
   const start = setTimeout(() => { ready = true; measure(); observe(); }, 600);
   // 後から描かれる枠（遅れて出る PR・関連記事）も拾う

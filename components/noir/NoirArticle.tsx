@@ -11,7 +11,11 @@ import { NOIR_AI_TAG, displayGlyphs, noirKeyFigure, splitEmphasis, type NoirCove
 import { stripListNumber } from "@/lib/list-number";
 import { bylineDates } from "@/lib/byline";
 import { siteConfig } from "@/site.config";
+import { DzCardExtras, DzFigureBlock } from "@/components/noir/DesignAb";
+import DesignFold from "@/components/noir/DesignFold";
+import type { DzFigures } from "@/lib/design-ab";
 import "./noir.css";
+import "./design-ab.css";
 
 /**
  * 新しい記事の見た目「ノワール」（2026-11-07 オーナー承認・台帳 W36）。layout が "noir" の記事だけ。
@@ -86,6 +90,10 @@ export type NoirProps = {
   crumbs: { href: string; label: string }[];
   related: ArticleSummary[];
   byline: ReactNode;
+  /** 見た目の A/B の「答えカード」側だけで見せる図（lib/design-ab.ts。今の見た目では隠れる） */
+  design?: DzFigures;
+  /** 同じ商品の広告が上の枠と下の枠に重なっている記事か（広告の重なりの A/B の対象。lib/design-ab.ts） */
+  adDupPage?: boolean;
 };
 
 export default function NoirArticle(props: NoirProps) {
@@ -114,7 +122,7 @@ export default function NoirArticle(props: NoirProps) {
   const coverProps = { article, title, cover, photo, panel, focus, creditOf, aiShown: Boolean(aiShown), priority: coverOnTop };
 
   return (
-    <div className="noir" data-layout="noir">
+    <div className="noir" data-layout="noir" data-dz-page="" {...(props.adDupPage ? { "data-adup-page": "" } : {})}>
       <script type="application/ld+json" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: JSON.stringify(props.jsonLd) }} />
       <NoirFonts href={fontHref} />
       <NoirChrome fontHref={fontHref} />
@@ -188,6 +196,7 @@ export default function NoirArticle(props: NoirProps) {
                   )}
                 </div>
               )}
+              {props.design && <DzCardExtras figures={props.design} />}
               {fig && (
                 <div className="nr-srow nr-s2">
                   <div className="nr-big">
@@ -217,6 +226,7 @@ export default function NoirArticle(props: NoirProps) {
           {slots.afterSummary}
           {slots.adTop}
           {slots.readingMode}
+          {props.design && <DzFigureBlock figures={props.design} />}
 
           <div id="article-flow" data-read-mode="expert">
             {slots.easy}
@@ -240,6 +250,10 @@ export default function NoirArticle(props: NoirProps) {
               </div>
             )}
           </div>
+
+          {/* 記事の終わりの印（計測だけ。components/ReadingBeacon.tsx の e「記事の終わりまで来た」） */}
+          <div data-read-end="" aria-hidden="true" style={{ height: 1 }} />
+          <DesignFold />
 
           {props.sourceCta && props.sourceUrl && (
             <a className="nr-srcbtn" href={props.sourceUrl} target="_blank" rel="noopener">

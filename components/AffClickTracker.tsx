@@ -40,12 +40,15 @@ export default function AffClickTracker() {
       const variant = box?.hasAttribute("data-ad-ab") ? document.documentElement.getAttribute("data-adv") : null;
       // 得のカードの A/B（lib/ad-ab.ts。台帳 W41）: 押したリンクのある arm（data-ab-arm）。cloudflare/aff.ts の byArm
       const arm = link.closest("[data-ab-arm]")?.getAttribute("data-ab-arm");
+      // 同じ商品の広告の重なりの A/B（lib/design-ab.ts）: 対象の記事（data-adup-page）のときだけ arm を送る（cloudflare/aff.ts の adRate.byDup）
+      const dup = document.querySelector("[data-adup-page]") ? document.documentElement.getAttribute("data-adup") : null;
       const body = JSON.stringify({
         p: programOf(link.href),
         path: location.pathname,
         pos: rank ? `${pos}-${rank}` : pos,
         ...(variant === "a" || variant === "b" ? { ab: variant } : {}),
         ...(arm === "1" || arm === "2" ? { arm } : {}),
+        ...(dup === "ad1" || dup === "ad2" ? { dup } : {}),
         ...(quietBrowser() ? { i: 1 } : {}),
       });
       navigator.sendBeacon("/api/aff/click", body);

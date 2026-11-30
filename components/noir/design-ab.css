@@ -1,0 +1,366 @@
+/*
+ * 記事ページの見た目の A/B「答えカード」（<html data-dz="ans">。lib/design-ab.ts。2026-11-30）。
+ * 文・リンク・見出しの文字・広告の枠は今の見た目と同じ HTML。色と並べ方だけを変える。黄色・ベージュは使わない。
+ * 色: 紺1つ＋意味の色（金額＝緑・割合＝橙・期限＝赤）。暗い画面は data-theme="dark"。
+ */
+.dz-only {
+  display: none;
+}
+:root[data-dz="ans"] .noir .dz-only {
+  display: block;
+}
+:root[data-dz="ans"] .noir {
+  --dz-navy: #0f2f63;
+  --dz-accent: #1d4a8f;
+  --dz-accent-bg: #eaf1fc;
+  --dz-money: #0a7a4b;
+  --dz-rate: #b4400b;
+  --dz-deadline: #c8102e;
+  --dz-tile: #ffffff;
+  --dz-tile-text: #1f2b40;
+  --dz-card-line: #e1e6ee;
+}
+:root[data-dz="ans"][data-theme="dark"] .noir {
+  --dz-navy: #132a52;
+  --dz-accent: #8fb3f0;
+  --dz-accent-bg: #1a2d4d;
+  --dz-money: #5fd3a0;
+  --dz-rate: #ffa070;
+  --dz-deadline: #ff7a8c;
+  --dz-tile: #0d1524;
+  --dz-tile-text: #d6dce6;
+  --dz-card-line: #26324a;
+}
+
+/* 答えのカード（要点の欄を紺の1枚に） */
+:root[data-dz="ans"] .noir .nr-sum {
+  gap: 0;
+  padding: 18px 16px 16px;
+  border-radius: 14px;
+  background: var(--dz-navy);
+  color: #ffffff;
+}
+:root[data-dz="ans"][data-theme="dark"] .noir .nr-sum {
+  border: 1px solid #2b4a80;
+}
+:root[data-dz="ans"] .noir .nr-sum::before {
+  content: "要するに";
+  display: block;
+  margin: 0 0 4px;
+  font: 800 12px/1.4 var(--nr-body);
+  letter-spacing: 0.08em;
+  color: #b9cdf0;
+}
+:root[data-dz="ans"] .noir .nr-srow {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+:root[data-dz="ans"] .noir .nr-s1 p {
+  color: #ffffff;
+  font-size: 17px;
+  line-height: 1.7;
+}
+:root[data-dz="ans"] .noir .nr-s1 em {
+  color: #ffffff;
+  background: linear-gradient(transparent 70%, rgb(143 179 240 / 0.45) 70%);
+}
+:root[data-dz="ans"] .noir .nr-points {
+  border-top-color: rgb(185 205 240 / 0.35);
+}
+:root[data-dz="ans"] .noir .nr-points li {
+  color: #dbe6f8;
+  font-size: 15px;
+}
+:root[data-dz="ans"] .noir .nr-points li::before {
+  background: #8fb3f0;
+}
+:root[data-dz="ans"] .noir .nr-s2 {
+  margin-top: 14px;
+  padding: 12px 14px;
+  border-radius: 10px;
+  background: var(--dz-tile);
+}
+:root[data-dz="ans"] .noir .nr-s2 .nr-big,
+:root[data-dz="ans"] .noir .nr-s2 .nr-big b {
+  color: var(--dz-accent);
+}
+:root[data-dz="ans"] .noir .nr-s2 p {
+  color: var(--dz-tile-text);
+}
+.noir .dz-stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+.noir .dz-stat {
+  min-width: 0;
+  padding: 10px 12px;
+  border-radius: 10px;
+  border-top: 4px solid var(--dz-accent);
+  background: var(--dz-tile);
+}
+.noir .dz-stat b {
+  display: block;
+  font: 800 28px/1.15 var(--nr-num);
+  letter-spacing: -0.02em;
+  color: var(--dz-accent);
+  overflow-wrap: anywhere;
+}
+.noir .dz-stat b i {
+  margin-left: 2px;
+  font: 700 14px var(--nr-body);
+  font-style: normal;
+}
+.noir .dz-stat span {
+  display: block;
+  margin-top: 4px;
+  font: 600 13px/1.5 var(--nr-body);
+  color: var(--dz-tile-text);
+}
+.noir .dz-t-money {
+  border-top-color: var(--dz-money);
+}
+.noir .dz-t-money b {
+  color: var(--dz-money);
+}
+.noir .dz-t-rate {
+  border-top-color: var(--dz-rate);
+}
+.noir .dz-t-rate b {
+  color: var(--dz-rate);
+}
+.noir .dz-deadline {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+  margin: 12px 0 0;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--dz-tile);
+  color: var(--dz-deadline);
+  font: 600 14px/1.4 var(--nr-body);
+}
+.noir .dz-deadline svg {
+  width: 16px;
+  height: 16px;
+  flex: none;
+}
+.noir .dz-deadline b {
+  font-weight: 800;
+}
+
+/* すぐにできること: 白いカードに紺の番号（赤い地はやめる。見出しの文字は同じ） */
+:root[data-dz="ans"] .noir .nr-quick {
+  padding: 16px;
+  border-radius: 14px;
+  background: var(--nr-card);
+  border: 1px solid var(--dz-card-line);
+}
+:root[data-dz="ans"] .noir .nr-quick h2 {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+  font-size: 18px;
+}
+:root[data-dz="ans"] .noir .nr-quick h2::before {
+  content: "";
+  flex: none;
+  width: 18px;
+  height: 18px;
+  background: var(--dz-money);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.2 4.2L19 7'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12.5l4.2 4.2L19 7'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+:root[data-dz="ans"] .noir .nr-quick li {
+  grid-template-columns: 28px 1fr;
+  font-size: 16px;
+}
+:root[data-dz="ans"] .noir .nr-quick li b {
+  width: 28px;
+  height: 28px;
+  margin-top: -1px;
+  background: var(--dz-navy);
+  font-size: 14px;
+}
+:root[data-dz="ans"][data-theme="dark"] .noir .nr-quick li b {
+  background: #2b4a80;
+}
+:root[data-dz="ans"] .noir .nr-quick-more {
+  color: var(--dz-accent);
+}
+
+/* 本文の章の見出し: 赤い線の代わりに番号の札（番号は見た目だけ。CSS の counter） */
+:root[data-dz="ans"] .noir #nr-body {
+  counter-reset: dzsec;
+}
+:root[data-dz="ans"] .noir .nr-prose h2[id^="sec-"] {
+  counter-increment: dzsec;
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  padding: 0 0 10px;
+}
+:root[data-dz="ans"] .noir .nr-prose h2[id^="sec-"]::before {
+  content: counter(dzsec);
+  position: static;
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  margin-top: 2px;
+  border-radius: 8px;
+  background: var(--dz-accent-bg);
+  color: var(--dz-accent);
+  font: 800 15px/1 var(--nr-num);
+}
+/* 長い章をたたむ（components/noir/DesignFold.tsx が付ける。押せば全部出る） */
+.noir .dz-folded {
+  display: none !important;
+}
+.noir .dz-more {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 4px 0 8px;
+  padding: 8px 16px;
+  border: 1.5px solid var(--dz-accent);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--dz-accent);
+  font: 800 14px/1.4 var(--nr-body);
+  cursor: pointer;
+}
+.noir .dz-more::after {
+  content: "↓";
+}
+
+/* 試作 B の図: 横棒グラフと、これまでの流れ（数字・日付のある記事だけ） */
+.noir .dz-figs {
+  margin: 8px 0 24px;
+}
+.noir .dz-chart,
+.noir .dz-time {
+  margin: 0 0 16px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--dz-card-line);
+  background: var(--nr-card);
+}
+.noir .dz-chart figcaption,
+.noir .dz-time-h {
+  margin: 0 0 10px;
+  font: 800 15px/1.5 var(--nr-body);
+  color: var(--nr-text);
+}
+.noir .dz-chart ul,
+.noir .dz-time ol {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.noir .dz-chart li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas: "lbl val" "bar bar";
+  gap: 4px 10px;
+  align-items: baseline;
+}
+.noir .dz-lbl {
+  grid-area: lbl;
+  min-width: 0;
+  font: 600 13px/1.5 var(--nr-body);
+  color: var(--nr-text2);
+  overflow-wrap: anywhere;
+}
+.noir .dz-val {
+  grid-area: val;
+  font: 800 15px/1.3 var(--nr-num);
+  color: var(--nr-text);
+  white-space: nowrap;
+}
+.noir .dz-bar {
+  grid-area: bar;
+  display: block;
+  height: 10px;
+  border-radius: 5px;
+  background: var(--dz-accent-bg);
+  overflow: hidden;
+}
+.noir .dz-bar i {
+  display: block;
+  height: 100%;
+  border-radius: 5px;
+  background: var(--dz-accent);
+}
+.noir .dz-time li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 7.5em minmax(0, 1fr);
+  gap: 10px;
+  padding-left: 16px;
+  font: 500 14px/1.6 var(--nr-body);
+  color: var(--nr-text2);
+}
+.noir .dz-time li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 0.55em;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--dz-accent);
+}
+.noir .dz-time li:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 1.3em;
+  bottom: -14px;
+  width: 2px;
+  background: var(--dz-accent-bg);
+}
+.noir .dz-date {
+  font: 700 13px/1.6 var(--nr-num);
+  color: var(--dz-accent);
+}
+
+/* 答えの表の見出し: 赤い線を紺に */
+:root[data-dz="ans"] .noir .nr-answer-h {
+  border-left-color: var(--dz-accent);
+}
+
+/* ページ全体の強い色を赤から紺へ（試作 A の「紺1つ＋意味の色」）。速報の札だけは赤のまま */
+:root[data-dz="ans"] .noir {
+  --nr-deep: var(--dz-accent);
+  --nr-red: var(--dz-accent);
+  --nr-mark: rgb(29 74 143 / 0.14);
+  --nr-redsoft: var(--dz-accent-bg);
+  --nr-redline: #bcd2f7;
+}
+:root[data-dz="ans"][data-theme="dark"] .noir {
+  --nr-mark: rgb(143 179 240 / 0.26);
+  --nr-redline: #2b3f63;
+}
+:root[data-dz="ans"] .noir .nr-kick i {
+  background: #d7001f;
+}
+
+/* 同じ商品の広告の重なりの A/B（data-adup="ad2|ad1"。lib/design-ab.ts）。決まらないとき（スクリプトなし）は今のまま（ad2） */
+.adup-1 {
+  display: none;
+}
+:root[data-adup="ad1"] .adup-1 {
+  display: block;
+}
+:root[data-adup="ad1"] .adup-2 {
+  display: none;
+}

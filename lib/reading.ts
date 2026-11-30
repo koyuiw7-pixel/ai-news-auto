@@ -50,6 +50,12 @@ export function normalizeAdPositions(list: string[]): string[] {
   return out;
 }
 
+/** 記事ページの見た目の A/B と、同じ商品の広告の重なりの A/B の arm（lib/design-ab.ts の DESIGN_ARMS・AD_DUP_ARMS と同じ。tests/test_design_ab_20261130.cjs が確かめる） */
+const DESIGN_ARMS = ["cur", "ans"] as const;
+type DesignArm = (typeof DESIGN_ARMS)[number];
+const AD_DUP_ARMS = ["ad2", "ad1"] as const;
+type AdDupArm = (typeof AD_DUP_ARMS)[number];
+
 /** 得のカードの A/B の arm（lib/ad-ab.ts。台帳 W41） */
 export const AB_ARMS = ["1", "2"] as const;
 export type ReadingArm = typeof AB_ARMS[number];
@@ -58,12 +64,17 @@ export type ReadingArm = typeof AB_ARMS[number];
  * b: 得のカードの A/B の arm（<html data-abc>）/ k: 画面に半分以上出た、A/B のカードのある PR 枠（data-aff-pos）。表示の数（クリック率の分母）に使う。
  * どちらも省略できる（A/B のカードを見ていない表示・古い画面）
  */
-export type ReadingEvent = { p: string; s: ReadingSource; d: number; t: number; n: boolean; a: string[]; x: ExitZone; b?: ReadingArm; k?: string[] };
+export type ReadingEvent = { p: string; s: ReadingSource; d: number; t: number; n: boolean; a: string[]; x: ExitZone; b?: ReadingArm; k?: string[]; z?: DesignArm; e?: boolean; y?: AdDupArm };
+
+/**
+ * 記事ページの見た目の A/B（lib/design-ab.ts）。z: その表示の arm（<html data-dz>。A/B の対象の記事ページ＝ノワールのときだけ）/
+ * e: 記事の終わり（本文の直後の印 [data-read-end]）が画面に出たか。どちらも省略できる（古い画面・対象外のページ）
+ */
 
 /** 受け取った送信の中身を確かめて、決まった形に直す。おかしければ null */
 export function parseReading(body: Record<string, unknown> | null): ReadingEvent | null {
   if (!body) return null;
-  const { p, s, d, t, n, a, x, b, k } = body;
+  const { p, s, d, t, n, a, x, b, k, z, e, y } = body;
   if (typeof p !== "string" || !validPageKey(p) || p === "_home" || p.startsWith("digest-")) return null;
   if (typeof s !== "string" || !READING_SOURCES.includes(s as ReadingSource)) return null;
   if (typeof d !== "number" || !Number.isInteger(d) || d < 0 || d > MAX_DEPTH || d % 10 !== 0) return null;
@@ -73,6 +84,10 @@ export function parseReading(body: Record<string, unknown> | null): ReadingEvent
   if (typeof x !== "string" || !EXIT_ZONES.includes(x as ExitZone)) return null;
   if (b !== undefined && !AB_ARMS.includes(b as ReadingArm)) return null;
   if (k !== undefined && (!Array.isArray(k) || k.length > MAX_AD_POS || !k.every((v) => typeof v === "string" && AD_POS.test(v)))) return null;
+  if (z !== undefined && !DESIGN_ARMS.includes(z as DesignArm)) return null;
+  if (e !== undefined && typeof e !== "boolean") return null;
+  // y: 同じ商品の広告の重なりの A/B の arm（<html data-adup>。重なりのある記事だけ）
+  if (y !== undefined && !AD_DUP_ARMS.includes(y as AdDupArm)) return null;
   const tested = Array.isArray(k) && b !== undefined ? [...new Set(k as string[])] : [];
-  return { p, s: s as ReadingSource, d, t, n, a: [...new Set(a as string[])], x: x as ExitZone, ...(tested.length ? { b: b as ReadingArm, k: tested } : {}) };
+  return { p, s: s as ReadingSource, d, t, n, a: [...new Set(a as string[])], x: x as ExitZone, ...(tested.length ? { b: b as ReadingArm, k: tested } : {}), ...(z !== undefined ? { z: z as DesignArm, e: e === true } : {}), ...(y !== undefined ? { y: y as AdDupArm } : {}) };
 }

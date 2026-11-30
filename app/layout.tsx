@@ -10,8 +10,15 @@ import InflowBeacon from "@/components/InflowBeacon";
 import ReadingBeacon from "@/components/ReadingBeacon";
 import { siteConfig } from "@/site.config";
 import { publisherJsonLd } from "@/lib/publisher";
+import { INFLOW_BOT_UA } from "@/lib/inflow";
+import { adDupArmScript, designArmScript } from "@/lib/design-ab";
 import { dela, martian } from "./fonts";
 import "./globals.css";
+
+/** 記事ページの見た目の A/B の arm を決める文（Google の広告・読み上げのロボットも今の見た目に固定） */
+const ARM_BOT_UA = new RegExp(`${INFLOW_BOT_UA.source}|mediapartners|adsbot|google-read-aloud|googleweblight`, "i");
+/** 同じ商品の広告の重なりの A/B（ad2 今のまま／ad1 下の枠から外す）。見た目の A/B とは別の鍵で決める（2×2） */
+const DESIGN_ARM_SCRIPT = designArmScript(ARM_BOT_UA) + adDupArmScript(ARM_BOT_UA);
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteConfig.url),
@@ -120,10 +127,12 @@ export default function RootLayout({
             スクリプトから足したスタイルシートは描画を止めないので、@font-face 120 個分の CSS（約 33KB）が全端末の初回表示から外れる 
             PR の囲みのボタンの色の A/B（data-adv="a|b"。app/globals.css の .pr-cta）も描画前に決める。訪問者ごとに半々で、この端末に覚える（2026-11-10）。
             計算ツールの結果の下の PR の見た目 A/B（.tad-a / .tad-b。2026-11-27）も同じ data-adv。?adv=a / ?adv=b はこの表示だけ固定（端末には覚えない）
-            得のカードの A/B（data-abc="1|2"。lib/ad-ab.ts・components/rail/AbBox.tsx。台帳 W41）も同じく描画前に決める。?ab=1 / ?ab=2 はこの表示だけ固定（端末には覚えない） */}
+            得のカードの A/B（data-abc="1|2"。lib/ad-ab.ts・components/rail/AbBox.tsx。台帳 W41）も同じく描画前に決める。?ab=1 / ?ab=2 はこの表示だけ固定（端末には覚えない） 
+            記事ページの見た目の A/B（data-dz="cur|ans"。lib/design-ab.ts。2026-11-30）も同じく描画前に決める。検索のロボット・自動ブラウザは今の見た目（cur）に固定。?dz=cur / ?dz=ans はこの表示だけ固定。
+            同じ商品の広告の重なりの A/B（data-adup="ad2|ad1"）も別の鍵で同じく決める。?adup=ad1 / ?adup=ad2 はこの表示だけ固定 */}
         <script
           dangerouslySetInnerHTML={{
-            __html: `try{var u=navigator.userAgent;if(!/Android|iPhone|iPad|Macintosh|Mac OS X/.test(u)){var h=document.head,c=document.createElement("link");c.rel="preconnect";c.href="https://fonts.gstatic.com";c.crossOrigin="";h.appendChild(c);var l=document.createElement("link");l.rel="stylesheet";l.href="${NOTO_CSS}";h.appendChild(l)}}catch(e){}try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}var D=document.documentElement;try{var P=(/[?&]adv=([ab])(?:&|$)/.exec(location.search)||[])[1],V=P||localStorage.getItem("saisoku:adv");if(V!=="a"&&V!=="b"){V=Math.random()<0.5?"a":"b";localStorage.setItem("saisoku:adv",V)}D.setAttribute("data-adv",V)}catch(e){D.setAttribute("data-adv",Math.random()<0.5?"a":"b")}try{var Q=(/[?&]ab=([12])(?:&|$)/.exec(location.search)||[])[1],A=Q||localStorage.getItem("saisoku:abc");if(A!=="1"&&A!=="2"){A=Math.random()<0.5?"1":"2";localStorage.setItem("saisoku:abc",A)}D.setAttribute("data-abc",A)}catch(e){D.setAttribute("data-abc",Math.random()<0.5?"1":"2")}try{var B="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";document.addEventListener("error",function(e){var i=e.target;if(!i||i.tagName!=="IMG"||i.hasAttribute("data-thumb"))return;var f=i.getAttribute("data-fallback");i.removeAttribute("srcset");if(f&&!i.hasAttribute("data-fell")){i.setAttribute("data-fell","");i.src=f}else if(i.src!==B){i.src=B}},true)}catch(e){}`,
+            __html: `try{var u=navigator.userAgent;if(!/Android|iPhone|iPad|Macintosh|Mac OS X/.test(u)){var h=document.head,c=document.createElement("link");c.rel="preconnect";c.href="https://fonts.gstatic.com";c.crossOrigin="";h.appendChild(c);var l=document.createElement("link");l.rel="stylesheet";l.href="${NOTO_CSS}";h.appendChild(l)}}catch(e){}try{var t=localStorage.getItem("theme");if(t==="dark"||t==="light")document.documentElement.setAttribute("data-theme",t)}catch(e){}var D=document.documentElement;try{var P=(/[?&]adv=([ab])(?:&|$)/.exec(location.search)||[])[1],V=P||localStorage.getItem("saisoku:adv");if(V!=="a"&&V!=="b"){V=Math.random()<0.5?"a":"b";localStorage.setItem("saisoku:adv",V)}D.setAttribute("data-adv",V)}catch(e){D.setAttribute("data-adv",Math.random()<0.5?"a":"b")}try{var Q=(/[?&]ab=([12])(?:&|$)/.exec(location.search)||[])[1],A=Q||localStorage.getItem("saisoku:abc");if(A!=="1"&&A!=="2"){A=Math.random()<0.5?"1":"2";localStorage.setItem("saisoku:abc",A)}D.setAttribute("data-abc",A)}catch(e){D.setAttribute("data-abc",Math.random()<0.5?"1":"2")}${DESIGN_ARM_SCRIPT}try{var B="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7";document.addEventListener("error",function(e){var i=e.target;if(!i||i.tagName!=="IMG"||i.hasAttribute("data-thumb"))return;var f=i.getAttribute("data-fallback");i.removeAttribute("srcset");if(f&&!i.hasAttribute("data-fell")){i.setAttribute("data-fell","");i.src=f}else if(i.src!==B){i.src=B}},true)}catch(e){}`,
           }}
         />
       </head>

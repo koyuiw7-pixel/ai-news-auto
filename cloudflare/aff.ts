@@ -30,7 +30,7 @@ export type AffEnv = {
 
 type Ctx = { waitUntil(promise: Promise<unknown>): void };
 /** q: Do Not Track / GPC・自社のテスト（?_internal=1）のブラウザのクリック。クリック数には入れ、押した割合（lib/ad-seen.ts）の分子には入れない */
-type Meta = { path?: string; pos?: string; v?: string; ab?: string; arm?: string; q?: number };
+type Meta = { path?: string; pos?: string; v?: string; ab?: string; arm?: string; dup?: string; q?: number };
 type FunnelMeta = Meta & { stage?: string; source?: string; choice?: string; articleMeasurement?: number };
 
 const PROGRAM = /^[A-Za-z0-9+._-]{1,60}$/;
@@ -84,7 +84,7 @@ async function click(request: Request, url: URL, env: AffEnv, ctx: Ctx): Promise
   // 機械のアクセス・設定が無いときは黙って捨てる（画面には何も返さなくてよい）
   if (!ua || BOT_UA.test(ua) || isInternal(request) || !env.AFF_KV || !env.AFF_STATS_TOKEN) return noContent();
 
-  const body = await readJson<{ p?: unknown; path?: unknown; pos?: unknown; ab?: unknown; arm?: unknown; i?: unknown }>(request, 1024);
+  const body = await readJson<{ p?: unknown; path?: unknown; pos?: unknown; ab?: unknown; arm?: unknown; dup?: unknown; i?: unknown }>(request, 1024);
   const program = typeof body?.p === "string" ? body.p : "";
   const path = typeof body?.path === "string" ? body.path : "";
   const pos = typeof body?.pos === "string" ? body.pos : "other";
@@ -92,7 +92,9 @@ async function click(request: Request, url: URL, env: AffEnv, ctx: Ctx): Promise
   const ab = body?.ab === "a" || body?.ab === "b" ? body.ab : undefined;
   // 得のカードの A/B（"1" = 結果を先に見せる、"2" = 比べて選ぶ。lib/ad-ab.ts。台帳 W41）
   const arm = body?.arm === "1" || body?.arm === "2" ? body.arm : undefined;
-  if (!PROGRAM.test(program) || !PATH.test(path) || !POS.test(pos) || (body?.ab !== undefined && !ab) || (body?.arm !== undefined && !arm)) return json({ error: "invalid" }, 400);
+  // 同じ商品の広告の重なりの A/B（lib/design-ab.ts。ad2 今のまま／ad1 下の枠から外す）
+  const dup = body?.dup === "ad1" || body?.dup === "ad2" ? body.dup : undefined;
+  if (!PROGRAM.test(program) || !PATH.test(path) || !POS.test(pos) || (body?.ab !== undefined && !ab) || (body?.arm !== undefined && !arm) || (body?.dup !== undefined && !dup)) return json({ error: "invalid" }, 400);
 
   const now = Date.now();
   const date = jstDate(now);
@@ -104,7 +106,7 @@ async function click(request: Request, url: URL, env: AffEnv, ctx: Ctx): Promise
   const rand = crypto.getRandomValues(new Uint32Array(1))[0].toString(36);
   // 見た数（/api/aff/seen）は Do Not Track / GPC・自社のテストを数えないので、そのクリックには印を付ける（押した割合の分子から外す）
   const quiet = request.headers.get("dnt") === "1" || request.headers.get("sec-gpc") === "1" || body?.i === 1;
-  const meta: Meta = { path, pos, v: visitor.slice(0, 8), ...(ab ? { ab } : {}), ...(arm ? { arm } : {}), ...(quiet ? { q: 1 } : {}) };
+  const meta: Meta = { path, pos, v: visitor.slice(0, 8), ...(ab ? { ab } : {}), ...(arm ? { arm } : {}), ...(dup ? { dup } : {}), ...(quiet ? { q: 1 } : {}) };
   ctx.waitUntil(
     env.AFF_KV.put(`${selftest ? "t" : "c"}:${date}:${program}:${jstTime(now)}${rand}`, "", { expirationTtl: (selftest ? 2 : KEEP_DAYS) * 86400, metadata: meta }).catch((error) =>
       console.error("[aff] put failed", String(error)),
@@ -152,7 +154,7 @@ async function burstSeen(origin: string, visitor: string): Promise<boolean> {
 
 /** その日の広告の押した割合（lib/ad-seen.ts の adRateTable）。見た記録（s:）とクリック（c:）から */
 async function adRate(date: string, kv: KvNamespace, clicks: Meta[]) {
-  const seenRows: { path?: string; pos?: string; ab?: string; arm?: string; v?: string }[] = [];
+  const seenRows: { path?: string; pos?: string; ab?: string; arm?: string; dup?: string; v?: string }[] = [];
   let cursor: string | undefined;
   do {
     const page = await kv.list({ prefix: `s:${date}:`, cursor, limit: 1000 });

@@ -59,7 +59,7 @@ async function record(request: Request, url: URL, env: ReadingEnv, ctx: Ctx): Pr
   const visitor = (await sha256Hex(`${env.AFF_STATS_TOKEN}|${date}|${request.headers.get("cf-connecting-ip") ?? ""}|${ua}`)).slice(0, 12);
   if (await burst(url.origin, visitor)) return noContent();
   const page = (await sha256Hex(event.p)).slice(0, 12);
-  const meta = { p: event.p, s: event.s, d: event.d, t: event.t, n: event.n ? 1 : 0, a: event.a.join(","), x: event.x, ...(event.b && event.k ? { b: event.b, k: event.k.join(",") } : {}) };
+  const meta = { p: event.p, s: event.s, d: event.d, t: event.t, n: event.n ? 1 : 0, a: event.a.join(","), x: event.x, ...(event.b && event.k ? { b: event.b, k: event.k.join(",") } : {}), ...(event.z ? { z: event.z, e: event.e ? 1 : 0 } : {}), ...(event.y ? { y: event.y } : {}) };
   ctx.waitUntil(
     env.AFF_KV.put(`r:${date}:${visitor}:${page}`, "", { expirationTtl: KEEP_DAYS * 86400, metadata: meta }).catch((error) =>
       console.error("[reading] put failed", String(error)),
@@ -68,9 +68,9 @@ async function record(request: Request, url: URL, env: ReadingEnv, ctx: Ctx): Pr
   return noContent();
 }
 
-type Meta = { p?: string; s?: string; d?: number; t?: number; n?: number; a?: string; x?: string; b?: string; k?: string };
-type Row = { views: number; depth: number[]; time: number[]; nextSeen: number; exits: Record<string, number>; adSeen: Record<string, number> };
-const newRow = (): Row => ({ views: 0, depth: Array(11).fill(0), time: TIME_BUCKETS.map(() => 0), nextSeen: 0, exits: {}, adSeen: {} });
+type Meta = { p?: string; s?: string; d?: number; t?: number; n?: number; a?: string; x?: string; b?: string; k?: string; z?: string; e?: number; y?: string };
+type Row = { views: number; depth: number[]; time: number[]; nextSeen: number; endSeen: number; exits: Record<string, number>; adSeen: Record<string, number> };
+const newRow = (): Row => ({ views: 0, depth: Array(11).fill(0), time: TIME_BUCKETS.map(() => 0), nextSeen: 0, endSeen: 0, exits: {}, adSeen: {} });
 
 function add(row: Row, meta: Meta) {
   row.views++;
@@ -79,6 +79,7 @@ function add(row: Row, meta: Meta) {
   const t = TIME_BUCKETS.indexOf((meta.t ?? 0) as typeof TIME_BUCKETS[number]);
   row.time[t < 0 ? 0 : t]++;
   if (meta.n) row.nextSeen++;
+  if (meta.e) row.endSeen++;
   if (meta.x) row.exits[meta.x] = (row.exits[meta.x] ?? 0) + 1;
   for (const pos of (meta.a ?? "").split(",").filter(Boolean)) row.adSeen[pos] = (row.adSeen[pos] ?? 0) + 1;
 }
@@ -97,6 +98,7 @@ function shape(row: Row) {
     engaged: { s10: atLeast(row.time, 2), s30: atLeast(row.time, 4), s60: atLeast(row.time, 5), s180: atLeast(row.time, 7) },
     medianSecondsBucket: median,
     nextReadSeen: row.nextSeen,
+    endSeen: row.endSeen,
     internalClicks: Object.values(row.exits).reduce((s, v) => s + v, 0),
     exits: row.exits,
     adSeen: row.adSeen,
@@ -109,6 +111,12 @@ export async function summarizeReading(date: string, kv: KvNamespace) {
   const total = newRow();
   // 得のカードの A/B: arm ごと・置き場所ごとに、カードが画面に半分以上出た表示の数（クリックは /api/aff/stats の byArm）
   const abSeen: Record<string, Record<string, number>> = { "1": {}, "2": {} };
+  // 記事ページの見た目の A/B（lib/design-ab.ts）: arm ごとの読まれ方（A/B の対象の記事ページだけ）
+  const byDesign: Record<string, Row> = { cur: newRow(), ans: newRow() };
+  const designBySource: Record<string, Record<string, Row>> = {};
+  // 同じ商品の広告の重なりの A/B（ad2 今のまま／ad1 下の枠から外す）と、見た目との組（2×2）
+  const byAdDup: Record<string, Row> = { ad2: newRow(), ad1: newRow() };
+  const byCell: Record<string, Row> = {};
   const pages = new Map<string, Row>();
   const sources = new Map<string, Row>();
   let count = 0;
@@ -123,6 +131,15 @@ export async function summarizeReading(date: string, kv: KvNamespace) {
       if ((meta.b === "1" || meta.b === "2") && meta.k) {
         for (const pos of meta.k.split(",").filter(Boolean)) abSeen[meta.b][pos] = (abSeen[meta.b][pos] ?? 0) + 1;
       }
+      if (meta.z === "cur" || meta.z === "ans") {
+        add(byDesign[meta.z], meta);
+        const bySource = (designBySource[meta.s] ??= { cur: newRow(), ans: newRow() });
+        add(bySource[meta.z], meta);
+      }
+      if (meta.y === "ad1" || meta.y === "ad2") {
+        add(byAdDup[meta.y], meta);
+        if (meta.z === "cur" || meta.z === "ans") add((byCell[`${meta.z}|${meta.y}`] ??= newRow()), meta);
+      }
       for (const [map, name] of [[pages, meta.p], [sources, meta.s]] as const) {
         let row = map.get(name);
         if (!row) map.set(name, (row = newRow()));
@@ -136,10 +153,14 @@ export async function summarizeReading(date: string, kv: KvNamespace) {
     timezone: "Asia/Tokyo",
     version: 1,
     definition:
-      "One record per estimated visitor x article x JST day (latest snapshot wins). Depth = share of the page above the footer that was on screen (10% steps). Engaged = seconds the tab was visible (bucketed). nextReadSeen = the 'next article' section was at least half on screen. internalClicks = the last same-site link clicked, by zone. adSeen = PR boxes (data-aff-pos) at least half on screen. Excludes bots, automated browsers, DNT/GPC and internal tests. Snapshots can be lost when a browser is closed abruptly, so counts are a lower bound.",
+      "One record per estimated visitor x article x JST day (latest snapshot wins). Depth = share of the page above the footer that was on screen (10% steps). Engaged = seconds the tab was visible (bucketed). nextReadSeen = the 'next article' section was at least half on screen. internalClicks = the last same-site link clicked, by zone. adSeen = PR boxes (data-aff-pos) at least half on screen. endSeen = the end-of-article marker was on screen. byDesign = the article design A/B arm (cur = current, ans = answer card), only on A/B article pages. Excludes bots, automated browsers, DNT/GPC and internal tests. Snapshots can be lost when a browser is closed abruptly, so counts are a lower bound.",
     truncated: !!cursor,
     total: shape(total),
     abSeen,
+    byDesign: { cur: shape(byDesign.cur), ans: shape(byDesign.ans) },
+    byDesignSource: Object.entries(designBySource).map(([source, arms]) => ({ source, cur: shape(arms.cur), ans: shape(arms.ans) })),
+    byAdDup: { ad2: shape(byAdDup.ad2), ad1: shape(byAdDup.ad1) },
+    byDesignAdDup: Object.entries(byCell).map(([key, row]) => ({ design: key.split("|")[0], adDup: key.split("|")[1], ...shape(row) })),
     bySource: [...sources].map(([source, row]) => ({ source, ...shape(row) })).sort((a, b) => b.views - a.views),
     byPage: [...pages].map(([page, row]) => ({ page, ...shape(row) })).sort((a, b) => b.views - a.views),
   };

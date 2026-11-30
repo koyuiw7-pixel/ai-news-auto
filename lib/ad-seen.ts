@@ -13,10 +13,10 @@ export const AD_SEEN_RATIO = 0.5;
 const PATH = /^\/[A-Za-z0-9\-._~%!$&'()*+,;=:@/]{0,200}$/;
 const POS = /^[a-z0-9-]{1,32}$/;
 
-export type AdSeenEvent = { path: string; pos: string; ab?: "a" | "b"; arm?: "1" | "2" };
+export type AdSeenEvent = { path: string; pos: string; ab?: "a" | "b"; arm?: "1" | "2"; dup?: "ad1" | "ad2" };
 
 /** 画面から送る中身（不正な値なら undefined で送らない）。クエリ文字列は送らない */
-export function adSeenBody(input: { path: string; pos: string; ab?: string | null; arm?: string | null }): string | undefined {
+export function adSeenBody(input: { path: string; pos: string; ab?: string | null; arm?: string | null; dup?: string | null }): string | undefined {
   const event = parseAdSeen(input);
   return event ? JSON.stringify(event) : undefined;
 }
@@ -30,14 +30,22 @@ export function parseAdSeen(body: unknown): AdSeenEvent | undefined {
   if (!PATH.test(path) || !POS.test(pos)) return undefined;
   if (b.ab !== undefined && b.ab !== null && b.ab !== "a" && b.ab !== "b") return undefined;
   if (b.arm !== undefined && b.arm !== null && b.arm !== "1" && b.arm !== "2") return undefined;
-  return { path, pos, ...(b.ab === "a" || b.ab === "b" ? { ab: b.ab } : {}), ...(b.arm === "1" || b.arm === "2" ? { arm: b.arm } : {}) };
+  // 同じ商品の広告の重なりの A/B（lib/design-ab.ts。ad2 今のまま／ad1 下の枠から外す）
+  if (b.dup !== undefined && b.dup !== null && b.dup !== "ad1" && b.dup !== "ad2") return undefined;
+  return {
+    path,
+    pos,
+    ...(b.ab === "a" || b.ab === "b" ? { ab: b.ab } : {}),
+    ...(b.arm === "1" || b.arm === "2" ? { arm: b.arm } : {}),
+    ...(b.dup === "ad1" || b.dup === "ad2" ? { dup: b.dup } : {}),
+  };
 }
 
 /** 置き場所から枠の中の順番を外す（「tool-result-1」→「tool-result」。cloudflare/aff.ts の byPlacement と同じ） */
 export const posGroup = (pos: string | undefined) => (pos ?? "other").replace(/-\d+$/, "");
 
-type Seen = { path?: string; pos?: string; ab?: string; arm?: string; v?: string };
-type Click = { path?: string; pos?: string; ab?: string; arm?: string; v?: string; q?: number };
+type Seen = { path?: string; pos?: string; ab?: string; arm?: string; dup?: string; v?: string };
+type Click = { path?: string; pos?: string; ab?: string; arm?: string; dup?: string; v?: string; q?: number };
 
 export type RateRow = { seen: number; clicks: number; clickers: number; seenClickers: number; rate: number | null };
 
@@ -48,7 +56,7 @@ export type RateRow = { seen: number; clicks: number; clickers: number; seenClic
  */
 export function adRateTable(seen: Seen[], clicks: Click[]) {
   type Acc = { seen: Set<string>; clicks: number; clickers: Set<string> };
-  const tables = { pos: new Map<string, Acc>(), variant: new Map<string, Acc>(), arm: new Map<string, Acc>(), tool: new Map<string, Acc>() };
+  const tables = { pos: new Map<string, Acc>(), variant: new Map<string, Acc>(), arm: new Map<string, Acc>(), tool: new Map<string, Acc>(), dup: new Map<string, Acc>() };
   const acc = (map: Map<string, Acc>, key: string) => {
     const row = map.get(key) ?? { seen: new Set<string>(), clicks: 0, clickers: new Set<string>() };
     map.set(key, row);
@@ -60,6 +68,8 @@ export function adRateTable(seen: Seen[], clicks: Click[]) {
     if (row.ab) keys.push(["variant", `${pos}|${row.ab}`]);
     if (row.arm) keys.push(["arm", `${pos}|${row.arm}`]);
     if (row.path?.startsWith("/tools/")) keys.push(["tool", `${row.path}|${pos}|${row.ab ?? ""}`]);
+    // 重なりの A/B は置き場所を分けない（ad1 は下の枠が無くなることがあるので、記事の広告全体の押した割合で比べる）
+    if (row.dup === "ad1" || row.dup === "ad2") keys.push(["dup", row.dup]);
     return keys;
   };
   const total = { seen: new Set<string>(), clicks: 0, clickers: new Set<string>() };
@@ -94,6 +104,7 @@ export function adRateTable(seen: Seen[], clicks: Click[]) {
     byPos: list(tables.pos, (key) => ({ pos: key })),
     byVariant: list(tables.variant, (key) => { const [pos, ab] = key.split("|"); return { pos, ab }; }),
     byArm: list(tables.arm, (key) => { const [pos, arm] = key.split("|"); return { pos, arm }; }),
+    byDup: list(tables.dup, (key) => ({ dup: key })),
     byToolPath: list(tables.tool, (key) => { const [path, pos, ab] = key.split("|"); return { path, pos, ab }; }),
   };
 }

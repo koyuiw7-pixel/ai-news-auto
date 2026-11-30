@@ -33,6 +33,9 @@ export default function AdSeenTracker() {
 /** 実ブラウザ・本番への送信なしで回帰検証できる単位（components/AdSeenTracker.test.ts） */
 export function installAdSeen(pathname: string, send = (body: string) => navigator.sendBeacon("/api/aff/seen", body)) {
   const sent = new Set<string>();
+  const hasDupPage = () => {
+    try { return typeof document.querySelector === "function" && Boolean(document.querySelector("[data-adup-page]")); } catch { return false; }
+  };
   const timers = new Map<Element, ReturnType<typeof setTimeout>>();
   const visible = new Set<Element>();
   const attr = (name: string) => {
@@ -48,6 +51,8 @@ export function installAdSeen(pathname: string, send = (body: string) => navigat
       pos,
       ab: el.hasAttribute("data-ad-ab") ? attr("data-adv") : null,
       arm: typeof el.querySelector === "function" && el.querySelector("[data-ab-arm]") ? attr("data-abc") : null,
+      // 同じ商品の広告の重なりの A/B（lib/design-ab.ts）: 対象の記事（data-adup-page）のときだけ
+      dup: hasDupPage() ? attr("data-adup") : null,
     });
     if (!body) return;
     sent.add(pos);

@@ -55,6 +55,7 @@ import { getAllArticles, tagHref, type ArticleSummary, type FullArticle } from "
 import { siteConfig } from "@/site.config";
 import { editorInCharge } from "@/lib/publisher";
 import type { ChooseGuide } from "@/lib/choose-data";
+import { designFigures } from "@/lib/design-ab";
 
 /* eslint-disable @typescript-eslint/no-explicit-any -- 記事ページ（app/articles/[slug]/page.tsx）で作った値をそのまま受け取る */
 type Any = any;
@@ -225,6 +226,36 @@ export function noirArticlePage(ctx: NoirPageContext) {
   const stepItems = depth.todaySteps.length >= 2 ? depth.todaySteps : [];
   const quickList = stepItems.length > 0 ? stepItems.map((s) => s.action) : todayActions.length >= 2 ? todayActions : [];
 
+  // 見た目の A/B の「答えカード」側だけで見せる図（要点・すぐにできること・本文の数字と日付をそのまま。lib/design-ab.ts）
+  const design = designFigures({
+    lines: [article.summaryLine ?? "", ...(article.highlights ?? [])].filter(Boolean),
+    actions: quickList,
+    bodyHtml: noirHtml,
+  });
+
+  // 同じ商品の広告の重なりの A/B（lib/design-ab.ts の ad2 / ad1。2026-11-30 オーナー「減らして数字が良くなるなら1回に」）。
+  // 上の枠（すぐにできることの下の PR・本文の途中の PR）に出した商品が、記事の終わり（スマホ）と右の列（PC）の商品枠にも出ている記事だけ。
+  // ad2 は今のまま。ad1 は下の枠からその商品だけを外した枠を見せる（ほかの商品はそのまま。残らなければ枠ごと出さない）。
+  // 2つの枠を両方 HTML に置き、<html data-adup> で片方だけ見せる（描画前に決まるので画面はずれない）。表示の計測（ピクセル）は今の枠だけ
+  const upperKeys = new Set<string>([
+    ...(actionAd?.items ?? []).map((x) => x.item.key),
+    ...((inlinePrBlock ? inlineOffer?.items : []) ?? []).map((x: { key: string }) => x.key),
+  ]);
+  const dupInOffer = Boolean(offer && !adReview && offer.items.some((x: { key: string }) => upperKeys.has(x.key)));
+  // 下の枠に残すのは、上と重ならない記事に合う商品だけ（今は1行のリンクの既定の広告 fallback-* を、大きな1枚目に繰り上げない。2026-11-21 オーナー「無関係な広告で埋めない」）
+  const offerOnce = dupInOffer
+    ? { ...offer, items: offer.items.filter((x: { key: string; topic?: string }) => !upperKeys.has(x.key) && !String(x.topic ?? "").startsWith("fallback-")) }
+    : null;
+  const dupSplit = (current: ReactNode, once: ReactNode) =>
+    dupInOffer ? (
+      <>
+        <div className="adup-2">{current}</div>
+        {offerOnce && offerOnce.items.length > 0 && <div className="adup-1">{once}</div>}
+      </>
+    ) : (
+      current
+    );
+
   // 本文の列の PR（最大3つ。fa0bfacd の決まり）。上から順に ①要点・すぐにできることの直後 ②本文の途中 ③記事の終わり
   const adBlocks: ReactNode[] = [];
   if (actionAd) adBlocks.push(<ActionAd key="action" ad={actionAd} className="mt-0" />);
@@ -236,7 +267,10 @@ export function noirArticlePage(ctx: NoirPageContext) {
   if (offer)
     adBlocks.push(
       <div key="end" className="lg:hidden">
-        <RailRanking offer={offer} pos="ranking-end" countImpression={false} visible={2} />
+        {dupSplit(
+          <RailRanking offer={offer} pos="ranking-end" countImpression={false} visible={2} />,
+          <RailRanking offer={offerOnce} pos="ranking-end" countImpression={false} visible={2} />,
+        )}
       </div>,
     );
   // 比較記事の提携先の一覧（比較表の直後・記事の終わり）も本文の列の PR に数え、合わせて3つまでにする
@@ -268,6 +302,8 @@ export function noirArticlePage(ctx: NoirPageContext) {
       priceSlot={priceBox}
       crumbs={crumbs}
       related={[]}
+      design={design}
+      adDupPage={dupInOffer}
       slots={{
         genreLine: <GenreLine genre={article.genre} item={genreLatest} />,
         // 要点のすぐ下（「すぐにできること」・1つ目の PR より上）に「自分は対象か確かめる」の1行（2026-11-10 M2。PR の数と位置は変えない）
@@ -461,7 +497,7 @@ export function noirArticlePage(ctx: NoirPageContext) {
           <>
             {offer ? (
               <div className="hidden lg:block">
-                <RailRanking offer={offer} />
+                {dupSplit(<RailRanking offer={offer} />, <RailRanking offer={offerOnce} countImpression={false} />)}
                 {buyingGuide && <CompareLink slug={buyingGuide.slug} name={guideShortName(buyingGuide)} className="flex" />}
               </div>
             ) : (
