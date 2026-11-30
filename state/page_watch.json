@@ -461,7 +461,7 @@
    "ok": "2026-12-01"
   },
   "claude-apps-release-notes": {
-   "last_date": "2026-11-24",
+   "last_date": "2026-11-30",
    "minor": [
     {
      "date": "2026-11-17",
@@ -1141,6 +1141,10 @@
     "YouTube Premium Family plan is included in Google AI Ultra in over 100 countries — see full list of countries . Google AI Ultra must be purchased by a family manager to enable YouTube Premium Family sharing, which can only be shared with family members in the same household."
    ],
    "ok": "2026-12-01",
+   "pending": {
+    "at": "2026-11-30T21:01:38+00:00",
+    "hash": "0dc4aa744937e82c"
+   },
    "since": "2026-11-30T20:01:39+00:00"
   },
   "github-copilot-plans": {
@@ -1402,6 +1406,20 @@
    "summary": "【Claude Platform リリースノート（API）の 2026-11-30 の項目】（https://platform.claude.com/docs/en/release-notes/overview.md）\nWe’ve retired the Claude Sonnet 4.5 model (claude-sonnet-4-5-20250929 and claude-sonnet-4-5) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. See Migrating from Claude Sonnet 4.5 or earlier. To check which dates apply on other platforms, see Model deprecations.\n\n【項目のリンク先の公式ページ: Claude Sonnet 5.5 migration guide（https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide#migrating-from-sonnet",
    "title": "Claude API: We’ve retired the Claude Sonnet 4.5 model (claude-sonnet-4-5-20250929 and claude-sonnet-4-5) on the Claude API.",
    "url": "https://platform.claude.com/docs/en/release-notes/overview.md#entry-2026-11-30"
+  },
+  {
+   "content": "【Claude リリースノート（アプリ）の 2026-11-30 の項目】（https://support.claude.com/en/articles/12138966-release-notes）\nProjects (beta) for Team and Enterprise plans\nThe new version of projects is now in beta on Team and Enterprise plans. Users can hand Claude a stream of related work in one conversation, and an owner turns it on in Organization settings. For eligible Team organizations, it starts turning on by default December 9 unless an owner selects \"Keep disabled.\" For more information, see Turn on the new version of projects for your Team or Enterprise organization .\n\n【項目のリンク先の公式ページ: Turn on the new version of projects for your Team or Enterprise organization | Claude Help Center（https://support.claude.com/en/articles/18672918）】\nThis article explains how owners turn the new version of projects on or off for their organization, and what happens to existing projects.\nClaude projects are in public beta on Team and Enterprise plans. Projects aren't available to some organizations, including those that have enabled HIPAA, use zero data retention (ZDR), including ZDR for Claude Code, use customer-managed encryption keys (CMEK), have some custom data retention settings, or use Claude through a third-party provider, such as Amazon Bedrock.\nIn a project, users say what needs to be done in one conversation, and Claude starts a thread for each piece, runs the threads in parallel, and reports back with what needs them.\nThreads share the project's instructions, cloud threads also start with its memory, and Context keeps the files. Each new project is private to the user who creates it, and new projects aren't shared with other members.\nOn Enterprise plans, Owners, Primary Owners, and users whose custom role has Owner access can turn on the new version of projects.\nOn Team plans, Owners and Primary Owners can turn on the new version of projects. In eligible Team organizations, the new version starts turning on by default December 9, 2026, unless an Owner or Primary Owner keeps it off before then.\nWho can use it\nEvery Team seat works with Projects. On Enterprise plans, Premium seats, Standard seats, and usage-based seats other than Lite work.\nFor threads to run on a user’s own computer, Remote Control must be on in Organization settings > Claude Code. It's off by default on Team and Enterprise plans.\nOn Enterprise plans, users with custom roles need these capabilities: Projects (beta), Chat, Code execution and file creation, Chat and Cowork unified, Claude Code, and Claude Code cloud sessions.\nBefore you start\nProjects need Chat and Cowork unified in Organization settings > Capabilities, and Claude Code cloud sessions turned on. On Team plans, Chat and Cowork unified turns on by default on December 1, 2026 unless an admin chose “Keep disabled.”\nData exports don't include the new version of projects yet.\nTurn it on or keep it off\nOn Enterprise plans, Projects stays off during beta until an Owner, Primary Owner, or user whose custom role has Owner access turns it on. Admins and custom roles that can manage members can view the setting but can't change it.\nWhen Projects is off, existing projects on the new version are read-only except for some early access users, and scheduled tasks in those projects stop.\nTo turn Projects on for your organization:\nNavigate to Organization settings > Projects.\nTurn on Project coordinator.\nUsers then open Projects in the sidebar on the web, in Claude Desktop, or in Claude Mobile, and select “New project.”\nOn Team plans, Projects starts turning on by default December 9, 2026. To keep Projects off:\nNavigate to Organization settings > Projects.\nClick \"Keep disabled\" before December 9, 2026.\nWhat happens to classic projects\nClassic projects stay where they are, and both classic and new projects show in the same list. Users can still create classic projects by turning off Project coordinator in the New project dialog in chat or Cowork. It's on by default when Projects is on for your organization.\nUpgrading is optional, one project at a time. When a user upgrades, the original is archived and can be restored, though work done in the new project doesn't move back.\nMost projects can be upgraded by the user who created them, with some exceptions:\nShared projects and some projects with scheduled tasks or local folders can't be upgraded.\nOrganizations with custom data retention can't upgrade at launch.\nUpgrades can't be started in Claude Mobile.\nThese stay on the classic version, and Claude tells the user why they can't be upgraded. Tasks that ran in Claude Desktop stay on that computer after an upgrade.\nUsage\nSpend limits and admin model settings apply to projects.\nUse is billed by where the project was created (as Cowork from the Chat tab or as Claude Code from the Code tab), and prices don't change on either plan.",
+   "detectedAt": "2026-11-30T21:01:38+00:00",
+   "entity": "anthropic",
+   "id": "1da8ef91d84677b8",
+   "lang": "en",
+   "published_at": "2026-11-30T21:01:38.306125+00:00",
+   "published_guessed": true,
+   "source_name": "Claude リリースノート（アプリ）",
+   "source_slug": "watch-claude-apps-release-notes",
+   "summary": "【Claude リリースノート（アプリ）の 2026-11-30 の項目】（https://support.claude.com/en/articles/12138966-release-notes）\nProjects (beta) for Team and Enterprise plans\nThe new version of projects is now in beta on Team and Enterprise plans. Users can hand Claude a stream of related work in one conversation, and an owner turns it on in Organization settings. For eligible Team organizations, it starts turning on by default December 9 unless an owner selects \"Keep disabled.\" For more information, see Turn on the new version of projects for your Team or Enterprise organization .\n\n【項目のリンク先の公式ページ: Turn on the new versio",
+   "title": "Claude: Projects (beta) for Team and Enterprise plans",
+   "url": "https://support.claude.com/en/articles/12138966-release-notes#entry-2026-11-30"
   }
  ]
 }
