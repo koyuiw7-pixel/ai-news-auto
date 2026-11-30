@@ -1,4 +1,4 @@
-import { flagshipHref, orderedSources, type FlagshipStory } from "@/lib/flagship";
+import { flagshipHeadline, flagshipHref, orderedSources, type FlagshipStory } from "@/lib/flagship";
 import { itemShareImage } from "@/lib/page-share-items";
 import { authorJsonLd, publisherJsonLd } from "@/lib/publisher";
 import { faqPageJsonLd } from "@/lib/structured-data";
@@ -11,7 +11,7 @@ export function flagshipJsonLd(story: FlagshipStory) {
     {
       "@context": "https://schema.org",
       "@type": "NewsArticle",
-      headline: story.title.slice(0, 110),
+      headline: flagshipHeadline(story).slice(0, 110),
       description: story.description,
       image: [`${siteConfig.url}${itemShareImage("story", story.slug, story.title).url}`],
       datePublished: story.publishedAt,
@@ -35,7 +35,7 @@ export function flagshipJsonLd(story: FlagshipStory) {
       itemListElement: [
         { name: "ホーム", item: siteConfig.url },
         { name: story.genre.label, item: `${siteConfig.url}${story.genre.href}` },
-        { name: story.title },
+        { name: flagshipHeadline(story) },
       ].map((entry, i) => ({ "@type": "ListItem", position: i + 1, ...entry })),
     },
     ...[faqPageJsonLd(story.faq)].filter((entry) => entry !== null),

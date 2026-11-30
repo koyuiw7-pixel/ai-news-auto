@@ -119,7 +119,7 @@ test("健康保険組合は入れた本人負担の率で計算する", () => {
 
 test("ページ：例の数字は計算で出し、表・出典・使わない文字を確かめる", () => {
   const src = read("app/tools/bonus-tedori/page.tsx");
-  assert.match(src, /title: "冬のボーナス、手取りはいくら？ 社会保険料と所得税を引いた額を計算"/);
+  assert.match(src, /title: answer\.title/); // 題名は lib/tool-answers.ts（2026-11-30 GEO）
   assert.match(src, /bonusTedori\(BONUS_EXAMPLE\)/);
   assert.match(src, /bonusExampleTable\(\)/);
   assert.match(src, /<table/);
@@ -127,7 +127,8 @@ test("ページ：例の数字は計算で出し、表・出典・使わない�
   assert.doesNotMatch(src.replace("自己負担2,000円", "").replace(/1,000円未満/g, ""), /[0-9]{1,3},[0-9]{3}円/);
   assert.match(src, /住民税は引かれません/);
   assert.match(src, /サイソク編集部の計算/);
-  for (const id of ["what", "example", "faq", "sources", "guides"]) assert.match(src, new RegExp(`<ToolSection id="${id}"`));
+  for (const id of ["what", "example", "sources", "guides"]) assert.match(src, new RegExp(`<ToolSection id="${id}"`));
+  assert.match(src, /<ToolFaq/);
   assert.match(src, /toolAd\("furusato"\)/);
   for (const rel of ["app/tools/bonus-tedori/page.tsx", "lib/bonus-tedori.ts", "components/calc/BonusTedoriCalc.tsx"]) {
     assert.doesNotMatch(read(rel), /｜|ざっくり|の人へ/, rel);

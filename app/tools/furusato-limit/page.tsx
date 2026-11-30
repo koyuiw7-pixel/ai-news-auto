@@ -2,7 +2,8 @@ import { actionAdWithBenefits } from "@/lib/ad-benefits";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { withPageShare } from "@/lib/page-share";
-import ToolPage, { ToolSection } from "@/components/calc/ToolPage";
+import ToolPage, { ToolFaq, ToolSection } from "@/components/calc/ToolPage";
+import { TOOL_ANSWERS, furusatoRounded, manJa } from "@/lib/tool-answers";
 import ActionAd from "@/components/ActionAd";
 import { CALCULATORS, checkedDateJa } from "@/lib/calculators";
 import { FURUSATO_EXAMPLE, FURUSATO_EXAMPLE_RATES, furusatoExampleTable, furusatoLimit, furusatoSpecialShare, yen } from "@/lib/calc-math";
@@ -10,10 +11,12 @@ import { GUIDE_AD_POS, toolAd } from "@/lib/guide-ads";
 import { FURUSATO_FAMILIES, FURUSATO_EASY_TABLE_FAMILIES, furusatoEasyTable } from "@/lib/furusato-easy";
 
 const meta = CALCULATORS["furusato-limit"];
+/** 題名・H1・最初の文は問いと答えの形（lib/tool-answers.ts。2026-11-30 GEO）。旧題名「ふるさと納税の上限額の計算　年収と家族構成から2026年の目安」 */
+const answer = TOOL_ANSWERS["furusato-limit"];
 
 export const metadata: Metadata = withPageShare("furusato-limit", meta.href, {
-  title: "ふるさと納税の上限額の計算　年収と家族構成から2026年の目安",
-  description: meta.description,
+  title: answer.title,
+  description: answer.description,
   alternates: { canonical: meta.href },
 });
 
@@ -64,7 +67,9 @@ export default function FurusatoLimitPage() {
   return (
     <ToolPage
       kind="furusato-limit"
-      lead="年収と家族構成を選ぶだけで、自己負担2,000円で済むふるさと納税の寄附額の目安が出ます。住民税の決定通知書がある人は、通知書の「所得割額」からも計算できます。2026年（令和8年）の寄附が対象です。"
+      heading={answer.heading}
+      answerSources={[SOURCES.deduction, SOURCES.soumuTable]}
+      lead={`${answer.answer}あなたの年収と家族構成を選ぶと、自己負担2,000円で済むふるさと納税の寄附額の目安が出ます。住民税の決定通知書がある人は、通知書の「所得割額」からも計算できます。2026年（令和8年）の寄附が対象です。`}
       afterCalc={ad ? <ActionAd ad={ad} pos={GUIDE_AD_POS.tool} tool="furusato-limit" className="mt-8" /> : null}
     >
       <ToolSection id="what" title="ふるさと納税の上限額とは">
@@ -234,20 +239,33 @@ export default function FurusatoLimitPage() {
         </p>
       </ToolSection>
 
-      <ToolSection id="faq" title="よくある質問">
-        <h3 className="font-bold text-ink">上限額を超えて寄附するとどうなりますか</h3>
-        <p>超えた分は住民税の特例分から引かれないため、自己負担が2,000円より多くなります。</p>
-        <h3 className="font-bold text-ink">住民税の通知書がなくても計算できますか</h3>
-        <p>できます。「年収から（かんたん）」を選び、今年の年収の見込みと家族構成を入れると目安が出ます。源泉徴収票の社会保険料や、iDeCoの掛金を入れると、実際に近づきます。</p>
-        <h3 className="font-bold text-ink">所得割額はどこで分かりますか</h3>
-        <p>住民税の決定通知書の税額の欄です。市区町村民税と道府県民税（東京都は都民税）の所得割額を足した金額を使います。</p>
-        <h3 className="font-bold text-ink">いつまでに寄附すれば2026年分になりますか</h3>
-        <p>1月から12月までの寄附の合計で計算するので、12月31日までに寄附を済ませます。年末の寄附の扱いは、寄附先の自治体の案内で確かめてください。</p>
-        <p>
-          出典：
-          <Source source={SOURCES.deduction} />、<Source source={SOURCES.kobe} />、<Source source={SOURCES.faq} />（{CHECKED}）
-        </p>
-      </ToolSection>
+      <ToolFaq
+        items={[
+          {
+            q: "年収500万円だと、ふるさと納税はいくらまでですか",
+            a: `${FURUSATO_EASY_TABLE_FAMILIES.map((key) => `${familyLabel(key)}で${manJa(furusatoRounded(5_000_000, key))}`).join("、")}が目安です（給与収入だけ・社会保険料は年収の15%・ほかの控除なし。1,000円未満切り捨て）。iDeCoの掛金などがある人は、計算機に入れると実際に近づきます。`,
+          },
+          {
+            q: "年収400万円・600万円だと、上限はいくらですか",
+            a: `独身・共働き（子どもなし）なら、年収400万円で${manJa(furusatoRounded(4_000_000, "single"))}、600万円で${manJa(furusatoRounded(6_000_000, "single"))}が目安です。夫婦（配偶者の収入なし）なら、400万円で${manJa(furusatoRounded(4_000_000, "couple"))}、600万円で${manJa(furusatoRounded(6_000_000, "couple"))}です。ほかの年収は上の表で確かめられます。`,
+          },
+          { q: "上限額を超えて寄附するとどうなりますか", a: "超えた分は住民税の特例分から引かれないため、自己負担が2,000円より多くなります。" },
+          {
+            q: "住民税の通知書がなくても計算できますか",
+            a: "できます。「年収から（かんたん）」を選び、今年の年収の見込みと家族構成を入れると目安が出ます。源泉徴収票の社会保険料や、iDeCoの掛金を入れると、実際に近づきます。",
+          },
+          { q: "所得割額はどこで分かりますか", a: "住民税の決定通知書の税額の欄です。市区町村民税と道府県民税（東京都は都民税）の所得割額を足した金額を使います。" },
+          {
+            q: "ふるさと納税はいつまでに寄附すれば2026年分になりますか",
+            a: "1月から12月までの寄附の合計で計算するので、12月31日までに寄附を済ませます。年末の寄附の扱いは、寄附先の自治体の案内で確かめてください。",
+          },
+        ]}
+        sources={
+          <>
+            <Source source={SOURCES.deduction} />、<Source source={SOURCES.soumuTable} />、<Source source={SOURCES.kobe} />、<Source source={SOURCES.faq} />（{CHECKED}）
+          </>
+        }
+      />
 
       <ToolSection id="guides" title="手続きのガイド">
         <ul className="grid list-disc gap-1.5 pl-5">

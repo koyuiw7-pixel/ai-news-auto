@@ -100,8 +100,11 @@ test("見出しに id、定義とよくある質問があり、使わない文�
     assert.match(src, /<ToolSection id="what"/);
     // ふるさと納税は「年収から」の表が先にあるため、通知書の例は「通知書から計算するときの例」（2026-11-11 COMPARE-1）
     assert.match(src, /<ToolSection id="example" title="(計算の例|通知書から計算するときの例)"/);
-    assert.match(src, /<ToolSection id="faq" title="よくある質問"/);
-    assert.equal((src.match(/<h3 /g) || []).length, rel.includes("furusato") ? 4 : 3);
+    // よくある質問は ToolFaq（FAQPage つき。2026-11-30 GEO）。問いは4〜6個
+    assert.match(src, /<ToolFaq/);
+    const asked = (src.match(/^\s+\{?\s*q: /gm) || []).length;
+    assert.ok(asked >= 4 && asked <= 6, `${rel}: 問いが${asked}個`);
+    assert.equal((src.match(/<h3 /g) || []).length, 0);
     assert.doesNotMatch(src, /｜|ざっくり/);
     // 日付は CALCULATORS の checked から出す
     assert.doesNotMatch(src, /2026-11-\d\d確認/);

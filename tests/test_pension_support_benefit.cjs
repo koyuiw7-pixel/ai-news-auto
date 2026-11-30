@@ -123,9 +123,9 @@ test("よくある例の表は pensionSupport() から作り、ページは数�
   for (const rel of ["app/tools/pension-support-benefit/page.tsx", "lib/pension-support-benefit.ts", "components/calc/PensionSupportCalc.tsx"]) {
     assert.doesNotMatch(read(rel), /｜|ざっくり/, rel);
   }
-  for (const id of ["what", "old-age", "disability-survivor", "payment", "example", "faq"]) assert.match(src, new RegExp(`<ToolSection id="${id}"`));
-  assert.match(src, /<ToolSection id="faq" title="よくある疑問"/);
-  assert.match(src, /title: "年金生活者支援給付金はもらえる？ いくら？/);
+  for (const id of ["what", "old-age", "disability-survivor", "payment", "example"]) assert.match(src, new RegExp(`<ToolSection id="${id}"`));
+  assert.match(src, /<ToolFaq/);
+  assert.match(src, /title: answer\.title/); // 題名は lib/tool-answers.ts（2026-11-30 GEO）
 });
 
 test("計算機の登録：CALCULATORS・記事とガイドからの案内・関連の記事", () => {

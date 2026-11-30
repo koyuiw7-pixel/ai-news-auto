@@ -20,7 +20,10 @@ export type FlagshipCalculator = "child-allowance";
 
 export type FlagshipStory = {
   slug: string;
+  /** 記事・計算ツールからの案内とシェア画像に使う題名 */
   title: string;
+  /** 検索と AI の答え向けの題名（問い＋答え。<title>・H1・JSON-LD の headline）。無ければ title。2026-11-30 GEO */
+  seoTitle?: string;
   description: string;
   kicker: string;
   genre: { label: string; href: string };
@@ -61,6 +64,9 @@ export { FLAGSHIP_AD_POS } from "@/lib/flagship-pos";
 export const FLAGSHIP_STORIES: FlagshipStory[] = [thirdChild as FlagshipStory];
 
 export const flagshipHref = (slug: string) => `/stories/${slug}`;
+
+/** <title>・H1 に使う題名 */
+export const flagshipHeadline = (story: FlagshipStory) => story.seoTitle ?? story.title;
 
 export function getFlagship(slug: string): FlagshipStory | undefined {
   return FLAGSHIP_STORIES.find((story) => story.slug === slug);

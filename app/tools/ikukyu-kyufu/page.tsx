@@ -2,7 +2,8 @@ import { actionAdWithBenefits } from "@/lib/ad-benefits";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { withPageShare } from "@/lib/page-share";
-import ToolPage, { ToolSection } from "@/components/calc/ToolPage";
+import ToolPage, { ToolFaq, ToolSection } from "@/components/calc/ToolPage";
+import { TOOL_ANSWERS } from "@/lib/tool-answers";
 import ActionAd from "@/components/ActionAd";
 import { CALCULATORS, checkedDateJa } from "@/lib/calculators";
 import { GUIDE_AD_POS } from "@/lib/guide-ads";
@@ -28,10 +29,12 @@ import {
 } from "@/lib/ikukyu-kyufu";
 
 const meta = CALCULATORS["ikukyu-kyufu"];
+/** 題名・H1・最初の文は問いと答えの形（lib/tool-answers.ts。2026-11-30 GEO）。旧題名「育休中にもらえるお金はいくら？ 月給から育児休業給付金を計算」 */
+const answer = TOOL_ANSWERS["ikukyu-kyufu"];
 
 export const metadata: Metadata = withPageShare("ikukyu-kyufu", meta.href, {
-  title: "育休中にもらえるお金はいくら？ 月給から育児休業給付金を計算",
-  description: meta.description,
+  title: answer.title,
+  description: answer.description,
   alternates: { canonical: meta.href },
 });
 
@@ -81,8 +84,8 @@ const FAQ = (ex: ReturnType<typeof ikukyuKyufu>) => [
     a: "かかりません。育児休業等給付は非課税です。また、育休中は会社が申し出ることで健康保険と厚生年金の保険料が本人・会社とも免除され、会社から給与が出なければ雇用保険料もかかりません。免除された期間も、将来の年金額では保険料を納めた期間として扱われます。",
   },
   {
-    q: "67%と13%で「手取り10割相当」になるのはなぜですか",
-    a: `給付金が非課税で、育休中は社会保険料も免除されるため、額面の${RATE_FIRST + RATE_SHUSSEI}%（${RATE_FIRST}%＋${RATE_SHUSSEI}%）を受け取ると、働いていたときの手取りとほぼ同じになると厚生労働省が説明しています。ただし13%の上乗せは最大${SHUSSEI_MAX_DAYS}日分で、休業開始時賃金日額には上限（${yenJa(DAILY_WAGE_MAX)}）があります。`,
+    q: "育休中は手取り10割になるって本当ですか",
+    a: `出生後休業支援給付金の条件に合う人の、最大${SHUSSEI_MAX_DAYS}日分の間だけです。給付金が非課税で、育休中は社会保険料も免除されるため、額面の${RATE_FIRST + RATE_SHUSSEI}%（${RATE_FIRST}%＋${RATE_SHUSSEI}%）を受け取ると、働いていたときの手取りとほぼ同じになると厚生労働省が説明しています。上乗せが終わると${RATE_FIRST}%、181日目からは${RATE_LATER}%になり、休業開始時賃金日額には上限（${yenJa(DAILY_WAGE_MAX)}）があります。`,
   },
   {
     q: "出生後休業支援給付金は、夫婦の片方だけが育休でももらえますか",
@@ -109,18 +112,14 @@ export default function IkukyuKyufuPage() {
   const top = ikukyuKyufu({ ...IKUKYU_EXAMPLE, monthly: MONTHLY_MAX });
   const table = ikukyuExampleTable();
   const faq = FAQ(top);
-  const faqJsonLd = {
-    "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: faq.map((item) => ({ "@type": "Question", name: item.q, acceptedAnswer: { "@type": "Answer", text: item.a } })),
-  };
   return (
     <ToolPage
       kind="ikukyu-kyufu"
+      heading={answer.heading}
+      answerSources={[IKUKYU_SOURCES.pamphlet, IKUKYU_SOURCES.limit]}
       lead={`育休前の月給が${yenJa(IKUKYU_EXAMPLE.monthly)}なら、育休の最初の6か月は1か月あたり${yenJa(ex.firstMonthly)}、7か月目からは${yenJa(ex.laterMonthly)}が育児休業給付金の目安です。条件に合えば、最初の${SHUSSEI_MAX_DAYS}日分に出生後休業支援給付金${yenJa(ex.shussei)}が上乗せされます。月給と育休の長さを入れると、あなたの場合の1か月の額と合計が出ます。`}
       afterCalc={ad && (ad.items.length > 0 || ad.internal?.length) ? <ActionAd ad={ad} pos={GUIDE_AD_POS.tool} className="mt-8" /> : null}
     >
-      <script type="application/ld+json" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }} />
       <ToolSection id="what" title="育休中にもらえる2つの給付金">
         <p>{`会社員など雇用保険に入っている人が育休を取ると、雇用保険から育児休業給付金が出ます。額は「休業開始時賃金日額×日数×${RATE_FIRST}%」で、育休を始めてから${FIRST_DAYS}日（約6か月）を過ぎると${RATE_LATER}%になります。`}</p>
         <ul className="grid list-disc gap-1.5 pl-5">
@@ -173,18 +172,14 @@ export default function IkukyuKyufuPage() {
         </p>
       </ToolSection>
 
-      <ToolSection id="faq" title="よくある疑問">
-        {faq.map((item) => (
-          <div key={item.q} className="grid gap-1.5">
-            <h3 className="font-bold text-ink">{item.q}</h3>
-            <p>{item.a}</p>
-          </div>
-        ))}
-        <p>
-          出典：
-          <Source source={IKUKYU_SOURCES.pamphlet} />、<Source source={IKUKYU_SOURCES.limit} />、<Source source={IKUKYU_SOURCES.nenkin} />（{CHECKED}）
-        </p>
-      </ToolSection>
+      <ToolFaq
+        items={faq}
+        sources={
+          <>
+            <Source source={IKUKYU_SOURCES.pamphlet} />、<Source source={IKUKYU_SOURCES.limit} />、<Source source={IKUKYU_SOURCES.nenkin} />（{CHECKED}）
+          </>
+        }
+      />
 
       <ToolSection id="sources" title="出典">
         <ul className="grid list-disc gap-1.5 pl-5">

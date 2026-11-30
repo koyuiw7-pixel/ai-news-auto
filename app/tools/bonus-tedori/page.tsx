@@ -2,7 +2,8 @@ import { actionAdWithBenefits } from "@/lib/ad-benefits";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { withPageShare } from "@/lib/page-share";
-import ToolPage, { ToolSection } from "@/components/calc/ToolPage";
+import ToolPage, { ToolFaq, ToolSection } from "@/components/calc/ToolPage";
+import { TOOL_ANSWERS, manJa } from "@/lib/tool-answers";
 import ActionAd from "@/components/ActionAd";
 import { CALCULATORS, checkedDateJa } from "@/lib/calculators";
 import { GUIDE_AD_POS, toolAd } from "@/lib/guide-ads";
@@ -25,10 +26,12 @@ import {
 } from "@/lib/bonus-tedori";
 
 const meta = CALCULATORS["bonus-tedori"];
+/** 題名・H1・最初の文は問いと答えの形（lib/tool-answers.ts。2026-11-30 GEO）。旧題名「冬のボーナス、手取りはいくら？ 社会保険料と所得税を引いた額を計算」 */
+const answer = TOOL_ANSWERS["bonus-tedori"];
 
 export const metadata: Metadata = withPageShare("bonus-tedori", meta.href, {
-  title: "冬のボーナス、手取りはいくら？ 社会保険料と所得税を引いた額を計算",
-  description: meta.description,
+  title: answer.title,
+  description: answer.description,
   alternates: { canonical: meta.href },
 });
 
@@ -70,6 +73,7 @@ export default function BonusTedoriPage() {
   const ex = bonusTedori(BONUS_EXAMPLE);
   const exKaigo = bonusTedori({ ...BONUS_EXAMPLE, kaigo: true });
   const table = bonusExampleTable();
+  const others = table.filter((row) => row.bonus !== BONUS_EXAMPLE.bonus);
   const tokyo = prefectureRate("東京都")!;
   const band = bonusTaxBand(BONUS_EXAMPLE.prevNet, BONUS_EXAMPLE.dependents);
   const exampleLabel = `額面${yenJa(BONUS_EXAMPLE.bonus)}・前月の給与（社会保険料を引いた額）${yenJa(BONUS_EXAMPLE.prevNet)}・扶養0人・東京都の協会けんぽ・40歳未満`;
@@ -79,6 +83,8 @@ export default function BonusTedoriPage() {
   return (
     <ToolPage
       kind="bonus-tedori"
+      heading={answer.heading}
+      answerSources={[BONUS_SOURCES.ntaRate, BONUS_SOURCES.kyokaiRate, BONUS_SOURCES.mhlwKoyo]}
       lead={`冬のボーナスが額面${yenJa(BONUS_EXAMPLE.bonus)}なら、手取りは${yenJa(ex.takeHome)}です（前月の給与が社会保険料を引いて${yenJa(BONUS_EXAMPLE.prevNet)}、扶養0人、東京都の協会けんぽ、40歳未満の場合）。ボーナスの額・前月の給与・扶養の数・年齢・都道府県を入れると、あなたの場合の手取りと、引かれる社会保険料と所得税の内訳が出ます。`}
       afterCalc={ad ? <ActionAd ad={ad} pos={GUIDE_AD_POS.tool} tool="bonus-tedori" className="mt-8" /> : null}
     >
@@ -180,22 +186,39 @@ export default function BonusTedoriPage() {
         </p>
       </ToolSection>
 
-      <ToolSection id="faq" title="よくある疑問">
-        <h3 className="font-bold text-ink">ボーナスから住民税は引かれますか</h3>
-        <p>引かれません。住民税は前の年の所得で1年分の額が決まり、毎月の給与から分けて引かれます。ボーナスの額が増えても、その年の住民税は変わらず、翌年の住民税に反映されます。</p>
-        <h3 className="font-bold text-ink">なぜ所得税の計算に前月の給与を使うのですか</h3>
-        <p>国税庁の「賞与に対する源泉徴収税額の算出率の表」は、前月の給与（社会保険料を引いた額）と扶養の数で、ボーナスに掛ける率を決める仕組みだからです。前月の給与が多いほど率は高くなります。ボーナスから引かれた所得税は、年末調整で1年分の税額と比べて精算されます。</p>
-        <h3 className="font-bold text-ink">標準賞与額とは何ですか</h3>
-        <p>{`ボーナスの額から1,000円未満を切り捨てた額で、社会保険料はこの額に率を掛けて出します。厚生年金保険料は1回のボーナスで${yenJa(KOSEI_NENKIN_BONUS_CAP)}まで、健康保険料・介護保険料・子ども・子育て支援金は4月から翌年3月までの合計で${yenJa(HEALTH_BONUS_YEARLY_CAP)}までにかかります。それを超えた分には保険料がかかりません。`}</p>
-        <h3 className="font-bold text-ink">明細の額と1円ずれるのはなぜですか</h3>
-        <p>給与から引く保険料の1円未満の端数は、50銭以下を切り捨て、50銭を超えると切り上げるのが原則ですが、会社との取り決めがあればそれによります。また、協会けんぽの保険料額表は、40歳から64歳までの人の健康保険料と介護保険料を合わせた額で示しているため、合わせてから端数を処理すると1円ずれることがあります。この計算機は項目ごとに端数を処理しています。</p>
-        <h3 className="font-bold text-ink">この計算機で出せないのはどんなときですか</h3>
-        <p>前月に給与が無いときや、ボーナス（社会保険料を引いた額）が前月の給与（社会保険料を引いた額）の10倍を超えるときは、所得税を別の表（月額表）で計算するため、この計算機では所得税を出しません。扶養控除等申告書を出していない人（副業先など）の税率（乙欄）にも対応していません。</p>
-        <p>
-          出典：
-          <Source source={BONUS_SOURCES.ntaRate} />、<Source source={BONUS_SOURCES.kyokaiTable} />、<Source source={BONUS_SOURCES.mhlwKoyoRound} />（{CHECKED}）
-        </p>
-      </ToolSection>
+      <ToolFaq
+        items={[
+          {
+            q: `ボーナスが${others.map(({ bonus }) => manJa(bonus).replace(/円$/, "")).join("・")}円だと手取りはいくらですか`,
+            a: `${others.map(({ bonus, result }) => `額面${manJa(bonus)}で${manJa(result.takeHome)}`).join("、")}です（前月の給与が社会保険料を引いて${manJa(BONUS_EXAMPLE.prevNet)}、扶養0人、東京都の協会けんぽ、40歳未満の場合）。前月の給与や扶養の数が違うと所得税の率が変わります。`,
+          },
+          {
+            q: "ボーナスから住民税は引かれますか",
+            a: "引かれません。住民税は前の年の所得で1年分の額が決まり、毎月の給与から分けて引かれます。ボーナスの額が増えても、その年の住民税は変わらず、翌年の住民税に反映されます。",
+          },
+          {
+            q: "なぜ所得税の計算に前月の給与を使うのですか",
+            a: "国税庁の「賞与に対する源泉徴収税額の算出率の表」は、前月の給与（社会保険料を引いた額）と扶養の数で、ボーナスに掛ける率を決める仕組みだからです。前月の給与が多いほど率は高くなります。ボーナスから引かれた所得税は、年末調整で1年分の税額と比べて精算されます。",
+          },
+          {
+            q: "標準賞与額とは何ですか",
+            a: `ボーナスの額から1,000円未満を切り捨てた額で、社会保険料はこの額に率を掛けて出します。厚生年金保険料は1回のボーナスで${yenJa(KOSEI_NENKIN_BONUS_CAP)}まで、健康保険料・介護保険料・子ども・子育て支援金は4月から翌年3月までの合計で${yenJa(HEALTH_BONUS_YEARLY_CAP)}までにかかります。それを超えた分には保険料がかかりません。`,
+          },
+          {
+            q: "明細の額と1円ずれるのはなぜですか",
+            a: "給与から引く保険料の1円未満の端数は、50銭以下を切り捨て、50銭を超えると切り上げるのが原則ですが、会社との取り決めがあればそれによります。また、協会けんぽの保険料額表は、40歳から64歳までの人の健康保険料と介護保険料を合わせた額で示しているため、合わせてから端数を処理すると1円ずれることがあります。この計算機は項目ごとに端数を処理しています。",
+          },
+          {
+            q: "この計算機で出せないのはどんなときですか",
+            a: "前月に給与が無いときや、ボーナス（社会保険料を引いた額）が前月の給与（社会保険料を引いた額）の10倍を超えるときは、所得税を別の表（月額表）で計算するため、この計算機では所得税を出しません。扶養控除等申告書を出していない人（副業先など）の税率（乙欄）にも対応していません。",
+          },
+        ]}
+        sources={
+          <>
+            <Source source={BONUS_SOURCES.ntaRate} />、<Source source={BONUS_SOURCES.kyokaiTable} />、<Source source={BONUS_SOURCES.mhlwKoyoRound} />（{CHECKED}）
+          </>
+        }
+      />
 
       <ToolSection id="sources" title="出典">
         <ul className="grid list-disc gap-1.5 pl-5">

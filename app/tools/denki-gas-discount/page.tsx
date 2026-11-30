@@ -2,7 +2,8 @@ import { actionAdWithBenefits } from "@/lib/ad-benefits";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { withPageShare } from "@/lib/page-share";
-import ToolPage, { ToolSection } from "@/components/calc/ToolPage";
+import ToolPage, { ToolFaq, ToolSection } from "@/components/calc/ToolPage";
+import { TOOL_ANSWERS } from "@/lib/tool-answers";
 import ActionAd from "@/components/ActionAd";
 import { CALCULATORS, checkedDateJa } from "@/lib/calculators";
 import { GUIDE_AD_POS, toolAd } from "@/lib/guide-ads";
@@ -10,9 +11,12 @@ import { DENKI_GAS_DEFAULT, DENKI_GAS_MONTHS, DENKI_GAS_SOURCE, WINTER_RATIO, de
 
 const meta = CALCULATORS["denki-gas-discount"];
 
+/** 題名・H1・最初の文は問いと答えの形（lib/tool-answers.ts。2026-11-30 GEO）。旧題名「うちの電気代・ガス代は冬にいくら安くなる？ 国の支援の値引き額を使用量で計算」 */
+const answer = TOOL_ANSWERS["denki-gas-discount"];
+
 export const metadata: Metadata = withPageShare("denki-gas-discount", meta.href, {
-  title: "うちの電気代・ガス代は冬にいくら安くなる？ 国の支援の値引き額を使用量で計算",
-  description: meta.description,
+  title: answer.title,
+  description: answer.description,
   alternates: { canonical: meta.href },
 });
 
@@ -43,10 +47,14 @@ export default function DenkiGasDiscountPage() {
   const example = denkiGasDiscount(inputFromDecember(DENKI_GAS_DEFAULT.electricity, DENKI_GAS_DEFAULT.gas));
   const [dec, jan, feb] = DENKI_GAS_MONTHS;
   const ratioPercent = Math.round((WINTER_RATIO - 1) * 100);
+  // 「よくある質問」の一人暮らしの例（表の1行目。計算は denkiGasExampleTable()）
+  const single = table[0];
   return (
     <ToolPage
       kind="denki-gas-discount"
-      lead={`検針票の12月の電気（kWh）と都市ガス（㎥）の使用量を入れると、国の電気・ガス料金支援で${dec.label}から${feb.label}までの3か月に、いくら安くなるかの目安が出ます。1月・2月の使用量は12月の${WINTER_RATIO}倍が初期値で、書き換えられます。`}
+      heading={answer.heading}
+      answerSources={[DENKI_GAS_SOURCE]}
+      lead={`${answer.answer}検針票の12月の電気（kWh）と都市ガス（㎥）の使用量を入れると、国の電気・ガス料金支援で${dec.label}から${feb.label}までの3か月に、いくら安くなるかの目安が出ます。1月・2月の使用量は12月の${WINTER_RATIO}倍が初期値で、書き換えられます。`}
       afterCalc={ad ? <ActionAd ad={ad} pos={GUIDE_AD_POS.tool} tool="denki-gas-discount" className="mt-8" /> : null}
     >
       <ToolSection id="what" title="電気・ガス料金支援とは">
@@ -141,6 +149,30 @@ export default function DenkiGasDiscountPage() {
         </div>
         <p>実際の値引き額は、毎月の使用量と、会社ごとの端数の扱いで変わります。請求の明細で確かめてください。</p>
       </ToolSection>
+
+      <ToolFaq
+        items={[
+          {
+            q: "電気代・ガス代の値引きはいつからいつまでですか",
+            a: `${dec.label}から${feb.label}までの3か月です。「12月使用分」は、原則として12月中の検針日から1月中の検針日までに使った分で、値引きは多くの場合1月に届く請求に反映されます。`,
+          },
+          {
+            q: "1kWhあたり・1㎥あたり、いくら値引きされますか",
+            a: `家庭の電気（低圧）は${dec.label}が1kWhあたり${unitPrice(dec.electricity)}、${jan.label}と2月使用分が${unitPrice(jan.electricity)}です。都市ガスは${dec.label}が1㎥あたり${unitPrice(dec.gas)}、${jan.label}と2月使用分が${unitPrice(jan.gas)}です。`,
+          },
+          {
+            q: `${single.label.replace("（例）", "")}だと、いくら安くなりますか`,
+            a: `12月に電気${single.decElectricity}kWh・都市ガス${single.decGas}㎥を使い、1月・2月は12月の${WINTER_RATIO}倍とした例では、3か月で${yenDecimal(single.total)}です。使用量は計算のために置いた例で、公式の平均ではありません。検針票の使用量を入れると、あなたの家の額が出ます。`,
+          },
+          { q: "申請は必要ですか", a: "要りません。手数料もかかりません。この支援を名目に個人情報や手数料を求める電話は詐欺の可能性があると、特設サイトが注意を呼びかけています。" },
+          { q: "プロパンガスも安くなりますか", a: "プロパンガス（LPガス）は、この支援の対象外です。電気と都市ガスが対象で、値引きは支援に参加している電力会社・ガス会社の請求で反映されます。" },
+        ]}
+        sources={
+          <>
+            <Source />（{CHECKED}）
+          </>
+        }
+      />
 
       <ToolSection id="sources" title="出典">
         <ul className="grid list-disc gap-1.5 pl-5">

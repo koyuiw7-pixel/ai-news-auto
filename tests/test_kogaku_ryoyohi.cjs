@@ -110,8 +110,9 @@ test("例の表は kogaku() から作り、ページは数字を手で書かな�
   for (const rel of ["app/tools/kogaku-ryoyohi/page.tsx", "lib/kogaku-ryoyohi.ts", "components/calc/KogakuRyoyohiCalc.tsx"]) {
     assert.doesNotMatch(read(rel), /｜|ざっくり|の人へ/, rel);
   }
-  for (const id of ["what", "limits", "senior", "window", "example", "faq", "sources", "guides"]) assert.match(src, new RegExp(`<ToolSection id="${id}"`));
-  assert.match(src, /title: "医療費が高額になったら月いくらまで？ 高額療養費の自己負担の上限を年収で計算"/);
+  for (const id of ["what", "limits", "senior", "window", "example", "sources", "guides"]) assert.match(src, new RegExp(`<ToolSection id="${id}"`));
+  assert.match(src, /title: answer\.title/); // 題名は lib/tool-answers.ts（2026-11-30 GEO）
+  assert.match(src, /<ToolFaq/);
   assert.match(src, /サイソク編集部の計算/);
   assert.match(src, /toolAd\("tax"\)/);
   assert.match(read("components/calc/KogakuRyoyohiCalc.tsx"), /マイナ保険証か限度額適用認定証を使えば、窓口の支払いは最初から上限まで/);

@@ -42,7 +42,7 @@ export type SitemapEntry = {
 
 /**
  * 固定のページ（文面を手で書いたページ）の最終更新日。文面を変えたら手で直す（ビルドの時刻を使わない）。
- * 2026-11-10 時点は各ページのファイルを最後に直した日。
+ * 2026-11-10 時点は各ページのファイルを最後に直した日。2026-11-30: 児童手当以外の計算ツールの題名・最初の文・よくある質問を直した（GEO）
  */
 export const STATIC_LASTMOD: Record<string, string> = {
   "/about": "2026-11-10",
@@ -52,14 +52,14 @@ export const STATIC_LASTMOD: Record<string, string> = {
   "/contact": "2026-11-03",
   "/corrections": "2026-11-03",
   "/newsletter": "2026-11-10",
-  "/tools/defense-tax": "2026-11-10",
-  "/tools/furusato-limit": "2026-11-10",
+  "/tools/defense-tax": "2026-11-30",
+  "/tools/furusato-limit": "2026-11-30",
   "/tools/child-allowance": "2026-11-25",
-  "/tools/pension-support-benefit": "2026-11-26",
-  "/tools/denki-gas-discount": "2026-11-26",
-  "/tools/kogaku-ryoyohi": "2026-11-26",
-  "/tools/bonus-tedori": "2026-11-26",
-  "/tools/ikukyu-kyufu": "2026-11-26",
+  "/tools/pension-support-benefit": "2026-11-30",
+  "/tools/denki-gas-discount": "2026-11-30",
+  "/tools/kogaku-ryoyohi": "2026-11-30",
+  "/tools/bonus-tedori": "2026-11-30",
+  "/tools/ikukyu-kyufu": "2026-11-30",
 };
 
 const toDate = (value: string | undefined | null): Date | undefined => {

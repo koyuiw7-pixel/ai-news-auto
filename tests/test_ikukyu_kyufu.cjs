@@ -82,16 +82,16 @@ test("180日で67%から50%に、上乗せは14日以上で28日まで", () => {
 
 test("ページ：例の数字は計算で出し、表・FAQ・出典・使わない文字を確かめる", () => {
   const src = read("app/tools/ikukyu-kyufu/page.tsx");
-  assert.match(src, /title: "育休中にもらえるお金はいくら？ 月給から育児休業給付金を計算"/);
+  assert.match(src, /title: answer\.title/); // 題名は lib/tool-answers.ts（2026-11-30 GEO）
   assert.match(src, /ikukyuKyufu\(IKUKYU_EXAMPLE\)/);
   assert.match(src, /ikukyuExampleTable\(\)/);
   assert.match(src, /<table/);
-  assert.match(src, /"@type": "FAQPage"/);
+  assert.match(src, /<ToolFaq/); // FAQPage は ToolFaq が出す（components/calc/ToolPage.tsx）
   assert.match(src, /非課税/);
   assert.match(src, /サイソク編集部の計算/);
   // 例の金額は手で書かない（手引の例の日額10,000円は出典の数字なので除く）
   assert.doesNotMatch(src.replace("10,000円", ""), /[0-9]{1,3},[0-9]{3}円/);
-  for (const id of ["what", "example", "faq", "sources", "guides"]) assert.match(src, new RegExp(`<ToolSection id="${id}"`));
+  for (const id of ["what", "example", "sources", "guides"]) assert.match(src, new RegExp(`<ToolSection id="${id}"`));
   // 広告は育休の記事と同じ話題（childbirth）だけ
   assert.match(src, /r\.key === "childbirth"/);
   for (const rel of ["app/tools/ikukyu-kyufu/page.tsx", "lib/ikukyu-kyufu.ts", "components/calc/IkukyuKyufuCalc.tsx"]) {

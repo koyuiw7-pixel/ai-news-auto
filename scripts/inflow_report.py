@@ -90,6 +90,11 @@ def landing_title(kind: str, slug: str) -> str:
         if kind == "tools":
             text = (ROOT / "app" / "tools" / slug / "page.tsx").read_text("utf-8")
             m = re.search(r'^\s*title:\s*"([^"]+)"', text, re.M)
+            if m:
+                return m.group(1)
+            # 2026-11-30 から題名は lib/tool-answers.ts で作る（問い＋答え）。レポートでは短い名前（lib/calculators.ts の title）を使う
+            calc = (ROOT / "lib" / "calculators.ts").read_text("utf-8")
+            m = re.search(r'"%s":\s*\{[^}]*?title:\s*"([^"]+)"' % re.escape(slug), calc)
             return m.group(1) if m else slug
         if kind == "events":
             events = json.loads((ROOT / "content" / "events.json").read_text("utf-8")).get("events") or []

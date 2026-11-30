@@ -2,7 +2,8 @@ import { actionAdWithBenefits } from "@/lib/ad-benefits";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { withPageShare } from "@/lib/page-share";
-import ToolPage, { ToolSection } from "@/components/calc/ToolPage";
+import ToolPage, { ToolFaq, ToolSection } from "@/components/calc/ToolPage";
+import { TOOL_ANSWERS } from "@/lib/tool-answers";
 import ActionAd from "@/components/ActionAd";
 import { CALCULATORS, checkedDateJa } from "@/lib/calculators";
 import { yen } from "@/lib/calc-math";
@@ -20,9 +21,12 @@ import {
 
 const meta = CALCULATORS["pension-support-benefit"];
 
+/** 題名・H1・最初の文は問いと答えの形（lib/tool-answers.ts。2026-11-30 GEO）。旧題名「年金生活者支援給付金はもらえる？ いくら？ 前年の収入と納めた年数で計算」 */
+const answer = TOOL_ANSWERS["pension-support-benefit"];
+
 export const metadata: Metadata = withPageShare("pension-support-benefit", meta.href, {
-  title: "年金生活者支援給付金はもらえる？ いくら？ 前年の収入と納めた年数で計算",
-  description: meta.description,
+  title: answer.title,
+  description: answer.description,
   alternates: { canonical: meta.href },
 });
 
@@ -74,7 +78,9 @@ export default function PensionSupportBenefitPage() {
   return (
     <ToolPage
       kind="pension-support-benefit"
-      lead={`受けている年金の種類、世帯の住民税、${PENSION_SUPPORT_PERIOD.incomeYear}の収入、保険料を納めた年数を入れると、年金生活者支援給付金の対象かどうかの目安と、${P.fiscalYear}の月額・1回の支払い（2か月分）・1年分が出ます。`}
+      heading={answer.heading}
+      answerSources={[SOURCES.amount, SOURCES.rourei]}
+      lead={`${answer.answer}受けている年金の種類、世帯の住民税、${PENSION_SUPPORT_PERIOD.incomeYear}の収入、保険料を納めた年数を入れると、年金生活者支援給付金の対象かどうかの目安と、${P.fiscalYear}の月額・1回の支払い（2か月分）・1年分が出ます。`}
       afterCalc={ad ? <ActionAd ad={ad} pos={GUIDE_AD_POS.tool} className="mt-8" /> : null}
     >
       <ToolSection id="what" title="年金生活者支援給付金とは">
@@ -212,22 +218,30 @@ export default function PensionSupportBenefitPage() {
         <p>{`1年分は${P.fiscalYear}の月額の12か月分です。給付額は毎年度、物価の変動に合わせて改定されます。`}</p>
       </ToolSection>
 
-      <ToolSection id="faq" title="よくある疑問">
-        <h3 className="font-bold text-ink">夫婦2人とも条件を満たせば、2人とも受け取れますか</h3>
-        <p>受け取れます。給付金は1人ずつに支払われます。</p>
-        <h3 className="font-bold text-ink">判定に使う収入はいつの分ですか</h3>
-        <p>{`${PENSION_SUPPORT_PERIOD.span}の給付金は、${PENSION_SUPPORT_PERIOD.incomeYear}の収入と所得で判定します。判定の結果は10月分から翌年9月分まで反映されます。`}</p>
-        <h3 className="font-bold text-ink">手続きが遅れると受け取れなくなりますか</h3>
-        <p>{`はがきの提出期限を過ぎても手続きはできます。${PENSION_SUPPORT_HAGAKI_DEADLINE}までに日本年金機構へ届けば令和8年10月分から、それより後は請求した月の翌月分からです。`}</p>
-        <h3 className="font-bold text-ink">いつから支給の対象になりますか</h3>
-        <p>原則として、手続きをした翌月分からです。</p>
-        <h3 className="font-bold text-ink">障害年金や遺族年金は収入に入りますか</h3>
-        <p>入りません。障害年金・遺族年金などの非課税の収入は、判定に使う収入・所得に含みません。</p>
-        <p>
-          出典：
-          <Source source={SOURCES.couple} />、<Source source={SOURCES.period} />、<Source source={SOURCES.kigen} />、<Source source={SOURCES.start} />、<Source source={SOURCES.rourei} />、<Source source={SOURCES.mhlw} />（{CHECKED}）
-        </p>
-      </ToolSection>
+      <ToolFaq
+        items={[
+          {
+            q: "年金生活者支援給付金はいつ振り込まれますか",
+            a: `原則として、偶数月の中旬に2か月分（前月と前々月の分）が、年金と同じ受取口座に、年金とは別に振り込まれます。${pay.year}年${pay.month}月の支払いは${pay.months[0]}月・${pay.months[1]}月分です。`,
+          },
+          { q: "夫婦2人とも条件を満たせば、2人とも受け取れますか", a: "受け取れます。給付金は1人ずつに支払われます。" },
+          {
+            q: "判定に使う収入はいつの分ですか",
+            a: `${PENSION_SUPPORT_PERIOD.span}の給付金は、${PENSION_SUPPORT_PERIOD.incomeYear}の収入と所得で判定します。判定の結果は10月分から翌年9月分まで反映されます。`,
+          },
+          {
+            q: "手続きが遅れると受け取れなくなりますか",
+            a: `はがきの提出期限を過ぎても手続きはできます。${PENSION_SUPPORT_HAGAKI_DEADLINE}までに日本年金機構へ届けば令和8年10月分から、それより後は請求した月の翌月分からです。`,
+          },
+          { q: "いつから支給の対象になりますか", a: "原則として、手続きをした翌月分からです。" },
+          { q: "障害年金や遺族年金は収入に入りますか", a: "入りません。障害年金・遺族年金などの非課税の収入は、判定に使う収入・所得に含みません。" },
+        ]}
+        sources={
+          <>
+            <Source source={SOURCES.top} />、<Source source={SOURCES.couple} />、<Source source={SOURCES.period} />、<Source source={SOURCES.kigen} />、<Source source={SOURCES.start} />、<Source source={SOURCES.rourei} />、<Source source={SOURCES.mhlw} />（{CHECKED}）
+          </>
+        }
+      />
 
       <ToolSection id="guides" title="あわせて読む">
         <ul className="grid list-disc gap-1.5 pl-5">

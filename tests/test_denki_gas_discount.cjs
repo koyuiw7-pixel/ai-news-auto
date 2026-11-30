@@ -89,7 +89,8 @@ test("例の表は denkiGasDiscount() から作り、ページは数字を手で
     assert.doesNotMatch(read(rel), /｜|ざっくり|の人へ/, rel);
   }
   for (const id of ["what", "meisai", "not-covered", "scam", "example", "sources", "guides"]) assert.match(src, new RegExp(`<ToolSection id="${id}"`));
-  assert.match(src, /title: "うちの電気代・ガス代は冬にいくら安くなる？/);
+  assert.match(src, /title: answer\.title/); // 題名は lib/tool-answers.ts（2026-11-30 GEO）
+  assert.match(src, /<ToolFaq/);
   assert.match(src, /toolAd\("energy"\)/);
   assert.match(src, /\/articles\/winter-electricity-gas-subsidy-2026/);
   assert.match(src, /href: "\/dates"/);

@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import "./flagship.css";
 import Checklist from "@/components/flagship/Checklist";
 import FamilyBuilder from "@/components/flagship/FamilyBuilder";
-import { dateJa, flagshipHref, orderedSources, type FlagshipSource, type FlagshipStory } from "@/lib/flagship";
+import { dateJa, flagshipHeadline, flagshipHref, orderedSources, type FlagshipSource, type FlagshipStory } from "@/lib/flagship";
 import { thirdChildMaxTotal } from "@/lib/child-allowance";
 import { siteConfig } from "@/site.config";
 
@@ -90,7 +90,7 @@ export default function FlagshipStoryView({ story, adSlot }: { story: FlagshipSt
               <time dateTime={story.asOf}>{dateJa(story.asOf)}</time>時点
             </span>
           </p>
-          <h1 className="fs-h1">{story.title}</h1>
+          <h1 className="fs-h1">{flagshipHeadline(story)}</h1>
           <p className="fs-answer">{story.answer.lead}</p>
           <p className="fs-answer-sub">{story.answer.sub}</p>
           <a href="#calc" className="fs-jump" data-fs-jump="">

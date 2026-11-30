@@ -65,7 +65,7 @@ test('[LLMO-A14] 見出しのすぐ下に見出しが来ない（中身の無い
 test('[LLMO-A14] 章の順番と、載せるページ（編集方針・計算ツール・ガイド50本以上）', async () => {
   const text = await llms();
   const headings = text.split('\n').filter((l) => l.startsWith('## ')).map((l) => l.slice(3));
-  const order = ['このサイトについて', '手続きとお金のガイド', '計算ツール', 'ジャンル', '最新の記事', 'Optional'];
+  const order = ['このサイトについて', 'よくある問いの答え（自分の金額を計算できるページ）', '手続きとお金のガイド', '計算ツール', 'ジャンル', '最新の記事', 'Optional'];
   const present = order.filter((h) => headings.includes(h));
   assert.deepEqual(headings, present, '決めた章だけ、この順で');
   assert.equal(headings[headings.length - 1], 'Optional');

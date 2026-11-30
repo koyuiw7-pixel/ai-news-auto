@@ -3,7 +3,7 @@ import { notFound } from "next/navigation";
 import ActionAd from "@/components/ActionAd";
 import FlagshipStoryView from "@/components/flagship/FlagshipStoryView";
 import { actionAdWithBenefits } from "@/lib/ad-benefits";
-import { FLAGSHIP_AD_POS, FLAGSHIP_STORIES, flagshipHref, getFlagship } from "@/lib/flagship";
+import { FLAGSHIP_AD_POS, FLAGSHIP_STORIES, flagshipHeadline, flagshipHref, getFlagship } from "@/lib/flagship";
 import { toolAd } from "@/lib/guide-ads";
 import { itemShareImage } from "@/lib/page-share-items";
 import { flagshipJsonLd } from "@/lib/flagship-jsonld";
@@ -27,7 +27,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const url = flagshipHref(story.slug);
   const image = itemShareImage("story", story.slug, story.title);
   return {
-    title: story.title,
+    title: flagshipHeadline(story),
     description: story.description,
     keywords: story.keywords,
     alternates: { canonical: url },
@@ -36,13 +36,13 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
       siteName: siteConfig.siteName,
       locale: siteConfig.locale,
       url,
-      title: story.title,
+      title: flagshipHeadline(story),
       description: story.description,
       publishedTime: story.publishedAt,
       modifiedTime: story.updatedAt,
       images: [image],
     },
-    twitter: { card: "summary_large_image", title: story.title, description: story.description, images: [image.url] },
+    twitter: { card: "summary_large_image", title: flagshipHeadline(story), description: story.description, images: [image.url] },
   };
 }
 
