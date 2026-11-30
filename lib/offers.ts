@@ -521,7 +521,7 @@ function blocksHosting(article: ArticleSummary, text: ArticleText): boolean {
  * 全部が同じ話題ならその話題の見出し。複数の話題にまたがるときは、話題の短い名前を並べた見出しにする
  * （「Geminiを使いこなす」の下に VPN が並ぶような、見出しと商品のずれを出さない）。
  */
-function headingFor(items: OfferItem[], fallbackTopic: Topic): Pick<Offer, "topic" | "eyebrow" | "headline" | "lead"> {
+export function headingFor(items: OfferItem[], fallbackTopic: Topic): Pick<Offer, "topic" | "eyebrow" | "headline" | "lead"> {
   const { offers } = load();
   const order: string[] = [];
   for (const item of items) if (item.topic && !order.includes(item.topic)) order.push(item.topic);
@@ -531,11 +531,21 @@ function headingFor(items: OfferItem[], fallbackTopic: Topic): Pick<Offer, "topi
     const topic = topics[0] ?? fallbackTopic;
     return { topic: topic.key, eyebrow: topic.eyebrow, headline: topic.headline, lead: topic.lead };
   }
-  const names = [...new Set(topics.map((t) => t.name || t.key))];
-  const shown = names.length > 2 ? `${names.slice(0, 2).join("・")}など` : names.join("と");
+  // 見出しに出すのは読者向けの短い名前（name）だけ。話題の内部の名前（key。「fallback-life」など）は画面に出さない
+  // （2026-11-30。name の無い既定の組・検索の枠がまじると「fallback-lifeとAIツールに役立つサービス」になっていた）
+  const names = [...new Set(topics.map((t) => t.name?.trim()).filter((name): name is string => Boolean(name)))];
   const hasBook = items.some((item) => item.kind === "book");
   const hasPartner = items.some((item) => item.kind === "partner");
   const kinds = hasBook && hasPartner ? "サービスと本" : hasBook ? "本" : "サービス";
+  if (names.length === 0) {
+    return {
+      topic: topics[0].key,
+      eyebrow: "この記事の話題に合わせて",
+      headline: `この記事に関連する${kinds}`,
+      lead: `記事との関連が高い順に${kinds}を並べています。`,
+    };
+  }
+  const shown = names.length > 2 ? `${names.slice(0, 2).join("・")}など` : names.join("と");
   return {
     topic: topics[0].key,
     eyebrow: "この記事の話題に合わせて",
