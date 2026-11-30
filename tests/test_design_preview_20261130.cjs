@@ -12,7 +12,7 @@ test("見比べのページは noindex・本番は自社の確認のときだけ
   assert.match(page, /robots: \{ index: false, follow: false/);
   assert.match(page, /x-saisoku-internal/);
   assert.match(page, /env !== "production"/);
-  assert.match(page, /dynamicParams = false/);
+  assert.match(page, /\[\.\.\.PREVIEW_SLUGS, "home"\]\.includes\(slug\)/);
 });
 
 test("見比べのページはサイトマップ・ナビ・足もとにリンクしない", () => {

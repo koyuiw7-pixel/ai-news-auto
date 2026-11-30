@@ -14,12 +14,6 @@ import HomePreview from "@/components/design-preview/HomePreview";
  * （app/article-concept と同じ決まり）。手元（next dev）ではいつでも開く。
  */
 
-export const dynamicParams = false;
-
-export function generateStaticParams() {
-  return PREVIEW_VARIANTS.flatMap((variant) => [...PREVIEW_SLUGS, "home"].map((slug) => ({ variant, slug })));
-}
-
 export const metadata: Metadata = {
   title: "記事ページの見た目の見比べ（確認用）",
   robots: { index: false, follow: false, nocache: true },
@@ -37,7 +31,8 @@ export default async function DesignPreviewPage({ params, searchParams }: Props)
   const { variant, slug } = await params;
   const { _internal } = await searchParams;
   if (!allowed(process.env.NODE_ENV, (await headers()).get("x-saisoku-internal"), _internal)) notFound();
-  if (!(PREVIEW_VARIANTS as readonly string[]).includes(variant)) notFound();
+  // 見比べる記事は決まった3本とトップだけ（ほかの URL は 404）
+  if (!(PREVIEW_VARIANTS as readonly string[]).includes(variant) || ![...PREVIEW_SLUGS, "home"].includes(slug)) notFound();
   // トップの試作（/design-preview/<a|b|c>/home）
   if (slug === "home") return <HomePreview variant={variant as PreviewVariant} />;
   const article = getArticle(slug);
