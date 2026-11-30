@@ -1005,6 +1005,7 @@
     "34ed5869af17c21df632981fc06daa433356dd43": 2,
     "34ee0ad9a27caa2ac324ce72470756a261312446": 2,
     "350b3c7d143bf0dab8a330606c81a76f49cdb80b": 2,
+    "352165a2b702306acbd17f063fef2fa107fad91d": 1,
     "3528d220ca67c336041f9e785a22433cbb86ea72": 2,
     "352a4919825ee12c02d09f006927e1f0fc54d6ae": 2,
     "352b87f28338d318ce21754709d37d7016f41146": 2,
@@ -3555,7 +3556,7 @@
     "c6a90feafb415b2a056c49aca9632890665bfce0": 2,
     "c6b02dedbd77306bfc8ee6e8e8f1b00f09400b32": 2,
     "c6c5ce54120a4b6eb3e480815fde8864bfd48f95": 2,
-    "c6d1fba47589932f03bac0c8968e5f13f09fcbcd": 1,
+    "c6d1fba47589932f03bac0c8968e5f13f09fcbcd": 2,
     "c6d5ab6a7a02b562a3611a256470cec8324a6774": 2,
     "c6ed378290386bea8683ba6431aaf161cbd97cc3": 2,
     "c6f7ce041d508bd64530f8a866da59baaa1f4e29": 2,
@@ -4777,6 +4778,7 @@
     "25f85f0901e381cf": "2026-11-29T19:20:51.290342+00:00",
     "2600b466aa7b83fa": "2026-11-30T01:58:48.406511+00:00",
     "276d7410e4bf7349": "2026-11-30T01:58:48.406511+00:00",
+    "2bdc358516cc6ad6": "2026-11-30T02:15:06.641483+00:00",
     "3accf3bc15497543": "2026-11-29T16:41:02.170953+00:00",
     "4a5db01e141013e2": "2026-11-29T19:20:51.290342+00:00",
     "4ccbe612310d9ee3": "2026-11-29T16:20:53.118262+00:00",
@@ -10770,12 +10772,6 @@
       "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
       "skipped": true,
       "url": "https://openai.com/chatgpt/pricing/#entry-2026-11-24-1a4c8b"
-    },
-    "2bdc358516cc6ad6": {
-      "at": "2026-11-30T02:03:39.152121+00:00",
-      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
-      "skipped": true,
-      "url": "https://www.jst.go.jp/pr/announce/20261127/index.html"
     },
     "2bed98db2b548c61": {
       "at": "2026-11-17T18:54:15.433173+00:00",
@@ -19588,6 +19584,21 @@
       "skipped": true,
       "url": "https://news.tv-asahi.co.jp/news_economy/articles/000549516.html"
     },
+    "c23003a84fb9fe3f": {
+      "at": "2026-11-30T02:16:33.977879+00:00",
+      "axisPass": true,
+      "costUsd": 0.0008,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "bilu-top-pizza-recall-tbhq",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036209"
+    },
     "c238d47c61eb7186": {
       "at": "2026-11-16T18:12:16.248827+00:00",
       "costUsd": 0.0092,
@@ -20959,6 +20970,12 @@
       "section": "ai",
       "slug": "informatica-microsoft-copilot-foundry-integration",
       "url": "https://www.salesforce.com/jp/news/stories/informatica-trusted-enterprise-data-microsoft-collaboration/"
+    },
+    "daffe85b48850435": {
+      "at": "2026-11-30T02:16:46.976304+00:00",
+      "reason": "prefilter: 価値の薄いお知らせ（寄付）",
+      "skipped": true,
+      "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/abt_prs_id002144.html"
     },
     "db21da4649cbe136": {
       "at": "2026-11-20T09:17:18.734643+00:00",
@@ -25295,35 +25312,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-11-28T05:23:01.798388+00:00",
-      "attempt": 1,
-      "id": "962ac1b76cb45877",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "タイトルの「過去最も早まる」および本文・要点の「過去最も早く」→ 元記事は2026/27シーズンが2025/26シーズンより早いことを示していますが、過去最速とは述べていません。",
-        "かんたん版の「8月以降に採取されたウイルスの約90%」→ 元記事の約90％は8月に解析したウイルスの割合で、8月以降の検体全体の割合とは示されていません。",
-        "「9月にはすべてのウイルスでこの変異が確認」→ 元記事は9月の解析数が少ないと注記しており、その限定が本文では伝わりにくくなっています。"
-      ],
-      "readability": {
-        "avg_paragraph": 190.1,
-        "avg_sentence": 78.7,
-        "long_share": 0.724,
-        "max_paragraph": 289,
-        "paragraphs": 12,
-        "sentences": 29
-      },
-      "score": 75,
-      "source": "jihs",
-      "title": "「2026年夏季におけるインフルエンザの流行入りとインフルエンザウイルスについて」の記事を更新しました",
-      "warnings": [
-        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（JIHS・HA・NA）",
-        "読みやすさ: 文が長い（1文の平均 78.7字・60字超の文が 72% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-11-28T05:24:55.373162+00:00",
@@ -32954,6 +32942,30 @@
       "score": 100,
       "source": "aws-japan-blog",
       "title": "寄稿：三菱電機デジタルイノベーションが挑む、AWS Quick全社活用（第1回）全員がAIで仕事を変える会社へ"
+    },
+    {
+      "accepted": true,
+      "at": "2026-11-30T02:16:25.431056+00:00",
+      "attempt": 1,
+      "id": "c23003a84fb9fe3f",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 104.3,
+        "avg_sentence": 36.8,
+        "long_share": 0.059,
+        "max_paragraph": 206,
+        "paragraphs": 6,
+        "sentences": 17
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "ボンペックスジャパン「油菓子：Bilu TOP PIZZA」（ブラジル人向け食品店で販売）のリコール（返金／回収）",
+      "warnings": [
+        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（TOP・PIZZA・JAN）"
+      ]
     }
   ],
   "short_text_retry": {
