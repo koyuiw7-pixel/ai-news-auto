@@ -2863,7 +2863,7 @@
     "97008913c2baaacf1715b83e12f894c97db56fb8": 2,
     "9716c76832950a8a13e834dd9441e3c278b4ab81": 2,
     "9720fce3bac4ddf92a32558c7e25a89e237cd265": 2,
-    "972618691d40b652449511bf4955c7a233928868": 1,
+    "972618691d40b652449511bf4955c7a233928868": 2,
     "974b79c605813c6cc9c75bfb2fe50deeb55de164": 2,
     "974cbd7a5cecef2b7b744d059e8f459d6792a654": 2,
     "975990c43d72eb694520dc84a01a15a201ce65d8": 2,
@@ -10155,6 +10155,14 @@
       "skipped": true,
       "url": "https://news.yahoo.co.jp/pickup/6603878"
     },
+    "20917aa4c1496370": {
+      "at": "2026-11-30T21:38:43.795736+00:00",
+      "costUsd": 0.0183,
+      "model": "gemini-3.5-flash-lite",
+      "reason": "quality: 記事の基準に足りない（自動で手直ししても残った）: 1.最初の3行で、だれに・どのくらい・いつから（最初の3行にだれにが無い） / 5.読者がすること（何を・どこで・期限）（することは書いてあるが、どこで（窓口・ページ）・いつまでが無い）",
+      "skipped": true,
+      "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/48678c78bc55fe164769b042f2b237f35aea97e6288f63062f6ba32c865b3a58"
+    },
     "20b334da62c12cd0": {
       "at": "2026-11-30T02:31:11.732663+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（キャンペーン）",
@@ -16661,6 +16669,12 @@
       "slug": "geforce-now-war-thunder-reward",
       "url": "https://blogs.nvidia.co.jp/blog/geforce-now-thursday-community-war-thunder-reward/"
     },
+    "893a96e6b20474dd": {
+      "at": "2026-11-30T21:38:45.482846+00:00",
+      "reason": "dedupe: 見出しが類似（0.65）: シンガポール関連ニュース｜dメニューニュース（NTTドコモ）",
+      "skipped": true,
+      "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/265d0fdef61afd06499bf0433adcb4cf30210c5bc46fb2fffc4f63d2a3b02f79"
+    },
     "898b82b81b52b77a": {
       "at": "2026-11-27T01:16:06.663119+00:00",
       "costUsd": 0.0091,
@@ -17187,6 +17201,12 @@
       "section": "public",
       "slug": "electricity-gas-subsidy-dec2026-feb2027",
       "url": "https://www.meti.go.jp/press/2026/11/20261126005.html"
+    },
+    "90a7bb8b3935f863": {
+      "at": "2026-11-30T21:38:44.637501+00:00",
+      "reason": "dedupe: 見出しが類似（0.65）: シンガポール関連ニュース｜dメニューニュース（NTTドコモ）",
+      "skipped": true,
+      "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/4612c99d330766f389ca76a0779ed9108229bd97c896c0bdf6dfce7895d8d46b"
     },
     "90e0fdccf241b589": {
       "at": "2026-11-26T23:55:47.624384+00:00",
@@ -23971,14 +23991,6 @@
       "url": "https://www.nenkin.go.jp/service/kokunen/hokenryo/koujo/R8koujo/soufu.html",
       "writer": "muse"
     },
-    "muse-160c6c4633": {
-      "at": "2026-11-16T21:29:10.189832+00:00",
-      "mix": "money",
-      "score": 88,
-      "slug": "fukuoka-child-allowance-dec-10-2026",
-      "url": "https://kodomo.city.fukuoka.lg.jp/en/info/2038/",
-      "writer": "muse"
-    },
     "muse-1621221a0f": {
       "at": "2026-11-18T21:33:11.178631+00:00",
       "mix": "other",
@@ -24251,14 +24263,6 @@
       "url": "https://www.data.jma.go.jp/yoho/data/jishin/kaisetsu_tanki_latest.pdf",
       "writer": "muse"
     },
-    "muse-3b15ec17d1": {
-      "at": "2026-11-16T21:36:20.112634+00:00",
-      "mix": "other",
-      "score": 93,
-      "slug": "kepco-fuel-cost-adjustment-dec-2026",
-      "url": "https://kepco.jp/ryokin/seido/2026/202612/",
-      "writer": "muse"
-    },
     "muse-3bee85ede6": {
       "at": "2026-11-17T08:18:49.679593+00:00",
       "mix": "money",
@@ -24281,14 +24285,6 @@
       "score": 88,
       "slug": "lawson-morisugi-challenge-nov17",
       "url": "https://www.lawson.co.jp/company/news/detail/1534283_2504.html",
-      "writer": "muse"
-    },
-    "muse-41a79c2e52": {
-      "at": "2026-11-16T21:33:54.819335+00:00",
-      "mix": "money",
-      "score": 93,
-      "slug": "osaka-gas-dec-2026-gas-rate",
-      "url": "https://www.osakagas.co.jp/en/whatsnew/__icsFiles/afieldfile/2026/11/12/261112.pdf",
       "writer": "muse"
     },
     "muse-42137a545b": {
@@ -24569,14 +24565,6 @@
       "score": 98,
       "slug": "donation-tax-deduction-2026",
       "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/1150.htm",
-      "writer": "muse"
-    },
-    "muse-6e6100ffef": {
-      "at": "2026-11-16T21:37:53.989899+00:00",
-      "mix": "life",
-      "score": 92,
-      "slug": "osaka-flu-vaccine-2026-1500yen",
-      "url": "https://www.city.osaka.lg.jp/kenko/cmsfiles/contents/0000480/480887/Overview.pdf",
       "writer": "muse"
     },
     "muse-6ec824a38e": {
@@ -25099,14 +25087,6 @@
       "url": "https://www.nta.go.jp/taxes/shiraberu/taxanswer/shotoku/2030.htm",
       "writer": "muse"
     },
-    "muse-c9d5ee5eed": {
-      "at": "2026-11-16T21:25:50.292495+00:00",
-      "mix": "money",
-      "score": 92,
-      "slug": "sapporo-jidou-teate-dec-11-2026",
-      "url": "https://kosodate.city.sapporo.jp/mokuteki/money/kodomo/1124.html",
-      "writer": "muse"
-    },
     "muse-ca8fd8046e": {
       "at": "2026-11-23T21:34:59.526828+00:00",
       "mix": "money",
@@ -25283,14 +25263,6 @@
       "url": "https://www.docomo.ne.jp/info/news_release/2026/09/25_00.html?icid=CRP_INFO_to_CRP_INFO_news_release_2026_09_25_00",
       "writer": "muse"
     },
-    "muse-f7b3dfc156": {
-      "at": "2026-11-16T21:23:57.901116+00:00",
-      "mix": "money",
-      "score": 92,
-      "slug": "sendai-child-allowance-dec-15-2026",
-      "url": "https://www.city.sendai.jp/kodomo-jigyo/kurashi/kenkotofukushi/kosodate/teate/documents/zidouteatepanhurettoeigo.pdf",
-      "writer": "muse"
-    },
     "muse-f827016044": {
       "at": "2026-11-23T00:38:11.341114+00:00",
       "mix": "other",
@@ -25399,82 +25371,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-11-29T07:55:10.707293+00:00",
-      "attempt": 0,
-      "id": "1b3605d65763d019",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 83.6,
-        "avg_sentence": 31.3,
-        "long_share": 0.0,
-        "max_paragraph": 128,
-        "paragraphs": 12,
-        "sentences": 32
-      },
-      "score": 100,
-      "source": "jfa",
-      "title": "会場変更 高円宮杯 JFA U-18サッカープレミアリーグ 2026 #jfa #高円宮U18",
-      "warnings": [
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（EAST・HOME・JFA）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-11-29T08:11:22.316174+00:00",
-      "attempt": 1,
-      "id": "5ca55d2418c72744",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "「監査負担を軽減して投資を促す狙い」→ 元記事は基準の引き上げを説明していますが、投資促進を狙いとして明記していません。",
-        "「一般的な個人投資家や特区外のファンド運用者、既存の契約内容に直接の変更が生じない人には影響ありません」→ これらの人々に影響がないという断定は元記事にありません。",
-        "「特区の仕組みを活用してスタートアップ等への資金供給を円滑にするための取り組みです」→ 事業の目的をこのように定義する説明は元記事にありません。",
-        "「5億円未満までのファンドがこの特例措置を利用できるようになります」→ 5億円未満は改正対象となる要件の一つであり、区域計画上の実施主体など他の条件を満たす必要がある点が抜けています。",
-        "「e-Govウェブサイトの該当ページ」（リンク先は金融庁の公表ページ）→ リンク先はe-Govの意見募集ページではなく、記事内の案内とリンク先が一致していません。",
-        "「郵送の場合は、氏名や連絡先、理由を記載」→ 元記事はこれらに加えて職業（団体の場合は業種）も記載するよう求めています。提出要件の説明が不完全です。"
-      ],
-      "readability": {
-        "avg_paragraph": 79.6,
-        "avg_sentence": 49.8,
-        "long_share": 0.312,
-        "max_paragraph": 141,
-        "paragraphs": 10,
-        "sentences": 16
-      },
-      "score": 68,
-      "source": "fsa",
-      "title": "「金融庁関係国家戦略特別区域法第二十六条に規定する政令等規制事業に係る内閣府令の特例に関する措置を定める内閣府令の一部を改正する内閣府令（案）」に対するパブリッ",
-      "warnings": [
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 49.8字・60字超の文が 31% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-29T08:27:37.902476+00:00",
-      "attempt": 1,
-      "id": "fc8b893d9d8a3184",
-      "kind": "broad",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 55.8,
-        "avg_sentence": 29.0,
-        "long_share": 0.0,
-        "max_paragraph": 96,
-        "paragraphs": 13,
-        "sentences": 25
-      },
-      "score": 100,
-      "source": "mitsubishi-motors",
-      "title": "三菱自動車 2026年10月単月 生産・販売・輸出実績"
-    },
     {
       "accepted": true,
       "at": "2026-11-29T08:28:39.057225+00:00",
@@ -32992,6 +32888,85 @@
       "title": "希空関連ニュース｜dメニューニュース（NTTドコモ）",
       "warnings": [
         "work_money（「仕事・お金にどう活かせる？」欄）が無い"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-11-30T21:37:28.330131+00:00",
+      "attempt": 1,
+      "id": "20917aa4c1496370",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [
+        "「シンガポール訪問の目的は何でしたか？」「…両国の友好と信頼の絆を一層深めるため」→元記事は絆が深まることを願われていると伝えていますが、それを訪問の目的と明記しておらず、目的の説明としては一歩踏み込んでいます。",
+        "「福島県など被災地への訪問や防災活動にも取り組まれています」→確認できるのは福島訪問と防災推進国民大会への臨席であり、「防災活動に取り組む」は活動内容をやや強く表現しています。",
+        "タイトルの「福祉活動の一年」→元記事が伝えているのは日本赤十字社での職員業務で、「福祉活動」とまとめると実際の業務内容より広い印象になります。"
+      ],
+      "readability": {
+        "avg_paragraph": 159.7,
+        "avg_sentence": 59.9,
+        "long_share": 0.5,
+        "max_paragraph": 275,
+        "paragraphs": 9,
+        "sentences": 24
+      },
+      "score": 94,
+      "source": "radar-official",
+      "title": "シンガポール関連ニュース｜dメニューニュース（NTTドコモ）",
+      "warnings": [
+        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
+        "初めて出たところで言い換えていない略語（ABEMA・TIMES）",
+        "読みやすさ: 文が長い（1文の平均 59.9字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-11-30T21:38:31.255732+00:00",
+      "attempt": 1,
+      "id": "20917aa4c1496370",
+      "kind": "broad",
+      "model": "strike:かんたん版 1 文・よくある質問",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 159.8,
+        "avg_sentence": 57.5,
+        "long_share": 0.48,
+        "max_paragraph": 276,
+        "paragraphs": 9,
+        "sentences": 25
+      },
+      "score": 100,
+      "source": "radar-official",
+      "title": "シンガポール関連ニュース｜dメニューニュース（NTTドコモ）",
+      "warnings": [
+        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（ABEMA・TIMES）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-11-30T21:38:43.788944+00:00",
+      "attempt": 0,
+      "id": "20917aa4c1496370",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 96.9,
+        "avg_sentence": 44.0,
+        "long_share": 0.182,
+        "max_paragraph": 150,
+        "paragraphs": 15,
+        "sentences": 33
+      },
+      "score": 100,
+      "source": "radar-official",
+      "title": "シンガポール関連ニュース｜dメニューニュース（NTTドコモ）",
+      "warnings": [
+        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（ABEMA・TIMES）"
       ]
     }
   ],
