@@ -9950,6 +9950,19 @@
       "skipped": true,
       "url": "https://global.toyota/jp/newsroom/toyota/44987379.html"
     },
+    "1e58c1ad6befed1a": {
+      "at": "2026-11-30T15:37:32.209979+00:00",
+      "breaking": true,
+      "costUsd": 0.0481,
+      "intent": "breaking",
+      "major": true,
+      "mix": "brand",
+      "model": "openai-api:gpt-6.1-terra",
+      "score": 98,
+      "section": "tech-gadget",
+      "slug": "apple-music-replay-all-time",
+      "url": "https://www.apple.com/jp/newsroom/2026/11/apple-music-replay-launches-redesigned-highlight-reel-and-all-time-view/"
+    },
     "1e6d93b051d2e897": {
       "at": "2026-11-24T00:35:44.290124+00:00",
       "costUsd": 0.004,
@@ -9976,17 +9989,6 @@
       "section": "public",
       "slug": "francfranc-karte-data-leak",
       "url": "https://help.francfranc.com/hc/ja/articles/64371011900313-Francfranc%E3%81%AB%E3%81%8A%E3%81%91%E3%82%8B%E3%81%8A%E5%AE%A2%E3%81%95%E3%81%BE%E6%83%85%E5%A0%B1%E6%B5%81%E5%87%BA%E3%81%AE%E5%8F%AF%E8%83%BD%E6%80%A7%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6"
-    },
-    "1e8793f408d27ac2": {
-      "at": "2026-11-16T15:33:04.775908+00:00",
-      "costUsd": 0.0108,
-      "intent": "query",
-      "mix": "brand",
-      "model": "gemini-3.1-flash-lite",
-      "score": 92,
-      "section": "entertainment",
-      "slug": "splatoon-raiders-artbook-release",
-      "url": "https://www.nintendo.com/jp/topics/article/c73c1b54-c93c-4895-aaaa-8ced4b6508cb"
     },
     "1eb5fe406e6198c8": {
       "at": "2026-11-28T04:21:29.533896+00:00",
@@ -25403,48 +25405,6 @@
   },
   "quality_log": [
     {
-      "accepted": false,
-      "at": "2026-11-29T01:40:43.065467+00:00",
-      "attempt": 1,
-      "id": "9466ddc61d9a20f9",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [
-        "「文部科学省の通知は、各学校や設置者に周知されています」→ 元記事は関係機関に各学校などへの周知を求めており、周知が完了したとは確認できません。"
-      ],
-      "readability": {
-        "avg_paragraph": 93.8,
-        "avg_sentence": 42.1,
-        "long_share": 0.103,
-        "max_paragraph": 147,
-        "paragraphs": 13,
-        "sentences": 29
-      },
-      "score": 94,
-      "source": "mext",
-      "title": "学校における校外活動の安全確保の徹底等に関するフォローアップ結果及びこれを踏まえた対応について（通知）"
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-29T01:41:02.911013+00:00",
-      "attempt": 1,
-      "id": "9466ddc61d9a20f9",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 94.2,
-        "avg_sentence": 42.2,
-        "long_share": 0.103,
-        "max_paragraph": 147,
-        "paragraphs": 13,
-        "sentences": 29
-      },
-      "score": 98,
-      "source": "mext",
-      "title": "学校における校外活動の安全確保の徹底等に関するフォローアップ結果及びこれを踏まえた対応について（通知）"
-    },
-    {
       "accepted": true,
       "at": "2026-11-29T01:41:52.299769+00:00",
       "attempt": 1,
@@ -33037,6 +32997,53 @@
         "見出しが47字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（DIU）",
         "読みやすさ: 文が長い（1文の平均 46.8字・60字超の文が 28% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-11-30T15:37:14.223707+00:00",
+      "attempt": 1,
+      "id": "1e58c1ad6befed1a",
+      "kind": "broad",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 93.6,
+        "avg_sentence": 46.8,
+        "long_share": 0.15,
+        "max_paragraph": 113,
+        "paragraphs": 10,
+        "sentences": 20
+      },
+      "score": 97,
+      "source": "apple-newsroom-jp-all",
+      "title": "Apple Musicの「リプレイ」にデザインが一新されたハイライトリールとオールタイム表示が登場",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（IRIS・OUT・LK）",
+        "読みやすさ: 文が長い（1文の平均 46.8字・60字超の文が 15% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-11-30T15:37:32.176804+00:00",
+      "attempt": 0,
+      "id": "1e58c1ad6befed1a",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 96.2,
+        "avg_sentence": 38.5,
+        "long_share": 0.04,
+        "max_paragraph": 119,
+        "paragraphs": 10,
+        "sentences": 25
+      },
+      "score": 98,
+      "source": "apple-newsroom-jp-all",
+      "title": "Apple Musicの「リプレイ」にデザインが一新されたハイライトリールとオールタイム表示が登場",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（IRIS・OUT・LK）"
       ]
     }
   ],
