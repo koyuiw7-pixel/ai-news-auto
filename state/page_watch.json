@@ -439,7 +439,7 @@
    "ok": "2026-12-01"
   },
   "claude-api-release-notes": {
-   "last_date": "2026-11-23",
+   "last_date": "2026-11-30",
    "minor": [
     {
      "date": "2026-11-02",
@@ -471,7 +471,7 @@
    "ok": "2026-12-01"
   },
   "claude-model-deprecations": {
-   "hash": "99afe2ee22bdba41",
+   "hash": "816672cdd89afbc3",
    "lines": [
     "title: Model deprecations",
     "url: https://platform.claude.com/docs/en/about-claude/model-deprecations",
@@ -531,7 +531,7 @@
     "| claude-sonnet-5-5 | Active | N/A | Not sooner than September 28, 2027 |",
     "| claude-sonnet-5 | Active | N/A | Not sooner than June 30, 2027 |",
     "| claude-sonnet-4-6 | Active | N/A | Not sooner than February 17, 2027 |",
-    "| claude-sonnet-4-5-20250929 | Deprecated | September 30, 2026 | November 30, 2026 |",
+    "| claude-sonnet-4-5-20250929 | Retired | September 30, 2026 | November 30, 2026 |",
     "| claude-sonnet-4-20250514 | Retired | April 14, 2026 | June 15, 2026 |",
     "| claude-3-7-sonnet-20250219 | Retired | October 28, 2025 | February 19, 2026 |",
     "| claude-haiku-5-5 | Active | N/A | Not sooner than October 7, 2027 |",
@@ -548,15 +548,16 @@
     "To migrate, see Migrating from Claude Opus 4.5 or earlier in the Claude Opus 5.5 migration guide.",
     "If you use a platform other than the Claude API, see Overview for which dates apply. For what to change, see Migrating to replacements.",
     "2026-09-30: Claude Sonnet 4.5 model",
+    "<Note>",
+    "This model was retired on Anthropic-operated platforms on November 30, 2026. It is available as a deprecated model on Claude Models on Google Cloud (Google managed) and Amazon Bedrock (bedrock-runtime).",
+    "</Note>",
     "On September 30, 2026, Anthropic notified developers using Claude Sonnet 4.5 of its upcoming retirement on the Claude API.",
     "| November 30, 2026 | claude-sonnet-4-5-20250929 | claude-sonnet-5-5 |",
     "This retirement includes claude-sonnet-4-5, the same model’s ID without a date.",
     "To migrate, see Migrating from Claude Sonnet 4.5 or earlier in the Claude Sonnet 5.5 migration guide.",
     "If you use a platform other than the Claude API, see Overview for which dates apply.",
     "2026-06-05: Claude Opus 4.1 model",
-    "<Note>",
     "This model was retired August 5, 2026.",
-    "</Note>",
     "On June 5, 2026, Anthropic notified developers using Claude Opus 4.1 of its upcoming retirement on the Claude API.",
     "| August 5, 2026 | claude-opus-4-1-20250805 | claude-opus-4-8 |",
     "2026-04-14: Claude Sonnet 4 and Claude Opus 4 models",
@@ -908,11 +909,10 @@
    "ok": "2026-12-01"
   },
   "gemini-subscriptions": {
-   "hash": "404216e05120d956",
+   "hash": "0dc4aa744937e82c",
    "lines": [
     "Get more out of Gemini",
     "Choose a plan that is right for you.",
-    "Cancel anytime. By subscribing, you agree to terms for Google One, YouTube, and offers. See how Google handles data.",
     "United States",
     "Free",
     "Get everyday help from Google AI to tackle tasks at work, school or home.",
@@ -949,6 +949,7 @@
     "Gemini in Chrome",
     "Access Chrome auto browse to help complete tasks for you",
     "400 GB of cloud storage across Gmail, Drive, and Photos",
+    "Google AI Plus is available in more than 160 countries and territories - see full list of countries.",
     "Includes Gemini 4 Neon",
     "Google AI Pro",
     "Get higher access to new and powerful features to boost your productivity and creativity.",
@@ -968,6 +969,7 @@
     "YouTube Premium Lite individual plan",
     "Most videos ad-free, offline, and in the background",
     "5 TB of cloud storage across Gmail, Drive, and Photos",
+    "Google AI Pro is available in more than 150 countries and territories - see full list of countries .",
     "Includes Gemini 4 Carbon",
     "Google AI Ultra",
     "Unlock the highest level of access to the best of Google AI and exclusive features.",
@@ -994,7 +996,8 @@
     "YouTube Premium family plan",
     "YouTube ad-free, offline, and in the background for you and up to 5 household members.",
     "Cloud storage starting at 20 TB across Gmail, Drive, and Photos",
-    "Google AI Plus, Pro, and Ultra plans are available in more than 150 countries and territories — see full list of countries. Age restrictions, language availability, system requirements and other restrictions may apply. Your Google Account gives you 15 GB of storage, which is included as part of the total storage offered in Google One plans.",
+    "Google AI Ultra is available in more than 150 countries — see full list of countries .",
+    "YouTube Premium Family plan is available in over 100 countries — see full list of countries .",
     "Unlock your creative potential with our leading capabilities",
     "Upgrade your creativity",
     "Write the scene you want to watch",
@@ -1129,22 +1132,19 @@
     "Full lifecycle management to build, scale, govern, and optimize agents in production",
     "Enterprise security, data privacy, and centralized agent governance",
     "Cancel anytime. No refunds for partial billing periods, except as required by applicable law. By subscribing, you agree to terms for Google One, Google, and offers. See how Google handles data. Google AI plans and Gemini for Gmail, Docs, and more are only available for ages 18+. Gemini for Gmail, Docs and more is available in select languages. Rate limits may apply.",
+    "Google AI Plus, Pro, and Ultra plans are available in more than 150 countries and territories — see full list of countries. Certain AI benefits are only available for those aged 18+. Learn more.",
     "Usage access limits in the Gemini app: For the Gemini app, compute-based usage limits factor in the complexity of your prompt, the features you use, and the length of your chat. Your limit refreshes every 5 hours until you reach your weekly limit. You can extend your limits by purchasing AI credits. To learn more about usage access and how to use AI credits, please visit our Help Center.",
     "Google Flow features may vary by Google AI subscription tier, platform (web vs. mobile), and region. 18+. See Google Flow Help Center for more info.",
     "Gemini 4 Carbon model and Nano Banana Pro in AI Mode are available in select countries — see full list of countries with Gemini 4 Carbon in AI Mode and full list of countries with Nano Banana Pro in AI Mode .",
-    "Chrome auto browse is available in the US and India. Learn more.",
     "Requires Google Home app, Wi-Fi, and internet connection. Features subject to change; available in select countries and languages. Gemini features work independently of Gemini apps. Check responses for accuracy; results may vary.",
+    "Project Genie is available in more than 140 countries — see full list of countries. Only available with a Google AI Ultra plan.",
+    "YouTube Premium Family plan is included in Google AI Ultra in over 100 countries — see full list of countries . Google AI Ultra must be purchased by a family manager to enable YouTube Premium Family sharing, which can only be shared with family members in the same household.",
     "YouTube Premium Lite individual plan is available for Google AI Pro subscribers in select countries – see full list of countries. Age restrictions, language availability, system requirements and other restrictions may apply.",
     "The YouTube Premium Lite individual plan included in this bundle won’t activate if you already have an equivalent or YouTube Premium subscription. Learn more. Already have a YouTube membership? Learn more about managing memberships.",
-    "Project Genie is available in more than 140 countries — see full list of countries. Only available with a Google AI Ultra plan.",
-    "YouTube Premium Family plan is included in Google AI Ultra in over 100 countries — see full list of countries . Google AI Ultra must be purchased by a family manager to enable YouTube Premium Family sharing, which can only be shared with family members in the same household."
+    "Chrome auto browse is available in the US and India. Learn more."
    ],
    "ok": "2026-12-01",
-   "pending": {
-    "at": "2026-11-30T19:01:32+00:00",
-    "hash": "0dc4aa744937e82c"
-   },
-   "since": "2026-11-30T18:21:39+00:00"
+   "since": "2026-11-30T19:22:00+00:00"
   },
   "github-copilot-plans": {
    "hash": "a3ab744b70466f07",
@@ -1391,6 +1391,20 @@
    "summary": "【Google AI プラン（Gemini）料金ページ（https://gemini.google/us/subscriptions/?hl=en）の変更点。前回の確認（2026-11-30T16:21:53+00:00）から 2026-11-30T18:21+00:00 までの差分】\n（下の「- 削除:」「- 追加:」の行は公式ページの表示の差分そのもの。記事には貼らず、何がどう変わったかを日本語の文か表で説明する）\n- 削除: Google AI Plus is available in more than 160 countries and territories - see full list of countries.\n- 削除: Google AI Pro is available in more than 150 countries and territories - see full list of countries .\n- 削除: Google AI Ultra is available in more than 150 countries — see full list of countries .\n- 削除: YouTube Premium Family plan is available in over 100 countries — see full l",
    "title": "Geminiの料金・プランのページが更新（プランの記載が変更）",
    "url": "https://gemini.google/us/subscriptions/?hl=en#entry-2026-12-01-404216"
+  },
+  {
+   "content": "【Claude Platform リリースノート（API）の 2026-11-30 の項目】（https://platform.claude.com/docs/en/release-notes/overview.md）\nWe’ve retired the Claude Sonnet 4.5 model (claude-sonnet-4-5-20250929 and claude-sonnet-4-5) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. See Migrating from Claude Sonnet 4.5 or earlier. To check which dates apply on other platforms, see Model deprecations.\n\n【項目のリンク先の公式ページ: Claude Sonnet 5.5 migration guide（https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide#migrating-from-sonnet-45）】\nThis guide lists the code changes for moving to Claude Sonnet 5.5 from Claude Sonnet 5, Claude Sonnet 4.6, Claude Sonnet 4.5, Claude Sonnet 4, Claude 3.7 Sonnet, or Claude Haiku 4.5. Read the first two sections, then read down to the section for your current model. The migration checklist lists every change by starting model.\nClaude Code\nLet Claude Code migrate your code for you\n❯/claude-api migrate this project to claude-sonnet-5-5\nClaude Sonnet 5.5 has the same prices as Claude Sonnet 5, except for prompt cache reads, which cost $0.10 USD per million tokens, half the Claude Sonnet 5 rate. See Pricing. For its context window and output limits, see the Claude Sonnet 5.5 model page. For features and prompting, see What’s new in Claude Sonnet 5.5 and Prompting Claude Sonnet 5.5.\nSend a request to Claude Sonnet 5.5\nThis request works on Claude Sonnet 5.5 as written. It sets an effort level and leaves out five settings that return a 400 error: thinking budgets, sampling parameters, assistant prefill, forced tool choice, and thinking: {\"type\": \"disabled\"}.\nPython\nclient = anthropic.Anthropic()\nresponse = client.messages.create(\nmodel=\"claude-sonnet-5-5\",\nmax_tokens=4096,\nmessages=[\n\"role\": \"user\",\n\"content\": \"Analyze the trade-offs between microservices and monolithic architectures\",\n],\noutput_config={\"effort\": \"medium\"},\nprint(f\"Stop reason: {response.stop_reason}\")\nfor block in response.content:\nif block.type == \"text\":\nprint(block.text)\nThinking runs by default\nOn Claude Sonnet 5.5, a request with no thinking field runs with adaptive thinking, as does thinking: {\"type\": \"adaptive\"}. On Claude Sonnet 4.6 and earlier models and on Claude Haiku 4.5, that request ran without thinking. To keep running without up-front thinking, see Turn off up-front thinking.\nModelThinking without a thinking fieldthinking.type values acceptedDefault display\nClaude Sonnet 5.5On\"adaptive\", \"between_tools\"\"omitted\"\nClaude Sonnet 5On\"adaptive\", \"disabled\"\"omitted\"\nClaude Sonnet 4.6Off\"adaptive\", \"disabled\", \"enabled\" (deprecated)\"summarized\"\nClaude Sonnet 4.5 and Claude Haiku 4.5Off\"disabled\", \"enabled\"\"summarized\"\nHandle thinking in responses\nCode that ran without thinking needs all three items. Code from Claude Sonnet 5 likely has the first two.\nRead content blocks by type. A response can start with thinking blocks, so code that reads content[0].text breaks.\nPass thinking blocks back unchanged in tool-use loops, including empty ones. See Preserving thinking blocks.\nRevisit max_tokens. It covers thinking plus text, and thinking tokens are billed as output tokens. See Cost control.\nThinking text is omitted by default. thinking blocks arrive with an empty thinking field and a signature. To get readable summaries, set display: \"summarized\", the default on Claude Sonnet 4.6 and earlier models and on Claude Haiku 4.5. See Controlling thinking display.\nTurn off up-front thinking\nTo turn off up-front thinking on Claude Sonnet 5.5, send thinking: {\"type\": \"between_tools\"}. It’s the lowest thinking setting. Its progress updates between tool calls still come back as thinking blocks with their summary text. Without tools, the response contains only text. Claude Sonnet 5 turns thinking off with thinking: {\"type\": \"disabled\"} instead, and earlier models run without thinking by default. On Claude Sonnet 5.5, disabled returns a 400 invalid_request_error:\nTo turn thinking off on this model, send \"thinking\": {\"type\": \"between_tools\"} instead of {\"type\": \"disabled\"}. The model does not think before responding. The short updates it writes between tool calls come back as thinking blocks.\nbetween_tools works on every platform that offers Claude Sonnet 5.5. It’s accepted at low, medium, and high effort. At xhigh or max, it returns a 400 error. To run at those levels, use adaptive thinking: omit the thinking field or send thinking: {\"type\": \"adaptive\"}. between_tools takes no other field: display, budget_tokens, or block_binding sent with it returns a 400 error. With server-side fallback, a between_tools request that falls back to Claude Sonnet 5 runs there with thinking: {\"type\": \"disabled\"}.\nWith between_tools, effort can’t change mid-conversation: a per-message output_config.effort that differs from the level in effect returns a 400 error. To vary effort for each turn, use adaptive thinking. For prompting guidance, see Running without up-front thinking.\nBefore (Claude Sonnet 5):\nPython\nclient.messages.create( model=\"claude-sonnet-5\", max_tokens=16000, thinking={\"type\": \"disabled\"}, output_config={\"effort\": \"xhigh\"}, messages=[{\"role\": \"user\", \"content\": \"...\"}],)\nAfter (Claude Sonnet 5.5):\nPython\nclient.messages.create( model=\"claude-sonnet-5-5\", max_tokens=16000, thinking={\"type\": \"between_tools\"}, output_config={\"effort\": \"high\"}, messages=[{\"role\": \"user\", \"content\": \"...\"}],)\nMigration checklist by starting model\nWork down the groups and stop after the one that names your model. On Claude Haiku 4.5, apply every group except “Claude Sonnet 4 or earli\n\n【項目のリンク先の公式ページ: Model deprecations（https://platform.claude.com/docs/en/about-claude/model-deprecations）】\nAs safer and more capable models launch, Anthropic regularly retires older ones. Applications relying on Claude models might need occasional updates to keep working.\nThis page lists all API deprecations, along with recommended replacements.\nOverview\nAnthropic uses the following terms to describe the model lifecycle:\nActive: The model is fully supported and recommended for use.\nLegacy: The model will no longer receive updates and might be deprecated in the future.\nDeprecated: The model is still functional but no longer recommended. Anthropic provides a recommended replacement and assigns a retirement date.\nRetired: The model is no longer available for use. Requests to retired models fail.\nThe dates on this page apply to Anthropic-operated platforms: the Claude API, Claude Platform on AWS, Claude Models on Google Cloud (Anthropic managed), and Microsoft Foundry. Partner-operated platforms, Claude Models on Google Cloud (Google managed) and Amazon Bedrock, set their own retirement schedules, so a model’s lifecycle status and dates can differ. See the Amazon Bedrock (bedrock-mantle), Amazon Bedrock (bedrock-runtime), and Claude Models on Google Cloud (Google managed) model tables.\nMigrating to replacements\nOnce a model is deprecated, migrate all usage to its recommended replacement or another active model before the retirement date. Once the model is retired, requests to it fail. On the Claude API, the Messages API returns a 404 not_found_error.\nTo help measure the performance of replacement models on your tasks, consider thorough testing of your applications with the new models well before the retirement date.\nFor specific instructions on migrating to the latest Claude models, see Migration guides.\nNotifications\nBefore a model retires, Anthropic announces the retirement on this page. Anthropic also emails customers with active deployments of that model on the Claude API. If you use a cloud platform, even one that Anthropic operates, check which retirement dates apply to you instead of relying on an email. For publicly released models, Anthropic gives at least 60 days’ notice before retirement.\nAuditing model usage\nTo help identify usage of deprecated models, you can access an audit of your API usage. Follow these steps:\nGo to the Usage page in Claude Console.\nClick Export.\nReview the downloaded CSV to see usage broken down by API key and model.\nThis audit helps you locate any instances where your application is still using deprecated models, allowing you to prioritize updates to newer models before the retirement date.\nBest practices\nRegularly check the documentation for updates on model deprecations.\nTest your applications with newer models well before the retirement date of your current model.\nUpdate your code to use the recommended replacement model as soon as possible.\nContact the support team if you need help with migration or have any questions.\nDeprecation downsides and mitigations\nAnthropic currently deprecates and retires models to ensure capacity for new model releases. This comes with downsides:\nUsers who value specific models must migrate to new versions.\nResearchers lose access to models for ongoing and comparative studies.\nModel retirement introduces safety- and model welfare-related risks.\nAt some point, Anthropic hopes to make past models publicly available again. In the meantime, Anthropic has committed to long-term preservation of model weights and other measures to help mitigate these impacts. For more details, see Commitments on Model Deprecation and Preservation.\nModel status\nCurrent and recently retired models are listed in the following table with their status:\nAPI model nameCurrent stateDeprecatedTentative retirement date\nclaude-fable-5-2ActiveN/ANot sooner than November 9, 2027\nclaude-mythos-5-2ActiveN/ANot sooner than November 9, 2027\nclaude-fable-5-1ActiveN/ANot sooner than September 1, 2027\nclaude-mythos-5-1ActiveN/ANot sooner than September 1, 2027\nclaude-fable-5ActiveN/ANot sooner than June 9, 2027\nclaude-mythos-5ActiveN/ANot sooner than June 9, 2027\nclaude-mythos-previewDeprecatedJune 9, 2026To be announced\nclaude-opus-5-5ActiveN/ANot sooner than September 22, 2027\nclaude-opus-5ActiveN/ANot sooner than July 24, 2027\nclaude-opus-4-8ActiveN/ANot sooner than May 28, 2027\nclaude-opus-4-7ActiveN/ANot sooner than April 16, 2027\nclaude-opus-4-6ActiveN/ANot sooner than February 5, 2027\nclaude-opus-4-5-20251101DeprecatedNovember 23, 2026January 22, 2027\nclaude-opus-4-1-20250805RetiredJune 5, 2026August 5, 2026\nclaude-opus-4-20250514RetiredApril 14, 2026June 15, 2026\nclaude-sonnet-5-5ActiveN/ANot sooner than September 28, 2027\nclaude-sonnet-5ActiveN/ANot sooner than June 30, 2027\nclaude-sonnet-4-6ActiveN/ANot sooner than February 17, 2027\nclaude-sonnet-4-5-20250929RetiredSeptember 30, 2026November 30, 2026\nclaude-sonnet-4-20250514RetiredApril 14, 2026June 15, 2026\nclaude-3-7-sonnet-20250219RetiredOctober 28, 2025February 19, 2026\nclaude-haiku-5-5ActiveN/ANot sooner than October 7, 2027\ncla",
+   "detectedAt": "2026-11-30T19:22:00+00:00",
+   "entity": "anthropic",
+   "id": "260b2ac8628c6ab8",
+   "lang": "en",
+   "published_at": "2026-11-30T19:22:00.029700+00:00",
+   "published_guessed": true,
+   "source_name": "Claude Platform リリースノート（API）",
+   "source_slug": "watch-claude-api-release-notes",
+   "summary": "【Claude Platform リリースノート（API）の 2026-11-30 の項目】（https://platform.claude.com/docs/en/release-notes/overview.md）\nWe’ve retired the Claude Sonnet 4.5 model (claude-sonnet-4-5-20250929 and claude-sonnet-4-5) on the Claude API. All requests to this model on the Claude API will now return an error. We recommend upgrading to Claude Sonnet 5.5. See Migrating from Claude Sonnet 4.5 or earlier. To check which dates apply on other platforms, see Model deprecations.\n\n【項目のリンク先の公式ページ: Claude Sonnet 5.5 migration guide（https://platform.claude.com/docs/en/models/sonnet-5-5/migration-guide#migrating-from-sonnet",
+   "title": "Claude API: We’ve retired the Claude Sonnet 4.5 model (claude-sonnet-4-5-20250929 and claude-sonnet-4-5) on the Claude API.",
+   "url": "https://platform.claude.com/docs/en/release-notes/overview.md#entry-2026-11-30"
   }
  ]
 }
