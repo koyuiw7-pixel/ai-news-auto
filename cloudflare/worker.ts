@@ -470,6 +470,9 @@ async function render(request: Request, url: URL, env: Env, ctx: Ctx): Promise<R
       if (url.pathname.startsWith("/article-preview/") || url.pathname === "/article-concept" || url.pathname.startsWith("/article-concept/")) {
         await loadArticle(env, url.searchParams.get("slug") || "openai-gpt-6-1-terra-announcement");
       }
+      // 記事ページの見た目の3つの方向の見比べ（/design-preview/<a|b|c>/<slug>。app/design-preview。2026-11-30）
+      const preview = /^\/design-preview\/[abc]\/([^/]+)$/.exec(url.pathname);
+      if (preview && preview[1] !== "home") await loadArticle(env, decodeURIComponent(preview[1]));
       // 朝のまとめのシェア画像（app/digest/[id]/share.png・card.png）もカバーと同じフォントで描く
       if (url.pathname.startsWith("/cover/") || url.pathname.startsWith("/card/") || /^\/digest\/\d{8}\/(share|card)\.png$/.test(url.pathname)) await loadFonts(env);
     } catch (error) {
