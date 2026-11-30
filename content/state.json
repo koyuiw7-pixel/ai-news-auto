@@ -4835,14 +4835,6 @@
       "tries": 1,
       "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/info-accessibility-portal/02ryutsu06_04000265.html"
     },
-    "c636ba200d075130": {
-      "first": "2026-11-30T09:12:49.788122+00:00",
-      "next": "2026-11-30T12:12:49.788122+00:00",
-      "reason": "「サイソクの見方」の章が無い・足りない（自動で足しても事実確認で残らなかった）: 「サイソクの見方」の章に読者の判断の目安が無い（「〜ならA、〜ならB」の形で、確かめる・申し込む・待つ・見送るを書く）",
-      "title": "中小企業99件の設備投資を支援 第13回（令和8年度第2回）「躍進的な事業推進のための設備投資支援事業」の支援対象事業を決定",
-      "tries": 1,
-      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026113007"
-    },
     "c94634b96bac4125": {
       "first": "2026-11-28T10:00:12.186430+00:00",
       "next": "2026-11-28T13:00:12.186430+00:00",
@@ -19961,17 +19953,6 @@
       "skipped": true,
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#entry-2026-11-18"
     },
-    "c3ecca85e37a357618a75b987fff200758a5845a": {
-      "at": "2026-11-16T12:20:06.657634+00:00",
-      "kind": "trend",
-      "model": "gemini-3.6-flash",
-      "pressReport": true,
-      "score": 84,
-      "slug": "loto6-first-prize-winners-reported",
-      "trendKeyword": "ロト",
-      "trendLane": true,
-      "url": "https://www.fukuishimbun.co.jp/articles/-/2748339"
-    },
     "c3eff728c170b9f2a4062574ecc4bb12c6fe8a36": {
       "at": "2026-11-24T08:36:21.031202+00:00",
       "model": "gemini-3.5-flash",
@@ -20120,6 +20101,18 @@
       "reason": "prefilter: 価値の薄いお知らせ（相談会）",
       "skipped": true,
       "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/rss_news.xml"
+    },
+    "c636ba200d075130": {
+      "at": "2026-11-30T12:21:17.994247+00:00",
+      "axisPass": true,
+      "costUsd": 0.0545,
+      "intent": "query",
+      "mix": "other",
+      "model": "openai-api:gpt-6.1-terra",
+      "score": 100,
+      "section": "public",
+      "slug": "tokyo-equipment-investment-subsidy",
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026113007"
     },
     "c65333bba6f51780": {
       "at": "2026-11-21T15:13:51.304622+00:00",
@@ -25425,33 +25418,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-11-29T00:18:54.539637+00:00",
-      "attempt": 1,
-      "id": "fdd0d06d48163b2d",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「作品によって会員登録が必要」→元記事は視聴に会員登録が必要と一律に記しており、作品によって必要かどうかが異なるように読めます。"
-      ],
-      "readability": {
-        "avg_paragraph": 115.0,
-        "avg_sentence": 66.6,
-        "long_share": 0.526,
-        "max_paragraph": 359,
-        "paragraphs": 11,
-        "sentences": 19
-      },
-      "score": 96,
-      "source": "about-amazon-jp",
-      "title": "AmazonのPrime Video（プライム・ビデオ）2026年12月に楽しめる新着配信コンテンツ",
-      "warnings": [
-        "見出しが52字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（ARASHI・LIVE・TOUR）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-11-29T00:19:49.323365+00:00",
@@ -33047,6 +33013,26 @@
       "score": 98,
       "source": "tokyo-metro",
       "title": "子育ての「叶えたい」を東京都が支えたい！「学童期の支援」をテーマとした動画を公開しました！"
+    },
+    {
+      "accepted": true,
+      "at": "2026-11-30T12:21:13.044844+00:00",
+      "attempt": 1,
+      "id": "c636ba200d075130",
+      "kind": "broad",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 79.3,
+        "avg_sentence": 37.6,
+        "long_share": 0.079,
+        "max_paragraph": 127,
+        "paragraphs": 18,
+        "sentences": 38
+      },
+      "score": 100,
+      "source": "tokyo-metro",
+      "title": "中小企業99件の設備投資を支援 第13回（令和8年度第2回）「躍進的な事業推進のための設備投資支援事業」の支援対象事業を決定"
     }
   ],
   "short_text_retry": {
