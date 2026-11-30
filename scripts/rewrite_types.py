@@ -374,7 +374,22 @@ def main() -> int:
     ap.add_argument("--apply", action="store_true")
     ap.add_argument("--budget-sec", type=int, default=3000)
     ap.add_argument("--report", default="", help="結果の JSON（前と後つき）")
+    ap.add_argument("--override-freeze", action="store_true", help="2026-12-28 までの書き直しの凍結（scripts/index_freeze.py）を手で外す")
     args = ap.parse_args()
+    if args.apply:
+        # 2026-12-28 まで、公開から48時間を過ぎた記事は書き直さない（scripts/index_freeze.py・2026-11-30 オーナー）
+        import index_freeze  # noqa: PLC0415
+
+        if index_freeze.frozen() and not (args.override_freeze or index_freeze.env_override()):
+            pool = [a for _, a in ranked()]
+            if args.slug:
+                by = {a["slug"]: a for a in pool}
+                pool = [by[s] for s in args.slug.split(",") if s in by]
+            pool = index_freeze.keep_rewritable("rewrite_types --apply", pool)
+            if not pool:
+                log("[freeze] rewrite_types: 書き直せる記事（公開から48時間以内）がないので、何も変えずに終わります")
+                return 0
+            args.slug = ",".join(a["slug"] for a in pool)
     if args.rank:
         for score, a in ranked()[: args.rank]:
             print(f"{score:7.1f}  {a['slug'][:60]:60} {a['title'][:40]}")

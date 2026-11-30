@@ -438,7 +438,7 @@ def replacement_plan(articles_dir: Path | None = None) -> dict[str, dict]:
     return plan
 
 
-def retire_replaced(apply_changes: bool = False) -> dict[str, dict]:
+def retire_replaced(apply_changes: bool = False, override: bool = False) -> dict[str, dict]:
     """replacement_plan を retire_articles の仕組みで取り下げる（apply_changes=False は表示だけ）"""
     plan = replacement_plan()
     for slug, e in plan.items():
@@ -448,6 +448,11 @@ def retire_replaced(apply_changes: bool = False) -> dict[str, dict]:
         waiting = [r["retire"] for r in REPLACE_ON_FIRST if (ARTICLES_DIR / f"{r['retire']}.json").exists()]
         print("[genre] 一回きりの取り下げ: " + (f"待機中（新しい質の良い記事がまだ無い）: {', '.join(waiting)}" if waiting else "済み"))
     if plan and apply_changes:
+        # 2026-12-28 まで、自動の取り下げ（410・転送）はしない（scripts/index_freeze.py。auto_run.yml が毎回呼ぶので、予定の表示だけになる）
+        import index_freeze  # noqa: PLC0415
+
+        if not index_freeze.allow("genre_focus --retire-replaced", "index", override=override):
+            return plan
         import retire_articles  # noqa: PLC0415
 
         now = datetime.now(timezone.utc)
@@ -464,9 +469,10 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     parser.add_argument("--retire-replaced", action="store_true", help="新しい質の良い記事が出ていれば、置き換える古い記事を取り下げる（一回きり）")
     parser.add_argument("--check-replaced", action="store_true", help="上の取り下げの予定を表示するだけ")
+    parser.add_argument("--override-freeze", action="store_true", help="2026-12-28 までの索引・URL の凍結を手で外す（scripts/index_freeze.py）")
     args = parser.parse_args()
     if args.retire_replaced or args.check_replaced:
-        retire_replaced(apply_changes=args.retire_replaced)
+        retire_replaced(apply_changes=args.retire_replaced, override=args.override_freeze)
         return 0
     counts = today_counts()
     mins = daily_min()

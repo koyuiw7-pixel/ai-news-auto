@@ -345,8 +345,11 @@ class ReplaceOnFirstTest(unittest.TestCase):
 
         self.good()
         retired = self.root / "content" / "retired.json"
+        # 2026-12-28 までの索引の凍結（scripts/index_freeze.py）は手で外して、取り下げの仕組みそのものを確かめる
+        # （凍結中に何もしないことは tests/test_index_freeze_20261130.py が確かめる）
         with patch.object(genre_focus, "ARTICLES_DIR", self.dir), patch.object(retire_articles, "ARTICLES", self.dir), \
-                patch.object(retire_articles, "RETIRED", retired), patch.object(retire_articles, "ROOT", self.root):
+                patch.object(retire_articles, "RETIRED", retired), patch.object(retire_articles, "ROOT", self.root), \
+                patch.dict("os.environ", {"SAISOKU_FREEZE_OVERRIDE": "1"}):
             genre_focus.retire_replaced(apply_changes=True)
             self.assertFalse((self.dir / f"{self.OLD}.json").exists())
             store = json.loads(retired.read_text("utf-8"))["articles"]

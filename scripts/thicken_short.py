@@ -351,6 +351,7 @@ def main() -> int:
     ap.add_argument("--budget-sec", type=int, default=3000)
     ap.add_argument("--summary", action="store_true")
     ap.add_argument("--report", default="", help="結果の JSON（前と後の字数つき）")
+    ap.add_argument("--override-freeze", action="store_true", help="2026-12-28 までの書き直しの凍結（scripts/index_freeze.py）を手で外す")
     args = ap.parse_args()
     now = datetime.now(timezone.utc)
     if args.apply and not args.slug and now < SCHEDULED_HOLD_UNTIL:
@@ -370,6 +371,11 @@ def main() -> int:
     if args.slug:
         by_slug = {a["slug"]: a for a in articles}
         todo = [by_slug[s] for s in args.slug.split(",") if s in by_slug]
+    if args.apply:
+        # 2026-12-28 まで、公開から48時間を過ぎた記事は厚くしない（本文が800字を超えると noindex が外れ、索引も動くため。scripts/index_freeze.py）
+        import index_freeze  # noqa: PLC0415
+
+        todo = index_freeze.keep_rewritable("thicken_short --apply", todo, now, override=args.override_freeze)
     todo = todo[: max(0, args.max)]
     log(f"[thicken] 次に厚くする記事 {len(todo)} 本（書き直さない短い記事 {len(skipped)} 本）")
     for a in todo:

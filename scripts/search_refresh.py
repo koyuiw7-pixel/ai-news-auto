@@ -236,8 +236,17 @@ def main() -> int:
     ap.add_argument("--weekly", action="store_true", help="月曜（日本時間）だけ動く")
     ap.add_argument("--max", type=int, default=DEFAULT_MAX)
     ap.add_argument("--slug", default="", help="カンマ区切り（順位の一覧にある記事）")
+    ap.add_argument("--override-freeze", action="store_true", help="2026-12-28 までの書き直しの凍結（scripts/index_freeze.py）を手で外す")
     args = ap.parse_args()
     now = datetime.now(timezone.utc)
+    # 2026-11-30 オーナー: Google のコアアップデートのあと、検索に出ている記事を書き直さない。毎週の書き直しは 2026-12-28 まで再開しない
+    # （WEEKLY_HOLD_UNTIL の 11/30 の再開を取り消す。scripts/index_freeze.py）。--apply なしの一覧の表示は動く
+    if args.apply:
+        import index_freeze  # noqa: PLC0415
+
+        if not index_freeze.allow("search_refresh --apply" + (" --weekly" if args.weekly else ""), "rewrite",
+                                  override=args.override_freeze, now=now):
+            return 0
     if args.weekly and weekly_held(now):
         print(f"[search-refresh] 毎週の書き直しは {WEEKLY_HOLD_UNTIL.isoformat()}（日本時間）まで止めています。今回は何もしません")
         return 0

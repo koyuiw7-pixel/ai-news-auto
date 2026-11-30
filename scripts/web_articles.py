@@ -2333,6 +2333,8 @@ def main() -> int:
     log(f"[info] 今日の生成済み（公開中） {done_today} 本 / 上限 {args.daily_cap or 'なし'}")
 
     recent = dedupe.load_recent(DEDUPE_DAYS)
+    # 同じ公式の出典ページ（URL）は直近14日の記事と比べる（題名の似かたは今までどおり5日。2026-11-30 オーナー・scripts/dedupe.py SAME_SOURCE_DAYS）
+    recent.urls |= dedupe.load_recent(dedupe.SAME_SOURCE_DAYS).urls
     story_recent = story.Recent(DEDUPE_DAYS)
     log(f"[info] 重複チェック: 直近{DEDUPE_DAYS}日の記事 {len(recent.entries)} 件（同じ発表の判定 {len(story_recent.stories)} 件）")
     # 続報の対象（直近14日・まとめ記事を除く）と、同じ実行の中で採った候補

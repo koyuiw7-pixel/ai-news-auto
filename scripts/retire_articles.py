@@ -875,8 +875,17 @@ def main() -> int:
     parser.add_argument("--append", type=Path, help="--noindex / --notice の一覧を Markdown の末尾に足す")
     parser.add_argument("--slugs", type=Path,
                         help='手で選んだ記事を取り下げる。JSON {"retire": [slug…], "redirect": {slug: 転送先}}（2026-11-12 案B）')
+    parser.add_argument("--override-freeze", action="store_true",
+                        help="2026-12-28 までの索引・URL の凍結（scripts/index_freeze.py）を手で外す")
     args = parser.parse_args()
     now = datetime.now(timezone.utc)
+    # 2026-12-28 まで、新しく取り下げない（410・転送を増やさない。scripts/index_freeze.py）。数えるだけ・参照の付け替え（--refs・--resweep）は動く。
+    # 重複の記事の一度きりのまとめは scripts/merge_duplicates.py（apply() を直接使う。オーナー承認の作業）
+    if args.apply and not (args.resweep or args.refs):
+        import index_freeze  # noqa: PLC0415
+
+        if not index_freeze.allow("retire_articles --apply", "index", override=args.override_freeze):
+            return 0
     if args.resweep:
         # 記事を戻したとき（2026-11-08 の 132本の復元など）、戻した記事の中に取り下げ済みの記事へのリンクが残る。
         # 戻したあとは必ずこれを回す（台帳 A9）。まず --apply なしで、変わるファイルを確かめる

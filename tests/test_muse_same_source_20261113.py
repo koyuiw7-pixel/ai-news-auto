@@ -2,6 +2,9 @@
 
 きっかけ: 7日で37本が、話題は別なのに国税庁などの同じ公式ページを引いただけで落ちていた（点検 audit_20261113）。
 同じ記事の出し直し（題名が似ている・同じ原稿の v2）と、見出し・固有名詞の重なりは今までどおり止める。ネット・LLM を使わない。
+
+2026-11-30 オーナー「逆効果なことは止めて」: 同じ公式の出典ページの記事が直近14日にあれば、話題が別でも新しい記事にしない
+（その記事への追記にする。scripts/dedupe.py の recent_same_source・SAME_SOURCE_DAYS）。14日より前の記事となら、今までどおり通す。
 """
 from __future__ import annotations
 
@@ -25,7 +28,16 @@ def article(slug: str, title: str, url: str = NTA, **extra) -> dict:
     return {"slug": slug, "title": title, "sourceUrl": url, **extra}
 
 
-def use_articles(monkeypatch, rows: list[dict]) -> None:
+def use_articles(monkeypatch, rows: list[dict], within_14_days: bool = True) -> None:
+    """rows を直近の記事として使う。within_14_days=False は「同じ出典の記事は14日より前」（同じ出典の門に当たらない）"""
+    def same_source(urls, days=dedupe.SAME_SOURCE_DAYS, exclude=(), now=None):
+        want = {dedupe._norm_url(str(u)) for u in urls if u}
+        for row in rows if within_14_days else []:
+            if want & dedupe.record_urls(row):
+                return row["slug"]
+        return None
+
+    monkeypatch.setattr(dedupe, "recent_same_source", same_source)
     index = dedupe.Index()
     for row in rows:
         index.add(row["title"], row["sourceUrl"], None, label=row["slug"])
@@ -43,21 +55,35 @@ def use_articles(monkeypatch, rows: list[dict]) -> None:
     monkeypatch.setattr(story, "Recent", NoStory)
 
 
-def test_same_source_different_topic_is_not_a_duplicate(monkeypatch):
-    use_articles(monkeypatch, [article("iryohi-kojo", "医療費控除　10万円の壁は所得200万円未満なら5パーセントに下がる")])
-    for title, name in (
-        ("医療費控除の明細書の書き方 領収書は出さずに5年保管し、人と病院ごとにまとめて書けます", "20261112-手続き-医療費控除の明細書の書き方.md"),
-        ("年末調整ではできない控除は医療費・寄附金・住宅ローン1年目、申告しないと税金は戻りません", "20261112-手続き-年末調整ではできない控除v2.md"),
-    ):
+CASES = (
+    ("医療費控除の明細書の書き方 領収書は出さずに5年保管し、人と病院ごとにまとめて書けます", "20261112-手続き-医療費控除の明細書の書き方.md"),
+    ("年末調整ではできない控除は医療費・寄附金・住宅ローン1年目、申告しないと税金は戻りません", "20261112-手続き-年末調整ではできない控除v2.md"),
+)
+
+
+def test_same_source_different_topic_is_not_a_duplicate_after_14_days(monkeypatch):
+    use_articles(monkeypatch, [article("iryohi-kojo", "医療費控除　10万円の壁は所得200万円未満なら5パーセントに下がる")], within_14_days=False)
+    for title, name in CASES:
         assert ma.duplicate_of(draft(title), name) is None, title
 
 
-def test_same_source_as_another_muse_source_is_not_a_duplicate(monkeypatch):
-    """前の記事が2件目以降の出典に使ったページ（museSources）でも同じ"""
+def test_same_source_within_14_days_goes_to_the_existing_article(monkeypatch):
+    """2026-11-30: 直近14日に同じ公式ページの記事があれば、話題が別でも新しい記事にせず、その記事への追記にしてもらう"""
+    use_articles(monkeypatch, [article("iryohi-kojo", "医療費控除　10万円の壁は所得200万円未満なら5パーセントに下がる")])
+    for title, name in CASES:
+        hit = ma.duplicate_of(draft(title), name)
+        assert hit and "iryohi-kojo" in hit and "追記" in hit, title
+
+
+def test_same_source_as_another_muse_source(monkeypatch):
+    """前の記事が2件目以降の出典に使ったページ（museSources）でも同じ（14日より前なら通す・14日以内なら追記へ）"""
     url = "https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/results.html"
     rows = [article("toyu", "灯油　補助が続いても上がる理由と12月からの見直し", "https://www.meti.go.jp/x", museSources=[{"url": url}])]
+    title = "レギュラー169.9円、前週比0.1円安、3週連続の値下がり"
+    use_articles(monkeypatch, rows, within_14_days=False)
+    assert ma.duplicate_of(draft(title, url), "20261112-お金-ガソリン価格の週次.md") is None
     use_articles(monkeypatch, rows)
-    assert ma.duplicate_of(draft("レギュラー169.9円、前週比0.1円安、3週連続の値下がり", url), "20261112-お金-ガソリン価格の週次.md") is None
+    assert "toyu" in ma.duplicate_of(draft(title, url), "20261112-お金-ガソリン価格の週次.md")
 
 
 def test_same_source_and_similar_title_is_still_a_duplicate(monkeypatch):
@@ -117,6 +143,8 @@ def test_retired_source_alone_does_not_block(monkeypatch, tmp_path):
     assert index.find("x", "https://www.nissin.com/jp/company/news/13563") == "同じ出典URL"
     monkeypatch.setattr(dedupe, "load_recent", lambda days: index)
     monkeypatch.setattr(ma, "_recent_articles", lambda days: [])
+    # 公開中の記事に同じ出典が無い（取り下げた記事の出典だけ）。本物の content/articles に左右されないようにする
+    monkeypatch.setattr(dedupe, "recent_same_source", lambda urls, **kw: None)
     monkeypatch.setattr(story.Recent, "__init__", lambda self, days=5: setattr(self, "stories", []) or setattr(self, "df", {}))
     assert ma.duplicate_of(draft("日清食品の値上げ2026　カップヌードルは2026年4月から5〜11%上がりました",
                                  "https://www.nissin.com/jp/company/news/13563"), "20261113-値上げ-日清食品の値上げv2.md") is None

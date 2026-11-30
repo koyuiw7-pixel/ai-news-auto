@@ -926,6 +926,29 @@ def resubmission_of(data: dict, name: str = "", articles: list[dict] | None = No
     return None
 
 
+def same_source_recent(data: dict) -> str | None:
+    """一番の出典（公式ページ）が同じ記事が、この14日にもう出ているか（2026-11-30 オーナー: 同じ疑問の記事が4本ずつ並び、
+    Google の評価を下げた。scripts/dedupe.py の recent_same_source と同じ規則）。出ていれば、その記事への追記（addenda）にしてもらう。
+    下の 2026-11-13 の決まり（出典が同じだけでは重複にしない）を、直近14日の同じページに限って改めた（続報・月のまとめは今までどおり通る）"""
+    import dedupe  # noqa: PLC0415
+
+    first = str((data.get("sources") or [{}])[0].get("url") or "")
+    if slug := dedupe.recent_same_source([first]):
+        return (f"同じ公式の出典ページの記事が直近{dedupe.SAME_SOURCE_DAYS}日にあります: {slug[:60]}。"
+                f"新しい記事にせず、その記事への追記（addenda/ に target: {slug} で）にしてください")
+    return None
+
+
+def same_topic_recent(record: dict, name: str) -> str | None:
+    """できた記事の slug が、同じ名前の記事（この14日）と重なって「-muse-…」が付いたか（同じ話題の2本目。scripts/dedupe.py の same_topic_slug）"""
+    import dedupe  # noqa: PLC0415
+
+    if base := dedupe.same_topic_slug(str(record.get("slug") or ""), file_id(name)[:8]):
+        return (f"同じ話題の記事（{base}）が直近{dedupe.SAME_SOURCE_DAYS}日にあります。"
+                f"新しい記事にせず、その記事への追記（addenda/ に target: {base} で）にしてください")
+    return None
+
+
 ENTITY_ONLY_MIN_SIMILARITY = 0.2  # 固有名詞の一致だけで重複にする、見出しの類似の下限
 
 
@@ -955,6 +978,8 @@ def duplicate_of(data: dict, name: str = "") -> str | None:
                 and dedupe.jaccard(dedupe.bigrams(data["title"]), dedupe.bigrams(label)) < ENTITY_ONLY_MIN_SIMILARITY):
             return reason
     if hit := resubmission_of(data, name):
+        return hit
+    if hit := same_source_recent(data):
         return hit
     try:
         same = story.Recent(DEDUPE_DAYS).match(data["title"], "")
@@ -1333,6 +1358,10 @@ def process(args) -> int:
             rejected += 1
             continue
         record = out
+        if dup := same_topic_recent(record, name):
+            finish("rejected", f"重複: {dup}")
+            rejected += 1
+            continue
         target = m.write_article(record)
         register_today(state, file_id(name), record)
         published += 1

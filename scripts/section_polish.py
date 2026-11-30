@@ -442,6 +442,7 @@ def main(argv: list[str] | None = None) -> int:
     ap.add_argument("--max", type=int, default=0)
     ap.add_argument("--log")
     ap.add_argument("--purpose", help="Claude API の段（helper = Haiku）。省くと無料モデルだけ")
+    ap.add_argument("--override-freeze", action="store_true", help="2026-12-28 までの書き直しの凍結（scripts/index_freeze.py）を手で外す")
     args = ap.parse_args(argv)
     if not (args.slug or args.all or args.recent_hours):
         ap.print_help()
@@ -451,9 +452,16 @@ def main(argv: list[str] | None = None) -> int:
     llm._load_env_local()  # noqa: SLF001 - 手元の実行用（CI は環境変数）
     done = 0
     logf = open(args.log, "a", encoding="utf-8") if args.log else None
+    import index_freeze  # noqa: PLC0415
+
+    held = 0
     for path in targets(args):
         record = json.loads(path.read_text("utf-8"))
         if record.get("sectionsPolishedAt") and not args.redo and not args.slug:
+            continue
+        # 2026-12-28 まで、公開から48時間を過ぎた記事の章は書き直さない（--all の積み残しの仕事。scripts/index_freeze.py）
+        if args.apply and not index_freeze.rewrite_allowed(record, override=args.override_freeze):
+            held += 1
             continue
         try:
             new, report = polish(record, purpose=args.purpose)
@@ -491,6 +499,9 @@ def main(argv: list[str] | None = None) -> int:
         done += 1
         if args.max and done >= args.max:
             break
+    if held:
+        print(f"[freeze] section_polish: {index_freeze.until_label()} まで、公開から{index_freeze.REWRITE_MAX_AGE_HOURS}時間を過ぎた記事 "
+              f"{held} 本は書き直しませんでした。手で動かすときは {index_freeze.OVERRIDE_FLAG} か {index_freeze.OVERRIDE_ENV}=1", flush=True)
     return 0
 
 

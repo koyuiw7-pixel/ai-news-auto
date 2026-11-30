@@ -207,6 +207,65 @@ def load_recent(days: int = 4, skip_roundups: bool = False) -> Index:
     return index
 
 
+# 2026-11-30 オーナー（重複の記事が Google の評価を下げた。年金生活者支援給付金・児童手当・ドコモ・ブラックフライデーが4本ずつ）:
+# 同じ公式の出典ページ、または同じ話題の slug の記事がこの日数のうちにあれば、新しい記事は作らない（今ある記事への続報・追記にする）。
+# どの経路でも同じ（scripts/web_articles.py・muse_articles.py・deep_dive.py・angle_articles.py）
+SAME_SOURCE_DAYS = 14
+
+
+def _live_recent(days: int, now: datetime | None = None) -> list[tuple[str, dict]]:
+    since = (now or datetime.now(timezone.utc)) - timedelta(days=days)
+    rows = []
+    for path in sorted(ARTICLES_DIR.glob("*.json")):
+        try:
+            data = json.loads(path.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError):
+            continue
+        when = _article_time(data) if isinstance(data, dict) else None
+        if when is None or when < since:
+            continue
+        rows.append((path.stem, data))
+    return rows
+
+
+def record_urls(data: dict) -> set[str]:
+    """記事の出典 URL（sourceUrl・Muse の出典・続報の出典）を正規化して"""
+    urls = [data.get("sourceUrl")]
+    urls += [s.get("url") for s in data.get("museSources") or [] if isinstance(s, dict)]
+    urls += [u.get("sourceUrl") for u in data.get("updates") or [] if isinstance(u, dict)]
+    return {_norm_url(str(u)) for u in urls if u and str(u).startswith("http")}
+
+
+def recent_same_source(urls, days: int = SAME_SOURCE_DAYS, exclude=(), now: datetime | None = None) -> str | None:
+    """直近 days 日の記事に、同じ出典 URL の記事があればその slug（まとめ記事は数えない）"""
+    want = {_norm_url(str(u)) for u in urls if u and str(u).startswith("http")}
+    if not want:
+        return None
+    skip = set(exclude)
+    for slug, data in _live_recent(days, now):
+        if slug in skip or data.get("type") == "roundup" or data.get("roundupKey"):
+            continue
+        if want & record_urls(data):
+            return slug
+    return None
+
+
+def same_topic_slug(slug: str, id_suffix: str, days: int = SAME_SOURCE_DAYS, now: datetime | None = None) -> str | None:
+    """同じ話題の slug（topic key）の記事が直近 days 日にあれば、その slug。
+    新しい記事の slug は、同じ名前の記事があると「<名前>-<候補の id>」になる（scripts/main.py の unique_slug）。
+    その名前の記事がこの期間にあれば、同じ話題の2本目（例: amazon-black-friday-2026-schedule と …-schedule-muse-6ec）"""
+    tail = f"-{id_suffix.lower()}" if id_suffix else ""
+    if not tail or not slug.endswith(tail):
+        return None
+    base = slug[: -len(tail)]
+    if not base:
+        return None
+    for other, data in _live_recent(days, now):
+        if other == base:
+            return base
+    return None
+
+
 def main() -> int:
     index = load_recent()
     print(f"直近4日の記事 {len(index.entries)} 件を索引")

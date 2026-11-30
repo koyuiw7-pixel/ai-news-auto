@@ -141,6 +141,17 @@ def _when(article: dict) -> datetime | None:
     return None
 
 
+def lookback_hours(now: datetime | None = None) -> float:
+    """見直す記事の公開からの時間の上限。2026-12-28 までは公開から48時間以内の記事だけ（scripts/index_freeze.py。
+    2026-11-30 オーナー: 公開済みの記事の書き直しが続くと、Google にサイトが落ち着かないと見られる）"""
+    _scripts_path()
+    import index_freeze  # noqa: PLC0415
+
+    if index_freeze.frozen(now) and not index_freeze.env_override():
+        return min(LOOKBACK_HOURS, index_freeze.REWRITE_MAX_AGE_HOURS)
+    return LOOKBACK_HOURS
+
+
 def skip_reason(article: dict) -> str:
     """見直しの対象外の理由（空なら対象）"""
     if article.get("writer") == "muse":
@@ -167,7 +178,7 @@ def candidates(root: Path, state: dict, now: datetime, limit: int) -> list[tuple
         except (OSError, ValueError):
             continue
         when = _when(article)
-        if not when or not (now - timedelta(hours=LOOKBACK_HOURS) <= when <= now - timedelta(minutes=MIN_AGE_MIN)):
+        if not when or not (now - timedelta(hours=lookback_hours(now)) <= when <= now - timedelta(minutes=MIN_AGE_MIN)):
             continue
         if skip_reason(article):
             continue
@@ -591,6 +602,13 @@ def run(limit: int, push: bool = True, slugs: list[str] | None = None) -> int:
                 a = json.loads(p.read_text("utf-8"))
                 if why := skip_reason(a):
                     log(f"対象外: {s}（{why}）")
+                    continue
+                _scripts_path()
+                import index_freeze  # noqa: PLC0415
+
+                if not index_freeze.rewrite_allowed(a, now):
+                    log(f"対象外: {s}（{index_freeze.until_label()} まで、公開から{index_freeze.REWRITE_MAX_AGE_HOURS}時間を過ぎた記事は見直さない。"
+                        f"手で動かすときは {index_freeze.OVERRIDE_ENV}=1）")
                     continue
                 picked.append((p, a))
         else:

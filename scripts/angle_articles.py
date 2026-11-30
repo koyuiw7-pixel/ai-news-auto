@@ -44,10 +44,18 @@ def main() -> int:
     parser.add_argument("--source", action="append", required=True)
     parser.add_argument("--angle", action="append", required=True, help="方向|疑問|読者")
     parser.add_argument("--tier", default="quality")
+    parser.add_argument("--allow-same-source", action="store_true",
+                        help="同じ公式の出典の記事が直近14日にあっても作る（手で確かめたときだけ。scripts/dedupe.py SAME_SOURCE_DAYS）")
     args = parser.parse_args()
     llm._load_env_local()  # noqa: SLF001
 
     base = json.loads((m.ARTICLES_DIR / f"{args.base}.json").read_text("utf-8"))
+    # 2026-11-30 オーナー: 同じ公式の出典ページの記事が直近14日にあれば、別の角度の記事を足さない（元の記事に足す。deep_dive と同じ門）
+    import dedupe  # noqa: PLC0415
+
+    if not args.allow_same_source and (hit := dedupe.recent_same_source(list(args.source[:1]) + sorted(dedupe.record_urls(base)))):
+        print(f"[skip] 同じ公式の出典の記事（{hit}）が直近{dedupe.SAME_SOURCE_DAYS}日にあるので、角度の記事は作りません（元の記事に足してください）")
+        return 0
     pages = []
     for url in args.source:
         page = feeds.fetch_article_text(url)

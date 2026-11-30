@@ -119,7 +119,14 @@ def main() -> int:
     parser.add_argument("--days", type=int, default=35)
     parser.add_argument("--extra", help="計測の前の期間の訪問（{slug: 回数} または {slug: {outside, search}} の JSON）")
     parser.add_argument("--write", action="store_true")
+    parser.add_argument("--override-freeze", action="store_true", help="2026-12-28 までの索引の凍結（scripts/index_freeze.py）を手で外す")
     args = parser.parse_args()
+    # 2026-12-28 まで、noindex の一覧を作り直さない（今の一覧はそのまま。scripts/index_freeze.py）。数えるだけ（--write なし）は動く
+    if args.write:
+        import index_freeze  # noqa: PLC0415
+
+        if not index_freeze.allow("prune_noindex --write", "index", override=args.override_freeze):
+            return 0
 
     today = datetime.now(JST).date()
     days = [today - timedelta(days=i) for i in range(args.days, -1, -1)]

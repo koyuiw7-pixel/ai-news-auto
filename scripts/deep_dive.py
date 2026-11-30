@@ -311,9 +311,17 @@ def blocked_attempt(state: dict, base_slug: str, key: str, now: datetime | None 
 def plan(bases: list[tuple[dict, int]], articles: dict[str, dict], state: dict, texts: dict[str, str]) -> list[tuple[dict, dict]]:
     """[(元記事, 型)]。読まれた順に、元記事ごとに型の順で、まだ無い・出典に答えがある型を ANGLES_PER_BASE 本まで。
     元記事を交互に回す（1本の話題だけで夜が埋まらないように）"""
+    import dedupe  # noqa: PLC0415
+
     per_base: list[list[tuple[dict, dict]]] = []
     for base, _views in bases:
         slug = base["slug"]
+        # 2026-11-30 オーナー: 同じ公式の出典ページの記事が直近14日にあれば、別の角度の記事を足さない（同じ疑問の記事が4本ずつ並び、
+        # Google の評価を下げた。scripts/dedupe.py の recent_same_source。元の記事も数える）。読者の疑問は元の記事に足す
+        if hit := dedupe.recent_same_source(sorted(dedupe.record_urls(base))):
+            log(f"[deep] {slug[:40]}: 同じ公式の出典の記事（{hit[:40]}）が直近{dedupe.SAME_SOURCE_DAYS}日にあるので、深掘りの記事は作りません")
+            per_base.append([])
+            continue
         siblings = list(base.get("_siblings") or [])
         have = existing_angles(articles, slug, siblings)
         roles = existing_roles(articles, slug, siblings)
