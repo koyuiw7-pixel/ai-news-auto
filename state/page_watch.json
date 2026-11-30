@@ -1,6 +1,7 @@
 {
  "pages": {
   "chatgpt-pricing": {
+   "error": "HTTPError: HTTP Error 401: Unauthorized",
    "hash": "3368ab3da13d6e49",
    "lines": [
     "About",
@@ -429,6 +430,7 @@
    "since": "2026-11-29T20:21:44+00:00"
   },
   "chatgpt-release-notes": {
+   "error": "HTTPError: HTTP Error 401: Unauthorized",
    "last_date": "2026-11-23",
    "minor": [
     {
@@ -471,12 +473,12 @@
    "ok": "2026-12-01"
   },
   "claude-model-deprecations": {
-   "hash": "a64a2de877076968",
+   "hash": "99afe2ee22bdba41",
    "lines": [
     "title: Model deprecations",
     "url: https://platform.claude.com/docs/en/about-claude/model-deprecations",
     "description: See which Claude models are active, deprecated, or retired, and find retirement dates and recommended replacements for models and API parameters.",
-    "As safer and more capable models launch, Anthropic regularly retires older ones. Applications relying on Anthropic models may need occasional updates to keep working. Impacted customers will always be notified by email and in the documentation.",
+    "As safer and more capable models launch, Anthropic regularly retires older ones. Applications relying on Claude models might need occasional updates to keep working.",
     "This page lists all API deprecations, along with recommended replacements.",
     "Overview",
     "Anthropic uses the following terms to describe the model lifecycle:",
@@ -492,7 +494,7 @@
     "To help measure the performance of replacement models on your tasks, consider thorough testing of your applications with the new models well before the retirement date.",
     "For specific instructions on migrating to the latest Claude models, see Migration guides.",
     "Notifications",
-    "Anthropic notifies customers with active deployments for models with upcoming retirements, providing at least 60 days’ notice before model retirement for publicly released models.",
+    "Before a model retires, Anthropic announces the retirement on this page. Anthropic also emails customers with active deployments of that model on the Claude API. If you use a cloud platform, even one that Anthropic operates, check which retirement dates apply to you instead of relying on an email. For publicly released models, Anthropic gives at least 60 days’ notice before retirement.",
     "Auditing model usage",
     "To help identify usage of deprecated models, you can access an audit of your API usage. Follow these steps:",
     "Go to the Usage page in Claude Console.",
@@ -900,6 +902,10 @@
     "はい、Claude EnterpriseとClaude APIの料金は、営業チームを通じて、ボリュームディスカウントやコミット済み支出に対する割引により、組織に合わせてカスタマイズできます。割引率は公開していないため、他の場所で目にする数値は当社の料金を反映していない場合があります。詳しくは営業にお問い合わせください。"
    ],
    "ok": "2026-12-01",
+   "pending": {
+    "at": "2026-11-30T17:21:45+00:00",
+    "hash": "3f7092b719426293"
+   },
    "since": "2026-11-17T18:52:02+00:00"
   },
   "gemini-release-notes": {
@@ -1142,10 +1148,6 @@
     "Chrome auto browse is available in the US and India. Learn more."
    ],
    "ok": "2026-12-01",
-   "pending": {
-    "at": "2026-11-30T17:01:35+00:00",
-    "hash": "404216e05120d956"
-   },
    "since": "2026-11-30T16:21:53+00:00"
   },
   "github-copilot-plans": {
