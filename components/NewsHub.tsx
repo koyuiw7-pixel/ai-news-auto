@@ -117,7 +117,7 @@ export default function NewsHub({ articles, genres }: { articles: ArticleSummary
           <p className="mt-1 text-meta text-muted">給付・税・料金・値上げ・手続きなど、自分に関わる話を公式発表から</p>
         </div>
         <Link href="/news" className="shrink-0 pb-1 text-meta font-bold text-muted hover:text-ink">
-          すべて見る →
+          すべて見る&nbsp;→
         </Link>
       </div>
       <div className="mb-7">

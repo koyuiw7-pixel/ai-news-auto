@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Phrases } from "@/lib/highlight";
 import Image from "next/image";
 import Thumb from "@/components/Thumb";
 import { coverPath } from "@/lib/articles";
@@ -42,7 +43,7 @@ export default function FunnelCard({ card, pos, className = "my-8" }: { card: Fu
             <span className="text-meta font-bold text-muted">当サイトの比較記事</span>
           </span>
           <span className="text-[17px] font-bold leading-[1.55] text-ink text-balance group-hover:underline">
-            {`次に読む：${displayHeadline(a.title)}`}
+            <Phrases inline text={`次に読む：${displayHeadline(a.title)}`} />
           </span>
           <span className="text-note leading-[1.75] text-ink-soft">{card.reason}</span>
           <span className="mt-auto inline-flex items-center gap-1 pt-1 text-note font-bold text-live">

@@ -369,7 +369,7 @@ export default async function EventPage({ params }: Props) {
             ))}
           </ul>
           <Link href="/events" className="mt-4 inline-block text-note font-bold text-ink-soft hover:text-ink hover:underline">
-            イベントの一覧へ →
+            イベントの一覧へ&nbsp;→
           </Link>
         </section>
       )}

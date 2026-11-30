@@ -2,10 +2,12 @@ import type { ReactNode } from "react";
 import { CALC_SLOT } from "@/lib/charts";
 import { PRICE_SLOT } from "@/lib/price-slot";
 import { COMPARE_SLOT } from "@/lib/compare-slot";
+import { readableHtml } from "@/lib/readable-html";
 
 /**
  * 記事本文の HTML。計算機の置き場所の印（lib/charts.ts の CALC_SLOT）があれば、そこで本文を分けて計算機を挟む。
  * 印が無ければ今までどおり1つの <article> を出す。
+ * 折り返し・URL の見せ方・スマホの表は lib/readable-html.ts で整える（2026-11-30）。
  */
 export default function ArticleProse({
   html,
@@ -49,14 +51,14 @@ export default function ArticleProse({
   }
   html = html.replace(PRICE_SLOT, "");
   const at = slot ? html.indexOf(CALC_SLOT) : -1;
-  if (at < 0) return <article className={className} dangerouslySetInnerHTML={{ __html: html.replace(CALC_SLOT, "") }} />;
+  if (at < 0) return <article className={className} dangerouslySetInnerHTML={{ __html: readableHtml(html.replace(CALC_SLOT, "")) }} />;
   const before = html.slice(0, at);
   const after = html.slice(at + CALC_SLOT.length);
   return (
     <>
-      <article className={className} dangerouslySetInnerHTML={{ __html: before }} />
+      <article className={className} dangerouslySetInnerHTML={{ __html: readableHtml(before) }} />
       {slot}
-      {after.trim() && <article className={className.replace(/\bmt-\d+\b/, "")} dangerouslySetInnerHTML={{ __html: after }} />}
+      {after.trim() && <article className={className.replace(/\bmt-\d+\b/, "")} dangerouslySetInnerHTML={{ __html: readableHtml(after) }} />}
     </>
   );
 }

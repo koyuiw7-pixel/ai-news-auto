@@ -1382,3 +1382,108 @@ mark {
     min-width: 20em;
   }
 }
+
+/* --------------------------------------------------------------------- */
+/* 本文の折り返しの仕上げ（2026-11-30 オーナー「改行も下手で見づらい」。lib/readable-html.ts と組み）  */
+/* --------------------------------------------------------------------- */
+
+/* 日付・数字と単位は1つのかたまり（「2026年11｜月11日」「1.00｜円/kWh」と割らない） */
+.nw {
+  white-space: nowrap;
+}
+
+/* 本文の見出し・表の見出し・Q&A の問いは、lib/readable-html.ts が入れた文節の切れ目（<wbr>）でだけ改行する。
+   auto-phrase（Chrome）より先に、Safari でも同じ位置で折れるよう keep-all にそろえる */
+.prose :where(h2, h3, h4, th, summary, dt) {
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  line-break: strict;
+}
+
+/* 本文は行頭に「ー」「ッ」などを置かない（「センタ｜ー」と割らない） */
+.prose :where(p, li, td, dd) {
+  line-break: strict;
+}
+
+/* URL そのものだったリンク（文字はドメインにしてある）。長くても行の途中で折れるように */
+.prose a[data-bare-url] {
+  overflow-wrap: anywhere;
+}
+
+/* 3列以上の表はスマホで行ごとのカードにする（横にずらさないと2列目から先が見えず、1列目だけが縦に伸びていた）。
+   1列目をカードの題、残りは「列の見出し｜中身」の行に */
+@media (max-width: 639px) {
+  .prose .nr-scroll:has(> table[data-cards]) {
+    overflow: visible;
+  }
+  .prose table[data-cards][data-cards][data-cards] {
+    display: block;
+    width: 100%;
+    border: 0;
+    border-radius: 0;
+    overflow: visible;
+    table-layout: auto;
+    background: transparent;
+  }
+  .prose table[data-cards][data-cards][data-cards] thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    background: transparent;
+  }
+  /* 読み上げ用に残す見出しは、地と同じ色にならないように（文字の点検 scripts/check_readability.mjs） */
+  .prose table[data-cards][data-cards][data-cards] th {
+    color: var(--ink);
+    background: var(--paper);
+  }
+  .prose table[data-cards][data-cards][data-cards] tbody {
+    display: grid;
+    gap: 10px;
+  }
+  .prose table[data-cards][data-cards][data-cards] tr {
+    display: block;
+    border: 1px solid var(--line-strong);
+    border-radius: 8px;
+    padding: 4px 14px;
+    background: var(--paper);
+  }
+  .prose table[data-cards][data-cards][data-cards] td {
+    display: grid;
+    grid-template-columns: minmax(5.5em, 36%) minmax(0, 1fr);
+    gap: 12px;
+    min-width: 0;
+    padding: 9px 0;
+    border: 0;
+    border-top: 1px solid var(--line);
+    background: transparent;
+    white-space: normal;
+    text-align: left;
+    font-size: 16px;
+    line-height: 1.65;
+    color: var(--ink);
+    font-weight: 700;
+  }
+  .prose table[data-cards][data-cards][data-cards] td::before {
+    content: attr(data-label);
+    font-size: 13px;
+    font-weight: 500;
+    line-height: 1.7;
+    color: var(--muted);
+    word-break: keep-all;
+    overflow-wrap: anywhere;
+  }
+  .prose table[data-cards][data-cards][data-cards] td:first-child {
+    display: block;
+    border-top: 0;
+    padding: 10px 0 8px;
+    font-size: 16px;
+    font-weight: 800;
+    white-space: normal;
+  }
+  .prose table[data-cards][data-cards][data-cards] td:first-child::before {
+    content: none;
+  }
+}

@@ -96,11 +96,11 @@ export default async function DigestPage({ params }: Props) {
           )}
           {newer ? (
             <Link href={digestPath(newer)} className="font-bold text-ink-soft hover:text-ink hover:underline">
-              次の日 →
+              次の日&nbsp;→
             </Link>
           ) : (
             <Link href="/digest" className="font-bold text-ink-soft hover:text-ink hover:underline">
-              これまでの朝のまとめ →
+              これまでの朝のまとめ&nbsp;→
             </Link>
           )}
         </nav>

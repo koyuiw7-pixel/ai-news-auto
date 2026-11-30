@@ -1,4 +1,5 @@
 import { articleTitle, searchResultTitle } from "@/lib/headline";
+import { readableHtml } from "@/lib/readable-html";
 import PeopleInArticle from "@/components/PeopleInArticle";
 import TopicListMembership from "@/components/TopicListMembership";
 import StoryLinks from "@/components/noir/StoryLinks";
@@ -598,7 +599,7 @@ export default async function ArticlePage({ params }: Props) {
           {answer && (
             <section id={ANSWER_TABLE_ID} aria-labelledby="answer-table-heading" className="mt-6">
               <p id="answer-table-heading" className="border-l-4 border-live pl-2.5 text-[16px] font-bold leading-snug text-ink">{answer.caption}</p>
-              <div className="prose answer-table mt-3 max-w-none" dangerouslySetInnerHTML={{ __html: answer.html }} />
+              <div className="prose answer-table mt-3 max-w-none" dangerouslySetInnerHTML={{ __html: readableHtml(answer.html) }} />
             </section>
           )}
           {/* 自分は対象か確かめる（お金の話題の記事だけ。囲みは作らない1行。広告の枠と位置は変えない） */}
@@ -621,7 +622,7 @@ export default async function ArticlePage({ params }: Props) {
                   className="font-bold text-ink-soft underline decoration-line-strong underline-offset-4 hover:text-accent hover:decoration-accent"
                 >
                   {link.kind === "pricing" ? "料金ガイド：" : link.kind === "howto" ? "使い方ガイド：" : "ガイド："}
-                  {link.label} →
+                  {link.label}&nbsp;→
                 </Link>
               ))}
             </nav>
@@ -657,7 +658,7 @@ export default async function ArticlePage({ params }: Props) {
                 href={`/products/${product.slug}`}
                 className="font-bold text-ink-soft underline decoration-line-strong underline-offset-4 hover:text-accent hover:decoration-accent"
               >
-                {product.name}のまとめページ →
+                {product.name}のまとめページ&nbsp;→
               </Link>
             </p>
           ) : null}
@@ -667,7 +668,7 @@ export default async function ArticlePage({ params }: Props) {
                 href={`/guides/${howto.slug}`}
                 className="font-bold text-ink-soft underline decoration-line-strong underline-offset-4 hover:text-accent hover:decoration-accent"
               >
-                {howto.title} →
+                {howto.title}&nbsp;→
               </Link>
             </p>
           )}

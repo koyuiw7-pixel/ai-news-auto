@@ -153,7 +153,7 @@ export default function HomePage() {
         {/* お金のページへの入口（計算・比較。サイト内リンクで広告ではない。2026-11-10 M6）。AI の使い方ガイドはその下の行 */}
         <nav aria-label="お金の計算と比較、AIの使い方" data-funnel-pos="home-guides" className="mt-10 flex flex-wrap items-baseline justify-between gap-x-6 gap-y-2 border-y border-line py-4">
           <Link href={homeMoney.main.href} data-money-link="" className="text-[16px] font-bold leading-relaxed text-ink underline-offset-4 hover:text-accent hover:underline">
-            {homeMoney.main.label} →
+            {homeMoney.main.label}&nbsp;→
           </Link>
           <div className="flex flex-wrap gap-x-6 gap-y-2">
             {homeMoney.compare.map((link) => (
@@ -195,7 +195,7 @@ export default function HomePage() {
                 AI・テクノロジーの新着
               </h2>
               <Link href="/articles" className="pb-1 text-meta font-bold text-muted hover:text-ink">
-                すべての記事 →
+                すべての記事&nbsp;→
               </Link>
             </div>
             <Timeline articles={timeline} />

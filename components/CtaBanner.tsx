@@ -118,7 +118,7 @@ function InlineCta({
         }
         className="shrink-0 self-start rounded-md border-2 border-accent px-5 py-2.5 text-meta font-bold text-accent transition-colors hover:bg-accent hover:text-accent-ink sm:self-auto"
       >
-        {cta.buttonLabel} →
+        {cta.buttonLabel}&nbsp;→
       </a>
     </aside>
   );

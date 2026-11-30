@@ -11,6 +11,7 @@
 import type React from "react";
 import type { Cause, DeskEntry, GuideRow, InsightItem, StepItem, WorryItem } from "@/lib/depth";
 import { sourceLabel } from "@/lib/depth";
+import { Phrases } from "@/lib/highlight";
 
 function SourceLink({ url, general }: { url: string; general?: boolean }) {
   return (
@@ -34,7 +35,8 @@ function BoxHeading({ id, kicker, heading, fallback, size = "t-h2", extra }: {
     <>
       {heading && <p className="dbx-kick text-badge font-bold tracking-wide text-accent">{kicker}</p>}
       <h2 id={id} className={`${heading ? "mt-1 " : ""}flex flex-wrap items-center gap-2 ${size}`}>
-        {heading || fallback}
+        {/* 見出しは文節の切れ目でだけ改行（iPhone の Safari でも。2026-11-30） */}
+        <span className="min-w-0"><Phrases inline text={heading || fallback} /></span>
         {extra}
       </h2>
     </>
@@ -98,7 +100,7 @@ export function WorriesBlock({ items, heading, extra = [], openCount = 2 }: {
           <details key={index} className="group rounded-2xl border border-line px-5 py-4 open:border-line-strong" open={index < openCount}>
             <summary className="flex cursor-pointer list-none items-start gap-3 text-desc font-bold leading-snug text-ink">
               <span aria-hidden className="shrink-0 text-accent">Q</span>
-              <span className="flex-1">{item.q}</span>
+              <span className="flex-1"><Phrases inline text={item.q} /></span>
               <span aria-hidden className="shrink-0 text-muted transition-transform group-open:rotate-180">▾</span>
             </summary>
             <div className="mt-2.5 pl-6">
@@ -128,7 +130,7 @@ export function WorriesBlock({ items, heading, extra = [], openCount = 2 }: {
           <details key={`faq-${index}`} className="group rounded-2xl border border-line px-5 py-4 open:border-line-strong">
             <summary className="flex cursor-pointer list-none items-start gap-3 text-desc font-bold leading-snug text-ink">
               <span aria-hidden className="shrink-0 text-accent">Q</span>
-              <span className="flex-1">{row.q}</span>
+              <span className="flex-1"><Phrases inline text={row.q} /></span>
               <span aria-hidden className="shrink-0 text-muted transition-transform group-open:rotate-180">▾</span>
             </summary>
             <p className="mt-2.5 pl-6 text-desc leading-[1.8] text-ink-soft">{row.a}</p>
@@ -150,7 +152,7 @@ export function Fold({ id, kicker, title, note, children }: { id?: string; kicke
       <summary className="flex min-h-14 cursor-pointer list-none items-center gap-3 px-5 py-3.5">
         <span className="min-w-0 flex-1">
           <span className="block text-badge font-bold tracking-wide text-accent">{kicker}</span>
-          <span className="mt-0.5 block text-desc font-bold leading-snug text-ink">{title}</span>
+          <span className="mt-0.5 block text-desc font-bold leading-snug text-ink"><Phrases inline text={title} /></span>
           {note && <span className="mt-0.5 block text-meta text-muted">{note}</span>}
         </span>
         <span className="shrink-0 rounded-full border border-line-strong px-3 py-1 text-meta font-bold text-ink">
@@ -287,7 +289,7 @@ export function DecisionGuide({ groups, heading }: { groups: { question: string;
       <div className="mt-4 grid gap-5">
         {groups.map((group, gi) => (
           <div key={gi}>
-            <h3 className="text-desc font-bold text-ink">{group.question}</h3>
+            <h3 className="text-desc font-bold text-ink"><Phrases inline text={group.question} /></h3>
             <div className="mt-2 grid gap-2.5">
               {group.rows.map((row, ri) => (
                 <dl key={ri} className="grid gap-x-3 gap-y-1.5 rounded-2xl border border-line p-4 text-note sm:grid-cols-[5.5em_1fr]">

@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Phrases } from "@/lib/highlight";
 import { displayHeadline } from "@/lib/headline";
 import type { NextRead } from "@/lib/articles";
 
@@ -21,7 +22,7 @@ export default function StoryLinks({ items, heading = "この話の続き" }: { 
           <li key={article.slug}>
             <Link href={`/articles/${article.slug}`} className="group block py-2.5">
               <span className="block min-w-0">
-                <span className="block text-desc font-bold leading-snug text-ink group-hover:underline">{displayHeadline(article.title)}</span>
+                <span className="block text-desc font-bold leading-snug text-ink group-hover:underline"><Phrases inline text={displayHeadline(article.title)} /></span>
                 <span className="mt-0.5 block text-meta text-muted">{reason}</span>
               </span>
             </Link>

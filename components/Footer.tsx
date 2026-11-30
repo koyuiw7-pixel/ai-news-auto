@@ -20,34 +20,57 @@ const LEGAL_LINKS = [
 ];
 
 // 何度も見に来てもらう定番ページ（ヘッダーはジャンルのタブが中心なので、ここにもまとめて置く）
-const REFERENCE_LINKS = [
-  { href: "/search", label: "記事を検索" },
-  { href: "/news", label: "ジャンル別のニュース" },
-  { href: "/usable", label: "今日から使えるAI" },
-  { href: "/guides", label: "AIの使い方ガイド" },
-  { href: "/ai-pricing", label: "AIの料金・日本対応 早見表" },
-  // お金のページ（計算・比較・手続き）。AI の選び方ガイド（/choose/*）は一覧ページ /choose から見られる（2026-11-10 M6）
-  { href: "/tools/furusato-limit", label: "ふるさと納税の上限額の計算" },
-  { href: "/tools/defense-tax", label: "防衛特別所得税の計算" },
-  { href: "/tools/child-allowance", label: "児童手当の支給額の計算" },
-  { href: "/tools/pension-support-benefit", label: "年金生活者支援給付金の計算" },
-  { href: "/tools/denki-gas-discount", label: "冬の電気代・ガス代の値引き額の計算" },
-  { href: "/tools/kogaku-ryoyohi", label: "高額療養費の自己負担の上限額の計算" },
-  { href: "/tools/bonus-tedori", label: "冬のボーナスの手取りの計算" },
-  { href: "/tools/ikukyu-kyufu", label: "育休中にもらえるお金の計算" },
-  ...LIFE_COMPARE_SLUGS.flatMap((slug) => {
-    const found = lifeCompareGuide(slug);
-    return found ? [{ href: found.href, label: `${guideShortName(found.guide)}の比較` }] : [];
-  }),
-  { href: "/dates", label: "暮らしとお金の日程（支給日・期限）" },
-  { href: "/guides/jidou-teate", label: "児童手当の金額と対象" },
-  { href: "/guides/kogaku-ryoyohi", label: "高額療養費の上限額" },
-  { href: "/products", label: "AIサービス図鑑" },
-  { href: "/choose", label: "選び方ガイドの一覧" },
-  // ヘッダーの帯から移した一覧（2026-11-11 読者目線レビュー 14位。ヘッダーは暮らしとお金の入口にした）
-  { href: "/roundups", label: "値上げ・障害・リコールの一覧" },
-  { href: "/weekly", label: "今週のAIニュースまとめ" },
-  { href: "/events", label: "AIイベントの日程（日本時間）" },
+// 2026-11-30 オーナー「下のREFERENCEも下に伸びすぎて次の行に行かないせいでそこだけ長く伸びたりしている」:
+//   1列に26本を縦に並べていたのをやめ、用途ごとの4つのまとまり（計算する・比べる・調べる・AI）にして、横に並べる（スマホは2列・PCは4列）。
+//   リンクの行き先と数は変えない
+const REFERENCE_GROUPS: { title: string; links: { href: string; label: string }[] }[] = [
+  {
+    title: "お金を計算する",
+    links: [
+      // お金のページ（計算・比較・手続き）。AI の選び方ガイド（/choose/*）は一覧ページ /choose から見られる（2026-11-10 M6）
+      { href: "/tools/furusato-limit", label: "ふるさと納税の上限額" },
+      { href: "/tools/defense-tax", label: "防衛特別所得税" },
+      { href: "/tools/child-allowance", label: "児童手当の支給額" },
+      { href: "/tools/pension-support-benefit", label: "年金生活者支援給付金" },
+      { href: "/tools/denki-gas-discount", label: "冬の電気代・ガス代の値引き" },
+      { href: "/tools/kogaku-ryoyohi", label: "高額療養費の上限額" },
+      { href: "/tools/bonus-tedori", label: "冬のボーナスの手取り" },
+      { href: "/tools/ikukyu-kyufu", label: "育休中にもらえるお金" },
+    ],
+  },
+  {
+    title: "料金を比べる",
+    links: [
+      ...LIFE_COMPARE_SLUGS.flatMap((slug) => {
+        const found = lifeCompareGuide(slug);
+        return found ? [{ href: found.href, label: `${guideShortName(found.guide)}の比較` }] : [];
+      }),
+      { href: "/choose", label: "選び方ガイドの一覧" },
+    ],
+  },
+  {
+    title: "日程と制度を調べる",
+    links: [
+      { href: "/dates", label: "暮らしとお金の日程（支給日・期限）" },
+      { href: "/guides/jidou-teate", label: "児童手当の金額と対象" },
+      { href: "/guides/kogaku-ryoyohi", label: "高額療養費の上限額" },
+      // ヘッダーの帯から移した一覧（2026-11-11 読者目線レビュー 14位。ヘッダーは暮らしとお金の入口にした）
+      { href: "/roundups", label: "値上げ・障害・リコールの一覧" },
+      { href: "/news", label: "ジャンル別のニュース" },
+      { href: "/search", label: "記事を検索" },
+    ],
+  },
+  {
+    title: "AIを使う",
+    links: [
+      { href: "/usable", label: "今日から使えるAI" },
+      { href: "/guides", label: "AIの使い方ガイド" },
+      { href: "/ai-pricing", label: "AIの料金・日本対応 早見表" },
+      { href: "/products", label: "AIサービス図鑑" },
+      { href: "/weekly", label: "今週のAIニュースまとめ" },
+      { href: "/events", label: "AIイベントの日程（日本時間）" },
+    ],
+  },
 ];
 
 export default function Footer() {
@@ -75,8 +98,8 @@ export default function Footer() {
 
   return (
     <footer data-funnel-pos="footer" className="mt-24 border-t-2 border-ink bg-surface">
-      <div className="mx-auto max-w-[1240px] px-5 py-14 sm:px-8">
-        <div className="grid gap-12 md:grid-cols-[1.4fr_1fr_1fr]">
+      <div className="mx-auto max-w-[1240px] px-5 py-12 sm:px-8 sm:py-14">
+        <div className="grid gap-10 md:grid-cols-[1.3fr_1fr] md:gap-14">
           <div>
             <p className="font-display text-2xl leading-none text-ink">
               {siteConfig.name}
@@ -106,24 +129,11 @@ export default function Footer() {
                 </span>
               ))}
             </p>
-
-            <ul className="mt-6 space-y-2">
-              {LEGAL_LINKS.map((link) => (
-                <li key={link.href}>
-                  <Link
-                    href={link.href}
-                    className="text-note font-medium text-ink-soft underline-offset-4 hover:text-accent hover:underline"
-                  >
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
           </div>
 
           <div>
             <p className="eyebrow">GENRES</p>
-            <ul className="mb-8 mt-4 grid grid-cols-2 gap-x-4 gap-y-2.5">
+            <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2.5">
               {genres.map((link) => (
                 <li key={link.href}>
                   <Link href={link.href} className="text-note font-semibold text-ink-soft hover:text-accent">
@@ -132,22 +142,36 @@ export default function Footer() {
                 </li>
               ))}
             </ul>
+          </div>
+        </div>
 
-            <p className="eyebrow">REFERENCE</p>
-            <ul className="mb-8 mt-4 space-y-2.5">
-              {REFERENCE_LINKS.map((link) => (
-                <li key={link.href}>
-                  <Link href={link.href} className="text-note font-semibold text-ink-soft hover:text-accent">
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+        {/* 定番ページ（REFERENCE）: 用途ごとのまとまりを横に並べる。1列に縦に伸ばさない（2026-11-30） */}
+        <nav aria-label="定番のページ" className="mt-12 border-t border-line pt-10">
+          <p className="eyebrow">REFERENCE</p>
+          <div className="mt-5 grid grid-cols-2 gap-x-5 gap-y-8 lg:grid-cols-4 lg:gap-x-8">
+            {REFERENCE_GROUPS.map((group) => (
+              <div key={group.title} className="min-w-0">
+                <p className="text-note font-bold text-ink">{group.title}</p>
+                <ul className="mt-3 space-y-2">
+                  {group.links.map((link) => (
+                    <li key={link.href} className="min-w-0">
+                      <Link href={link.href} className="jp-wrap text-note font-medium text-ink-soft hover:text-accent">
+                        {link.label}
+                      </Link>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </nav>
 
-            {/* AI の会社・発信元・話題の一覧。暮らしとお金の記事をスマホで読む人には長いだけなので、ノワールの記事ではスマホで隠す（components/noir/noir.css。2026-11-10 オーナー承認） */}
-            <div className="ft-ai">
+        {/* AI の会社・発信元の一覧。縦に1本ずつ並べず、横に詰めて折り返す（足もとが長く伸びないように。2026-11-30）。
+            暮らしとお金の記事をスマホで読む人には長いだけなので、ノワールの記事ではスマホで隠す（components/noir/noir.css。2026-11-10 オーナー承認） */}
+        <div className="ft-ai mt-10 grid gap-8 border-t border-line pt-10 lg:grid-cols-[1fr_2fr] lg:gap-12">
+          <div>
             <p className="eyebrow">COMPANIES</p>
-            <ul className="mt-4 space-y-2.5">
+            <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2.5">
               {companies.map(({ company, count }) => (
                 <li key={company.slug}>
                   <Link
@@ -161,30 +185,42 @@ export default function Footer() {
                 </li>
               ))}
             </ul>
-
-            {channels.length > 0 && (
-              <>
-                <p className="eyebrow mt-8">SOURCES</p>
-                <ul className="mt-4 space-y-2">
-                  {channels.map((channel) => (
-                    <li key={channel.slug}>
-                      <Link
-                        href={`/channels/${channel.slug}`}
-                        className="text-note text-muted hover:text-accent"
-                      >
-                        {channel.label}
-                      </Link>
-                    </li>
-                  ))}
-                </ul>
-              </>
-            )}
-            </div>
           </div>
 
-          {/* 2026-11-25 AdSense の点検: 足もとの「TOPICS」（記事の多いタグ＝生成AI・LLM・OpenAI…AWS）は、暮らしとお金の記事を含む全ページに
-              AIの話題の札を並べ、サイトの軸と違って見えていたので出さない。タグは各記事の下（その記事のタグだけ）と /tags から見られる */}
+          {channels.length > 0 && (
+            <div>
+              <p className="eyebrow">SOURCES</p>
+              <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-2">
+                {channels.map((channel) => (
+                  <li key={channel.slug}>
+                    <Link
+                      href={`/channels/${channel.slug}`}
+                      className="text-note text-muted hover:text-accent"
+                    >
+                      {channel.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          )}
         </div>
+
+        {/* 2026-11-25 AdSense の点検: 足もとの「TOPICS」（記事の多いタグ＝生成AI・LLM・OpenAI…AWS）は、暮らしとお金の記事を含む全ページに
+            AIの話題の札を並べ、サイトの軸と違って見えていたので出さない。タグは各記事の下（その記事のタグだけ）と /tags から見られる */}
+
+        <ul className="mt-10 flex flex-wrap gap-x-5 gap-y-2 border-t border-line pt-8">
+          {LEGAL_LINKS.map((link) => (
+            <li key={link.href}>
+              <Link
+                href={link.href}
+                className="text-note font-medium text-ink-soft underline-offset-4 hover:text-accent hover:underline"
+              >
+                {link.label}
+              </Link>
+            </li>
+          ))}
+        </ul>
       </div>
 
       <div className="border-t border-line">

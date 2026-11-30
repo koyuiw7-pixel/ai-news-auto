@@ -193,7 +193,7 @@ function H2({ id, children }: { id: string; children: React.ReactNode }) {
 function MoreLink({ href, title, note }: { href: string; title: string; note: string }) {
   return (
     <Link href={href} className="group rounded-xl border border-line p-4 transition-colors hover:border-ink">
-      <span className="block text-[14.5px] font-bold text-ink group-hover:underline">{title} →</span>
+      <span className="block text-[14.5px] font-bold text-ink group-hover:underline">{title}&nbsp;→</span>
       <span className="mt-1 block text-meta text-muted">{note}</span>
     </Link>
   );

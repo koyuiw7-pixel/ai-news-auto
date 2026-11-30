@@ -232,7 +232,7 @@ export default async function MoneyDatePage({ params }: Props) {
             ))}
           </ul>
           <Link href="/dates" className="mt-4 inline-block text-note font-bold text-ink-soft hover:text-ink hover:underline">
-            暮らしとお金の日程の一覧へ →
+            暮らしとお金の日程の一覧へ&nbsp;→
           </Link>
         </section>
       )}

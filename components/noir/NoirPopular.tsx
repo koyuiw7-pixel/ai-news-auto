@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Phrases } from "@/lib/highlight";
 import RelThumb from "@/components/noir/RelThumb";
 import popular from "@/content/popular.json";
 import { getAllArticles, getArticleSummary, type ArticleSummary } from "@/lib/articles";
@@ -30,7 +31,7 @@ export default function NoirPopular({ current, limit = 5 }: { current: string; l
           <li key={a.slug}>
             <Link href={`/articles/${a.slug}`}>
               {isRanked && <b aria-hidden>{i + 1}</b>}
-              <span>{a.title}</span>
+              <span><Phrases inline text={a.title} /></span>
               <i className="nr-ph" aria-hidden>
                 <RelThumb article={a} sizes="72px" />
               </i>

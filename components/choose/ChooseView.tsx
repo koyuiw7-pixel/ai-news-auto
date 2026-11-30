@@ -210,7 +210,7 @@ export default function ChooseView({ guide, services, related, others, jsonLd }:
         <nav aria-label="あわせて見る" className="mt-10 grid gap-3 sm:grid-cols-3">
           {others.map((item) => (
             <Link key={item.href} href={item.href} className="group rounded-xl border border-line p-4 transition-colors hover:border-ink">
-              <span className="block text-[15px] font-bold text-ink group-hover:underline">{item.title} →</span>
+              <span className="block text-[15px] font-bold text-ink group-hover:underline">{item.title}&nbsp;→</span>
               <span className="mt-1 block text-meta text-muted">{item.note}</span>
             </Link>
           ))}

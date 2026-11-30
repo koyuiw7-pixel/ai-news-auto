@@ -176,7 +176,7 @@ export default async function WeeklyPage({ params }: Props) {
             </Link>
           ) : (
             <Link href="/weekly" className="font-bold text-ink-soft hover:text-ink hover:underline">
-              これまでのまとめ →
+              これまでのまとめ&nbsp;→
             </Link>
           )}
         </nav>

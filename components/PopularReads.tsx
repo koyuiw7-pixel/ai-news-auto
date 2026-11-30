@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { Phrases } from "@/lib/highlight";
 import { smallThumb } from "@/lib/thumb-url";
 import popular from "@/content/popular.json";
 import { getAllArticles, getArticleSummary, type ArticleSummary } from "@/lib/articles";
@@ -40,7 +41,7 @@ export default function PopularReads({ current, className = "" }: { current: str
               <b aria-hidden className="index-num min-w-[1.1em] text-[20px] font-bold leading-[1.2] text-accent">
                 {i + 1}
               </b>
-              <span className="text-[15.5px] font-bold leading-[1.55] text-ink group-hover:underline">{displayHeadline(a.title)}</span>
+              <span className="text-[15.5px] font-bold leading-[1.55] text-ink group-hover:underline"><Phrases inline text={displayHeadline(a.title)} /></span>
               <SmallPhoto article={a} />
             </Link>
           </li>

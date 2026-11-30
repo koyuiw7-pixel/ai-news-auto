@@ -48,7 +48,7 @@ export default function CalculatorBox({ calc, className = "" }: { calc: ArticleC
       <p className="mt-4 text-note leading-[1.7] text-ink-soft">{CALC_NOTES[calc.kind]}</p>
       <p className="mt-2 text-note">
         <Link href={meta.href} className="font-bold text-accent underline decoration-line-strong underline-offset-4 hover:decoration-accent">
-          {meta.title}のページで開く →
+          {meta.title}のページで開く&nbsp;→
         </Link>
       </p>
     </section>

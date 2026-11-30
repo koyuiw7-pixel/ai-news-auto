@@ -219,7 +219,7 @@ export default async function GuidePage({ params }: Props) {
               href={`/companies/${company.slug}`}
               className="mt-6 inline-flex items-center gap-1.5 text-note font-bold text-ink underline-offset-4 hover:underline"
             >
-              {company.name}の最新ニュースをすべて見る →
+              {company.name}の最新ニュースをすべて見る&nbsp;→
             </Link>
           )}
         </Section>

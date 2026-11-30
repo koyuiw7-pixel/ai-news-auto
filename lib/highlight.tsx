@@ -44,7 +44,9 @@ export function phraseChunks(part: string): string[] {
   const out: string[] = [];
   for (const chunk of parser.parse(part).flatMap(splitLongChunk)) {
     const prev = out[out.length - 1];
-    if (prev !== undefined && (NO_BREAK_BEFORE.test(chunk) || NO_BREAK_AFTER.test(prev))) out[out.length - 1] = prev + chunk;
+    // ひらがな2文字までの文節の後ろに、ひらがなで始まる文節が続くときはつなぐ（「どう｜いう」「その｜ような」と割らない。2026-11-30）
+    const shortKana = prev !== undefined && /^[\u3041-\u309f]{1,2}$/.test(prev) && /^[\u3041-\u309f]/.test(chunk);
+    if (prev !== undefined && (NO_BREAK_BEFORE.test(chunk) || NO_BREAK_AFTER.test(prev) || shortKana)) out[out.length - 1] = prev + chunk;
     else out.push(chunk);
   }
   return out;

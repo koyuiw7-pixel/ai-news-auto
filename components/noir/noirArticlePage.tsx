@@ -1,4 +1,5 @@
 import type { ComponentType, ReactNode } from "react";
+import { readableHtml } from "@/lib/readable-html";
 import Link from "next/link";
 import AdSlot from "@/components/AdSlot";
 import MobilePrBar from "@/components/rail/MobilePrBarLazy";
@@ -284,7 +285,7 @@ export function noirArticlePage(ctx: NoirPageContext) {
           <section id={ANSWER_TABLE_ID} className="nr-answer" aria-labelledby="answer-table-heading">
             {/* 記事の章の見出しではないので h2 にしない（本文の同じ章の見出しは本文に残る） */}
             <p id="answer-table-heading" className="nr-answer-h">{answer.caption}</p>
-            <div className="prose nr-prose" dangerouslySetInnerHTML={{ __html: answer.html }} />
+            <div className="prose nr-prose" dangerouslySetInnerHTML={{ __html: readableHtml(answer.html) }} />
           </section>
         ) : null,
         story: (
@@ -314,7 +315,7 @@ export function noirArticlePage(ctx: NoirPageContext) {
                 {guideLinks.map((link) => (
                   <Link key={link.href} href={link.href} className="font-bold text-ink-soft underline decoration-line-strong underline-offset-4 hover:text-ink">
                     {link.kind === "pricing" ? "料金ガイド：" : link.kind === "howto" ? "使い方ガイド：" : "ガイド："}
-                    {link.label} →
+                    {link.label}&nbsp;→
                   </Link>
                 ))}
               </nav>

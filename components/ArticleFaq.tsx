@@ -1,3 +1,4 @@
+import { Phrases } from "@/lib/highlight";
 /**
  * 記事の「よくある質問」（1〜4問。本文に無い情報か読者が検索しそうな問いだけ。2026-11-05 台帳 A45）。答えは本文・元記事に書かれた事実だけ（scripts/web_articles.py の faq、品質ゲートで事実確認）。
  * 同じ問いと答えを記事ページの FAQPage の構造化データにも使う（表示している内容と一致させる）。
@@ -11,7 +12,7 @@ export default function ArticleFaq({ items }: { items: { q: string; a: string }[
       <dl className="mt-4 divide-y divide-line overflow-hidden rounded-2xl border border-line">
         {items.map((item, index) => (
           <div key={index} className="px-5 py-4">
-            <dt className="text-desc font-bold leading-snug text-ink">Q. {item.q}</dt>
+            <dt className="text-desc font-bold leading-snug text-ink">Q. <Phrases inline text={item.q} /></dt>
             <dd className="mt-1.5 text-desc leading-[1.75] text-ink-soft">{item.a}</dd>
           </div>
         ))}
