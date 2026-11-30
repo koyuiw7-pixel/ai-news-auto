@@ -68,9 +68,9 @@
     }
   ],
   "todayActions": [
-    "件名に「パスワード再設定のお願い」とあるメールが届いた人は、メール内のリンクではなく公式のパスワード再設定ページから再設定する",
-    "リサーチパネルと同じパスワードをECナビやメールで使っている人は、それぞれ別のパスワードに変更する",
-    "「ポイントが失効する」「本人確認が必要」といったメールやSMSのリンクは開かず、問い合わせは公式の問い合わせフォームから行う"
+    "対象メールが届いた人や再設定表示が出た人は、公式ページから再設定する",
+    "リサーチパネルと同じパスワードを使うサービスごとに、新しいものへ変更する",
+    "退会済みで案内が届かない人は、公式のお知らせを確認し必要なら問い合わせる"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -100,7 +100,8 @@
       8
     ],
     "repaired": false,
-    "repairLater": true
+    "repairLater": true,
+    "laterTriedAt": "2026-11-30T23:35:31+00:00"
   },
   "qualityScore": 94,
   "late": true,
@@ -132,5 +133,121 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/research-panel-data-leak-second-report-figure-0fec968f.jpg"
-  }
+  },
+  "insight": [
+    {
+      "text": "追加分の案内メールは3種類あり、公式発表に記載された件名と異なるメールには注意が必要です。会社は、これらのメールにリンクは載せていないとしています。",
+      "source": "https://research-panel.jp/faq/?mode=article_simple&genre_id=0&article_id=1743"
+    },
+    {
+      "text": "11月24日に個別メールを受け取った人は、追加分の対象にも含まれていても再度の連絡はありません。メールが1通だけでも、追加分の対象外とは限りません。",
+      "source": "https://research-panel.jp/faq/?mode=article_simple&genre_id=0&article_id=1743"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "リサーチパネル公式サイトの問い合わせフォーム",
+      "url": "https://research-panel.jp/faq/support/",
+      "source": "https://research-panel.jp/faq/?mode=article_simple&genre_id=0&article_id=1743",
+      "howTo": [
+        "リサーチパネル公式サイト",
+        "問い合わせフォーム"
+      ],
+      "hours": "平日10:00〜18:00（土日、祝日は休み）"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "対象メールが届いた人や再設定表示が出た人は、公式ページから再設定する",
+      "source": "https://research-panel.jp/faq/?mode=article_simple&genre_id=0&article_id=1743",
+      "steps": [
+        "パスワード再設定ページを開く",
+        "登録のメールアドレス・生年月日を入力する",
+        "届いたメールの案内に沿って新しいパスワードを設定する"
+      ],
+      "url": "https://research-panel.jp/reminder/"
+    },
+    {
+      "action": "リサーチパネルと同じパスワードを使うサービスごとに、新しいものへ変更する",
+      "source": "https://research-panel.jp/faq/?mode=article_simple&genre_id=0&article_id=1743",
+      "steps": [
+        "ECナビ、メール、ネット通販などを確認する",
+        "同じパスワードを使っているサービスで変更する"
+      ]
+    },
+    {
+      "action": "退会済みで案内が届かない人は、公式のお知らせを確認し必要なら問い合わせる",
+      "source": "https://research-panel.jp/faq/?mode=article_simple&genre_id=0&article_id=1743",
+      "steps": [
+        "公式のお知らせを開く",
+        "「6．追加で判明した不正アクセスについて」を確認する",
+        "不明点は問い合わせフォームから確認する"
+      ],
+      "url": "https://research-panel.jp/faq/?mode=article_simple&genre_id=0&article_id=1743"
+    }
+  ],
+  "cause": {
+    "text": "最初の不正アクセスは、サイト内の検索機能の脆弱性を突いたものと確認されました。さらに、以前運営していた別サービスのサイトにも同じ種類の脆弱性が残っており、11月21日のサービス再開後も情報の参照が続き、11月24日16時ごろにアクセスを遮断したとしています。",
+    "status": "stated",
+    "source": "https://research-panel.jp/faq/?mode=article_simple&genre_id=0&article_id=1743"
+  },
+  "worries": [
+    {
+      "q": "退会していて案内メールが来なくても対象の可能性はある？",
+      "a": "あります。退会から1年以内の会員情報が漏えいした可能性があり、退会から1年がたって情報を削除した人やメールアドレスを変えた人などには個別に連絡できない場合があるとしています。",
+      "source": "https://research-panel.jp/faq/?mode=article_simple&genre_id=0&article_id=1743",
+      "action": "公式のお知らせの「6．追加で判明した不正アクセスについて」を確認し、不明点は問い合わせフォームから尋ねる。"
+    },
+    {
+      "q": "クレジットカードやマイナンバーも漏れたの？",
+      "a": "会社は、クレジットカード情報とマイナンバーは預かっておらず、11月20日に判明した漏えい情報の対象には含まれないと発表しています。",
+      "source": "https://research-panel.jp/faq/?mode=article_simple&genre_id=0&article_id=1743",
+      "action": "公式のお知らせの「2．漏えいした情報」を確認し、対象として挙げられた情報と見比べる。"
+    },
+    {
+      "q": "ポイントが勝手に交換されてしまったのでは？",
+      "a": "会社によると、2026年11月26日15時時点でポイントの不正な交換は確認されていません。予防のため、交換先のサービスと連携して監視を強化しているとしています。",
+      "source": "https://research-panel.jp/faq/?mode=article_simple&genre_id=0&article_id=1743",
+      "action": "不審なメールやSMSのリンクを開かず、パスワードを尋ねる連絡にも答えない。"
+    },
+    {
+      "q": "送信元に公式名が表示されたメールなら信用していい？",
+      "a": "警察庁は、メールの送信元名称や送信元メールアドレスは変更が容易で、表示だけで真偽を判断するのは困難と説明しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "メール内のリンクを使わず、公式サイトをブックマークから開くか、公式アプリで正しいサイトに接続する。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "再設定の表示が出たら、すぐ手続きする？",
+      "situation": "対象メールが届いた、またはログイン時に表示された",
+      "recommend": "できるだけ早く再設定する",
+      "reason": "該当する人のパスワードは無効になっており、再設定するまでログインできません。元の形のまま保存されていたため、第三者に知られた可能性があると会社は説明しています。",
+      "source": "https://research-panel.jp/faq/?mode=article_simple&genre_id=0&article_id=1743"
+    },
+    {
+      "question": "退会済みでメールがないなら、確認したほうがいい？",
+      "situation": "退会後に案内メールが届いていない",
+      "recommend": "公式のお知らせを確認する",
+      "reason": "退会から1年がたって会員情報を削除した人や、メールアドレスを変更した人などには個別連絡できない場合があります。2025年11月21日から2026年11月24日までに退会した人などは、お知らせを確認できます。",
+      "source": "https://research-panel.jp/faq/?mode=article_simple&genre_id=0&article_id=1743"
+    },
+    {
+      "question": "同じパスワードを他のサービスでも使っている？",
+      "situation": "ECナビ、メール、ネット通販などで共用している",
+      "recommend": "サービスごとに変更する",
+      "reason": "会社は、リサーチパネルと同じパスワードを使っているECナビやメール、ネット通販などでも変更するよう案内しています。リサーチパネルだけを変えても、共用している他のサービスのパスワードは変わりません。",
+      "source": "https://research-panel.jp/faq/?mode=article_simple&genre_id=0&article_id=1743"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "追加分のメールはリンクなし",
+    "cause": "別の入口にも脆弱性が残っていた",
+    "steps": "対象メールや再設定表示が出た人は手続き",
+    "desk": "問い合わせフォームの受付時間",
+    "worries": "情報やポイント、メールは大丈夫？",
+    "guide": "再設定や退会後の確認をどうするか"
+  },
+  "depthAt": "2026-11-30T23:35:03+00:00"
 }
