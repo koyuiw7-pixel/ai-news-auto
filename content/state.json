@@ -5119,14 +5119,6 @@
       "tries": 1,
       "url": "https://www.fsa.go.jp/news/r8/shouken/20261130/20261130.html"
     },
-    "da501685b2da039f": {
-      "first": "2026-11-28T03:26:56.057383+00:00",
-      "next": "2026-11-28T06:26:56.057383+00:00",
-      "reason": "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「823円に 12月分より85円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える",
-      "title": "東京電力エナジーパートナー株式会社 2027年1月分電気料金の燃料費調整等について",
-      "tries": 1,
-      "url": "https://www.tepco.co.jp/ep/notice/pressrelease/2026/pdf/261127j0201.pdf"
-    },
     "f315f5493d7d2c6e": {
       "first": "2026-11-30T06:16:15.058853+00:00",
       "next": "2026-11-30T09:16:15.058853+00:00",
@@ -9691,18 +9683,6 @@
       "skipped": true,
       "url": "https://news.yahoo.co.jp/articles/35b0b351b26970713e988a380f08f17f23ff9c99"
     },
-    "1616452aeea43cad": {
-      "at": "2026-11-17T03:29:58.363862+00:00",
-      "costUsd": 0.1443,
-      "intent": "query",
-      "major": true,
-      "mix": "brand",
-      "model": "anthropic-api:claude-sonnet-5-5",
-      "score": 88,
-      "section": "tech-gadget",
-      "slug": "aquos-sense11-rakuten-mobile-price",
-      "url": "https://network.mobile.rakuten.co.jp/product/smartphone/aquos-sense11/"
-    },
     "161cec0e8b07cfd5": {
       "at": "2026-11-18T06:01:39.515919+00:00",
       "costUsd": 0.0045,
@@ -12159,20 +12139,6 @@
       "reason": "quality: 題名で料金・価格を約束しているのに、本文に金額（円・ドル・無料など）が無い。元記事の金額を書くか、題名から料金の話を外す",
       "skipped": true,
       "url": "https://www.usj.co.jp/web/ja/jp"
-    },
-    "3ac19ef31514e1e7": {
-      "at": "2026-11-17T03:31:48.281764+00:00",
-      "costUsd": 0.011,
-      "intent": "neutral",
-      "kind": "trend",
-      "mix": "",
-      "model": "gemini-flash-latest",
-      "score": 88,
-      "section": "real-estate",
-      "slug": "china-real-estate-october-2026",
-      "trendKeyword": "中国",
-      "trendLane": true,
-      "url": "https://www.nli-research.co.jp/topics_detail1/id=87345?site=nli"
     },
     "3accf3bc15497543": {
       "at": "2026-11-29T17:30:55.054637+00:00",
@@ -17694,12 +17660,6 @@
       "skipped": true,
       "url": "https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202611/1130.html"
     },
-    "95467dd8783a60a44c215d4eee8a28550b6149df": {
-      "at": "2026-11-17T03:31:48.281968+00:00",
-      "reason": "trend: 公式の発表で記事にした（china-real-estate-october-2026）",
-      "skipped": true,
-      "url": "https://www.rfi.fr/cn/%E4%B8%93%E6%A0%8F%E6%A3%80%E7%B4%A2/%E6%B3%95%E5%9B%BD%E4%B8%96%E7%95%8C%E6%8A%A5/20261117-%E4%B8%AD%E5%9B%BD%E6%AD%A3%E7%AB%AD%E5%B0%BD%E5%85%A8%E5%8A%9B%EF%BC%8C%E8%AE%A9%E4%B8%96%E7%95%8C%E5%85%B6%E4%BB%96%E5%9B%BD%E5%AE%B6%E6%97%A0%E6%B3%95%E6%91%86%E8%84%B1%E5%AF%B9%E8%87%AA%E5%B7%B1%E7%9A%84%E4%BE%9D%E8%B5%96"
-    },
     "95488352e862d805": {
       "at": "2026-11-26T15:15:50.858189+00:00",
       "costUsd": 0.0394,
@@ -20397,6 +20357,12 @@
       "reason": "prefilter: お知らせ・統計の転載（statistics）",
       "skipped": true,
       "url": "http://www.boj.or.jp/about/services/tame/tame_rate/kijun/kiju2612.htm"
+    },
+    "c6955b6022215226": {
+      "at": "2026-12-01T03:33:14.005222+00:00",
+      "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
+      "skipped": true,
+      "url": "https://www.aboutamazon.com/news/aws/kiro-crew-shared-ai-agent-enterprise?utm_source=rss"
     },
     "c6b152eafc9c5c1582aa0254255426d43aba10c3": {
       "at": "2026-11-23T02:13:37.498751+00:00",
