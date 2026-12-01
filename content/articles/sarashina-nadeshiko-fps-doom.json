@@ -1,0 +1,249 @@
+{
+  "slug": "sarashina-nadeshiko-fps-doom",
+  "sourceType": "web",
+  "sourceUrl": "https://www.sbintuitions.co.jp/blog/entry/2026/12/01/123620",
+  "sourceName": "SB Intuitions テックブログ",
+  "title": "「Sarashina」でなでしこ製DOOM風FPS完成　敵は3発で倒せる",
+  "seoTitle": "SarashinaとなでしこでFPS作成：日本語AIの開発実力",
+  "threadsPost": "国産AI「Sarashina」で日本語プログラミング言語「なでしこ」のゲームは作れるのか。\n\nSB Intuitionsのテックブログによると、Sarashina3.2 mini thinkingになでしこでDOOM風FPSを書かせる実験が行われました。\n日本語で処理を組み立てる力はある一方、文法や差分管理の課題も浮き彫りになりました。\n\n日本語の指示だけでゲーム開発を進めるのは、今のAIにとってどの程度可能だと思いますか？",
+  "threadsHook": "callout",
+  "threadsQuestions": [
+    {
+      "pattern": "future",
+      "question": "日本語だけでプログラムを書く開発スタイルは、今度どうなると感じますか？"
+    },
+    {
+      "pattern": "count",
+      "question": "プログラミング言語を使って何かを作った経験は、これまでに何度ありますか？"
+    }
+  ],
+  "threadsStyle": 3,
+  "writingVoice": "honest",
+  "lede": "なでしこでゲーム制作を試したい人向けに、SB Intuitionsは2026年12月1日、国産生成AI「Sarashina」を使ってDOOM風の疑似3Dゲームを作る検証を公開しました。モデルは「Sarashina3.2 mini thinking」で、敵を3発で倒せるゲームが完成しましたが、文法ミスや機能の欠落を防ぐには、コードを部分ごとに直し、ブラウザーで動作を確かめる必要がありました。",
+  "description": "国産AI「Sarashina」を使い、日本語プログラミング言語「なでしこ」でDOOM風FPSを作る検証実験が公開されました。日本語の指示によるゲームロジックの構築力と、文法や差分管理における課題を解説します。",
+  "keywords": [
+    "Sarashina",
+    "なでしこ",
+    "SB Intuitions",
+    "生成AI",
+    "プログラミング",
+    "DOOM",
+    "レイキャスティング",
+    "日本語LLM"
+  ],
+  "tags": [
+    "生成AI",
+    "LLM",
+    "プログラミング",
+    "開発ツール"
+  ],
+  "highlights": [
+    "SB Intuitionsの国産AI「Sarashina」を使い、日本語プログラミング言語「なでしこ」でDOOM風の疑似3Dシューティングゲームを作成する検証結果が公開されました。",
+    "Sarashina3.2 mini thinkingを用い、壁の描画や敵AI、射撃、ミニマップの視野表示までを日本語の指示だけで実装しています。",
+    "日本語の意味をコードへ落とし込む能力はある一方、なでしこ固有の文法や既存コードの維持には局所的な差分管理と検証が必要でした。"
+  ],
+  "timetable": [],
+  "verdict": {
+    "status": "available",
+    "japan": "ok",
+    "price": "チャット・API利用可能",
+    "free": true,
+    "audience": "開発者・AI利用者",
+    "take": "日本語の指示でロジックを組み立てる能力は高いものの、実用的な開発では細かな差分管理と検証が欠かせません。",
+    "judgedAt": "2026-12-01T16:03:21.236246+00:00"
+  },
+  "workMoney": {
+    "relevance": "medium",
+    "points": [
+      "開発者やプログラミングに興味のある人が、日本語AIを活用したアプリケーション制作の可能性と限界を知るための参考になります。",
+      "AIにコードを書かせる際は、生成されたものをそのまま信じるのではなく、実際の挙動や差分を検証する仕組みづくりの重要性が分かります。"
+    ]
+  },
+  "body": "モデルには「Sarashina3.2 mini thinking」を使い、ゲーム本体のコードをすべてAIに書かせて、ブラウザーで直接遊べる単一のHTMLにしています。敵を3発で倒せるゲームが完成した一方、文法ミスや機能の欠落を防ぐには、部分ごとのコード修正とブラウザーでの動作確認が必要でした。\n\n## SarashinaになでしこでFPS（1人称視点のシューティングゲーム）を書かせる試み\n\nSB Intuitionsは2026年10月に「sarashina.ai」をローンチしました。今回の検証では「Sarashina3.2 mini thinking」を使用しています。Sarashinaは日本語に強く、なでしこは日本語でプログラミングができるため、「壁を描いて」「敵を出して」と指示すればそのままコードが出てくるのではないかという仮説のもとで進められました。\n\n目標は本家の完全移植ではなく、Wolfenstein 3D的なレイキャスティング方式を用いた疑似3DのFPS（1人称視点のシューティングゲーム）です。ゲームの実行には「wnako3.js v3.8.12」をCDN（コンテンツ配信ネットワーク）経由で読み込み、壁での衝突判定、敵AI（敵の行動を決める仕組み）、射撃、武器、HP（体力）、当たり判定などを実装しました。\n\n## 序盤の順調な進行と見えてきた課題\n\n開発の序盤は、壁や床の天井の描画から始まり、移動や回転、敵のHPや弾薬の管理まで比較的スムーズに進みました。スペースキーで3回撃つと敵のHP（体力）が0になって撃破できるなど、日本語での説明をゲーム処理へ組み立てる能力の高さが確認されています。\n\n一方で、なでしこ固有の文法や細かいルールではつまずく場面も見られました。例えば、キー入力の判定で日常の日本語に近い表現を書いてしまい、期待した比較にならないケースがありました。日本語の意味を理解していても、プログラミング言語としての厳密な文法を安定して出力するには限界があり、ブラウザ上での実際の挙動による検検が必要でした。\n\n## 差分管理と検証による安定化\n\n開発が進むにつれて、新しい機能（ドアの追加など）を入れようとすると既存の敵や銃の詳細な実装が消えてしまう問題が発生しました。これを解決するため、ファイル全体を毎回答えさせる方式から、必要な部分だけを「find」と「replace」で置き換える局所的な差分管理へと運用を変更しています。\n\n同じモデルのままでも、局所生成と差分ゲートにすることで開発はかなり安定しました。最終的な操作は、移動がW/A/S/Dキー、射撃がSpaceキー、リロードがRキー、Eキーでドアを開けられるようになり、検証でも正常な動作が確認されています。\n\n## 文法や既存機能を確かめながら作りたい人に向く検証です\n\n- なでしこでゲームを作りたい人は、日本語の指示からゲームの処理を組み立てられても、文法ミスや意図しない動作がないかをブラウザーで確かめる必要があります。\n- 既存のコードを残して機能を追加したい人は、記事の検証で効果があった、必要な部分だけの置換と差分確認が参考になります。\n\n## 公開ソースコードはGitHubで確認できます\n\n実際に遊びたい人は、[公開されたソースコード](https://github.com/telmin/nadeshiko3-doom-like-fps)を確認してください。HTMLをブラウザーで開いて遊べますが、実行エンジンをCDNから読み込むため、インターネット接続が必要です。",
+  "easy": "## ひとことで言うと\n\nSB Intuitionsの国産生成AI「Sarashina」を使い、日本語だけでプログラムを書ける「なでしこ」でDOOM風のシューティングゲームを作る検証実験が公開されました。日本語の指示からゲームの仕組みを作ることはできましたが、正確に動かすには細かな修正や検証が必要でした。\n\n## 日本語AIと日本語プログラミングの組み合わせ\n\nSB Intuitionsのテックブログによると、2026年10月にローンチされた「Sarashina.ai」のモデル「Sarashina3.2 mini thinking」を使用しています。ゲーム本体のコードはすべてAIに書かせ、ブラウザで直接遊べる単一のHTMLとして構築する試みです。\n\n序盤は壁や床の描画、移動や射撃、敵の追跡AIなどが順調に実装されました。しかし、なでしこ独自の文法や大文字・小文字の判定、既存のコードを消さずに維持する点では、AIの自己申告通りにいかない部分もありました。最終的には生成と検証を分け、必要な部分だけを置き換える差分管理を取り入れることで、遊べるゲームが完成しています。",
+  "channel": "SB Intuitions テックブログ",
+  "channelId": "",
+  "channelSlug": "sbintuitions-blog",
+  "genre": "AI・テクノロジー",
+  "genreSlug": "ai",
+  "disclaimer": "本記事は公式発表の文章をもとにAIが要約・解説して自動生成したものです。誤りが含まれる可能性があるため、正確な仕様・料金は公式発表をご確認ください。",
+  "videoId": "",
+  "videoUrl": "",
+  "videoTitle": "日本語に強いLLMなら、なでしこでDOOM風FPSも書けるのか？",
+  "publishedAt": "2026-12-01T03:36:20+00:00",
+  "generatedAt": "2026-12-01T16:03:21.236237+00:00",
+  "thumbnail": "https://ai-tech-express.jp/img/sarashina-nadeshiko-fps-doom-a5faa7d2.jpg",
+  "model": "gemini-3.5-flash-lite",
+  "affiliates": [],
+  "newsType": "product",
+  "faq": [
+    {
+      "q": "Sarashinaとなでしこを使ったFPSのコードはどこで見られますか？",
+      "a": "SB Intuitionsのテックブログ内で、実装されたソースコードが公開されています。"
+    },
+    {
+      "q": "ゲームの実行には何が必要ですか？",
+      "a": "なでしこ実行エンジンのCDN読み込みを行うため、インターネット接続環境とブラウザが必要です。"
+    }
+  ],
+  "todayActions": [
+    "公開HTMLをブラウザーで動かし、CDN読み込みと操作後の挙動を確かめる",
+    "既存のなでしこコードに機能を足す前に、置換の停止条件を記事で確認する"
+  ],
+  "qualityBar": {
+    "score": 6,
+    "missing": [
+      5,
+      6
+    ],
+    "notes": {
+      "5": "することは書いてあるが、どこで（窓口・ページ）・いつまでが無い",
+      "6": "言い換えの無い略語（SB）"
+    },
+    "checkedAt": "2026-12-01T16:06:20+00:00",
+    "before": [
+      1,
+      3,
+      5,
+      6
+    ],
+    "repaired": true
+  },
+  "qualityScore": 98,
+  "sourcePublishedAt": "2026-12-01T03:36:20+00:00",
+  "detectedAt": "2026-12-01T15:51:07+00:00",
+  "originalTitle": "国産AI「Sarashina」になでしこでDOOM風FPSを作らせた話　日本語プログラミングの実力と検証の壁",
+  "titleStyle": "2026-11-03",
+  "layout": "noir",
+  "summaryLine": "SB Intuitionsの国産AI「Sarashina」を使い、日本語プログラミング言語「なでしこ」でDOOM風の疑似3Dシューティングゲームを作成する検証結果が公開されました。",
+  "insight": [
+    {
+      "text": "find と replace による置換では、find が1か所だけに一致しない場合、ファイルを変更せず停止する条件を設けていました。複数箇所への誤った書き換えを避けるための安全策です。",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/12/01/123620"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "公開ソースコード（GitHub）",
+      "url": "https://github.com/telmin/nadeshiko3-doom-like-fps",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/12/01/123620",
+      "note": "HTMLをブラウザーで開いて遊べます。CDNから実行エンジンを読むため、インターネット接続が必要です。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "公開HTMLをブラウザーで動かし、CDN読み込みと操作後の挙動を確かめる",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/12/01/123620",
+      "steps": [
+        "公開ソースコードを開く",
+        "HTMLをブラウザーで開く",
+        "インターネット接続を用意する",
+        "移動や射撃後の動きを確かめる"
+      ],
+      "url": "https://github.com/telmin/nadeshiko3-doom-like-fps"
+    },
+    {
+      "action": "既存のなでしこコードに機能を足す前に、置換の停止条件を記事で確認する",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/12/01/123620",
+      "steps": [
+        "記事を開く",
+        "find と replace の変更条件を読む",
+        "find が1か所でなければ変更せず停止する条件を確認する"
+      ],
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/01/123620"
+    }
+  ],
+  "cause": {
+    "text": "日本語に強いSarashinaと、日本語でプログラミングできるなでしこを組み合わせれば、ゲームの処理を作れるのではないかという仮説から検証が始まりました。ただし、なでしこ固有の文法や既存コードの維持は別の課題で、生成と検証を分ける必要がありました。",
+    "status": "background",
+    "source": "https://www.sbintuitions.co.jp/blog/entry/2026/12/01/123620"
+  },
+  "worries": [
+    {
+      "q": "AIが「できました」と言ったら、そのまま使って大丈夫？",
+      "a": "記事では、生成AIの「動きました」というメッセージは検証の証拠にならないとしています。コンソールや構文エラー、Canvasへの描画、キー入力後の位置や射撃後の弾薬・敵HPなどを実行結果で確認しました。",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/12/01/123620",
+      "action": "ブラウザーで実行し、コンソールや構文エラー、操作後の位置・HP・弾薬を確かめる。"
+    },
+    {
+      "q": "機能を足したら、前からあった敵や銃が消えることは？",
+      "a": "記事では、ドアを追加した際に敵の頭・胴体・手足と銃の詳細な実装が大量に消えました。その後、全文を生成させる方式から必要な部分だけの置換へ変更し、差分も確認しています。",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/12/01/123620",
+      "action": "機能追加後は、変更箇所だけでなく敵や銃など既存の実装が残っているか差分を確認する。"
+    },
+    {
+      "q": "敵に照準が重なっているのに倒せないことはある？",
+      "a": "あります。検証中は当たり判定が敵中心の左右2px以内で、見た目の敵に照準が重なっても外れる場合がありました。表示幅に合わせて修正後は、敵HPが3から2、1、0となり撃破できました。",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/12/01/123620",
+      "action": "敵の中央だけでなく左右にも照準をずらして撃ち、弾薬と敵HPが減るか確認する。"
+    },
+    {
+      "q": "公開されたHTMLはインターネット接続なしでも遊べる？",
+      "a": "記事では、HTMLをブラウザーで開いて遊べる一方、ゲームの実行エンジンをCDNから読み込むためインターネット接続が必要としています。",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/12/01/123620",
+      "action": "公開HTMLを試す前にインターネット接続を用意し、ブラウザーで開いて動作を確かめる。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "機能追加は全文生成と部分置換、どちらがよい？",
+      "situation": "既存の敵や銃を残して機能を足したい",
+      "recommend": "部分置換を検討する",
+      "reason": "記事では全文生成で敵や銃の実装が消えたため、必要な箇所だけを置換する方法に変更しました。findが1か所だけに一致しなければ変更せず停止する条件も設け、開発が安定したとしています。",
+      "source": "https://www.sbintuitions.co.jp/blog/entry/2026/12/01/123620"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "置換が一致しなければファイルを止める",
+    "cause": "日本語の指示だけでは完成しない理由",
+    "steps": "AIの出力は実ブラウザーで確かめる",
+    "desk": "コードと遊べるHTMLを確認する",
+    "worries": "ゲームの動作やコードで気になること",
+    "guide": "機能追加は全文生成か部分置換か"
+  },
+  "depthAt": "2026-12-01T16:07:23+00:00",
+  "bodyImages": [
+    {
+      "src": "https://ai-tech-express.jp/img/sarashina-nadeshiko-fps-doom-fig1-25bc05bc.jpg",
+      "width": 1200,
+      "height": 675,
+      "kind": "dense",
+      "credit": "SB Intuitions テック",
+      "sourceUrl": "https://www.sbintuitions.co.jp/blog/entry/2026/12/01/123620",
+      "original": "https://cdn.image.st-hatena.com/image/scale/81c7dd2f76ce6d0d30ecf0a6c59f8026a141e3a7/backend=imagemagick;version=1;width=1300/https%3A%2F%2Fcdn-ak.f.st-hatena.com%2Fimages%2Ffotolife%2Ft%2Ftelmin_orca%2F20261201%2F20261201133543.png"
+    },
+    {
+      "src": "https://ai-tech-express.jp/img/sarashina-nadeshiko-fps-doom-fig2-d53c8150.jpg",
+      "width": 1200,
+      "height": 675,
+      "kind": "dense",
+      "credit": "SB Intuitions テック",
+      "sourceUrl": "https://www.sbintuitions.co.jp/blog/entry/2026/12/01/123620",
+      "original": "https://cdn-ak.f.st-hatena.com/images/fotolife/t/telmin_orca/20261201/20261201133543.png"
+    }
+  ],
+  "imageCredit": {
+    "kind": "official",
+    "org": "SB Intuitions テック",
+    "provider": "SB Intuitions テックブログ",
+    "sourceUrl": "https://www.sbintuitions.co.jp/blog/entry/2026/12/01/123620",
+    "original": "https://cdn-ak.f.st-hatena.com/images/fotolife/t/telmin_orca/20261201/20261201133359.png",
+    "width": 1200,
+    "height": 675,
+    "at": "2026-12-01T16:08:48+00:00"
+  },
+  "heroOk": true,
+  "imageFocus": {
+    "x": 0.497,
+    "y": 0.5,
+    "box": [
+      0.2,
+      0.094,
+      0.794,
+      0.906
+    ],
+    "ar": 1.7778,
+    "src": "https://ai-tech-express.jp/img/sarashina-nadeshiko-fps-doom-a5faa7d2.jpg"
+  },
+  "discoverCandidate": true
+}
