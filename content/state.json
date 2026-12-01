@@ -19458,19 +19458,6 @@
       "skipped": true,
       "url": "https://sportiva.shueisha.co.jp/clm/football/jfootball/2026/11/16/u21pk/?page=2"
     },
-    "b731023ee6b46451": {
-      "at": "2026-11-17T06:25:40.201116+00:00",
-      "costUsd": 0.0112,
-      "intent": "query",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "recall",
-      "score": 92,
-      "section": "business",
-      "slug": "mitsubishi-fuso-canter-recall-meter",
-      "url": "http://www.mlit.go.jp/report/press/jidosha08_hh_005890.html"
-    },
     "b75e3b89aacd397b": {
       "at": "2026-11-30T08:29:34.288815+00:00",
       "reason": "dedupe: 見出しが類似（0.62）: 航空輸送統計速報（令和8年9月分）",
@@ -21435,6 +21422,21 @@
       "reason": "prefilter: 価値の薄いお知らせ（受賞）",
       "skipped": true,
       "url": "https://www.nii.ac.jp/news/award/2026/1112.html"
+    },
+    "d8bdba76930ddadb": {
+      "at": "2026-12-01T06:30:32.864283+00:00",
+      "axisPass": true,
+      "costUsd": 0.0086,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "jtn-map-tokibo-toshokan-data-leak",
+      "url": "https://xn--lcss68alvlysfomtekv.com/oshirase_20261201.html"
     },
     "d8c8d359d48e2a0f": {
       "at": "2026-11-18T04:11:17.897640+00:00",
@@ -24989,14 +24991,6 @@
       "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036091&screenkbn=01",
       "writer": "muse"
     },
-    "muse-9c9bbc836a": {
-      "at": "2026-11-17T06:23:02.523287+00:00",
-      "mix": "money",
-      "score": 91,
-      "slug": "hokuriku-power-dec-2026-fuel-adjustment",
-      "url": "https://www.rikuden.co.jp/press/attach/26102902.pdf",
-      "writer": "muse"
-    },
     "muse-9d262b12ab": {
       "at": "2026-11-23T03:28:21.219319+00:00",
       "mix": "money",
@@ -25465,59 +25459,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-11-30T01:14:20.208485+00:00",
-      "attempt": 1,
-      "id": "ef8f41a651bf0c0e",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "タイトル「auとUQ mobile、Netflix・Apple Musicの料金プランを2027年6月改定へ」→6月に改定されるApple Musicのセット料金プランはau料金プランで、個別加入のApple Musicは2026年11月に改定済みのため、UQ mobileのApple Music料金も6月に改定される",
-        "「ベーシックプランを利用している人は、2027年6月30日での自動解約や自動での広告つきスタンダードへの切り替えが発生」→個別加入のベーシックは6月30日に自動解約となり、広告つきスタンダードへの変更はセットのau料金プランでベーシックを利用中の場合です。対象を区別せず、個別加入者も自動で切り替わるように読めます。"
-      ],
-      "readability": {
-        "avg_paragraph": 107.9,
-        "avg_sentence": 59.6,
-        "long_share": 0.552,
-        "max_paragraph": 237,
-        "paragraphs": 16,
-        "sentences": 29
-      },
-      "score": 76,
-      "source": "kddi-news",
-      "title": "各種エンタメコンテンツがセットになった料金プランの改定について",
-      "warnings": [
-        "見出しが49字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（UQ）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-30T01:15:13.619614+00:00",
-      "attempt": 1,
-      "id": "ef8f41a651bf0c0e",
-      "kind": "broad",
-      "model": "strike:本文 2 文・仕事・お金の欄",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 98.6,
-        "avg_sentence": 58.4,
-        "long_share": 0.519,
-        "max_paragraph": 237,
-        "paragraphs": 16,
-        "sentences": 27
-      },
-      "score": 100,
-      "source": "kddi-news",
-      "title": "各種エンタメコンテンツがセットになった料金プランの改定について",
-      "warnings": [
-        "見出しが47字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（UQ）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-11-30T01:15:47.206487+00:00",
@@ -32992,6 +32933,58 @@
       "title": "Apple partnerships expand access to news content in Siri AI responses",
       "warnings": [
         "初めて出たところで言い換えていない略語（AP・BBC・CNN）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-01T06:29:31.170186+00:00",
+      "attempt": 1,
+      "id": "d8bdba76930ddadb",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「登録していない人には、何も変わりません」→ 元記事は未登録者への影響を説明しておらず、影響がないと断定する根拠がありません。",
+        "「含まれないもの｜登記情報の取得履歴（漏洩は確認されていません）」→ 元記事は11月30日時点の調査で漏洩を確認していないと述べているだけで、漏洩対象から除外されたと確定したわけではありません。",
+        "「平日9時〜17時」→ 受付時間は「土日祝を除く」とされており、平日でも祝日は受付対象外です。"
+      ],
+      "readability": {
+        "avg_paragraph": 59.8,
+        "avg_sentence": 35.2,
+        "long_share": 0.176,
+        "max_paragraph": 99,
+        "paragraphs": 10,
+        "sentences": 17
+      },
+      "score": 82,
+      "source": "fast",
+      "title": "JTNマップの情報流出に関するお知らせ",
+      "warnings": [
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（JTN）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-01T06:30:25.013840+00:00",
+      "attempt": 1,
+      "id": "d8bdba76930ddadb",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 48.1,
+        "avg_sentence": 34.4,
+        "long_share": 0.143,
+        "max_paragraph": 99,
+        "paragraphs": 10,
+        "sentences": 14
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "JTNマップの情報流出に関するお知らせ",
+      "warnings": [
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（JTN）"
       ]
     }
   ],
