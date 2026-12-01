@@ -552,7 +552,7 @@
     "17e7a48f67b3b4dbee3f46d42a805c63504b02aa": 2,
     "17fb1e7ea497fd82ea5f820838ef2c4da47575bc": 2,
     "1801da661da9fbd7ddea4567136cbdf0f2d0c66f": 2,
-    "1812e6348e95731cd296751057d194a1637750ca": 1,
+    "1812e6348e95731cd296751057d194a1637750ca": 2,
     "181bb30f0e05e58b65ad22b31a290345935850b7": 2,
     "182242629ba2e59e7f478c112e2937df238d2f7e": 2,
     "1824245482cb3e53b7e006f011dbce4e36cb95c1": 2,
@@ -2513,7 +2513,7 @@
     "7c276630dbdd64d3fb45b57ff6c3eb90770001cd": 2,
     "7c34e33d03857498302dd4290e5eead956f35ed6": 2,
     "7c3c1c5a1b3cf92fccadfee54dd5ea3673f9fcf0": 2,
-    "7c52d116e080e2115c6c01d4279d24c4830ca56f": 1,
+    "7c52d116e080e2115c6c01d4279d24c4830ca56f": 2,
     "7c67b37e4b79d5f0fa9b14d838c7fbfc89cb6812": 2,
     "7c719b415ac4c6fc01f00764711097a6b0b527c1": 2,
     "7c967bad1fa7e0a61099ddd29b417ac9d385dbf0": 2,
@@ -2789,6 +2789,7 @@
     "8b1379b45040ddbf8d0d02b4f65169fafcea7ae9": 2,
     "8b1b5a0723fbf155a1170d9c4005b102a750ffd9": 2,
     "8b216399765604c31f9feb2218dff2512b33c90b": 2,
+    "8b2cfab0a6fe607c748b923e4daa794a12af11e6": 1,
     "8b2ff7fc8542fff85cd9113d91c8bb1036dcbcc8": 2,
     "8b404394ed64cd66185e950974fcfff23f191b93": 2,
     "8b416dcfa8400f993fba26b2e8a07096284eee7b": 2,
@@ -8718,19 +8719,6 @@
       "slug": "meiji-price-hike-2027",
       "url": "https://www.meiji.co.jp/corporate/pressrelease/2026/11_05/index.html?link=rss"
     },
-    "01dbd0dccb71b365": {
-      "at": "2026-11-17T22:55:21.445670+00:00",
-      "costUsd": 0.0055,
-      "intent": "breaking",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "breach",
-      "score": 96,
-      "section": "public",
-      "slug": "chocozap-rizap-karte-data-leak",
-      "url": "https://chocozap.jp/info/25114"
-    },
     "01dda081ff0c6067": {
       "at": "2026-11-18T16:17:37.066797+00:00",
       "costUsd": 0.0068,
@@ -11399,6 +11387,20 @@
       "reason": "国債市場特別参加者会合の開催日程のみで、読者の日常や取引に直接影響する新制度やサービスではないため",
       "skipped": true,
       "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/press_release/261124.html"
+    },
+    "2eaf864635068467": {
+      "at": "2026-12-01T23:05:57.171740+00:00",
+      "costUsd": 0.0148,
+      "intent": "neutral",
+      "kind": "trend",
+      "mix": "",
+      "model": "gemini-3.5-flash-lite",
+      "score": 98,
+      "section": "sports",
+      "slug": "softbank-yamakawa-protect-morishita",
+      "trendKeyword": "ソフトバンク プロテクト漏れ",
+      "trendLane": true,
+      "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/2630d5dab4b3f719c23927ef97c29087f6c65aa2dedc383e9e5c50a46c182e28"
     },
     "2ee397cda6fe97e2": {
       "at": "2026-11-28T15:33:04.513526+00:00",
@@ -20212,6 +20214,12 @@
       "skipped": true,
       "url": "https://news.yahoo.co.jp/articles/8659a49e560ff52897f4e70278182547b34118de"
     },
+    "c21fca3d66c67963c2eaed6e7557eb79c78eeb00": {
+      "at": "2026-12-01T23:05:57.171986+00:00",
+      "reason": "trend: 公式の発表で記事にした（softbank-yamakawa-protect-morishita）",
+      "skipped": true,
+      "url": "https://news.yahoo.co.jp/articles/f2b65f1fb2a832688f6b613ccc41fc4c4eac39e9"
+    },
     "c223500561e618535582211efae6681778d7d95f": {
       "at": "2026-11-20T21:36:49.693909+00:00",
       "reason": "trend: 公式の発表で記事にした（mhlw-kaigobukai-139th）",
@@ -20508,12 +20516,6 @@
       "reason": "trend: 重複: 同じ言葉の記事がある（emperor-cup-empress-cup-final-national-stadium）",
       "skipped": true,
       "url": "https://news.yahoo.co.jp/articles/4b423934d59a18f25a10a3a8773c09b045951b40"
-    },
-    "c6c361c53bc4ce2d": {
-      "at": "2026-11-17T22:51:44.421123+00:00",
-      "reason": "review: AdSense の審査の期間は海外の AI の発表を自動で記事にしない（速報だけ。scripts/news_mix.py review_ai_blocks）",
-      "skipped": true,
-      "url": "https://openai.com/index/introducing-chatgpt-for-sales"
     },
     "c6cc9febc5a54788": {
       "at": "2026-11-27T02:50:00.217938+00:00",
@@ -25475,76 +25477,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-11-30T08:29:33.765348+00:00",
-      "attempt": 1,
-      "id": "be04a5728fce23e5",
-      "kind": "broad",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 63.7,
-        "avg_sentence": 30.6,
-        "long_share": 0.0,
-        "max_paragraph": 112,
-        "paragraphs": 12,
-        "sentences": 25
-      },
-      "score": 100,
-      "source": "mlit-press",
-      "title": "航空輸送統計速報（令和8年9月分）",
-      "warnings": [
-        "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-30T08:30:36.145889+00:00",
-      "attempt": 1,
-      "id": "41453596d35091f2",
-      "kind": "broad",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 59.7,
-        "avg_sentence": 34.6,
-        "long_share": 0.053,
-        "max_paragraph": 98,
-        "paragraphs": 11,
-        "sentences": 19
-      },
-      "score": 100,
-      "source": "mlit-press",
-      "title": "法人取引量指数 令和８年８月分を公表（試験運用）～全国において、前月比2.8％減少～"
-    },
-    {
-      "accepted": false,
-      "at": "2026-11-30T08:46:29.326586+00:00",
-      "attempt": 1,
-      "id": "465f54e2f5580991",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「対する補助率は4分の5(80%」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 100.6,
-        "avg_sentence": 50.3,
-        "long_share": 0.167,
-        "max_paragraph": 136,
-        "paragraphs": 9,
-        "sentences": 18
-      },
-      "score": null,
-      "source": "soumu",
-      "title": "令和7年度補正予算「海底ケーブル等の地方分散によるデジタルインフラ強靱化事業」に係る基金設置法人による間接補助事業者の採択",
-      "warnings": [
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（CIAJ）",
-        "読みやすさ: 文が長い（1文の平均 50.3字・60字超の文が 17% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-11-30T08:48:58.409933+00:00",
@@ -33110,6 +33042,83 @@
         "見出しが56字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（GK・FP・FC）",
         "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-01T23:04:48.198689+00:00",
+      "attempt": 1,
+      "id": "2eaf864635068467",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [
+        "かんたん版の「広島へのFA移籍が決まった森下暢仁選手」→ 森下選手の移籍先は広島ではなくソフトバンクで、移籍の向きを取り違えています。",
+        "「高額な年俸を負担してまで他球団が獲得しないと踏み」→ 元記事の球界OBの見立ては「広島は獲得しないだろう」というもので、対象を他球団全般に広げています。"
+      ],
+      "readability": {
+        "avg_paragraph": 142.8,
+        "avg_sentence": 77.9,
+        "long_share": 0.818,
+        "max_paragraph": 222,
+        "paragraphs": 6,
+        "sentences": 11
+      },
+      "score": 78,
+      "source": "radar-official",
+      "title": "山川穂高関連ニュース｜dメニューニュース（NTTドコモ）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（FA）",
+        "読みやすさ: 文が長い（1文の平均 77.9字・60字超の文が 82% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 142.8字・最長 222字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-01T23:05:25.135710+00:00",
+      "attempt": 1,
+      "id": "2eaf864635068467",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 144.3,
+        "avg_sentence": 78.7,
+        "long_share": 0.818,
+        "max_paragraph": 229,
+        "paragraphs": 6,
+        "sentences": 11
+      },
+      "score": 98,
+      "source": "radar-official",
+      "title": "山川穂高関連ニュース｜dメニューニュース（NTTドコモ）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（FA）",
+        "読みやすさ: 文が長い（1文の平均 78.7字・60字超の文が 82% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 144.3字・最長 229字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-01T23:05:51.657689+00:00",
+      "attempt": 0,
+      "id": "2eaf864635068467",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 102.6,
+        "avg_sentence": 45.6,
+        "long_share": 0.222,
+        "max_paragraph": 201,
+        "paragraphs": 8,
+        "sentences": 18
+      },
+      "score": 98,
+      "source": "radar-official",
+      "title": "山川穂高関連ニュース｜dメニューニュース（NTTドコモ）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（FA）",
+        "読みやすさ: 文が長い（1文の平均 45.6字・60字超の文が 22% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
