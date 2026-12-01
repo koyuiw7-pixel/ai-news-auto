@@ -1,0 +1,220 @@
+{
+  "slug": "database-center-agent-assessments-cloud-sql",
+  "sourceType": "web",
+  "sourceUrl": "https://cloud.google.com/blog/ja/products/databases/database-center-assessments-for-cloud-sql-for-postgresql/",
+  "sourceName": "Google Cloud 公式ブログ（日本）",
+  "title": "「Cloud SQL for PostgreSQL」3種類の変更を本番前に検証　評価機能を追加",
+  "seoTitle": "Database Centerのエージェント評価：使い方と仕組み",
+  "threadsPost": "Cloud SQL利用者へ、変更前の検証方法です。\n\nCloud SQL for PostgreSQL向けに、評価機能がプレビュー提供されました。\nクローン環境で試験を自動実行し、本番に影響せず性能を確認できます。\n\n本番環境への変更前、どんな方法で性能を確かめていますか？",
+  "threadsHook": "callout",
+  "threadsQuestions": [
+    {
+      "pattern": "plain",
+      "question": "本番環境の変更テスト、普段はどのように進めていますか？"
+    },
+    {
+      "pattern": "ab",
+      "question": "事前の性能テストは、専用の環境を自分で作りますか、それとも自動化ツールを使いますか？"
+    }
+  ],
+  "threadsStyle": 3,
+  "writingVoice": "senpai",
+  "lede": "Cloud SQL for PostgreSQLを運用するデータベース管理者向けに、Google Cloudは12月1日、データベース センターの評価機能（プレビュー版）を発表しました。マシンのアップグレード、エディションのアップグレード、データキャッシュの有効化という3種類の変更を、クローン環境で本番適用前にテストできます。評価機能は発表時点でGoogle Cloud コンソールから利用できます。",
+  "description": "Google CloudはCloud SQL for PostgreSQL向けデータベース センターにエージェント評価機能を追加しました。本番環境のクローン上で合成ベンチマークを自動実行し、変更の影響を事前に検証できます。",
+  "keywords": [
+    "Database Center",
+    "Cloud SQL for PostgreSQL",
+    "エージェント評価",
+    "Google Cloud",
+    "ベンチマーク",
+    "プレビュー版"
+  ],
+  "tags": [
+    "AI",
+    "データベース",
+    "Google Cloud",
+    "PostgreSQL",
+    "クラウド"
+  ],
+  "highlights": [
+    "Cloud SQL for PostgreSQLの推奨事項を検証するエージェント評価機能がプレビュー版で提供されました。",
+    "クローン環境上で合成ベンチマークを自動実行し、本番環境に影響を与えずに性能の変化を確認できます。",
+    "マシンのアップグレードやデータキャッシュの有効化など3種類のアップデートに対応しています。"
+  ],
+  "timetable": [],
+  "verdict": {
+    "status": "limited",
+    "japan": "ok",
+    "price": "Google Cloud従量課金",
+    "free": false,
+    "audience": "データベース管理者",
+    "take": "Cloud SQL for PostgreSQLを利用している管理者は、データベース センターのコンソールから影響評価機能を試してみるとよいでしょう。",
+    "judgedAt": "2026-12-01T17:11:26.516743+00:00"
+  },
+  "workMoney": {
+    "relevance": "high",
+    "points": [
+      "データベース管理者は、本番環境を停止することなく構成変更の効果を事前に検証できます。",
+      "マシンのアップグレードやデータキャッシュの有効化がパフォーマンスに与える影響を指標で確認できます。",
+      "評価をキャンセルまたは中断した場合、または評価が失敗した場合は、クローンを手動で削除して継続的な課金を回避する必要があります。"
+    ]
+  },
+  "body": "Cloud SQL for PostgreSQLを運用するデータベース管理者は、本番適用前にクローン環境で評価できます。対象は、マシンのアップグレード、エディションのアップグレード、データキャッシュの有効化の3種類です。\n\nGoogle Cloudは12月1日、データベース センターの評価機能（プレビュー版）を発表しました。評価機能はGoogle Cloud コンソールから利用できます（Google Cloud公式ブログ、2026年12月1日）。\n\nデータベース センターは、データベース フリート全体を一元的に把握できるAIを活用したダッシュボードです（Database Center の概要、2026年12月2日確認）。今回追加された評価機能は、クローン作成したインスタンス上で動作します。\n\nこの機能は、分離された合成ベンチマークを自動実行するエージェントワークフローです。本番環境に変更を加える前に、パフォーマンス向上の見込みを検証できます。\n\n### 評価ワークフローによる自動化の仕組み\n\n手動のベンチマークプロセスでは、専用環境の構築やトラフィックのシミュレーションが必要でした。変更前後のレイテンシやリソース飽和度の測定などにも、多くの時間とエンジニアリング作業が必要でした。\n\n新しい評価機能では、データベース センターでサポート対象の推奨事項の項目を選ぶだけです。一連のプロセスが自動で処理されます。\n\n評価ワークフローの具体的なステップは以下の通りです。\n\n- 計画の作成: 対象インスタンスに合わせた合成ベンチマークのテスト計画を生成します。自然言語のプロンプトでパラメータを微調整できます。\n- 安全な分離: プライマリインスタンスのクローンを作成します。本番環境のリソースや実際のトラフィックに影響を与えずに実行します。\n- ベースライン測定: クローン環境に対して合成ワークロードを自動実行します。変更前のパフォーマンス指標を取得します。\n- 変更の適用: 選択した推奨事項に従って、クローン環境を変更します。\n- 比較レポートの作成: ベンチマークを再実行します。トランザクションスループットや平均レイテンシなどの指標を比較したレポートを生成します。\n\n### 初期サポートと利用時の注意点\n\nプレビュー期間中は、Cloud SQL for PostgreSQLの3種類のアップデートについて自動評価を実行できます。マシンのアップグレードによるvCPUやメモリへの影響確認に対応しています。\n\nEnterpriseおよびEnterprise Plusのエディション間での比較も可能です。さらに、Enterprise Plusインスタンスにおけるデータキャッシュ有効化の評価にも対応しています。\n\n評価プランの結果とクローンに必要なリソースは、削除されるまで48時間利用できます。ただし、リソースは削除されるまで課金されます。\n\n評価ワークフローが完了すると、クローンは自動削除されます。評価をキャンセルまたは中断した場合、または評価が失敗した場合は、クローンを手動で削除して継続的な課金を回避する必要があります（データベース センターで Cloud SQL の推奨事項を評価する、2026年12月2日確認）。\n\n## Cloud SQL for PostgreSQLで3種類の変更を検討中なら評価を作成\n\n- マシンをアップグレードする場合、vCPUやメモリの割り当てを増やした影響を評価できます。\n- EnterpriseとEnterprise Plus間のアップグレードでは、パフォーマンス指標を比較できます。\n- Enterprise Plusでデータキャッシュを有効にする場合、読み取りレイテンシへの影響を評価できます。\n\n評価するには、Google Cloud コンソールのデータベース センターで、対象の推奨事項から「影響を評価」を選びます。手順は[評価を作成する手順ガイド](https://docs.cloud.google.com/database-center/docs/assessments)で確認できます。\n\n## まだ分からないこと\n\n- Cloud SQL for PostgreSQL以外のデータベースエンジンへの評価機能の対応時期や計画はまだ発表されていません。",
+  "easy": "## ひとことで言うと\n\nGoogle Cloudは、データベースの構成変更がパフォーマンスに与える影響を本番環境のクローン上で自動検証できる「評価機能」をプレビュー版として公開しました。\n\nこれまではステージング環境の手動構築に時間と手間がかかっていましたが、データベース センターから簡単な操作で合成ベンチマークを実行し、レイテンシやスループットの変化を事前に確認できるようになりました。",
+  "channel": "Google Cloud 公式ブログ（日本）",
+  "channelId": "",
+  "channelSlug": "google-cloud-blog-ja",
+  "genre": "AI・テクノロジー",
+  "genreSlug": "ai",
+  "disclaimer": "本記事は公式発表の文章をもとにAIが要約・解説して自動生成したものです。誤りが含まれる可能性があるため、正確な仕様・料金は公式発表をご確認ください。",
+  "videoId": "",
+  "videoUrl": "",
+  "videoTitle": "変更を迅速にテスト: データベース センターにエージェント評価を導入",
+  "publishedAt": "2026-12-01T02:10:00+00:00",
+  "generatedAt": "2026-12-01T17:11:26.516734+00:00",
+  "thumbnail": "https://ai-tech-express.jp/img/database-center-agent-assessments-cloud-sql-figure-ccf44a81.jpg",
+  "model": "gemini-3.5-flash-lite",
+  "affiliates": [],
+  "newsType": "product",
+  "faq": [
+    {
+      "q": "データベース センターの評価機能はどのデータベースで利用できますか？",
+      "a": "プレビュー版の評価機能は、Cloud SQL for PostgreSQLのインスタンスでのみ使用できます。"
+    },
+    {
+      "q": "評価に使用したクローンインスタンスはどうなりますか？",
+      "a": "評価が完了すると一時的なクローンは自動的に削除されます。ただし、評価を途中でキャンセルや中断した場合は、手動で削除する必要があります。"
+    }
+  ],
+  "todayActions": [
+    "サポート対象の推奨事項から評価を作り、クローン環境で変更の影響を試す。",
+    "評価計画の条件をワークロードに合わせ、比較レポートで指標を確認する。"
+  ],
+  "qualityBar": {
+    "score": 6,
+    "missing": [
+      1,
+      5
+    ],
+    "notes": {
+      "1": "最初の3行にだれにが無い",
+      "5": "することは書いてあるが、どこで（窓口・ページ）・いつまでが無い"
+    },
+    "checkedAt": "2026-12-01T17:13:52+00:00",
+    "before": [
+      1,
+      3,
+      5
+    ],
+    "repaired": true
+  },
+  "qualityScore": 100,
+  "sourcePublishedAt": "2026-12-01T02:10:00+00:00",
+  "detectedAt": "2026-12-01T17:01:01+00:00",
+  "originalTitle": "Cloud SQLの推奨事項を本番前に検証　データベースセンターに評価機能が追加",
+  "titleStyle": "2026-11-03",
+  "layout": "noir",
+  "summaryLine": "Cloud SQL for PostgreSQLの推奨事項を検証するエージェント評価機能がプレビュー版で提供されました。",
+  "sectionsPolishedAt": "2026-12-01T17:14:15+00:00",
+  "insight": [
+    {
+      "text": "評価計画では、クライアント接続数、トランザクション数、クエリモード、ベンチマーク期間を自然言語の指示で調整できます。対象ワークロードに合わせて試験条件を変えられます。",
+      "source": "https://cloud.google.com/blog/ja/products/databases/database-center-assessments-for-cloud-sql-for-postgresql/"
+    },
+    {
+      "text": "比較レポートでは、トランザクションスループットや平均レイテンシに加え、CPU使用率とメモリ使用量も変更前後で確認できます。",
+      "source": "https://cloud.google.com/blog/ja/products/databases/database-center-assessments-for-cloud-sql-for-postgresql/"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "評価を作成",
+      "url": "https://docs.cloud.google.com/database-center/docs/assessments",
+      "source": "https://cloud.google.com/blog/ja/products/databases/database-center-assessments-for-cloud-sql-for-postgresql/",
+      "howTo": [
+        "Google Cloud コンソール",
+        "データベース センター",
+        "サポート対象の推奨事項",
+        "影響を評価"
+      ]
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "サポート対象の推奨事項から評価を作り、クローン環境で変更の影響を試す。",
+      "source": "https://cloud.google.com/blog/ja/products/databases/database-center-assessments-for-cloud-sql-for-postgresql/",
+      "steps": [
+        "Google Cloud コンソールを開く",
+        "データベース センターでサポート対象の推奨事項を選ぶ",
+        "「影響を評価」をクリックする"
+      ],
+      "url": "https://docs.cloud.google.com/database-center/docs/assessments"
+    },
+    {
+      "action": "評価計画の条件をワークロードに合わせ、比較レポートで指標を確認する。",
+      "source": "https://cloud.google.com/blog/ja/products/databases/database-center-assessments-for-cloud-sql-for-postgresql/",
+      "steps": [
+        "評価計画のパラメータを確認する",
+        "必要なら自然言語のプロンプトで条件を調整する",
+        "評価レポートで変更前後の指標を比べる"
+      ],
+      "url": "https://docs.cloud.google.com/database-center/docs/assessments"
+    }
+  ],
+  "cause": {
+    "text": "本番環境への推奨変更は、効果や追加コストを数値で示しにくく、管理者がテスト方法に悩むことがありました。専用のステージング環境の構築やベンチマーク測定には時間とエンジニアリング作業がかかるため、評価機能で検証を自動化します。",
+    "status": "background",
+    "source": "https://cloud.google.com/blog/ja/products/databases/database-center-assessments-for-cloud-sql-for-postgresql/"
+  },
+  "worries": [
+    {
+      "q": "評価を実行すると、本番環境のリソースや実トラフィックに影響する？",
+      "a": "評価ワークフローはプライマリインスタンスのクローンを作成し、本番環境のリソースを消費せず、実際のトラフィックにも影響を与えずにベンチマークを実行します。",
+      "source": "https://cloud.google.com/blog/ja/products/databases/database-center-assessments-for-cloud-sql-for-postgresql/",
+      "action": "データベース センターでサポート対象の推奨事項を選び、クローン環境で評価を作成する。"
+    },
+    {
+      "q": "評価が終わったあと、クローンは自分で削除する必要がある？",
+      "a": "評価が完了すると、一時的なクローンは自動的に削除されます。",
+      "source": "https://cloud.google.com/blog/ja/products/databases/database-center-assessments-for-cloud-sql-for-postgresql/",
+      "action": "評価の完了後、クローンが自動削除される流れを評価ワークフローの説明で確認する。"
+    },
+    {
+      "q": "評価レポートでは、どんな性能指標を比較できる？",
+      "a": "評価レポートでは、変更前後のトランザクションスループット、平均レイテンシ、CPU使用率、メモリ使用量などの指標を比較できます。",
+      "source": "https://cloud.google.com/blog/ja/products/databases/database-center-assessments-for-cloud-sql-for-postgresql/",
+      "action": "評価を作成し、完了後にレポートで変更前後の指標を見比べる。"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "試験条件と比較レポートで確認できる指標",
+    "cause": "手作業のベンチマークを自動化",
+    "steps": "クローン環境で変更の影響を試す",
+    "desk": "評価の作成手順を確認する",
+    "worries": "本番への影響やレポート内容が気になる"
+  },
+  "depthAt": "2026-12-01T17:14:38+00:00",
+  "imageCredit": {
+    "kind": "figure",
+    "imageKind": "cover",
+    "number": "",
+    "label": "「Cloud SQL for PostgreSQL」3種類の変更を本番前に検証",
+    "provider": "サイソクニュース",
+    "width": 1200,
+    "height": 630,
+    "aiCapped": false,
+    "at": "2026-12-01T17:15:13+00:00"
+  },
+  "imageFocus": {
+    "x": 0.523,
+    "y": 0.39,
+    "box": [
+      0.084,
+      0.054,
+      0.963,
+      0.726
+    ],
+    "ar": 1.9048,
+    "src": "https://ai-tech-express.jp/img/database-center-agent-assessments-cloud-sql-figure-ccf44a81.jpg"
+  }
+}
