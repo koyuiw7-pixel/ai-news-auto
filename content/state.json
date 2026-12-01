@@ -9107,19 +9107,6 @@
       "skipped": true,
       "url": "https://www.boj.or.jp/statistics/boj/other/acmai/release/2026/ac261120.htm"
     },
-    "0c2bca83aac92188": {
-      "at": "2026-11-17T06:08:27.713720+00:00",
-      "costUsd": 0.1055,
-      "foreignAi": true,
-      "intent": "breaking",
-      "major": true,
-      "mix": "other",
-      "model": "anthropic-api:claude-sonnet-5-5",
-      "score": 90,
-      "section": "ai",
-      "slug": "anthropic-cvd-timeline-30-days",
-      "url": "https://www.anthropic.com/research/coordinated-vulnerability-disclosure-timelines"
-    },
     "0c3c5b82e7a7742f": {
       "at": "2026-11-20T19:04:19.172270+00:00",
       "costUsd": 0.0119,
@@ -21482,6 +21469,18 @@
       "skipped": true,
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CMmZIa0hlZGFGY2l0b2RuN1RCMGo2M3Q4dzBYOVRXajh0UHJqeFh5UE1MNFZ0NjdJbW55aWxfdzJLelV5UjRUYm0wLVJ0UWRjdjFTVTFOdmlYQ3c?oc=5"
     },
+    "d92c557b423fcf42": {
+      "at": "2026-12-01T06:20:21.326426+00:00",
+      "costUsd": 0.0403,
+      "intent": "breaking",
+      "major": true,
+      "mix": "brand",
+      "model": "openai-api:gpt-6.1-terra",
+      "score": 100,
+      "section": "tech-gadget",
+      "slug": "siri-ai-news-publisher-partnerships",
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+    },
     "d955f580122f784d": {
       "at": "2026-11-28T04:23:46.741095+00:00",
       "model": "openai-api:gpt-6.1-terra",
@@ -24534,14 +24533,6 @@
       "url": "https://www.city.sakai.lg.jp/kosodate/hughug/kosodatekankyo/kosodate/jidoteate.html",
       "writer": "muse"
     },
-    "muse-44c2f9c781": {
-      "at": "2026-11-17T06:12:22.443937+00:00",
-      "mix": "money",
-      "score": 88,
-      "slug": "chugoku-fuel-adjustment-dec-2026",
-      "url": "https://www.energia.co.jp/elec/pdf/price1-2026-12.pdf",
-      "writer": "muse"
-    },
     "muse-4561576c30": {
       "at": "2026-11-23T03:35:39.624318+00:00",
       "mix": "money",
@@ -25166,14 +25157,6 @@
       "url": "https://www.kibun.co.jp/cms1/kibuncontent/uploads/261109_kaitei.pdf",
       "writer": "muse"
     },
-    "muse-bc576f0b6e": {
-      "at": "2026-11-17T06:14:26.111479+00:00",
-      "mix": "money",
-      "score": 85,
-      "slug": "chubu-miraiz-dec-2026-fuel-cost",
-      "url": "https://miraiz.chuden.co.jp/info/press/1218582_1938.html",
-      "writer": "muse"
-    },
     "muse-be956f2047": {
       "at": "2026-11-17T21:19:30.683405+00:00",
       "mix": "other",
@@ -25482,35 +25465,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-11-30T01:12:37.736501+00:00",
-      "attempt": 1,
-      "id": "2458b85977624ec1",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "リード「人工呼吸器などの医療的ケアが必要な方」→元記事の対象は、医療機器を使用し、災害時の停電が命に関わる方であり、この条件がリードでは抜けています。",
-        "かんたん版「医療機器メーカーのフィリップス・ジャパン」→元記事は同社を医療機器販売会社としており、メーカーとの記載はありません。",
-        "判定「提供状況=available 価格=無料」→元記事に提供状況や無料であるとの記載はなく、価格・提供状況を創作しています。"
-      ],
-      "readability": {
-        "avg_paragraph": 144.4,
-        "avg_sentence": 57.8,
-        "long_share": 0.4,
-        "max_paragraph": 222,
-        "paragraphs": 8,
-        "sentences": 20
-      },
-      "score": 82,
-      "source": "city-yokohama",
-      "title": "【記者発表】株式会社フィリップス・ジャパンと連携して、個別避難計画の作成を促進します！",
-      "warnings": [
-        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "同じ数字が多い（「190人」が5回）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-11-30T01:14:20.208485+00:00",
@@ -33015,6 +32969,29 @@
       "warnings": [
         "見出しが48字（目安40字以内）。一覧・カードでは前半だけを出す",
         "読みやすさ: 文が長い（1文の平均 55.3字・60字超の文が 41% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-01T06:20:18.191682+00:00",
+      "attempt": 1,
+      "id": "d92c557b423fcf42",
+      "kind": "broad",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 77.6,
+        "avg_sentence": 38.8,
+        "long_share": 0.045,
+        "max_paragraph": 105,
+        "paragraphs": 11,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "apple-newsroom-jp-all",
+      "title": "Apple partnerships expand access to news content in Siri AI responses",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（AP・BBC・CNN）"
       ]
     }
   ],
