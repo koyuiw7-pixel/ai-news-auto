@@ -242,7 +242,7 @@
     "0901dc39169ffc6007e2d6fe76b63efa3aba0029": 2,
     "09038760cc1273ba59c3a7a2f6a6e299b38ac388": 2,
     "091fb2b12e69ba82880daf3bd3ecb08548174570": 2,
-    "092ce2ef70d87065fd4a2dbe6688129c0ab4e848": 1,
+    "092ce2ef70d87065fd4a2dbe6688129c0ab4e848": 2,
     "093a38248e9868a5f3dd79f9af6d63679e40f96d": 2,
     "094b0db9eb80e826dc9d6c6a0b2ef39b5979716a": 2,
     "0955342f61a7def8b6f528094edf4f351c3040be": 2,
@@ -1244,6 +1244,7 @@
     "3e1c6ca41fc1013885d1024773d1860e317d3013": 2,
     "3e21a50f394fa1f3adbde51504a6199742b12e9a": 2,
     "3e2780abeddc7e96f42d847f0d4529df85b4548e": 2,
+    "3e369c8f3db09d54391db5bcf08a952e56bb618e": 1,
     "3e400850a5ee2a01d3f5b0fc16c1fc1cb2cf554f": 2,
     "3e447d5454bd8bd33c6e6c7f3dca1ed875f6395f": 2,
     "3e4feccc5269d4b877f877128fce0cfad73352d0": 2,
@@ -4522,7 +4523,7 @@
     "ee12d7b821150e70fa2e3280bdbd3436baaed6d6": 2,
     "ee3b78be389cf4457f4c1bf33acbba305eba885c": 2,
     "ee460700713e2eb2ce986e44950404eb44b1c790": 2,
-    "ee67b25a965acaf251ada5ae62411e8ad7fef127": 1,
+    "ee67b25a965acaf251ada5ae62411e8ad7fef127": 2,
     "ee741259fa3c331d8a6aae5d7e38f4de9ee98eff": 2,
     "ee773c931ba716bcff7c427ddcad4486dc6984b7": 2,
     "ee82d42581fcd7dbb381ef33a4ff5354a6f5ade1": 2,
@@ -4829,7 +4830,7 @@
     "fd9ab4a51b41042dec8c5680a6b867c31bfe5d93": 2,
     "fdbd03ff18ba61abbebf148486eb7384c016aa18": 2,
     "fdc0e5c5941602b59b4c3fe8b9b31280b6eca191": 2,
-    "fdd157dcfe0b9b2fbd9e464d0d5c17fa70a3986f": 1,
+    "fdd157dcfe0b9b2fbd9e464d0d5c17fa70a3986f": 2,
     "fdd3388fce3e35a2e6631cf25c90f5acf24e12a9": 2,
     "fdd3f02d369b3c040102f1b87c7e6872110405ba": 2,
     "fdef8884925aac055c45e84b70aa63bbe452ab86": 2,
@@ -4894,6 +4895,14 @@
       "title": "東アジア酸性雨モニタリングネットワーク（EANET）第28回政府間会合（IG28）及びEANET設立25周年記念式典の結果について",
       "tries": 1,
       "url": "https://www.env.go.jp/press/press_05876.html"
+    },
+    "2220bcc7b7bbf972": {
+      "first": "2026-12-01T02:08:04.293438+00:00",
+      "next": "2026-12-01T05:08:04.293438+00:00",
+      "reason": "記事の基準に足りない（自動で手直ししても残った）: 5.読者がすること（何を・どこで・期限）（することは書いてあるが、どこで（窓口・ページ）・いつまでが無い）",
+      "title": "日産自動車、ラテンアメリカ市場に電動車ラインアップを拡充",
+      "tries": 1,
+      "url": "http://global.nissannews.com/ja-JP/releases/261201-01-j"
     },
     "27df5ee19263eef0": {
       "first": "2026-11-30T15:29:02.285012+00:00",
@@ -11333,6 +11342,18 @@
       "slug": "gunze-sports-data-leak-139394",
       "url": "https://www.gunzesports.com/close_20261117.pdf"
     },
+    "2fc994e7477050c4": {
+      "at": "2026-12-01T02:09:27.957332+00:00",
+      "axisPass": true,
+      "costUsd": 0.0543,
+      "intent": "neutral",
+      "mix": "money",
+      "model": "openai-api:gpt-6.1-terra",
+      "score": 100,
+      "section": "public",
+      "slug": "tax-return-2026-deadlines-2fc994e7",
+      "url": "https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/index.htm"
+    },
     "2fc9cf62e6f860dd": {
       "at": "2026-11-20T15:44:30.747470+00:00",
       "reason": "prefilter: サイトの主題外（エンタメのビジネス・テックの話題ではない。料金・決算・販売本数・AI・規約などがない）",
@@ -12930,6 +12951,14 @@
       "reason": "trend: 公式の発表で記事にした（next-generation-fighter-gcap）",
       "skipped": true,
       "url": "https://news.yahoo.co.jp/expert/articles/51af8e0c961253ebe62981c49e5d8b670dc127e0"
+    },
+    "4ade0bc5a37651c7": {
+      "at": "2026-12-01T02:06:18.063259+00:00",
+      "costUsd": 0.0346,
+      "model": "openai-api:gpt-6.1-terra",
+      "reason": "食品安全モニターの募集が主題で、ビジネス・経済ジャンルの対象となる経済情報を実質的に扱っていないため。",
+      "skipped": true,
+      "url": "https://www.fsc.go.jp/monitor/bosyu/2027monitor-bosyu.html"
     },
     "4ae28a0f4009e867": {
       "at": "2026-11-20T08:45:37.048565+00:00",
@@ -14779,6 +14808,14 @@
       "section": "business",
       "slug": "kochi-airport-passenger-service-charge",
       "url": "http://www.mlit.go.jp/report/press/kouku05_hh_000251.html"
+    },
+    "681264e436d2c17c": {
+      "at": "2026-12-01T02:05:53.098978+00:00",
+      "costUsd": 0.0357,
+      "model": "openai-api:gpt-6.1-terra",
+      "reason": "住宅ローン申込者向けのドリップバッグ贈呈を主題とする、小規模なプレゼント企画のため。",
+      "skipped": true,
+      "url": "https://www.netbk.co.jp/contents/company/press/2026/1201_006671.html"
     },
     "681e8ecea1f552e9": {
       "at": "2026-11-21T07:12:47.614747+00:00",
@@ -17949,19 +17986,6 @@
       "skipped": true,
       "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-kacyohosamatawasyusa.html"
     },
-    "9bd3fa6508848646": {
-      "at": "2026-11-17T01:56:06.306513+00:00",
-      "costUsd": 0.1009,
-      "foreignAi": true,
-      "intent": "breaking",
-      "major": true,
-      "mix": "enterprise_dev",
-      "model": "anthropic-api:claude-sonnet-5-5",
-      "score": 91,
-      "section": "ai",
-      "slug": "garlic-llm-ps4-offline-ai",
-      "url": "https://huggingface.co/garlic-llm/garlic-llm-ps4"
-    },
     "9bf45f6a3c0644adcd820b6a4c55fc45fe630cbe": {
       "at": "2026-11-27T21:07:02.353446+00:00",
       "reason": "trend: 公式の発表で記事にした（nissan-long-term-vision-ai-2030）",
@@ -19022,6 +19046,21 @@
       "reason": "major gave up x3: reject: 推測で書かない（「と思われ」）。公式の発表にあることだけを書き、分からないことは分からないと書く",
       "skipped": true,
       "url": "https://www.pref.aichi.jp/press-release/nanbyo-happyo.html"
+    },
+    "b0b0b1856e81a589": {
+      "at": "2026-12-01T02:05:21.408707+00:00",
+      "axisPass": true,
+      "costUsd": 0.0092,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "hokkai-koganeno-baked-potato-recall",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036217"
     },
     "b0bb48eaf40b05b1": {
       "at": "2026-11-20T06:50:51.951919+00:00",
@@ -25349,190 +25388,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-11-29T15:24:38.293181+00:00",
-      "attempt": 1,
-      "id": "3966ebfc12a90581",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「世界の金融市場や市場インフラストラクチャーにもたらす機会」→元記事は金融市場への機会とサイバーリスクを分析するとしていますが、「世界」や市場インフラへの影響までは記していません。",
-        "「金融システムにおける安全性の確保に向けた重要な指針」→元記事は報告書を指針と位置づけておらず、評価を事実のように付け加えています。",
-        "「十分な性能を持った量子コンピューターが登場した際に、解読されるリスクが指摘」→そのリスクが報告書で指摘されたとの記載は元記事にありません。",
-        "「暗号資産や取引データの保護、移行に向けた計画的なロードマップの策定が求められます」→報告書がこれらを求めているという記述は元記事にありません。",
-        "「各国の規制当局や金融機関は、この報告書をもとに…対策の検討を進めることになります」→各国当局や金融機関の今後の対応を元記事は示していません。",
-        "「リスク管理のあり方を示しています」「実務的な論点が網羅」→報告書がリスク管理の方法を示す、または論点を網羅するとの説明は元記事にありません。"
-      ],
-      "readability": {
-        "avg_paragraph": 143.9,
-        "avg_sentence": 71.9,
-        "long_share": 0.786,
-        "max_paragraph": 205,
-        "paragraphs": 7,
-        "sentences": 14
-      },
-      "score": 58,
-      "source": "fsa",
-      "title": "国際関係,証券監督者国際機構（IOSCO）による最終報告書「量子コンピューティングが金融市場に与える影響」について公表しました。",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（PQC・IOSCO）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-11-29T15:26:05.564818+00:00",
-      "attempt": 1,
-      "id": "94cfee41a7d52a35",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「購入にあたって特別な手続きや事前の申し込みは不要」→元記事に購入手続きの条件は記載されておらず、根拠のない情報です。",
-        "「全国の一部店舗」→元記事は「ニトリ一部店舗」としており、全国にわたることは確認できません。",
-        "「ハサミ焼き 角型（別仕様）：2,490円」→元記事には同じ商品名・サイズ・商品ページが2,990円と2,490円で重複掲載されていますが、別仕様であるとの説明はありません。",
-        "「シリーズの累計販売数が伸びています」→元記事が示すのは累計約50万個を突破したことだけで、販売数の推移や伸びは確認できません。",
-        "「調理中の見守りや火加減の調整の負担を抑えられます」「油跳ね掃除を減らす」→確認済みの過去の公式発表にある内容ですが、この記事ではその発表への出典が示されていません。"
-      ],
-      "readability": {
-        "avg_paragraph": 108.6,
-        "avg_sentence": 54.3,
-        "long_share": 0.286,
-        "max_paragraph": 211,
-        "paragraphs": 7,
-        "sentences": 14
-      },
-      "score": 68,
-      "source": "nitori",
-      "title": "累計販売数量約50万個※を突破した「レンジグリル」シリーズに新商品10種が登場！電子レンジで手軽に楽しめる料理がもっと豊富に。",
-      "warnings": [
-        "同じ数字が多い（「2,490円」が7回）",
-        "読みやすさ: 文が長い（1文の平均 54.3字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-29T15:27:13.241227+00:00",
-      "attempt": 1,
-      "id": "94cfee41a7d52a35",
-      "kind": "broad",
-      "model": "strike:本文 2 文",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 115.3,
-        "avg_sentence": 57.7,
-        "long_share": 0.333,
-        "max_paragraph": 215,
-        "paragraphs": 6,
-        "sentences": 12
-      },
-      "score": 96,
-      "source": "nitori",
-      "title": "累計販売数量約50万個※を突破した「レンジグリル」シリーズに新商品10種が登場！電子レンジで手軽に楽しめる料理がもっと豊富に。",
-      "warnings": [
-        "同じ数字が多い（「2,490円」が6回）",
-        "読みやすさ: 文が長い（1文の平均 57.7字・60字超の文が 33% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-29T15:27:45.682674+00:00",
-      "attempt": 0,
-      "id": "94cfee41a7d52a35",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 67.8,
-        "avg_sentence": 33.9,
-        "long_share": 0.0,
-        "max_paragraph": 100,
-        "paragraphs": 10,
-        "sentences": 20
-      },
-      "score": 94,
-      "source": "nitori",
-      "title": "累計販売数量約50万個※を突破した「レンジグリル」シリーズに新商品10種が登場！電子レンジで手軽に楽しめる料理がもっと豊富に。",
-      "warnings": [
-        "同じ数字が多い（「2,490円」が6回）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-29T15:28:21.296764+00:00",
-      "attempt": 1,
-      "id": "50d1f1d8ca076d9d",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 119.2,
-        "avg_sentence": 49.7,
-        "long_share": 0.292,
-        "max_paragraph": 196,
-        "paragraphs": 10,
-        "sentences": 24
-      },
-      "score": 98,
-      "source": "jleague",
-      "title": "DF今井が現役引退を発表【町田】 明治安田Ｊ１リーグ 2026/11/29 (日) 18:10",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "初めて出たところで言い換えていない略語（FC・DF）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-29T15:28:39.928733+00:00",
-      "attempt": 0,
-      "id": "50d1f1d8ca076d9d",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「その区切りを機に、引退を決断しました」→元記事は契約満了と引退を伝えていますが、契約満了が引退のきっかけだったとは述べていません。; 「今季限りでの現役引退」→元記事が示す区切りは「明治安田J1百年構想リーグ」の終了時であり、「今季限り」と言い換えると条件が正"
-      ],
-      "readability": {
-        "avg_paragraph": 119.2,
-        "avg_sentence": 49.7,
-        "long_share": 0.292,
-        "max_paragraph": 196,
-        "paragraphs": 10,
-        "sentences": 24
-      },
-      "score": 98,
-      "source": "jleague",
-      "title": "DF今井が現役引退を発表【町田】 明治安田Ｊ１リーグ 2026/11/29 (日) 18:10",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "初めて出たところで言い換えていない略語（FC・DF）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-29T15:30:14.937764+00:00",
-      "attempt": 1,
-      "id": "f9489c95051771a8",
-      "kind": "ai",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 81.8,
-        "avg_sentence": 42.4,
-        "long_share": 0.037,
-        "max_paragraph": 128,
-        "paragraphs": 28,
-        "sentences": 54
-      },
-      "score": 99,
-      "source": "google-cloud-blog-ja",
-      "title": "GTIG AI 脅威トラッカー: 転換点を迎えたエージェント型脅威の実態",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（GTIG・CAIRN・ARTEX）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-11-29T15:31:05.725137+00:00",
@@ -32931,6 +32786,174 @@
         "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
         "初めて出たところで言い換えていない略語（SO・SPM・NOX）",
         "読みやすさ: 文が長い（1文の平均 47.4字・60字超の文が 18% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-01T02:04:21.218759+00:00",
+      "attempt": 1,
+      "id": "b0b0b1856e81a589",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「製造元の鹿児島くみあい食品」→ 元記事は鹿児島くみあい食品の回収情報と連絡先を示していますが、同社を製造元とは明記していません。"
+      ],
+      "readability": {
+        "avg_paragraph": 70.0,
+        "avg_sentence": 40.5,
+        "long_share": 0.158,
+        "max_paragraph": 97,
+        "paragraphs": 11,
+        "sentences": 19
+      },
+      "score": 95,
+      "source": "caa-recall",
+      "title": "鹿児島くみあい食品「北海こがねのベイクドポテト」（ウオロク11店舗で販売）のリコール（回収）"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-01T02:05:09.873808+00:00",
+      "attempt": 1,
+      "id": "b0b0b1856e81a589",
+      "kind": "broad",
+      "model": "strike:かんたん版 1 文・今日やること",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 64.9,
+        "avg_sentence": 39.7,
+        "long_share": 0.167,
+        "max_paragraph": 97,
+        "paragraphs": 11,
+        "sentences": 18
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "鹿児島くみあい食品「北海こがねのベイクドポテト」（ウオロク11店舗で販売）のリコール（回収）"
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-01T02:07:26.707878+00:00",
+      "attempt": 1,
+      "id": "2220bcc7b7bbf972",
+      "kind": "broad",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [
+        "「国内の家計への直接の影響は小さく」→ 元記事は国内家計への影響を説明しておらず、根拠のない見立てです。"
+      ],
+      "readability": {
+        "avg_paragraph": 141.6,
+        "avg_sentence": 51.5,
+        "long_share": 0.273,
+        "max_paragraph": 240,
+        "paragraphs": 8,
+        "sentences": 22
+      },
+      "score": 96,
+      "source": "nissan",
+      "title": "日産自動車、ラテンアメリカ市場に電動車ラインアップを拡充",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（EV）",
+        "読みやすさ: 文が長い（1文の平均 51.5字・60字超の文が 27% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 141.6字・最長 240字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-01T02:07:46.209708+00:00",
+      "attempt": 1,
+      "id": "2220bcc7b7bbf972",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 141.6,
+        "avg_sentence": 51.5,
+        "long_share": 0.273,
+        "max_paragraph": 240,
+        "paragraphs": 8,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "nissan",
+      "title": "日産自動車、ラテンアメリカ市場に電動車ラインアップを拡充",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（EV）",
+        "work_money（「仕事・お金にどう活かせる？」欄）が無い",
+        "読みやすさ: 文が長い（1文の平均 51.5字・60字超の文が 27% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-01T02:08:04.290877+00:00",
+      "attempt": 0,
+      "id": "2220bcc7b7bbf972",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「今回のラテンアメリカ向けEV投入は、同社が説明する中国をイノベーションと輸出の拠点とする戦略にも位置づけられています」→元記事は中国開発モデルの輸出拡大を説明していますが、今回の2車種をその戦略に結び付けていません。"
+      ],
+      "readability": {
+        "avg_paragraph": 141.6,
+        "avg_sentence": 51.5,
+        "long_share": 0.273,
+        "max_paragraph": 240,
+        "paragraphs": 8,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "nissan",
+      "title": "日産自動車、ラテンアメリカ市場に電動車ラインアップを拡充",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（EV）",
+        "work_money（「仕事・お金にどう活かせる？」欄）が無い",
+        "読みやすさ: 文が長い（1文の平均 51.5字・60字超の文が 27% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-01T02:09:06.293357+00:00",
+      "attempt": 1,
+      "id": "2fc994e7477050c4",
+      "kind": "broad",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 96.1,
+        "avg_sentence": 39.8,
+        "long_share": 0.138,
+        "max_paragraph": 265,
+        "paragraphs": 12,
+        "sentences": 29
+      },
+      "score": 100,
+      "source": "nta-news",
+      "title": "令和８年分 確定申告特集（準備編）ページの更新",
+      "warnings": [
+        "同じ数字が多い（「20万円」が5回）",
+        "読みやすさ: 段落が長い（平均 96.1字・最長 265字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-01T02:09:22.141890+00:00",
+      "attempt": 0,
+      "id": "2fc994e7477050c4",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 83.4,
+        "avg_sentence": 32.4,
+        "long_share": 0.028,
+        "max_paragraph": 115,
+        "paragraphs": 14,
+        "sentences": 36
+      },
+      "score": 100,
+      "source": "nta-news",
+      "title": "令和８年分 確定申告特集（準備編）ページの更新",
+      "warnings": [
+        "同じ数字が多い（「20万円」が5回）"
       ]
     }
   ],
