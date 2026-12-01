@@ -8686,6 +8686,21 @@
       "updated": "rakuten-mobile-docomo-network-outage",
       "url": "https://network.mobile.rakuten.co.jp/information/failure/4003/"
     },
+    "0649f4698cdefcff": {
+      "at": "2026-12-01T01:45:48.821399+00:00",
+      "axisPass": true,
+      "costUsd": 0.0042,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 95,
+      "section": "public",
+      "slug": "smartnews-unauthorized-access-second-report",
+      "url": "https://about.smartnews.com/ja/news/2629.html"
+    },
     "065bdd18765aa48b": {
       "at": "2026-11-26T10:10:20.727482+00:00",
       "costUsd": 0.0063,
@@ -25324,57 +25339,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-11-29T12:16:53.727080+00:00",
-      "attempt": 1,
-      "id": "fd79b7642c58457f",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 76.2,
-        "avg_sentence": 36.6,
-        "long_share": 0.08,
-        "max_paragraph": 92,
-        "paragraphs": 12,
-        "sentences": 25
-      },
-      "score": 100,
-      "source": "nitori",
-      "title": "シリーズ累計販売台数約40万台のキッチンボード「リガーレ」に、抜け感のある設計の新デザインが登場！背面マグネットタイプもラインアップ",
-      "warnings": [
-        "要点の1つ目（「「リガーレ」に背面マグネットボード付き上台が加わ…」）が一番のニュースになっていない。題名・リードの1文目と同じ中心の事実（160・cm・キッチンボード・18）を、リードとは違う言い方で1つ目に書く"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-11-29T12:37:57.561485+00:00",
-      "attempt": 1,
-      "id": "5c11709d2016dcc9",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [
-        "タイトル「最大約453万件」→元記事は約453万件とし、情報が重複している可能性を示すだけで、最大件数とは発表していません。",
-        "「氏名・電話番号・メールアドレス・生年月日がそろって漏れている」→漏えいした項目は顧客によって異なるとされており、これらが同じ人についてそろって漏れたとは確認できません。",
-        "「パスワードは無事でも」「すぐにログイン情報を狙われる危険は低い」→パスワードは現時点で漏えいが確認されていないだけで、安全や危険度の低さまでは元記事から判断できません。",
-        "「顧客データ管理サービス『KARTE』」→元記事はKARTEをプレイドが提供するサービスと説明していますが、顧客データ管理サービスという機能・位置づけは記載していません。"
-      ],
-      "readability": {
-        "avg_paragraph": 76.1,
-        "avg_sentence": 41.5,
-        "long_share": 0.136,
-        "max_paragraph": 122,
-        "paragraphs": 12,
-        "sentences": 22
-      },
-      "score": 69,
-      "source": "fast",
-      "title": "mix.tokyoの情報流出に関するお知らせ",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（KARTE・TSI）"
-      ]
-    },
-    {
       "accepted": false,
       "at": "2026-11-29T13:22:56.557985+00:00",
       "attempt": 1,
@@ -32905,6 +32869,58 @@
         "見出しが50字（目安40字以内）。一覧・カードでは前半だけを出す",
         "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
         "読みやすさ: 文が長い（1文の平均 45.8字・60字超の文が 16% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-01T01:45:18.295122+00:00",
+      "attempt": 1,
+      "id": "0649f4698cdefcff",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「パスワードは含まれないため、ログイン情報そのものが渡った形ではない」→ パスワードが対象外なのは確認できますが、メールアドレスなどがログイン情報として使われているかは元記事に記載がなく、ログイン情報全般が渡っていないとは断定できません。"
+      ],
+      "readability": {
+        "avg_paragraph": 75.9,
+        "avg_sentence": 38.0,
+        "long_share": 0.038,
+        "max_paragraph": 128,
+        "paragraphs": 13,
+        "sentences": 26
+      },
+      "score": 96,
+      "source": "fast",
+      "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第2報）｜ニュースルーム｜スマートニュース株式会社",
+      "warnings": [
+        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SMS）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-01T01:45:41.355239+00:00",
+      "attempt": 1,
+      "id": "0649f4698cdefcff",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [
+        "「いまのところ、不正に使われたという報告は出ていません」→ 元記事が示すのは二次被害が「確認されていない」ことです。未確認の報告もないとまでは述べていません。"
+      ],
+      "readability": {
+        "avg_paragraph": 74.8,
+        "avg_sentence": 37.4,
+        "long_share": 0.038,
+        "max_paragraph": 128,
+        "paragraphs": 13,
+        "sentences": 26
+      },
+      "score": 95,
+      "source": "fast",
+      "title": "不正アクセスによる個人情報漏えいに関するお詫びとお知らせ（第2報）｜ニュースルーム｜スマートニュース株式会社",
+      "warnings": [
+        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SMS）"
       ]
     }
   ],
