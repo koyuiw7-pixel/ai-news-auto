@@ -242,6 +242,7 @@
     "0901dc39169ffc6007e2d6fe76b63efa3aba0029": 2,
     "09038760cc1273ba59c3a7a2f6a6e299b38ac388": 2,
     "091fb2b12e69ba82880daf3bd3ecb08548174570": 2,
+    "092ce2ef70d87065fd4a2dbe6688129c0ab4e848": 1,
     "093a38248e9868a5f3dd79f9af6d63679e40f96d": 2,
     "094b0db9eb80e826dc9d6c6a0b2ef39b5979716a": 2,
     "0955342f61a7def8b6f528094edf4f351c3040be": 2,
@@ -4521,6 +4522,7 @@
     "ee12d7b821150e70fa2e3280bdbd3436baaed6d6": 2,
     "ee3b78be389cf4457f4c1bf33acbba305eba885c": 2,
     "ee460700713e2eb2ce986e44950404eb44b1c790": 2,
+    "ee67b25a965acaf251ada5ae62411e8ad7fef127": 1,
     "ee741259fa3c331d8a6aae5d7e38f4de9ee98eff": 2,
     "ee773c931ba716bcff7c427ddcad4486dc6984b7": 2,
     "ee82d42581fcd7dbb381ef33a4ff5354a6f5ade1": 2,
@@ -4827,6 +4829,7 @@
     "fd9ab4a51b41042dec8c5680a6b867c31bfe5d93": 2,
     "fdbd03ff18ba61abbebf148486eb7384c016aa18": 2,
     "fdc0e5c5941602b59b4c3fe8b9b31280b6eca191": 2,
+    "fdd157dcfe0b9b2fbd9e464d0d5c17fa70a3986f": 1,
     "fdd3388fce3e35a2e6631cf25c90f5acf24e12a9": 2,
     "fdd3f02d369b3c040102f1b87c7e6872110405ba": 2,
     "fdef8884925aac055c45e84b70aa63bbe452ab86": 2,
@@ -4915,6 +4918,14 @@
       "title": "2027年1月分電気料金の燃料費調整について",
       "tries": 1,
       "url": "https://www.yonden.co.jp/press/2026/__icsFiles/afieldfile/2026/11/27/pr007_1.pdf"
+    },
+    "3730bbbc99b3d27b": {
+      "first": "2026-12-01T01:53:52.865578+00:00",
+      "next": "2026-12-01T04:53:52.865578+00:00",
+      "reason": "記事の基準に足りない（自動で手直ししても残った）: 5.読者がすること（何を・どこで・期限）（することは書いてあるが、どこで（窓口・ページ）・いつまでが無い）",
+      "title": "令和６年度大気汚染に係る環境保健サーベイランス調査等の結果について",
+      "tries": 1,
+      "url": "https://www.env.go.jp/press/press_05885.html"
     },
     "40ac352a1c6a6834": {
       "first": "2026-12-01T01:12:54.397822+00:00",
@@ -25340,84 +25351,6 @@
   "quality_log": [
     {
       "accepted": false,
-      "at": "2026-11-29T13:22:56.557985+00:00",
-      "attempt": 1,
-      "id": "5c11709d2016dcc9",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [
-        "タイトルの「最大約453万件」→ 元記事は「約453万件」としており、最大値とは説明していません。",
-        "タイトルの「パスワードとカード情報は対象外」→ 元記事が示すのは「現時点で漏えいが確認されていない」ということで、対象外と断定していません。",
-        "「KARTEは、会員サイトの利用者情報を保管し、活用するためのサービス」→ 元記事にKARTEの機能説明はなく、「活用する」という機能を補っています。"
-      ],
-      "readability": {
-        "avg_paragraph": 88.7,
-        "avg_sentence": 39.9,
-        "long_share": 0.1,
-        "max_paragraph": 131,
-        "paragraphs": 9,
-        "sentences": 20
-      },
-      "score": 78,
-      "source": "fast",
-      "title": "mix.tokyoの情報流出に関するお知らせ",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（TSI・KARTE・HYBES）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-29T13:23:34.383962+00:00",
-      "attempt": 1,
-      "id": "5c11709d2016dcc9",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 84.6,
-        "avg_sentence": 40.1,
-        "long_share": 0.105,
-        "max_paragraph": 131,
-        "paragraphs": 9,
-        "sentences": 19
-      },
-      "score": 100,
-      "source": "fast",
-      "title": "mix.tokyoの情報流出に関するお知らせ",
-      "warnings": [
-        "見出しが55字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（TSI・KARTE・HYBES）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-11-29T15:22:59.058431+00:00",
-      "attempt": 1,
-      "id": "3ae6086871336dbb",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "題名で料金・価格を約束しているのに、本文に金額（円・ドル・無料など）が無い。元記事の金額を書くか、題名から料金の話を外す"
-      ],
-      "readability": {
-        "avg_paragraph": 67.7,
-        "avg_sentence": 40.6,
-        "long_share": 0.2,
-        "max_paragraph": 72,
-        "paragraphs": 3,
-        "sentences": 5
-      },
-      "score": null,
-      "source": "radar-official",
-      "title": "ホンダ関連ニュース｜dメニューニュース（NTTドコモ）",
-      "warnings": [
-        "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": false,
       "at": "2026-11-29T15:24:38.293181+00:00",
       "attempt": 1,
       "id": "3966ebfc12a90581",
@@ -32921,6 +32854,83 @@
       "warnings": [
         "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（SMS）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-01T01:53:05.938539+00:00",
+      "attempt": 1,
+      "id": "3730bbbc99b3d27b",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [
+        "「大気汚染物質の濃度が全般的に低下傾向」→ 元資料ではNO₂・NOX・SPM・PM2.5は低下傾向とする一方、SO₂は低濃度で推移し、OXY・OX8は概ね横ばいとしており、全般的な低下とまとめるのはやや不正確です。"
+      ],
+      "readability": {
+        "avg_paragraph": 170.3,
+        "avg_sentence": 80.7,
+        "long_share": 0.842,
+        "max_paragraph": 310,
+        "paragraphs": 9,
+        "sentences": 19
+      },
+      "score": 94,
+      "source": "env-press",
+      "title": "令和６年度大気汚染に係る環境保健サーベイランス調査等の結果について",
+      "warnings": [
+        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
+        "初めて出たところで言い換えていない略語（SO・SPM・NOX）",
+        "読みやすさ: 文が長い（1文の平均 80.7字・60字超の文が 84% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-01T01:53:32.028206+00:00",
+      "attempt": 1,
+      "id": "3730bbbc99b3d27b",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 175.8,
+        "avg_sentence": 83.3,
+        "long_share": 0.842,
+        "max_paragraph": 310,
+        "paragraphs": 9,
+        "sentences": 19
+      },
+      "score": 96,
+      "source": "env-press",
+      "title": "令和６年度大気汚染に係る環境保健サーベイランス調査等の結果について",
+      "warnings": [
+        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
+        "初めて出たところで言い換えていない略語（SO・SPM・NOX）",
+        "読みやすさ: 文が長い（1文の平均 83.3字・60字超の文が 84% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-01T01:53:52.859250+00:00",
+      "attempt": 0,
+      "id": "3730bbbc99b3d27b",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 146.5,
+        "avg_sentence": 47.4,
+        "long_share": 0.176,
+        "max_paragraph": 232,
+        "paragraphs": 11,
+        "sentences": 34
+      },
+      "score": 98,
+      "source": "env-press",
+      "title": "令和６年度大気汚染に係る環境保健サーベイランス調査等の結果について",
+      "warnings": [
+        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
+        "初めて出たところで言い換えていない略語（SO・SPM・NOX）",
+        "読みやすさ: 文が長い（1文の平均 47.4字・60字超の文が 18% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
