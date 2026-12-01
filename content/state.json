@@ -367,6 +367,7 @@
     "1002769985cfa5662d83741d4e913e3b231d6724": 2,
     "1003d33bdd5e163493db7106b1b1d9f7c594f4b7": 2,
     "10040062faf40e8385a0141e3744e0bff8b78fba": 2,
+    "10389b47d3070b5be76cbcae7d1fd298067f71ff": 1,
     "10427245ad71bfa6ae5ce1f4bd4c61341c356723": 2,
     "10674e5da6e756f28477b3dc382f447ffe28a562": 2,
     "106c27da647c0b8263eb9cf965f2bad242fddea2": 2,
@@ -419,7 +420,7 @@
     "126fc8b122020b0154707e4d51e99fd1a7087ec2": 2,
     "1270ad7e13e27746eaead51cbec650e2caea0111": 2,
     "127ba34e353e612f6c8bf3ca00e216d76264a510": 2,
-    "12986ae05bf97144c6eda4e70480e9986c1da1b2": 1,
+    "12986ae05bf97144c6eda4e70480e9986c1da1b2": 2,
     "12a435b7b60a8c99c839b76e3223f9b1e2d71961": 2,
     "12a9d5c0f1fa21916becfbf7c5277738e914df01": 2,
     "12ab944a0b33f275c490a81462186aa4696ce2be": 2,
@@ -4456,6 +4457,7 @@
     "e913ad1d4951f91ad2a0ad61c971983d748cc7fb": 2,
     "e92c184f7281bcf6ba326fb548d245106d6b1566": 2,
     "e92d75a64944563a38d9d4c3397efd8ffe705c1d": 2,
+    "e92d84cedb15d8a7e25da46a39cdc637465dccee": 1,
     "e94701d790ef7afca9f90f1cc3551c25ecb29dc3": 2,
     "e9482fe805f2f55477265dfa149f6385daf23886": 2,
     "e95e754a712ebb92931921bcff9c79257c095e00": 2,
@@ -12581,6 +12583,12 @@
       "skipped": true,
       "url": "https://www.fsa.go.jp/inter/ios/20261127/20261127-2.html"
     },
+    "43fec6c7caa9d46076d29859d41948b80a0bede7": {
+      "at": "2026-12-01T05:49:43.671111+00:00",
+      "reason": "trend: 公式の発表で記事にした（nihon-falcom-gamespark-20th）",
+      "skipped": true,
+      "url": "https://www.gamespark.jp/article/2026/12/01/175500.html"
+    },
     "43fedc9f4ab8d4a5": {
       "at": "2026-11-21T22:23:46.930368+00:00",
       "breaking": true,
@@ -18534,6 +18542,20 @@
       "skipped": true,
       "url": "https://www.wsj.com/business/energy-oil/oil-prices-edge-higher-as-traders-assess-middle-east-shipping-risks-supply-outlook-faf8f60a"
     },
+    "a652f8e8f163c6c2": {
+      "at": "2026-12-01T05:49:43.670878+00:00",
+      "costUsd": 0.0088,
+      "intent": "neutral",
+      "kind": "trend",
+      "mix": "",
+      "model": "gemini-3.5-flash-lite",
+      "score": 96,
+      "section": "entertainment",
+      "slug": "nihon-falcom-gamespark-20th",
+      "trendKeyword": "日本ファルコム",
+      "trendLane": true,
+      "url": "https://itunes.apple.com/jp/podcast/id1391532381"
+    },
     "a662f5de07f8803a": {
       "at": "2026-11-20T18:12:44.165282+00:00",
       "costUsd": 0.0188,
@@ -21040,6 +21062,12 @@
       "section": "public",
       "slug": "weleda-online-shop-data-leak",
       "url": "https://weleda-notice-static-apne1.s3.ap-northeast-1.amazonaws.com/news/20261116.html"
+    },
+    "d23a041ffe088714": {
+      "at": "2026-12-01T05:49:47.352946+00:00",
+      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
+      "skipped": true,
+      "url": "https://www.hiroshima-u.ac.jp/news/101680"
     },
     "d26cb9a7964c8b52": {
       "at": "2026-11-24T08:36:44.208117+00:00",
@@ -25437,56 +25465,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-11-30T00:21:22.017723+00:00",
-      "attempt": 1,
-      "id": "150b4a560126cd22",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 126.2,
-        "avg_sentence": 48.9,
-        "long_share": 0.226,
-        "max_paragraph": 165,
-        "paragraphs": 12,
-        "sentences": 31
-      },
-      "score": 98,
-      "source": "digital-agency",
-      "title": "ガバメントAI 源内での「PLaMo翻訳」利用開始について",
-      "warnings": [
-        "見出しの書き方: 記号: かっこの直後に「、」",
-        "初めて出たところで言い換えていない略語（PFN）",
-        "読みやすさ: 文が長い（1文の平均 48.9字・60字超の文が 23% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-30T00:21:36.410827+00:00",
-      "attempt": 0,
-      "id": "150b4a560126cd22",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 126.8,
-        "avg_sentence": 43.5,
-        "long_share": 0.114,
-        "max_paragraph": 174,
-        "paragraphs": 12,
-        "sentences": 35
-      },
-      "score": 96,
-      "source": "digital-agency",
-      "title": "ガバメントAI 源内での「PLaMo翻訳」利用開始について",
-      "warnings": [
-        "見出しの書き方: 記号: かっこの直後に「、」",
-        "初めて出たところで言い換えていない略語（PFN）",
-        "読みやすさ: 段落が長い（平均 126.8字・最長 174字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-11-30T01:09:54.344263+00:00",
@@ -32966,6 +32944,58 @@
         "初めて出たところで言い換えていない略語（BE・FIRST・DOUBLE）",
         "同じ数字が多い（「5000円」が6回）",
         "work_money（「仕事・お金にどう活かせる？」欄）が無い"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-01T05:49:15.607223+00:00",
+      "attempt": 1,
+      "id": "a652f8e8f163c6c2",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 158.7,
+        "avg_sentence": 62.1,
+        "long_share": 0.348,
+        "max_paragraph": 280,
+        "paragraphs": 9,
+        "sentences": 23
+      },
+      "score": 96,
+      "source": "radar-official",
+      "title": "Game*Spark コアゲーマー向けゲーム情報",
+      "warnings": [
+        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（FF・VR・GTA）",
+        "同じ数字が多い（「5%」が5回）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-01T05:49:43.630368+00:00",
+      "attempt": 0,
+      "id": "a652f8e8f163c6c2",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「Game*Sparkは2026年に創刊20周年を迎えます」→ 元記事では「創刊20周年を迎えました」としており、公開時点ですでに迎えた出来事を未来形で記しています。"
+      ],
+      "readability": {
+        "avg_paragraph": 158.7,
+        "avg_sentence": 62.1,
+        "long_share": 0.348,
+        "max_paragraph": 280,
+        "paragraphs": 9,
+        "sentences": 23
+      },
+      "score": 96,
+      "source": "radar-official",
+      "title": "Game*Spark コアゲーマー向けゲーム情報",
+      "warnings": [
+        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（FF・VR・GTA）",
+        "同じ数字が多い（「5%」が5回）"
       ]
     }
   ],
