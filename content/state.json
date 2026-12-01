@@ -2799,7 +2799,7 @@
     "8ec6dddf21efb77106821c68a8a15bd93fbb1a01": 2,
     "8ed40d757588994496e8c84eac097a6419262fb3": 2,
     "8ef67d09ad825ce3308ee0f441acf9e4e4c79b35": 2,
-    "8efc02d9f28cdd7ca5f5e92c328d3274892f5783": 1,
+    "8efc02d9f28cdd7ca5f5e92c328d3274892f5783": 2,
     "8f0391ffa9193aed979c541debe40e6422405658": 2,
     "8f090778161ca00522f3630727487f77be880d44": 2,
     "8f0dcd4f10bb0e30089b67116a55971ae207945b": 2,
@@ -2882,7 +2882,7 @@
     "928660c5f84cec972ad4ca4c48c634536628ac9b": 2,
     "928ff9fb0814ae6917cf6e29700ab7694b4ed104": 2,
     "9291e9096270a6305de428aa0ad7723745a8145d": 2,
-    "929820a292a99260bc0efe557d97870c5a704b34": 1,
+    "929820a292a99260bc0efe557d97870c5a704b34": 2,
     "929be7f398f19a1f4f1ea028e86349bf2966e3e2": 2,
     "92aef71d612dee84669a933b90add7a6b599c253": 2,
     "92c42c8d1b653bce9ac5c378a74b7b14f32881c1": 2,
@@ -8747,6 +8747,20 @@
       "skipped": true,
       "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/ICT_services/02kiban18_02000525.html"
     },
+    "04031e8ba4823e2a": {
+      "at": "2026-12-01T12:04:03.508826+00:00",
+      "costUsd": 0.0072,
+      "intent": "query",
+      "kind": "trend",
+      "mix": "",
+      "model": "gemini-3.5-flash-lite",
+      "score": 98,
+      "section": "tech-gadget",
+      "slug": "mitsubishi-asx-vre-ev-launch",
+      "trendKeyword": "オーストラリア",
+      "trendLane": true,
+      "url": "https://www.mitsubishi-motors.com/jp/newsroom/newsrelease/2026/20261201_1.html"
+    },
     "04163f18a75c28cc": {
       "at": "2026-11-29T08:25:50.559164+00:00",
       "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
@@ -10966,6 +10980,13 @@
       "reason": "followup quality: 「内閣府は2026年11月27日、…資料ページを公開しました」→ 元記事にページの公開日として11月27日は記載されていません。; 「開催案内では具体的な内容が示されていなかった」→ 元記事には以前の開催案内の記載内容がなく、この断定は確認できません。",
       "skipped": true,
       "url": "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/015/shiryou/index.html"
+    },
+    "2a56071610e50cd5": {
+      "at": "2026-12-01T12:05:33.700786+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "reason": "cap: 今日の30本に達したあとは、軸の記事で中身の門を全部通ったものだけ出す（軸の外・門の足りない記事は出さない）",
+      "skipped": true,
+      "url": "https://www.pref.aichi.jp/press-release/20260728kumamotojishin-saigaigienkin.html"
     },
     "2a6e45f6b3400a82": {
       "at": "2026-11-21T17:24:26.043198+00:00",
@@ -18134,6 +18155,12 @@
       "reason": "TBS NEWS DIGは東海道新幹線の運行本数を、日テレNEWSは秋田新幹線の遅れを報じています。遅延の中心事実を2社以上の共通報道では確認できません。",
       "skipped": true,
       "url": "https://news.yahoo.co.jp/pickup/6603269"
+    },
+    "9cdb4161bc6b0b88df7a28126706d620708be16a": {
+      "at": "2026-12-01T12:04:03.509081+00:00",
+      "reason": "trend: 公式の発表で記事にした（mitsubishi-asx-vre-ev-launch）",
+      "skipped": true,
+      "url": "https://www.huffingtonpost.jp/entry/australia-lng_jp_6adc1e1ae4b027da9ae6c626"
     },
     "9cdc6156782cd66fa60cb1ba1d583491a9981e02": {
       "at": "2026-11-20T21:35:08.534780+00:00",
@@ -25509,101 +25536,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-11-30T05:14:34.150119+00:00",
-      "attempt": 1,
-      "id": "50c79680e3c3bb32",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 179.7,
-        "avg_sentence": 38.1,
-        "long_share": 0.152,
-        "max_paragraph": 232,
-        "paragraphs": 7,
-        "sentences": 33
-      },
-      "score": 99,
-      "source": "radar-official",
-      "title": "エバース関連ニュース｜dメニューニュース（NTTドコモ）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（ORICON）",
-        "読みやすさ: 段落が長い（平均 179.7字・最長 232字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-30T05:14:55.212025+00:00",
-      "attempt": 0,
-      "id": "50c79680e3c3bb32",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 70.0,
-        "avg_sentence": 32.0,
-        "long_share": 0.086,
-        "max_paragraph": 129,
-        "paragraphs": 16,
-        "sentences": 35
-      },
-      "score": 98,
-      "source": "radar-official",
-      "title": "エバース関連ニュース｜dメニューニュース（NTTドコモ）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（ORICON）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-30T05:26:21.762757+00:00",
-      "attempt": 1,
-      "id": "6cae8f1f616b3e7e",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 99.9,
-        "avg_sentence": 40.9,
-        "long_share": 0.182,
-        "max_paragraph": 200,
-        "paragraphs": 9,
-        "sentences": 22
-      },
-      "score": 100,
-      "source": "caa-recall",
-      "title": "ウツミ水産「生かき（生食用）」（おいち、中部水産で販売）のリコール（回収）"
-    },
-    {
-      "accepted": false,
-      "at": "2026-11-30T05:27:26.951062+00:00",
-      "attempt": 1,
-      "id": "465f54e2f5580991",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「11府県」「対象地域は…11府県」→元記事に列挙された実施場所は秋田、山形、新潟、富山、石川、福井、京都、島根、山口、福岡の10府県で、11府県という記載は誤りです。",
-        "「国内海底ケーブルの補助率は4分の5」→公式資料の「4／5」は5分の4を意味し、「4分の5」では割合が異なります。本文と「サイソクの見方」に同じ誤りがあります。"
-      ],
-      "readability": {
-        "avg_paragraph": 183.1,
-        "avg_sentence": 58.3,
-        "long_share": 0.409,
-        "max_paragraph": 260,
-        "paragraphs": 7,
-        "sentences": 22
-      },
-      "score": 65,
-      "source": "soumu",
-      "title": "令和7年度補正予算「海底ケーブル等の地方分散によるデジタルインフラ強靱化事業」に係る基金設置法人による間接補助事業者の採択",
-      "warnings": [
-        "同じ数字が多い（「3社」が5回）",
-        "読みやすさ: 文が長い（1文の平均 58.3字・60字超の文が 41% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 183.1字・最長 260字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-11-30T05:28:03.525468+00:00",
@@ -33089,6 +33021,106 @@
       "score": 100,
       "source": "stat",
       "title": "令和7年国勢調査 小地域集計（人口等基本集計に関する集計）結果"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-01T12:03:31.793118+00:00",
+      "attempt": 1,
+      "id": "04031e8ba4823e2a",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 122.2,
+        "avg_sentence": 64.0,
+        "long_share": 0.476,
+        "max_paragraph": 181,
+        "paragraphs": 11,
+        "sentences": 21
+      },
+      "score": 98,
+      "source": "mitsubishi-motors",
+      "title": "三菱自動車、新型バッテリーEV『ASX VR-e』をオーストラリア、ニュージーランドで発売",
+      "warnings": [
+        "見出しが48字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（ASX・VR・OEM）",
+        "要点の1つ目がリードの文の写し。一番のニュースを、リードとは違う言い方で書く"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-01T12:03:56.457198+00:00",
+      "attempt": 0,
+      "id": "04031e8ba4823e2a",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「エアカーテンを配置し、タイヤ周辺の空気抵抗を低減します」→元記事は「空気抵抗の低減に貢献」としており、効果を断定する表現に強めています。"
+      ],
+      "readability": {
+        "avg_paragraph": 122.2,
+        "avg_sentence": 64.0,
+        "long_share": 0.476,
+        "max_paragraph": 181,
+        "paragraphs": 11,
+        "sentences": 21
+      },
+      "score": 98,
+      "source": "mitsubishi-motors",
+      "title": "三菱自動車、新型バッテリーEV『ASX VR-e』をオーストラリア、ニュージーランドで発売",
+      "warnings": [
+        "見出しが48字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（ASX・VR・OEM）",
+        "要点の1つ目がリードの文の写し。一番のニュースを、リードとは違う言い方で書く"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-01T12:05:11.059449+00:00",
+      "attempt": 1,
+      "id": "2a56071610e50cd5",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 129.2,
+        "avg_sentence": 51.7,
+        "long_share": 0.367,
+        "max_paragraph": 246,
+        "paragraphs": 12,
+        "sentences": 30
+      },
+      "score": 100,
+      "source": "pref-aichi",
+      "title": "「令和8年熊本地震」災害義援金の受付について（終了しました）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（UFJ・ATM）",
+        "読みやすさ: 文が長い（1文の平均 51.7字・60字超の文が 37% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 129.2字・最長 246字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-01T12:05:33.682745+00:00",
+      "attempt": 0,
+      "id": "2a56071610e50cd5",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 76.9,
+        "avg_sentence": 36.5,
+        "long_share": 0.1,
+        "max_paragraph": 134,
+        "paragraphs": 19,
+        "sentences": 40
+      },
+      "score": 98,
+      "source": "pref-aichi",
+      "title": "「令和8年熊本地震」災害義援金の受付について（終了しました）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（UFJ・ATM）"
+      ]
     }
   ],
   "short_text_retry": {
