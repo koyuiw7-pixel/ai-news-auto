@@ -81,9 +81,9 @@
     }
   ],
   "todayActions": [
-    "SmartNewsヘルプセンターの問い合わせフォームで、自分が対象か不安なときに相談する",
-    "SmartNewsを名乗るメール・SMS・電話は、パスワードを尋ねられても応じない",
-    "有料プランの人は、アプリの「定期購読を管理」で購読状況を確認する"
+    "自分が対象か不安な人は、SmartNews ヘルプセンターの問い合わせフォームから確認する",
+    "SmartNewsを名乗るメールやSMSが届いたら、リンクを使わず公式アプリで確認する",
+    "不審なサイトにIDやパスワードを入力した人は、使い回し先も含めて変更する"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -148,5 +148,96 @@
     ],
     "ar": 2.1905,
     "src": "https://ai-tech-express.jp/img/smartnews-unauthorized-access-second-report-3091ffeb.jpg"
-  }
+  },
+  "officialDesk": [
+    {
+      "name": "SmartNews ヘルプセンター",
+      "url": "https://support.smartnews.com/hc/ja/requests/new",
+      "source": "https://about.smartnews.com/ja/news/2629.html",
+      "howTo": [
+        "第2報",
+        "お問い合わせ窓口",
+        "SmartNews ヘルプセンター"
+      ]
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "自分が対象か不安な人は、SmartNews ヘルプセンターの問い合わせフォームから確認する",
+      "source": "https://about.smartnews.com/ja/news/2629.html",
+      "steps": [
+        "第2報の「お問い合わせ窓口」を開く",
+        "「SmartNews ヘルプセンター」から問い合わせる"
+      ],
+      "url": "https://support.smartnews.com/hc/ja/requests/new"
+    },
+    {
+      "action": "SmartNewsを名乗るメールやSMSが届いたら、リンクを使わず公式アプリで確認する",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "steps": [
+        "メール・SMS内のリンクを開かない",
+        "SmartNewsの公式アプリを自分で開く"
+      ],
+      "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html"
+    },
+    {
+      "action": "不審なサイトにIDやパスワードを入力した人は、使い回し先も含めて変更する",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "steps": [
+        "入力したID・パスワードを使うサービスを確認する",
+        "該当する全サービスのパスワードを速やかに変更する"
+      ],
+      "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html"
+    }
+  ],
+  "cause": {
+    "text": "2026年10月31日に第三者による不正アクセスが発生し、継続調査の結果、11月6日の第1報後に新たな個人情報が漏えいした可能性が判明しました。発表では、不正アクセスの具体的な侵入経路までは説明されていません。",
+    "status": "stated",
+    "source": "https://about.smartnews.com/ja/news/2629.html"
+  },
+  "worries": [
+    {
+      "q": "SmartNewsのパスワードまで漏れた可能性はある？",
+      "a": "同社は、パスワードは漏えいした情報に含まれていないことを確認したと発表しています。現時点で、本件に起因する不正利用などの二次被害も確認されていません。",
+      "source": "https://about.smartnews.com/ja/news/2629.html",
+      "action": "SmartNewsを名乗るメールや電話でパスワードを尋ねられても伝えず、心配なら問い合わせフォームで確認する。"
+    },
+    {
+      "q": "クレジットカード情報や決済に被害は出ている？",
+      "a": "クレジットカード情報は漏えいした情報に含まれていないと同社は確認しています。また、現時点で本件に起因する不正利用などの二次被害は確認されていないと発表しています。",
+      "source": "https://about.smartnews.com/ja/news/2629.html",
+      "action": "SmartNewsを名乗る不審な連絡には応じず、対象か不安な場合は問い合わせフォームで確認する。"
+    },
+    {
+      "q": "漏えいした内部IDだけでログインやポイント利用をされる？",
+      "a": "内部IDは社内システムで機械的に付与される識別子で、ログインIDやパスワードとは異なります。同社は、内部IDのみでは個人の識別、ログイン、ポイントの利用はできないと説明しています。",
+      "source": "https://about.smartnews.com/ja/news/2629.html",
+      "action": "対象情報が自分に関係するか不安なら、SmartNews ヘルプセンターの問い合わせフォームで確認する。"
+    },
+    {
+      "q": "届いたメールが本物か、送信元表示で見分けられる？",
+      "a": "警察庁は、メールの送信元名称やメールアドレスは偽装が容易で、表示だけで真偽を判断することは困難と説明しています。スマートフォンでは表示項目が少ない場合もあり、判断はさらに難しくなります。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "メールやSMS内のリンクを開かず、あらかじめ登録した公式サイトや公式アプリから接続する。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "SmartNewsのパスワードを変えるべき？",
+      "situation": "不審なサイトにID・パスワードを入力した",
+      "recommend": "同じ認証情報を使う全サービスで変更する",
+      "reason": "フィッシングサイトなどに普段使うIDやパスワードを入力した場合、警察庁は、その認証情報を利用している全サービスで速やかに変更するよう案内しています。SmartNewsの漏えい情報にパスワードが含まれていないこととは別の対応です。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "general": true
+    }
+  ],
+  "depthHeadings": {
+    "cause": "調査で新たに分かった漏えい",
+    "steps": "対象確認と不審な連絡への備え",
+    "desk": "問い合わせ先と連絡時の注意",
+    "worries": "漏えいした情報で何が起きる？",
+    "guide": "パスワードを変えるべきか迷ったら"
+  },
+  "depthAt": "2026-12-01T01:49:28+00:00"
 }
