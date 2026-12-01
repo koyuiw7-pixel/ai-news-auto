@@ -139,5 +139,95 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/jtn-map-tokibo-toshokan-data-leak-figure-850c17af.jpg"
-  }
+  },
+  "officialDesk": [
+    {
+      "name": "株式会社情報通信ネットワーク 株式会社登記簿図書館 本件に関するお問い合わせ先",
+      "url": "https://xn--lcss68alvlysfomtekv.com/oshirase_20261201.html",
+      "source": "https://xn--lcss68alvlysfomtekv.com/oshirase_20261201.html",
+      "phone": "03-3733-8000",
+      "hours": "9時～17時、土日祝を除く",
+      "note": "電話がつながりにくい場合や、回答に時間がかかる場合があります。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "他サービスでも同じ、または似たパスワードを使っていれば、該当サービス側で早急に変更する",
+      "source": "https://xn--lcss68alvlysfomtekv.com/oshirase_20261201.html",
+      "steps": [
+        "同じ、または似たパスワードを使うサービスを確認する",
+        "該当サービスでパスワードを変更する"
+      ]
+    },
+    {
+      "action": "管理者は登録メールアドレスの有無を確認し、該当する再設定方法を選ぶ",
+      "source": "https://xn--lcss68alvlysfomtekv.com/oshirase_20261201.html",
+      "steps": [
+        "メールアドレスを登録している管理者は管理者専用画面を確認する",
+        "未登録の管理者は電話で連絡する"
+      ]
+    }
+  ],
+  "cause": {
+    "text": "2026年11月20日からJTNマップのサイトがサイバー攻撃を受け、不正アクセスされていました。11月23日には利用者情報・契約者情報を外部サーバへ送信する操作が確認され、侵入に使われた脆弱性は修正したとしています。",
+    "status": "stated",
+    "source": "https://xn--lcss68alvlysfomtekv.com/oshirase_20261201.html"
+  },
+  "worries": [
+    {
+      "q": "銀行口座情報も含まれるなら、実際の被害は確認された？",
+      "a": "銀行口座は漏えいしたおそれのある情報に含まれています。一方、2026年11月30日時点の調査では、漏えい情報の悪用など二次被害は確認されていないとしています。",
+      "source": "https://xn--lcss68alvlysfomtekv.com/oshirase_20261201.html",
+      "action": "不正送金に気づいた場合は、利用している金融機関に相談してください。",
+      "actionSource": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "actionGeneral": true
+    },
+    {
+      "q": "クレジットカード番号まで流出した可能性はある？",
+      "a": "運営会社はクレジットカード情報を保有していないと説明しています。そのため、今回の漏えいのおそれがある情報としては挙げられていません。",
+      "source": "https://xn--lcss68alvlysfomtekv.com/oshirase_20261201.html",
+      "action": "会社を名乗るメールでカード番号を求められても入力せず、URLや添付ファイルを開かないでください。"
+    },
+    {
+      "q": "ほかのサービスでも同じパスワードを使っていたら？",
+      "a": "漏えいしたおそれのあるメールアドレスとパスワードの組み合わせで、ほかのサービスへ不正にログインされるおそれがあると運営会社は説明しています。同じ、または似たパスワードも変更するよう求めています。",
+      "source": "https://xn--lcss68alvlysfomtekv.com/oshirase_20261201.html",
+      "action": "同じ、または似たパスワードを使っているサービスを確認し、それぞれのサービスで早急に変更してください。"
+    },
+    {
+      "q": "会社を名乗るメールは送信元表示で本物と分かる？",
+      "a": "メールの送信元名称や送信元メールアドレスは変更が容易で、実在する企業になりすますことができます。表示だけを見てメールの真偽を判断することは困難だと警察庁は説明しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "メール内のリンクを開かず、公式サイトをお気に入りやブックマークから開いて正しいサイトに接続してください。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "ほかのサービスのパスワードも変えるべき？",
+      "situation": "同じ、または似たパスワードを使っている",
+      "recommend": "該当サービスも早急に変更する",
+      "reason": "漏えいしたおそれのあるメールアドレスとパスワードの組み合わせで、ほかのサービスへ不正ログインされるおそれがあるためです。同じ、または似たパスワードを使うサービスも変更するよう案内されています。",
+      "source": "https://xn--lcss68alvlysfomtekv.com/oshirase_20261201.html"
+    },
+    {
+      "question": "管理者専用画面を使えないときはどうする？",
+      "situation": "管理者のメールアドレスを登録していない",
+      "recommend": "電話で運営会社に連絡する",
+      "reason": "管理者専用画面は現在準備中で、メールアドレスを登録している管理者のみパスワードを変更できます。未登録の管理者は電話で連絡するよう案内されています。",
+      "source": "https://xn--lcss68alvlysfomtekv.com/oshirase_20261201.html"
+    }
+  ],
+  "depthHeadings": {
+    "cause": "侵入の始まりと持ち出し操作が分かった経緯",
+    "steps": "再設定と使い回し対策を先に",
+    "desk": "管理者の再設定相談先",
+    "worries": "口座やカード、パスワードの心配",
+    "guide": "パスワード変更と管理者の連絡先"
+  },
+  "todayActions": [
+    "他サービスでも同じ、または似たパスワードを使っていれば、該当サービス側で早急に変更する",
+    "管理者は登録メールアドレスの有無を確認し、該当する再設定方法を選ぶ"
+  ],
+  "depthAt": "2026-12-01T06:53:14+00:00"
 }

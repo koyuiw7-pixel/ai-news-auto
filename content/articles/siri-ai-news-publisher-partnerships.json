@@ -80,9 +80,8 @@
     }
   ],
   "todayActions": [
-    "Siri AIを使う端末のOSが27.2以降か、設定画面で確認する。",
-    "Apple Intelligenceの日本語ガイドで、手元の端末が対応機種か確認する。",
-    "Siri AIでニュースを調べた際は、回答に付いた参照元のリンクから記事を読む。"
+    "利用前に端末のOSと言語、Apple Intelligenceへの対応を確認する",
+    "ニュースを尋ねたら、回答に付く参照元リンクから記事を読む"
   ],
   "qualityBar": {
     "score": 5,
@@ -103,7 +102,8 @@
       6
     ],
     "repaired": false,
-    "repairLater": true
+    "repairLater": true,
+    "laterTriedAt": "2026-12-01T06:53:33+00:00"
   },
   "qualityScore": 100,
   "detectedAt": "2026-12-01T06:17:24+00:00",
@@ -132,5 +132,79 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/siri-ai-news-publisher-partnerships-figure-04838c44.jpg"
-  }
+  },
+  "insight": [
+    {
+      "text": "提携先は世界の報道機関に広がり、Associated PressやBBCだけでなく、The Atlantic、Axios、The Guardianなども参加先に挙がっています。",
+      "source": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+    },
+    {
+      "text": "1日あたりの利用上限は、機能や依頼の複雑さ、システム需要だけでなく、システムのポリシーなどでも変わります。",
+      "source": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "利用前に端末のOSと言語、Apple Intelligenceへの対応を確認する",
+      "source": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "steps": [
+        "Apple Intelligence対応端末か確認する",
+        "端末の言語が対応言語か照合する",
+        "OSが27.2以降か照合する"
+      ],
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+    },
+    {
+      "action": "ニュースを尋ねたら、回答に付く参照元リンクから記事を読む",
+      "source": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "steps": [
+        "Siri AIにニュースについて質問する",
+        "回答に含まれる参照元リンクをタップする",
+        "出版社のプラットフォームで記事を読む"
+      ],
+      "url": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+    }
+  ],
+  "cause": {
+    "text": "Appleは、報道機関との商業提携で、Siri AIがウェブ上の正確で最新の情報を届ける力を広げると説明しています。報道業界を長く支援してきた取り組みの一環ともしています。",
+    "status": "background",
+    "source": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
+  },
+  "worries": [
+    {
+      "q": "Siri AIの回答だけで、ニュースの内容を判断していい？",
+      "a": "提携で過去やリアルタイムの報道を回答に取り込み、最新で正確な情報の提供を助けるとしています。回答には参照元リンクが付き、出版社のサイトで詳しく読めます。",
+      "source": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "action": "気になる回答では参照元リンクを開き、出版社のプラットフォームで記事を読み進める。"
+    },
+    {
+      "q": "何度も質問すると、1日の途中で使えなくなる？",
+      "a": "Siri AIを含むサーバー側モデルを使う一部機能には、1日あたりの利用上限があります。上限は機能、依頼の複雑さ、システム需要やポリシーなどで変わります。",
+      "source": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "action": "依頼を重ねる前に、Siri AIなど一部機能には日ごとの利用上限があることを踏まえて使う。"
+    },
+    {
+      "q": "13歳未満の子どももSiri AIを使える？",
+      "a": "Siri AIは13歳未満の利用者には提供されていません。Apple Intelligence対応端末であっても、13歳未満の人は利用できません。",
+      "source": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "action": "利用者が13歳未満に当たる場合は、Siri AIが利用対象外であることを確認する。"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "提携先はAPやBBC以外にも広がる",
+    "cause": "ニュース記事との提携を始めた理由",
+    "steps": "使える端末の条件と参照元の確かめ方",
+    "worries": "回答の信頼性や利用上限、年齢が気になる"
+  },
+  "depthAt": "2026-12-01T06:53:33+00:00",
+  "updatedAt": "2026-12-01T06:53:33+00:00",
+  "updates": [
+    {
+      "at": "2026-12-01T06:53:33+00:00",
+      "kind": "facts",
+      "title": "公式の資料をもとに、「なるほどの要点」・「今日やること」・「理由」・「よくある不安」を追記しました",
+      "sourceUrl": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+      "sourceName": "Apple Newsroom（日本）"
+    }
+  ]
 }
