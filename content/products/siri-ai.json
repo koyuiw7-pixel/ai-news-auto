@@ -6,7 +6,7 @@
   "companyName": "Apple",
   "category": "アプリ・サービス",
   "overview": {
-    "text": "Siri AIは、質問への回答やアプリの操作を助けるアシスタント「Siri」の新しい版です。Appleによって提供され、2026年10月に発表されました。",
+    "text": "Siri AIは、質問への回答やアプリの操作を助けるSiriの新しい版です。Appleによって提供され、2026年10月26日に配信された27.2アップデートで日本語での提供が始まりました。",
     "sources": [
       "siri-ai-news-publisher-partnerships",
       "siri-ai-japanese-launch"
@@ -28,40 +28,35 @@
       ]
     },
     {
-      "label": "向いている人",
-      "value": "Apple製品利用者",
+      "label": "使える場所",
+      "value": "対応端末（iPhoneなど）",
       "sources": [
+        "siri-ai-news-publisher-partnerships",
         "siri-ai-japanese-launch"
       ]
     }
   ],
   "capabilities": [
     {
-      "text": "メッセージやメールの内容を踏まえて答え、アプリの操作を手伝います。",
+      "text": "メッセージやメールなどのデータを横断して探し、アプリの操作を手伝います。",
       "sources": [
         "siri-ai-japanese-launch"
       ]
     },
     {
-      "text": "メッセージから予定を見つけてリマインダーの買い物リストに追加できます。",
+      "text": "画面上のウェブサイトや写真について質問したり、カレンダーに追加したりできます。",
       "sources": [
         "siri-ai-japanese-launch"
       ]
     },
     {
-      "text": "ウェブサイトを見ながら週末のイベントをカレンダーに追加できます。",
+      "text": "文章の下書きや、相手ごとのトーンを反映した校正を頼めます。",
       "sources": [
         "siri-ai-japanese-launch"
       ]
     },
     {
-      "text": "文章の下書きや、書いた文章の校正を頼むことができます。",
-      "sources": [
-        "siri-ai-japanese-launch"
-      ]
-    },
-    {
-      "text": "回答に過去や最新のニュース記事が活用され、参照元のリンクが付きます。",
+      "text": "過去や最新のニュース記事を回答に活用し、参照元のリンクを表示します。",
       "sources": [
         "siri-ai-news-publisher-partnerships"
       ]
@@ -70,27 +65,29 @@
   "pricing": [],
   "japan": [
     {
-      "text": "日本でも対応する端末とOSの条件を満たせば利用できます。",
+      "text": "対応端末の言語を日本語に設定することで、日本でも利用できます。",
       "sources": [
+        "siri-ai-news-publisher-partnerships",
         "siri-ai-japanese-launch"
       ]
     },
     {
-      "text": "利用するには端末の言語を日本語に設定する必要があります。",
+      "text": "利用にはiOS 27.2以降などの対応OSが必要です。",
       "sources": [
-        "siri-ai-news-publisher-partnerships"
+        "siri-ai-news-publisher-partnerships",
+        "siri-ai-japanese-launch"
       ]
     }
   ],
   "howto": [
     {
-      "text": "iPhoneでは「Hey Siri」のほか、サイドボタンなどで呼び出せます。",
+      "text": "Apple Intelligenceを有効にし、端末を日本語などの対応言語に設定して使います。",
       "sources": [
         "siri-ai-japanese-launch"
       ]
     },
     {
-      "text": "iPadとMacでは、SiriがSpotlightに統合されます。",
+      "text": "iPhoneでは「Hey Siri」のほか、サイドボタンなどで呼び出せます。",
       "sources": [
         "siri-ai-japanese-launch"
       ]
@@ -100,23 +97,31 @@
   "faq": [
     {
       "q": "いつから使える？",
-      "a": "2026年10月26日に配信されたアップデートで提供が始まりました。",
+      "a": "2026年10月26日の27.2アップデートから、ベータ版として日本語で提供されています。",
       "sources": [
         "siri-ai-japanese-launch"
       ]
     },
     {
+      "q": "誰でも使える？",
+      "a": "Apple Intelligenceに対応した端末の利用者が対象で、13歳未満の人は使えません。",
+      "sources": [
+        "siri-ai-news-publisher-partnerships"
+      ]
+    },
+    {
       "q": "利用回数に制限はある？",
-      "a": "1日あたりの利用上限があり、上限に達すると機能が制限されます。",
+      "a": "サーバー側のAIを使う機能には1日あたりの利用上限があります。",
       "sources": [
         "siri-ai-news-publisher-partnerships",
         "siri-ai-japanese-launch"
       ]
     },
     {
-      "q": "対応している言語は？",
-      "a": "日本語のほか、フランス語、韓国語、ポルトガル語、スペイン語に対応しています。",
+      "q": "EUでも使える？",
+      "a": "EUでは現在、iOS、iPadOS、watchOS向けのSiri AIは提供されていません。",
       "sources": [
+        "siri-ai-news-publisher-partnerships",
         "siri-ai-japanese-launch"
       ]
     }
@@ -130,7 +135,7 @@
     {
       "date": "2026-12-01",
       "slug": "siri-ai-news-publisher-partnerships",
-      "event": "回答にニュース記事を活用"
+      "event": "回答にニュース記事の活用を発表"
     }
   ],
   "related": [
@@ -145,9 +150,9 @@
     "siri-ai-news-publisher-partnerships",
     "siri-ai-japanese-launch"
   ],
-  "signature": "ef2617cb6524917c",
-  "primarySignature": "df8d57b163815a7f",
+  "signature": "a6ecd9707d380cd5",
+  "primarySignature": "c8a8384f4c0a00ac",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-12-01T06:52:40+00:00",
-  "updatedAt": "2026-12-01T06:52:40+00:00"
+  "updatedAt": "2026-12-01T07:02:00+00:00"
 }
