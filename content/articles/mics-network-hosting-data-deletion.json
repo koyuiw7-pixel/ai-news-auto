@@ -78,9 +78,9 @@
     }
   ],
   "todayActions": [
-    "2026年11月6日より前に作った元データが手元にあるか確認する",
-    "サイトでCGIを使っている場合は、代替方法の検討を始める",
-    "同社のお知らせページ（catvmics.ne.jp/info/incident_hosting/）で削除日と再開時期の案内を確認する"
+    "2026年11月6日より前に作成・保存したサイトの元データを手元で探す。",
+    "サイトでCGIを使っているか確認し、再開後に使う代替方法を検討する。",
+    "削除日や再開時期、元データがない場合の対応を公式ページで確認する。"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -119,7 +119,8 @@
       6
     ],
     "repaired": false,
-    "repairLater": true
+    "repairLater": true,
+    "laterTriedAt": "2026-12-02T06:54:46+00:00"
   },
   "qualityScore": 98,
   "sourcePublishedAt": "2026-12-01T07:52:30+00:00",
@@ -152,5 +153,105 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/mics-network-hosting-data-deletion-7f22dea5.jpg"
-  }
+  },
+  "officialDesk": [
+    {
+      "name": "ミクスネットワーク フリーコール",
+      "url": "https://www.catvmics.ne.jp/info/incident_hosting/",
+      "source": "https://www.catvmics.ne.jp/info/incident_hosting/",
+      "phone": "0120-345-739",
+      "hours": "10:00～17:00/ 年中無休・年末年始は除く"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "2026年11月6日より前に作成・保存したサイトの元データを手元で探す。",
+      "source": "https://www.catvmics.ne.jp/info/incident_hosting/",
+      "steps": [
+        "パソコンなどの保存場所を確認する",
+        "2026年11月6日より前の元データか確認する"
+      ]
+    },
+    {
+      "action": "サイトでCGIを使っているか確認し、再開後に使う代替方法を検討する。",
+      "source": "https://www.catvmics.ne.jp/info/incident_hosting/",
+      "steps": [
+        "サイトのフォームなどを確認する",
+        "CGIを使っている場合は代替方法を検討する"
+      ]
+    },
+    {
+      "action": "削除日や再開時期、元データがない場合の対応を公式ページで確認する。",
+      "source": "https://www.catvmics.ne.jp/info/incident_hosting/",
+      "steps": [
+        "ミクスネットワークのお知らせを開く",
+        "本件のお知らせで最新情報を確認する"
+      ],
+      "url": "https://www.catvmics.ne.jp/info/incident_hosting/"
+    }
+  ],
+  "cause": {
+    "text": "IIJが運用するサーバーへの不正アクセスが確認されました。CGI機能が侵入経路となった可能性があり、コンテンツ領域では不正なプログラムの実行も確認されています。保管中の各データの安全性を保証できないため、全データを削除するとしています。",
+    "status": "stated",
+    "source": "https://www.catvmics.ne.jp/info/incident_hosting/"
+  },
+  "worries": [
+    {
+      "q": "FTPのパスワードを使い回していたら他も危険？",
+      "a": "FTP／ホームページアカウントのユーザー名とパスワードは、流出した可能性がある情報として公表されています。流出の有無や対象者の範囲は調査中です。",
+      "source": "https://www.catvmics.ne.jp/info/incident_hosting/",
+      "action": "同じID・パスワードを使っているサービスを確認し、それぞれ別のものに変更してください。",
+      "actionSource": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "actionGeneral": true
+    },
+    {
+      "q": "住所やクレジットカード情報も流出したの？",
+      "a": "ミクスネットワークは、氏名、住所、電話番号、クレジットカード情報などは流出対象に含まれていないとしています。流出の有無や詳細は引き続き調査中です。",
+      "source": "https://www.catvmics.ne.jp/info/incident_hosting/",
+      "action": "新たに判明した事実や依頼事項がないか、本件のお知らせページを確認してください。"
+    },
+    {
+      "q": "元データがない場合、サイトを復元できる？",
+      "a": "元データまたはバックアップデータがない場合の復元可否は、現在確認中です。対応方法が決まり次第、ミクスネットワークのホームページで知らせるとしています。",
+      "source": "https://www.catvmics.ne.jp/info/incident_hosting/",
+      "action": "本件のお知らせページで復元可否や対応方法の続報を確認してください。"
+    },
+    {
+      "q": "再開後もCGIのフォームはそのまま使える？",
+      "a": "CGI機能は無効化され、今後サービスの提供を終了するとしています。CGIプログラムは再開後も利用できず、CGIを使うサイトには代替方法の検討を求めています。",
+      "source": "https://www.catvmics.ne.jp/info/incident_hosting/",
+      "action": "サイトでCGIを使っている箇所を確認し、代替方法を検討してください。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "元データが手元にあるなら、今アップロードする？",
+      "situation": "安全な元データを保管している",
+      "recommend": "手元に保管し、アップロードは案内を待つ",
+      "reason": "再開後は手元の安全な元データから再アップロードする必要があります。ただし、安全対策と確認作業が完了するまではアップロードを待つよう案内されています。",
+      "source": "https://www.catvmics.ne.jp/info/incident_hosting/"
+    },
+    {
+      "question": "元データが見つからないとき、どうすればいい？",
+      "situation": "元データやバックアップがない",
+      "recommend": "復元可否と対応方法の案内を待つ",
+      "reason": "元データまたはバックアップデータがない場合の復元可否は確認中で、対応方法が決まり次第ホームページで知らせるとしています。データ削除前にも対応を案内する予定です。",
+      "source": "https://www.catvmics.ne.jp/info/incident_hosting/"
+    },
+    {
+      "question": "サイトでCGIを使っていたら、何を優先する？",
+      "situation": "問い合わせフォームなどでCGIを使用",
+      "recommend": "代替方法の検討を始める",
+      "reason": "CGIは侵入経路となった可能性があるため無効化され、今後サービスの提供を終了するとしています。再開後もCGIプログラムは利用できないため、代替方法の検討が必要です。",
+      "source": "https://www.catvmics.ne.jp/info/incident_hosting/"
+    }
+  ],
+  "depthHeadings": {
+    "cause": "侵入経路とデータ削除の理由",
+    "steps": "再開までに確認しておくこと",
+    "desk": "問い合わせ先と最新情報",
+    "worries": "データやアカウントの不安を確認",
+    "guide": "元データやCGIの状況で次の行動を選ぶ"
+  },
+  "depthAt": "2026-12-02T06:54:46+00:00"
 }
