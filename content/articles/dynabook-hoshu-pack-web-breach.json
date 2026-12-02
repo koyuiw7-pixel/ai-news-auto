@@ -72,9 +72,9 @@
     }
   ],
   "todayActions": [
-    "保守パックサービスの契約有無を社内で確認し、担当者に不審なメールへの注意を伝える",
-    "保守パックのログインIDとパスワードを他のサービスにも使っていないか確認する",
-    "不審な連絡は開かず hoshu-pack-contact@dynabook.com に連絡する"
+    "社内で保守パックサービスの契約と、対象情報を扱う担当者を確認する",
+    "保守パックのID・パスワードを他サービスと使い回していないか確認する",
+    "不審な連絡は開かず、Dynabookの問い合わせ先へ連絡する"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -134,5 +134,93 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/dynabook-hoshu-pack-web-breach-figure-9594c180.jpg"
-  }
+  },
+  "officialDesk": [
+    {
+      "name": "Dynabook株式会社 本件に関する問い合わせ先",
+      "url": "https://dynabook.com/sites/default/files/corporate/pdf/news/%E3%80%90HP%E3%80%91%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_20261120.pdf",
+      "source": "https://dynabook.com/sites/default/files/corporate/pdf/news/%E3%80%90HP%E3%80%91%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_20261120.pdf",
+      "note": "身に覚えのない連絡や不審なメールを受け取った場合は、記載のURLや添付ファイルを開いたり、個人情報を伝えたりせず連絡してください。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "社内で保守パックサービスの契約と、対象情報を扱う担当者を確認する",
+      "source": "https://dynabook.com/sites/default/files/corporate/pdf/news/%E3%80%90HP%E3%80%91%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_20261120.pdf",
+      "steps": [
+        "「保守パックサービス」の契約有無を確認する",
+        "登録情報を扱う担当者を社内で確認する"
+      ],
+      "url": "https://dynabook.com/sites/default/files/corporate/pdf/news/%E3%80%90HP%E3%80%91%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_20261120.pdf"
+    },
+    {
+      "action": "保守パックのID・パスワードを他サービスと使い回していないか確認する",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "steps": [
+        "保守パックのログインID・パスワードを確認する",
+        "同じ組み合わせを使うサービスがないか洗い出す",
+        "使い回しがあれば、サービスごとに異なるものにする"
+      ],
+      "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html"
+    },
+    {
+      "action": "不審な連絡は開かず、Dynabookの問い合わせ先へ連絡する",
+      "source": "https://dynabook.com/sites/default/files/corporate/pdf/news/%E3%80%90HP%E3%80%91%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_20261120.pdf",
+      "steps": [
+        "記載のURLや添付ファイルを開かない",
+        "個人情報を伝えない",
+        "hoshu-pack-contact@dynabook.comへ連絡する"
+      ],
+      "url": "https://dynabook.com/sites/default/files/corporate/pdf/news/%E3%80%90HP%E3%80%91%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_20261120.pdf"
+    }
+  ],
+  "cause": {
+    "text": "2026年11月10日22:30頃、「保守パック Web」サーバへの外部からの不正アクセスを検知し、顧客情報の一部が漏えいした可能性が判明しました。発生原因は現在調査中です。",
+    "status": "investigating",
+    "source": "https://dynabook.com/sites/default/files/corporate/pdf/news/%E3%80%90HP%E3%80%91%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_20261120.pdf"
+  },
+  "worries": [
+    {
+      "q": "クレジットカード番号も漏えい対象に含まれる？",
+      "a": "Dynabookはクレジットカード番号に関する情報の提供を受けていないため、今回の対象には含まれていないとしています。",
+      "source": "https://dynabook.com/sites/default/files/corporate/pdf/news/%E3%80%90HP%E3%80%91%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_20261120.pdf",
+      "action": "対象企業は、社内で今回の対象情報とクレジットカード情報を混同しないよう共有してください。"
+    },
+    {
+      "q": "登録情報は実際に外部へ流出したと確認された？",
+      "a": "発表時点では、登録情報が外部に流出した事実や不正利用などの被害は確認されていません。調査は継続され、漏えいが確認できた場合などは速やかに公表するとしています。",
+      "source": "https://dynabook.com/sites/default/files/corporate/pdf/news/%E3%80%90HP%E3%80%91%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_20261120.pdf",
+      "action": "不審な連絡を受けたら、URLや添付ファイルを開かず、Dynabookの問い合わせ先へ連絡してください。"
+    },
+    {
+      "q": "Dynabookからパスワードや金銭の情報を聞かれる？",
+      "a": "Dynabookは、メールや電話でパスワードや金銭に関する情報を尋ねることはないとしています。",
+      "source": "https://dynabook.com/sites/default/files/corporate/pdf/news/%E3%80%90HP%E3%80%91%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_20261120.pdf",
+      "action": "そのような情報を尋ねる連絡には答えず、記載されたURLや添付ファイルを開かないでください。"
+    },
+    {
+      "q": "自社が今回の対象に当たるか、どう確認すればいい？",
+      "a": "対象は、法人向け「保守パックサービス」を契約した顧客の登録情報です。「保守パック Web」は同サービスの対象製品を登録、確認するウェブサイトと説明されています。",
+      "source": "https://dynabook.com/sites/default/files/corporate/pdf/news/%E3%80%90HP%E3%80%91%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_20261120.pdf",
+      "action": "社内の契約担当者に「保守パックサービス」の契約有無を確認してください。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "保守パックのパスワードを変えるべき？",
+      "situation": "ほかのサービスでも同じものを使っている",
+      "recommend": "サービスごとに異なるものにする",
+      "reason": "警察庁は、複数のサイトで同じID・パスワードを使うと、一つが盗まれた場合に他のサービスも乗っ取られるおそれがあるとして、サイトごとに違うものを登録するよう案内しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "general": true
+    }
+  ],
+  "depthHeadings": {
+    "cause": "不正アクセスを検知、原因は調査中",
+    "steps": "契約と使い回しを社内で確認",
+    "desk": "不審な連絡はDynabookの窓口へ",
+    "worries": "カードやログイン情報はどうなる？",
+    "guide": "パスワードの使い回しを見直す"
+  },
+  "depthAt": "2026-12-02T23:30:12+00:00"
 }
