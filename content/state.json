@@ -13392,6 +13392,20 @@
       "slug": "japan-currency-coin-test-2026",
       "url": "https://www.mof.go.jp/policy/currency/coin/test/20261113.html"
     },
+    "4cb79c8a7134d870": {
+      "at": "2026-12-02T06:40:47.947946+00:00",
+      "costUsd": 0.0077,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 98,
+      "section": "public",
+      "slug": "mics-network-hosting-data-deletion",
+      "url": "https://www.catvmics.ne.jp/info/incident_hosting/"
+    },
     "4ccbe612310d9ee3": {
       "at": "2026-11-29T16:22:03.331990+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
@@ -16234,19 +16248,6 @@
       "section": "ai",
       "slug": "geforce-now-nba-2k27-dlss5",
       "url": "https://blogs.nvidia.co.jp/blog/geforce-now-thursday-september-2026-games-list/"
-    },
-    "78ba4a2dbeae665c": {
-      "at": "2026-11-18T06:37:34.726592+00:00",
-      "costUsd": 0.0019,
-      "intent": "query",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "recall",
-      "score": 100,
-      "section": "lifestyle",
-      "slug": "smart-wireless-earphone-recall-caa-listing",
-      "url": "https://www.recall.caa.go.jp/images/rci/img/product/00000036150_1.jpg"
     },
     "78bbe01827b270cce3a76f87bd9e527a672d3aee": {
       "at": "2026-11-26T04:58:34.293619+00:00",
@@ -25657,83 +25658,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-11-30T16:45:18.920149+00:00",
-      "attempt": 1,
-      "id": "d456cd4d1636f14f",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 151.2,
-        "avg_sentence": 54.4,
-        "long_share": 0.24,
-        "max_paragraph": 241,
-        "paragraphs": 9,
-        "sentences": 25
-      },
-      "score": 98,
-      "source": "mof",
-      "title": "外国為替平衡操作の実施状況(令和8年10月29日～令和8年11月26日)",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "本文が見出しで始まっている（最初の段落は見出しなしで、だれに関係するか・関係しない人はどうかを書く）",
-        "本文の最初の文がリードのくり返し。本文はリードに無い新しい事実から始める"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-30T16:45:40.829616+00:00",
-      "attempt": 0,
-      "id": "d456cd4d1636f14f",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 81.0,
-        "avg_sentence": 39.3,
-        "long_share": 0.057,
-        "max_paragraph": 119,
-        "paragraphs": 17,
-        "sentences": 35
-      },
-      "score": 100,
-      "source": "mof",
-      "title": "外国為替平衡操作の実施状況(令和8年10月29日～令和8年11月26日)",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "本文が見出しで始まっている（最初の段落は見出しなしで、だれに関係するか・関係しない人はどうかを書く）",
-        "本文の最初の文がリードのくり返し。本文はリードに無い新しい事実から始める"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-11-30T17:04:10.907112+00:00",
-      "attempt": 1,
-      "id": "dcf88f6f89fba24e",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「不正解のときには罰ゲームが用意されるなどスタジオを盛り上げました」→元情報で確認できるのは罰ゲームを含む企画の案内で、実際に不正解やスタジオを盛り上げた展開があったかまでは確認できません。"
-      ],
-      "readability": {
-        "avg_paragraph": 161.6,
-        "avg_sentence": 55.9,
-        "long_share": 0.423,
-        "max_paragraph": 207,
-        "paragraphs": 9,
-        "sentences": 26
-      },
-      "score": 96,
-      "source": "radar-official",
-      "title": "しゃべくり007関連ニュース｜dメニューニュース（NTTドコモ）",
-      "warnings": [
-        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 55.9字・60字超の文が 42% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 161.6字・最長 207字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-11-30T17:04:33.207726+00:00",
       "attempt": 1,
       "id": "dcf88f6f89fba24e",
@@ -33214,6 +33138,83 @@
         "見出しの書き方: 記号: かっこの直後に「、」",
         "見出しが47字（目安40字以内）。一覧・カードでは前半だけを出す",
         "読みやすさ: 文が長い（1文の平均 70.4字・60字超の文が 70% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-02T06:39:56.896582+00:00",
+      "attempt": 1,
+      "id": "4cb79c8a7134d870",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「ホスティングを使っていない契約者には、この件で行うことはありません」→元記事は影響対象の範囲を調査中としており、非利用者に対応が不要だとは述べていません。",
+        "「元データが手元にある人は、再開の案内を待てば再アップロードの準備が整っています」→元記事は安全な元データの使用を求めていますが、元データがあれば再アップロードの準備が整うとは明記していません。再アップロードの時期や具体的な作業方法も未定です。"
+      ],
+      "readability": {
+        "avg_paragraph": 99.8,
+        "avg_sentence": 47.3,
+        "long_share": 0.053,
+        "max_paragraph": 214,
+        "paragraphs": 9,
+        "sentences": 19
+      },
+      "score": 82,
+      "source": "fast",
+      "title": "当社業務委託先への不正アクセスに伴う Webホスティングサービスの停止および データ削除に関するお知らせ | ミクスネットワーク",
+      "warnings": [
+        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（IIJ・FTP・ISP）",
+        "読みやすさ: 文が長い（1文の平均 47.3字・60字超の文が 5% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-02T06:40:22.729549+00:00",
+      "attempt": 1,
+      "id": "4cb79c8a7134d870",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 97.1,
+        "avg_sentence": 48.6,
+        "long_share": 0.111,
+        "max_paragraph": 234,
+        "paragraphs": 9,
+        "sentences": 18
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "当社業務委託先への不正アクセスに伴う Webホスティングサービスの停止および データ削除に関するお知らせ | ミクスネットワーク",
+      "warnings": [
+        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（IIJ・FTP・ISP）",
+        "読みやすさ: 文が長い（1文の平均 48.6字・60字超の文が 11% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-02T06:40:42.343135+00:00",
+      "attempt": 0,
+      "id": "4cb79c8a7134d870",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 67.0,
+        "avg_sentence": 37.9,
+        "long_share": 0.043,
+        "max_paragraph": 138,
+        "paragraphs": 13,
+        "sentences": 23
+      },
+      "score": 98,
+      "source": "fast",
+      "title": "当社業務委託先への不正アクセスに伴う Webホスティングサービスの停止および データ削除に関するお知らせ | ミクスネットワーク",
+      "warnings": [
+        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（IIJ・FTP・ISP）"
       ]
     }
   ],
