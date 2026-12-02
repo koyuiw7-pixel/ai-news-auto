@@ -2200,6 +2200,7 @@
     "6afb3a07350da2dbed503ab9ab7036667dcba4d6": 2,
     "6afd00006b935f551ebe14e06e89ace0676be4c6": 2,
     "6b0037fdb613276ce1eb6b054e1ac029a02d4a67": 2,
+    "6b145519da674ab35fc1d294522aed8e9f306c65": 1,
     "6b1a091df6f25163a2634ae0d2200fd88e7dec07": 2,
     "6b1e40fbaa255534a62f0de8b04e6f1768f9f40b": 2,
     "6b216c7e99b708101c33270c8dfd836942e26603": 2,
@@ -2522,6 +2523,7 @@
     "7a13ffb5df16d78321cc6e5e528a90b77f1d9a50": 2,
     "7a2048343ae253b60261d3cac8ac55b365a7a9a4": 2,
     "7a2f40f6101af31fc70480e0c71fe9d32a774573": 2,
+    "7a37a1445df68e86d9f78424a69bf204aa8507cc": 1,
     "7a3c5543b220c7ab85b982cc704ddac527e0a884": 2,
     "7a460512a0f6c36b90c4d5eb443451f60eef27a5": 2,
     "7a4c5ff5682cb4b8195adc8470dd585d5fc3da58": 2,
@@ -3270,6 +3272,7 @@
     "9e75335435db5846018c7fc99f2dfd7da39c8f6a": 2,
     "9e7a67145e366f470ef84c388dff06f93eeda92e": 2,
     "9e7d2fac37e4d2aa4317635c502da5b0942232bf": 2,
+    "9e91c33f3425dde9a99d0f2fa7f1df54adeb7c4a": 1,
     "9e9bedeaed337975966fd78c989da1017a8dcd94": 2,
     "9e9c2db0d31ea7917508ccf50b6a6761a1bbddf7": 2,
     "9eabc4a9d7b2aa99de2ebce6ff6124c230032ed3": 2,
@@ -5363,6 +5366,14 @@
       "title": "「書道」のユネスコ無形文化遺産登録に当たっての内閣総理大臣メッセージ",
       "tries": 1,
       "url": "https://www.kantei.go.jp/jp/105/discourse/20261201message.html"
+    },
+    "8601638116c2b7b2": {
+      "first": "2026-12-02T08:19:08.614165+00:00",
+      "next": "2026-12-02T11:19:08.614165+00:00",
+      "reason": "work_money に儲け話・投資助言の表現がある（「稼げる」）。一般的な情報と判断材料の提示に直す",
+      "title": "困ったら ひとりで悩まない。相談するのも、対策カモ。 1月～3月に若者向け悪質商法被害防止キャンペーンを実施",
+      "tries": 1,
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120206"
     },
     "94cfee41a7d52a35": {
       "first": "2026-11-29T15:27:45.684816+00:00",
@@ -12680,19 +12691,6 @@
       "reason": "prefilter: 価値の薄いお知らせ（講座）",
       "skipped": true,
       "url": "https://j-net21.smrj.go.jp/news/bt5puv0000012tee.html"
-    },
-    "4252fe3f9b3d630a": {
-      "at": "2026-11-18T08:09:06.668119+00:00",
-      "costUsd": 0.0017,
-      "intent": "breaking",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "breach",
-      "score": 99,
-      "section": "public",
-      "slug": "nojima-data-leak-second-report",
-      "url": "https://www.nojima.co.jp/news/category/press/746679/"
     },
     "42b4fc2e652327d6": {
       "at": "2026-11-23T10:24:38.431023+00:00",
@@ -25561,14 +25559,6 @@
       "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036158&screenkbn=01",
       "writer": "muse"
     },
-    "muse-df9bf40847": {
-      "at": "2026-11-18T08:06:06.365610+00:00",
-      "mix": "other",
-      "score": 100,
-      "slug": "fujii-kaze-piano-recital-livestream",
-      "url": "https://fujiikaze.com/news-article/news261029/",
-      "writer": "muse"
-    },
     "muse-e13be123c1": {
       "at": "2026-11-22T21:44:00.051710+00:00",
       "mix": "money",
@@ -25685,18 +25675,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-11-30T18:04:53.596842+00:00",
-      "attempt": 1,
-      "id": "9295cc2d1dd9bbf1",
-      "kind": "update",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [],
-      "score": 100,
-      "source": "mlit-press",
-      "title": "「次世代住宅プロジェクト2026（第３回）」の決定～IoT 等の先導的技術を住宅に活用するモデル的な取組を行う事業を採択～"
-    },
     {
       "accepted": true,
       "at": "2026-11-30T18:06:25.587412+00:00",
@@ -33242,6 +33220,32 @@
       "score": 100,
       "source": "mof",
       "title": "財政資金対民間収支（令和8年12月見込）"
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-02T08:18:29.131635+00:00",
+      "attempt": 1,
+      "id": "8601638116c2b7b2",
+      "kind": "broad",
+      "model": "gemini-3.6-flash",
+      "problems": [
+        "work_money に儲け話・投資助言の表現がある（「稼げる」）。一般的な情報と判断材料の提示に直す"
+      ],
+      "readability": {
+        "avg_paragraph": 112.9,
+        "avg_sentence": 59.1,
+        "long_share": 0.381,
+        "max_paragraph": 176,
+        "paragraphs": 11,
+        "sentences": 21
+      },
+      "score": null,
+      "source": "tokyo-metro",
+      "title": "困ったら ひとりで悩まない。相談するのも、対策カモ。 1月～3月に若者向け悪質商法被害防止キャンペーンを実施",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（STOP・WEB）",
+        "読みやすさ: 文が長い（1文の平均 59.1字・60字超の文が 38% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
     }
   ],
   "short_text_retry": {
