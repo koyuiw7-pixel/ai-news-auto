@@ -77,9 +77,8 @@
     }
   ],
   "todayActions": [
-    "富国生命を装うメール・SMS・電話は、パスワードや暗証番号を伝えず応じない",
-    "不安なら、お客さまセンター（0120-177-259、平日9:00〜17:00）に問い合わせる",
-    "口座振替で契約している人は、口座の引き落とし明細を確認する"
+    "対象かどうか不安な人は、お客さまセンターに受付時間内に確認する",
+    "不審なサイトにIDやパスワードを入力した人は、同じ情報を使うサービスのパスワードを変更する"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -148,5 +147,90 @@
     "provider": "Cloudflare Workers AI",
     "relevant": true,
     "at": "2026-12-02T09:16:31+00:00"
-  }
+  },
+  "officialDesk": [
+    {
+      "name": "お客さまセンター",
+      "url": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf",
+      "source": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf",
+      "phone": "0120-177-259",
+      "hours": "平日 9:00~17:00(12/30~1/3 を除く)"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "対象かどうか不安な人は、お客さまセンターに受付時間内に確認する",
+      "source": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf",
+      "steps": [
+        "公表資料で受付時間を確認する",
+        "0120-177-259に電話する"
+      ],
+      "url": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf"
+    },
+    {
+      "action": "不審なサイトにIDやパスワードを入力した人は、同じ情報を使うサービスのパスワードを変更する",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "steps": [
+        "入力したIDやパスワードを確認する",
+        "同じ情報を使うすべてのサービスで変更する"
+      ],
+      "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html"
+    }
+  ],
+  "cause": {
+    "text": "2026年12月1日、マイページで通常とは異なる大量のアクセスを検知し、調査の結果、第三者による不正アクセスと情報漏えいを確認しました。発表では侵入の経緯など原因の詳細は示されておらず、現在、影響範囲を調査中です。",
+    "status": "investigating",
+    "source": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf"
+  },
+  "worries": [
+    {
+      "q": "マイページを使っていなくても対象になりますか？",
+      "a": "対象となる可能性があります。富国生命は、マイページを利用していないお客さまの情報も漏えいの対象となる可能性があると発表しています。",
+      "source": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf",
+      "action": "対象かどうか不安な場合は、お客さまセンターに受付時間内に確認してください。"
+    },
+    {
+      "q": "マイナンバーやクレジットカード情報も含まれますか？",
+      "a": "現時点で確認している対象情報に、マイナンバー・マイナンバーカード情報とクレジットカード情報は含まれていないと発表されています。",
+      "source": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf",
+      "action": "対象情報についてさらに確認したい場合は、お客さまセンターに問い合わせてください。"
+    },
+    {
+      "q": "口座振替の口座から不正利用が起きていませんか？",
+      "a": "口座振替扱いの契約では口座情報が対象となる可能性があります。一方、富国生命は現時点で、本件に起因すると考えられる個人情報の不正利用等の事実は確認していないとしています。",
+      "source": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf",
+      "action": "口座情報が対象になるか不安な場合は、お客さまセンターに受付時間内に確認してください。"
+    },
+    {
+      "q": "不審なサイトにパスワードを入力してしまったら？",
+      "a": "警察庁は、フィッシングサイトなどに普段使うIDやパスワードを入力した場合、その情報を使っているすべてのサービスで速やかに変更するよう案内しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "入力したIDやパスワードを使っているすべてのサービスで、速やかにパスワードを変更してください。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "連絡を待つか、先に窓口へ聞くべき？",
+      "situation": "対象か不安だが、まだ富国生命から連絡がない",
+      "recommend": "まずは連絡を待ち、不安なら窓口へ確認する",
+      "reason": "漏えいが判明したお客さまには順次連絡するとしています。一方、対象の可能性がある人は約52万人で詳細は調査中のため、連絡を待つだけでは不安が解消しない場合、お客さまセンターに確認できます。",
+      "source": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf"
+    },
+    {
+      "question": "連絡を待つか、先に窓口へ聞くべき？",
+      "situation": "不審な連絡を受けて、本物か判断できない",
+      "recommend": "連絡には応じず、発表にある番号へ確認する",
+      "reason": "富国生命は、メールや電話でパスワード、暗証番号、ワンタイムパスワードを尋ねないとしています。送信元表示だけでは真偽の判断が難しいため、個人情報を伝えず、公表資料のお客さまセンターで確認する方法があります。",
+      "source": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf"
+    }
+  ],
+  "depthHeadings": {
+    "cause": "大量アクセスの検知後に分かったこと",
+    "steps": "不安な人は受付時間内に確認",
+    "desk": "富国生命のお客さまセンター",
+    "worries": "自分の情報や口座は大丈夫？",
+    "guide": "連絡を待つか窓口に確認するか"
+  },
+  "depthAt": "2026-12-02T09:20:21+00:00"
 }
