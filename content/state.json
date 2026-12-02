@@ -978,7 +978,7 @@
     "2e362beff15a20696c6c5f684805add61696ddce": 2,
     "2e424601f65551983c712f0dde2a8eedc1bd4198": 2,
     "2e4b02c71fc0f1d90bdb5f4ce7049d1c99c846d7": 2,
-    "2e51c60acb360c28b34d422bf26084a85e1d746f": 1,
+    "2e51c60acb360c28b34d422bf26084a85e1d746f": 2,
     "2e565609ec1ff3e15deb02117a3df04461376b3d": 2,
     "2e5f8640ebb090329c47b474ef004f0101f29750": 1,
     "2e6136a1b1c6303993310c13bc8a4b662f09d454": 2,
@@ -2049,7 +2049,7 @@
     "6422921a3dd9e2746aa57d85f5e1cf33a6a69d59": 2,
     "642863420b04a913691f7b0112206fba496b264b": 2,
     "642dc4f9aadff0d9debaf3223515333963285a39": 2,
-    "643e90c676a3a5f1272b4d9d5c20594488d973da": 1,
+    "643e90c676a3a5f1272b4d9d5c20594488d973da": 2,
     "644ffac7bb9612564d40e0deda228341c9bccb78": 2,
     "64521ae14be3ec24af16b5415fb6bec4d8d61d9b": 2,
     "64582c06a385d09b32e4331269e212bb2f1e8a11": 2,
@@ -3046,6 +3046,7 @@
     "96e6df3ee7acdf069865b37f62792748634d3819": 2,
     "96f65fe03fcd4d2c834a0c38febc9d9c9bcd0521": 2,
     "97008913c2baaacf1715b83e12f894c97db56fb8": 2,
+    "9703f8c338d2be0ee4c6fccd924815ef11f15169": 1,
     "9716c76832950a8a13e834dd9441e3c278b4ab81": 2,
     "9720fce3bac4ddf92a32558c7e25a89e237cd265": 2,
     "972618691d40b652449511bf4955c7a233928868": 2,
@@ -3696,7 +3697,7 @@
     "b8e3a8993dc3f43ce92703f492ca6f676d258db5": 2,
     "b8fa7d6bafa3b93b4f7f3edbe8d0f9a1a745ffdd": 2,
     "b90d34264e65cc34d77a9a98719a61b019b794dd": 2,
-    "b9118749b9c20489d98d5bc9ccfa4c35b8fd1e51": 1,
+    "b9118749b9c20489d98d5bc9ccfa4c35b8fd1e51": 2,
     "b9124c30a00dab53e39dbffb78d300e23e4a1fc8": 2,
     "b9253508553093d0180ae51dcd564a131f74e273": 2,
     "b93a8e4c755954ff829d7ab4dedbb4fa7b599520": 2,
@@ -11590,6 +11591,12 @@
       "slug": "database-center-agent-assessments-cloud-sql",
       "url": "https://cloud.google.com/blog/ja/products/databases/database-center-assessments-for-cloud-sql-for-postgresql/"
     },
+    "30667f57810d28f8": {
+      "at": "2026-12-02T00:56:17.585636+00:00",
+      "reason": "prefilter: お知らせ・統計の転載（statistics）",
+      "skipped": true,
+      "url": "https://www.maff.go.jp/j/syouan/douei/tori/attach/pdf/index-1315.pdf"
+    },
     "30796ae75b41d0e8": {
       "at": "2026-11-21T22:17:33.420893+00:00",
       "costUsd": 0.0066,
@@ -14589,6 +14596,12 @@
       "reason": "prefilter: 不動産の話題ではない",
       "skipped": true,
       "url": "https://lifull.com/news/51266/"
+    },
+    "60f10eb2e808e2ae": {
+      "at": "2026-12-02T00:55:44.592704+00:00",
+      "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
+      "skipped": true,
+      "url": "https://openai.com/chatgpt/pricing/#entry-2026-12-02-45b49f"
     },
     "612ab60528d11dc9": {
       "at": "2026-12-01T06:45:44.670688+00:00",
@@ -19436,17 +19449,6 @@
       "reason": "dedupe: 見出しが類似（0.60）: キム・ユジョン関連ニュース｜dメニューニュース（NTTドコモ）",
       "skipped": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/445a5ae8a9e09a5df609b042b69fc22b62f278b412d79c4abe39453742f16b33"
-    },
-    "b4363a31dd9629bc11510d9edbc85ba77b7ce9f7": {
-      "at": "2026-11-18T00:52:49.853571+00:00",
-      "kind": "trend",
-      "model": "gemini-3.5-flash-lite",
-      "pressReport": true,
-      "score": 95,
-      "slug": "tunnel-accidents-news-2026",
-      "trendKeyword": "トンネル",
-      "trendLane": true,
-      "url": "https://newsdig.tbs.co.jp/articles/-/3089936"
     },
     "b46494343e545cb3": {
       "at": "2026-11-27T18:41:38.599351+00:00",
