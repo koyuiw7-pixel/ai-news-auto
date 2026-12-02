@@ -19348,6 +19348,20 @@
       "skipped": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/9d9f2e5cf7bb9c502b460b11b7f375bbefd60b07b1c7196324bbe4c314038e04"
     },
+    "ac1594076fccb5cb": {
+      "at": "2026-12-02T23:14:17.626454+00:00",
+      "costUsd": 0.0011,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "dynabook-hoshu-pack-web-breach",
+      "url": "https://dynabook.com/sites/default/files/corporate/pdf/news/%E3%80%90HP%E3%80%91%E3%81%8A%E7%9F%A5%E3%82%89%E3%81%9B_20261120.pdf"
+    },
     "ac2f90f1657dac756cba07bf8f598754303dfe23": {
       "at": "2026-11-22T02:19:50.807097+00:00",
       "reason": "trend: 重複: 報道の見出しと同じ話題の記事がある（固有名詞＋見出しが類似（ゴルフ / 0.35）: takeda-rio-yoshida-lpga-final）",
@@ -23469,6 +23483,20 @@
       "skipped": true,
       "url": "https://www.nomura-re-hd.co.jp/news/005005.html"
     },
+    "ec1d25a6e6b30132": {
+      "at": "2026-12-02T23:15:34.560305+00:00",
+      "costUsd": 0.0046,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "eco-action-point-data-breach",
+      "url": "https://www.tm-erde.co.jp/2026/11/24/3533/"
+    },
     "ec2079a5cdf6ce4a": {
       "at": "2026-11-23T09:31:16.120712+00:00",
       "reason": "dedupe: 固有名詞＋見出しが類似（インフルエンザ / 0.38）: influenza-school-absence-report-11",
@@ -25795,80 +25823,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-01T03:57:52.081119+00:00",
-      "attempt": 1,
-      "id": "bdcfce2cde6c7462",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 83.7,
-        "avg_sentence": 62.8,
-        "long_share": 0.417,
-        "max_paragraph": 121,
-        "paragraphs": 9,
-        "sentences": 12
-      },
-      "score": 99,
-      "source": "env-press",
-      "title": "「特定外来生物による生態系等に係る被害の防止に関する法律施行令の一部を改正する政令」の閣議決定について",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 62.8字・60字超の文が 42% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-01T03:58:14.531863+00:00",
-      "attempt": 0,
-      "id": "bdcfce2cde6c7462",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: リード「オオガシラ属全種を特定外来生物に加える政令」→確認済み資料では、今回追加されるのは既に指定されている五種を除く種であり、「全種を加える」は改正内容の説明として不正確です。"
-      ],
-      "readability": {
-        "avg_paragraph": 83.7,
-        "avg_sentence": 62.8,
-        "long_share": 0.417,
-        "max_paragraph": 121,
-        "paragraphs": 9,
-        "sentences": 12
-      },
-      "score": 99,
-      "source": "env-press",
-      "title": "「特定外来生物による生態系等に係る被害の防止に関する法律施行令の一部を改正する政令」の閣議決定について",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 62.8字・60字超の文が 42% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-01T04:45:10.947537+00:00",
-      "attempt": 1,
-      "id": "a6dd2c7e356cd85a",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 257.6,
-        "avg_sentence": 65.9,
-        "long_share": 0.535,
-        "max_paragraph": 389,
-        "paragraphs": 11,
-        "sentences": 43
-      },
-      "score": 99,
-      "source": "nli-research",
-      "title": "医療提供体制改革の「喰い合わせ」の悪さは解消される？－診療報酬改定と地域医療構想の整合性を再考する",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 65.9字・60字超の文が 54% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 257.6字・最長 389字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-01T04:45:37.223045+00:00",
@@ -33333,6 +33287,79 @@
       "title": "宮崎三菱自動車販売の情報流出に関するお知らせ",
       "warnings": [
         "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-02T23:14:01.668376+00:00",
+      "attempt": 1,
+      "id": "ac1594076fccb5cb",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 66.6,
+        "avg_sentence": 39.2,
+        "long_share": 0.059,
+        "max_paragraph": 123,
+        "paragraphs": 10,
+        "sentences": 17
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "サーバご登録情報の流出の可能性に関するお詫びとお知らせ",
+      "warnings": [
+        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-02T23:14:58.667419+00:00",
+      "attempt": 1,
+      "id": "ec1d25a6e6b30132",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「エコ・アクション・ポイントは、ポイントをためて商品と交換できるサービスです」→元記事にはサービスの機能説明がなく、確認済みの文脈にもないため、根拠を確認できません。",
+        "「記載の連絡先に応じず無視する」→元記事は不審な連絡への注意を呼びかけていますが、無視するようには求めておらず、対応を独自に断定しています。",
+        "「同じメールアドレスとパスワードを使っている場合」→元記事の「同一のメールアドレスやパスワード」より対象を狭く読める表現です。メールアドレスかパスワードのどちらかを使い回している場合も含むように書くのが正確です。"
+      ],
+      "readability": {
+        "avg_paragraph": 67.2,
+        "avg_sentence": 35.1,
+        "long_share": 0.087,
+        "max_paragraph": 131,
+        "paragraphs": 12,
+        "sentences": 23
+      },
+      "score": 89,
+      "source": "fast",
+      "title": "【お知らせ】エコ・アクション・ポイントにおける不正アクセス及び個人情報漏えいの可能性に関するご報告とお詫び 滋賀県長浜市にあるティーエムエルデ株式会社",
+      "warnings": [
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-02T23:15:22.425403+00:00",
+      "attempt": 1,
+      "id": "ec1d25a6e6b30132",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 70.7,
+        "avg_sentence": 35.4,
+        "long_share": 0.091,
+        "max_paragraph": 140,
+        "paragraphs": 11,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "【お知らせ】エコ・アクション・ポイントにおける不正アクセス及び個人情報漏えいの可能性に関するご報告とお詫び 滋賀県長浜市にあるティーエムエルデ株式会社",
+      "warnings": [
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す"
       ]
     }
   ],
