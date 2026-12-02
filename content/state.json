@@ -21169,6 +21169,20 @@
       "skipped": true,
       "url": "https://www.police.pref.osaka.lg.jp/ochikakunokeisatsusho/keisatsushobetsujoho/1/2/seikatsuanzen/25220.html"
     },
+    "cd3f529b06b70c89": {
+      "at": "2026-12-02T09:40:44.060409+00:00",
+      "costUsd": 0.0086,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "kyoto-bank-ldpf-data-leak",
+      "url": "https://www.kyotobank.co.jp/news/2026/1202_01.pdf"
+    },
     "cd59076a2ce1f0da": {
       "at": "2026-11-29T02:27:09.781539+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（会議）",
@@ -25661,54 +25675,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-11-30T20:06:22.274585+00:00",
-      "attempt": 1,
-      "id": "4615ef9db6098522",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「講演原稿では、日本の名目GDPや新NISA口座数、賃金、日経平均などが紹介」「プライム市場企業の約9割」→元記事は11月19日の講演原稿を掲載したことは示していますが、その本文の内容は提示されていません。確認済みの文脈にある数値はダボス会議や2026年5～6月の資料のもので、11月の講演で示されたとする裏付けがありま",
-        "「金融庁では…民間の金融機関などと緊密に連携」→確認済みの文脈では民間セクターとの連携とされていますが、金融機関に限定した方針とは確認できません。"
-      ],
-      "readability": {
-        "avg_paragraph": 167.7,
-        "avg_sentence": 62.9,
-        "long_share": 0.438,
-        "max_paragraph": 265,
-        "paragraphs": 6,
-        "sentences": 16
-      },
-      "score": 68,
-      "source": "fsa",
-      "title": "国際関係,「Singapore FinTech Festival」、「Morgan Stanley Twenty-Fifth Annual Asia Pacif",
-      "warnings": [
-        "見出しが51字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（NISA・GDP）",
-        "読みやすさ: 文が長い（1文の平均 62.9字・60字超の文が 44% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-30T20:24:09.719135+00:00",
-      "attempt": 1,
-      "id": "d3bf3e6dbfbef490",
-      "kind": "broad",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 54.6,
-        "avg_sentence": 30.3,
-        "long_share": 0.0,
-        "max_paragraph": 85,
-        "paragraphs": 25,
-        "sentences": 45
-      },
-      "score": 100,
-      "source": "tsr",
-      "title": "「社長の出身大学」 日本大学が16年連続トップ <br>大学で異なる“業種特性”、慶應は投資・コンサル、中央は士業"
-    },
     {
       "accepted": false,
       "at": "2026-11-30T20:43:28.973240+00:00",
@@ -33227,6 +33193,57 @@
       "title": "富国生命保険相互会社",
       "warnings": [
         "初めて出たところで言い換えていない略語（SMS）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-02T09:39:44.316168+00:00",
+      "attempt": 1,
+      "id": "cd3f529b06b70c89",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「メールが届いていない人は、今回の対象として連絡されていない人です」→対象者には個別に案内したとの発表はありますが、メールが届かないことから対象外と判断できるとは書かれていません。",
+        "表の「上記のうち画像が漏れた人」→画像データが漏えいした26名が、10,638名のうちの人だとは元記事に明記されていません。",
+        "「多くの人が該当するのは氏名・住所・電話番号の漏えい」→漏えいした項目は人によって異なり調査中とされており、どの項目が多くの人に該当するかは確認できません。",
+        "「メールが届いていない人は、今回は個別連絡の対象外とみられます」→対象外との推定を支える情報は発表にありません。"
+      ],
+      "readability": {
+        "avg_paragraph": 88.6,
+        "avg_sentence": 42.8,
+        "long_share": 0.103,
+        "max_paragraph": 156,
+        "paragraphs": 14,
+        "sentences": 29
+      },
+      "score": 78,
+      "source": "fast",
+      "title": "弊行が利用する外部システムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（WEB・SMS）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-02T09:40:38.093743+00:00",
+      "attempt": 1,
+      "id": "cd3f529b06b70c89",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 77.1,
+        "avg_sentence": 41.5,
+        "long_share": 0.077,
+        "max_paragraph": 156,
+        "paragraphs": 14,
+        "sentences": 26
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "弊行が利用する外部システムへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（WEB・SMS）"
       ]
     }
   ],
