@@ -1800,7 +1800,7 @@
     "568ea191fdb7fdcd2cf2805642e273a92c15c493": 2,
     "56b5ef911e01c35f332ec511386b5597a73fb748": 2,
     "56bde1ebb3bf332706496b5599b6acc499df2f86": 2,
-    "56c51a5dc40650b981e5fda313a4d346aa1d177c": 1,
+    "56c51a5dc40650b981e5fda313a4d346aa1d177c": 2,
     "56c8c9495f7a097275de9511b6b3ea7e3e13506c": 2,
     "56ccfdb2e14dcf348a693aad905060161c039b75": 2,
     "56d874758e28ef8597958b8ee67fd519505e87a8": 2,
@@ -2094,7 +2094,7 @@
     "64bd12785a6212c09840727800add1f883b2ce59": 2,
     "64be93aa8c0c24b955b5e6dabb8486d6d84098eb": 2,
     "64beb5a41f5fcabf735e52de03f6c2370c20ddc7": 2,
-    "64e12ab73b1d2733a286c2cd265001280e940be5": 1,
+    "64e12ab73b1d2733a286c2cd265001280e940be5": 2,
     "64e6efdbc463b01e852a0e5a0138009cc4a47b9e": 2,
     "650f2e07b489ce01c1243702dcaae6e2ac528416": 2,
     "6510255714890561e9c271b0a8aef1362850fb59": 2,
@@ -4998,7 +4998,7 @@
     "f565bb30f7c05503d73ad246317b00d2266782f6": 2,
     "f571579024d6a65b2edefebde110de0748cb5804": 2,
     "f572e99cbd640cd1058892ce94a6e03a6cc92d7c": 2,
-    "f57f3c98ebcd2451e231bee8912f3d15f7740c4e": 1,
+    "f57f3c98ebcd2451e231bee8912f3d15f7740c4e": 2,
     "f584cdffc3bbaf348de59dd75e53fe9496f5d399": 2,
     "f58c708d766a99fd48cbc4664a4ab68423c153d2": 2,
     "f59ed8b53ec244cba483c775191257df59c97012": 2,
@@ -5299,14 +5299,6 @@
       "title": "令和8年度「中小企業M&A実務能力・倫理検定試験」受検案内を公表",
       "tries": 1,
       "url": "https://j-net21.smrj.go.jp/news/bt5puv0000013gmk.html"
-    },
-    "3ed1b380225579aa": {
-      "first": "2026-12-02T04:43:09.395412+00:00",
-      "next": "2026-12-02T07:43:09.395412+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: b.期限・日付（期限・日付（いつから・いつまで）も「期限は無い」も書いていない）",
-      "title": "住宅価格は調整局面に？～それでも年収１千万円で都心６区に買える物件は10％～",
-      "tries": 1,
-      "url": "https://www.nli-research.co.jp/topics_detail1/id=87458?site=nli"
     },
     "457172119e6ae5f9": {
       "first": "2026-11-30T01:43:20.366453+00:00",
@@ -12537,6 +12529,14 @@
       "skipped": true,
       "url": "https://openai.com/chatgpt/pricing/#entry-2026-11-25-7794a4"
     },
+    "3ed1b380225579aa": {
+      "at": "2026-12-02T07:59:24.099755+00:00",
+      "costUsd": 0.0509,
+      "model": "openai-api:gpt-6.1-terra",
+      "reason": "quality: 元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「円なら返済額の上限は年間350万円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える",
+      "skipped": true,
+      "url": "https://www.nli-research.co.jp/topics_detail1/id=87458?site=nli"
+    },
     "3edd082ab32c920f": {
       "at": "2026-11-28T00:34:14.064645+00:00",
       "costUsd": 0.0008,
@@ -13431,6 +13431,18 @@
       "reason": "quality: 記事の基準に足りない（自動で手直ししても残った）: 5.読者がすること（何を・どこで・期限）（することは書いてあるが、どこで（窓口・ページ）・いつまでが無い）",
       "skipped": true,
       "url": "https://www.tsr-net.co.jp/news/tsr/detail/1203536_1521.html"
+    },
+    "4d46d05b55154218": {
+      "at": "2026-12-02T08:01:15.072524+00:00",
+      "axisPass": true,
+      "costUsd": 0.0467,
+      "intent": "query",
+      "mix": "other",
+      "model": "openai-api:gpt-6.1-terra",
+      "score": 100,
+      "section": "business",
+      "slug": "december-government-cash-flow-forecast",
+      "url": "https://www.mof.go.jp/policy/exchequer/reference/receipts_payments/202612a.pdf"
     },
     "4d7309fc0345cad7fa1120c013f7d127874e0cc4": {
       "at": "2026-11-26T22:19:24.136873+00:00",
@@ -19049,19 +19061,6 @@
       "section": "public",
       "slug": "toho-one-karte-unauthorized-access",
       "url": "https://www.toho.co.jp/company/2026/1117-pr-1.pdf"
-    },
-    "aa17081ae6692665": {
-      "at": "2026-11-18T07:52:00.973210+00:00",
-      "costUsd": 0.0096,
-      "intent": "breaking",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "breach",
-      "score": 100,
-      "section": "public",
-      "slug": "akiya-katsuyo-data-leak-risk",
-      "url": "https://corporate.aki-katsu.co.jp/news/server-security-notice-20261117"
     },
     "aa231fda9c845168": {
       "at": "2026-11-22T01:05:47.433468+00:00",
@@ -25686,48 +25685,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-11-30T18:04:03.146431+00:00",
-      "attempt": 1,
-      "id": "0955be1558940594",
-      "kind": "broad",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [
-        "タイトル「機械の減産がAI関連の伸びを上回る」→ 元記事は機械の減産が全体を押し下げたとしていますが、機械の減産とAI関連分野の伸びの大きさを直接比較しておらず、タイトルの比較は裏付けられていません。"
-      ],
-      "readability": {
-        "avg_paragraph": 113.0,
-        "avg_sentence": 41.1,
-        "long_share": 0.121,
-        "max_paragraph": 213,
-        "paragraphs": 12,
-        "sentences": 33
-      },
-      "score": 88,
-      "source": "nli-research",
-      "title": "鉱工業生産26年10月－事前予想を大きく下回る減産、先行きにも懸念材料"
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-30T18:04:21.601416+00:00",
-      "attempt": 1,
-      "id": "0955be1558940594",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 113.0,
-        "avg_sentence": 41.1,
-        "long_share": 0.121,
-        "max_paragraph": 213,
-        "paragraphs": 12,
-        "sentences": 33
-      },
-      "score": 100,
-      "source": "nli-research",
-      "title": "鉱工業生産26年10月－事前予想を大きく下回る減産、先行きにも懸念材料"
-    },
     {
       "accepted": true,
       "at": "2026-11-30T18:04:53.596842+00:00",
@@ -33240,6 +33197,51 @@
         "見出しの書き方: 決まり文句の見出し（「とは何か」）。中身（何が・いくら・いつから）を書く",
         "読みやすさ: 文が長い（1文の平均 51.9字・60字超の文が 23% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-02T07:59:10.555377+00:00",
+      "attempt": 1,
+      "id": "3ed1b380225579aa",
+      "kind": "broad",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [
+        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「円なら返済額の上限は年間350万円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
+      ],
+      "readability": {
+        "avg_paragraph": 64.7,
+        "avg_sentence": 37.0,
+        "long_share": 0.0,
+        "max_paragraph": 90,
+        "paragraphs": 16,
+        "sentences": 28
+      },
+      "score": null,
+      "source": "nli-research",
+      "title": "住宅価格は調整局面に？～それでも年収１千万円で都心６区に買える物件は10％～",
+      "warnings": [
+        "同じ数字が多い（「1,000万円」が6回）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-02T08:00:59.398250+00:00",
+      "attempt": 1,
+      "id": "4d46d05b55154218",
+      "kind": "broad",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 71.5,
+        "avg_sentence": 32.8,
+        "long_share": 0.0,
+        "max_paragraph": 104,
+        "paragraphs": 11,
+        "sentences": 24
+      },
+      "score": 100,
+      "source": "mof",
+      "title": "財政資金対民間収支（令和8年12月見込）"
     }
   ],
   "short_text_retry": {
