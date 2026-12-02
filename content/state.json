@@ -12802,6 +12802,20 @@
       "slug": "kaunet-karte-leak-second-report",
       "url": "https://www.kokuyo.com/news/important/20261124/"
     },
+    "444b38662ac94403": {
+      "at": "2026-12-02T09:14:48.728649+00:00",
+      "costUsd": 0.0033,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 98,
+      "section": "public",
+      "slug": "fukoku-life-mypage-unauthorized-access",
+      "url": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf"
+    },
     "4459a8423ef253e4": {
       "at": "2026-11-25T09:51:54.588222+00:00",
       "costUsd": 0.0458,
@@ -25633,54 +25647,6 @@
   "quality_log": [
     {
       "accepted": false,
-      "at": "2026-11-30T18:07:42.720283+00:00",
-      "attempt": 1,
-      "id": "49dc6eb5c25bcea7",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [
-        "題名で料金・価格を約束しているのに、本文に金額（円・ドル・無料など）が無い。元記事の金額を書くか、題名から料金の話を外す"
-      ],
-      "readability": {
-        "avg_paragraph": 106.5,
-        "avg_sentence": 39.9,
-        "long_share": 0.125,
-        "max_paragraph": 144,
-        "paragraphs": 6,
-        "sentences": 16
-      },
-      "score": null,
-      "source": "softbank-news",
-      "title": "「シンプルスマホ8」を“ソフトバンク”で12月4日に発売",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-30T18:10:11.875729+00:00",
-      "attempt": 1,
-      "id": "7193b113991d52ff",
-      "kind": "ai",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 84.5,
-        "avg_sentence": 39.1,
-        "long_share": 0.049,
-        "max_paragraph": 117,
-        "paragraphs": 19,
-        "sentences": 41
-      },
-      "score": 98,
-      "source": "sbintuitions-blog",
-      "title": "SWE-bench Verified と DeepSWE を arm64 ネイティブで動かす",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（SB・SWE・QEMU）"
-      ]
-    },
-    {
-      "accepted": false,
       "at": "2026-11-30T20:06:22.274585+00:00",
       "attempt": 1,
       "id": "4615ef9db6098522",
@@ -33197,6 +33163,55 @@
       "score": 98,
       "source": "rakuten",
       "title": "「楽天トラベル」、グランピングが楽しめる高評価の宿ランキングを発表"
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-02T09:14:22.313006+00:00",
+      "attempt": 1,
+      "id": "444b38662ac94403",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "タイトルの「最大約52万人分」→ 元記事は対象となる可能性がある人を約52万人としていますが、「最大」とは述べていません。",
+        "「契約者が自分の契約内容を確かめるための会員向けサイト」→ マイページの機能や利用目的は元記事に記載がありません。"
+      ],
+      "readability": {
+        "avg_paragraph": 62.9,
+        "avg_sentence": 36.0,
+        "long_share": 0.095,
+        "max_paragraph": 115,
+        "paragraphs": 12,
+        "sentences": 21
+      },
+      "score": 78,
+      "source": "fast",
+      "title": "富国生命保険相互会社",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（SMS）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-02T09:14:40.758455+00:00",
+      "attempt": 1,
+      "id": "444b38662ac94403",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 64.4,
+        "avg_sentence": 35.4,
+        "long_share": 0.1,
+        "max_paragraph": 115,
+        "paragraphs": 11,
+        "sentences": 20
+      },
+      "score": 98,
+      "source": "fast",
+      "title": "富国生命保険相互会社",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（SMS）"
+      ]
     }
   ],
   "short_text_retry": {
