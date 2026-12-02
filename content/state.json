@@ -10387,12 +10387,6 @@
       "slug": "timee-karte-data-leak-employers",
       "url": "https://corp.timee.co.jp/news/detail-7442/"
     },
-    "1a05586af485bf3b59efd1d932c60dcd06ba4313": {
-      "at": "2026-11-18T22:37:42.022535+00:00",
-      "reason": "trend: 重複: 固有名詞＋見出しが類似（neon / 0.42）: gemini-4-neon-pricing-availability",
-      "skipped": true,
-      "url": "https://k-tai.watch.impress.co.jp/docs/news/2156225.html"
-    },
     "1a465e45383ae4f7": {
       "at": "2026-11-27T04:28:02.311684+00:00",
       "breaking": true,
@@ -15520,12 +15514,6 @@
       "skipped": true,
       "url": "https://www.jpx.co.jp/corporate/news/news-releases/6020/20261124-01.html"
     },
-    "6c6c592183a7dbf325cd31037b536af0bb7a2b27": {
-      "at": "2026-11-18T22:37:39.528119+00:00",
-      "reason": "trend: 重複: 同じ言葉の記事がある（atp-finals-2026-alcaraz-opening-win）",
-      "skipped": true,
-      "url": "https://news.yahoo.co.jp/articles/c7e497a8bc32ee820d931de42a8478875b93cf19"
-    },
     "6c8cca3e584a6443": {
       "at": "2026-11-25T09:58:41.569916+00:00",
       "costUsd": 0.0099,
@@ -16529,12 +16517,6 @@
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
       "skipped": true,
       "url": "https://www.gov-online.go.jp/press_conferences/minister_of_state/202611/video-327494.html"
-    },
-    "7a63a1c508cf9c18bdae0d6904b1cab6d9f3b1f6": {
-      "at": "2026-11-18T22:38:09.757910+00:00",
-      "reason": "trend: 扱わない話題: うわさ・ゴシップ（関連報道2/2本に「リーク」）",
-      "skipped": true,
-      "url": "https://newsdig.tbs.co.jp/articles/-/3096052"
     },
     "7a92c9d70852da25be4fbcef3b6a16a846e0279d": {
       "at": "2026-11-25T19:51:50.799457+00:00",
@@ -19631,12 +19613,6 @@
       "skipped": true,
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE14Zk1PQ0tfb3lleGFScWJKcFIzWC1vbHB6NkVTWHFlaVpWTHFwOEpDZ2pMdkdtRGhpak83azVYS05MeDRac0NBVlhsU3VzSkZGczFsQUJFeDJISGY3ZHJwZ3p0VzJNeFBRcnBEaGszcG9rbno10gF8QVVfeXFMTVRicWJ2ZEswVV9xTE5nUGRFcXNZWEtJZUllYWJoaXlOTjRHdUtMRmo0Um80Y1ZrcmVTZHUyRk8tUHA2VlN2emVMMnVac3M4dlNzb0hQbkhZUWVtVWVEaExVSFBITFRFak9OYmFlX3FxaG9UZmZuaXRBanpKSQ?oc=5"
     },
-    "b2962b123ee93bd5": {
-      "at": "2026-11-18T22:37:27.662392+00:00",
-      "reason": "review: AdSense の審査の期間は海外の AI の発表を自動で記事にしない（速報だけ。scripts/news_mix.py review_ai_blocks）",
-      "skipped": true,
-      "url": "https://vercel.com/changelog/gemini-4-neon-now-available-on-ai-gateway"
-    },
     "b2a788ec690d51ec": {
       "at": "2026-11-24T04:45:54.879400+00:00",
       "costUsd": 0.0042,
@@ -20236,6 +20212,21 @@
       "section": "public",
       "slug": "attenir-karte-data-leak",
       "url": "https://www.attenir.co.jp/news/pdf/news_20261126.pdf"
+    },
+    "bd964bb5cfea86fa": {
+      "at": "2026-12-02T22:39:02.903969+00:00",
+      "axisPass": true,
+      "costUsd": 0.004,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 96,
+      "section": "public",
+      "slug": "miyazaki-mitsubishi-email-breach",
+      "url": "https://www.miyazaki-mitsubishi-motor-sales.com/notice-261202.html"
     },
     "bd996bbc49bf3bcb": {
       "at": "2026-11-29T20:50:25.028535+00:00",
@@ -25817,58 +25808,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-01T03:27:08.990791+00:00",
-      "attempt": 0,
-      "id": "f3c844c5b37daf04",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 115.4,
-        "avg_sentence": 36.6,
-        "long_share": 0.024,
-        "max_paragraph": 180,
-        "paragraphs": 13,
-        "sentences": 41
-      },
-      "score": 100,
-      "source": "hiroshima-u",
-      "title": "【研究成果】日本初、食虫性コウモリの腸内細菌叢を包括解析！ ―鳥類に類似した特有の細菌叢を発見、人獣共通感染症サーベイランスの新たな基盤へ―",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（IDEC・DNA・PCR）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-01T03:57:34.063332+00:00",
-      "attempt": 1,
-      "id": "bdcfce2cde6c7462",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「オオガシラ属は樹上性のヘビ」「アジアやアフリカなどに分布」→元記事・確認済みの文脈に記載がなく、根拠を確認できない補足です。",
-        "「国内の生態系への深刻な被害を未然に防ぐ」→元資料は生態系等への被害防止を改正理由としていますが、「深刻な」と被害の程度を強めています。"
-      ],
-      "readability": {
-        "avg_paragraph": 83.2,
-        "avg_sentence": 64.0,
-        "long_share": 0.462,
-        "max_paragraph": 127,
-        "paragraphs": 10,
-        "sentences": 13
-      },
-      "score": 90,
-      "source": "env-press",
-      "title": "「特定外来生物による生態系等に係る被害の防止に関する法律施行令の一部を改正する政令」の閣議決定について",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "本文の最初の文がリードのくり返し。本文はリードに無い新しい事実から始める",
-        "読みやすさ: 文が長い（1文の平均 64.0字・60字超の文が 46% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-01T03:57:52.081119+00:00",
@@ -33356,6 +33295,57 @@
         "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
         "感嘆符（！）が多い。感嘆符は使わない",
         "読みやすさ: 文が長い（1文の平均 49.2字・60字超の文が 39% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-02T22:38:37.370758+00:00",
+      "attempt": 1,
+      "id": "bd964bb5cfea86fa",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「公式ヘルプの手順を確認してください」→リンク先は不正アクセスに関するお知らせで、ヘルプの手順ではありません。",
+        "「添付ファイルやURLがあるメール: 開かずに削除する」→元記事が削除を求めているのは、心当たりのないメールです。すべての添付・URL付きメールに対象を広げています。"
+      ],
+      "readability": {
+        "avg_paragraph": 53.8,
+        "avg_sentence": 32.9,
+        "long_share": 0.0,
+        "max_paragraph": 95,
+        "paragraphs": 11,
+        "sentences": 18
+      },
+      "score": 94,
+      "source": "fast",
+      "title": "宮崎三菱自動車販売の情報流出に関するお知らせ",
+      "warnings": [
+        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-02T22:38:56.444659+00:00",
+      "attempt": 1,
+      "id": "bd964bb5cfea86fa",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [
+        "「メールのアカウント1つが不正にログインされました」→ 元記事は第三者が不正にログインしたとみられるとしており、確定した事実のように書いています。"
+      ],
+      "readability": {
+        "avg_paragraph": 53.5,
+        "avg_sentence": 32.7,
+        "long_share": 0.0,
+        "max_paragraph": 95,
+        "paragraphs": 11,
+        "sentences": 18
+      },
+      "score": 96,
+      "source": "fast",
+      "title": "宮崎三菱自動車販売の情報流出に関するお知らせ",
+      "warnings": [
+        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す"
       ]
     }
   ],
