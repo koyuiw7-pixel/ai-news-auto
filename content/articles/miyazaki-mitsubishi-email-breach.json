@@ -77,9 +77,9 @@
     }
   ],
   "todayActions": [
-    "宮崎三菱自動車販売を名乗る心当たりのないメールは、添付とURLを開かず削除する",
-    "不審なメールを受け取ったら、管理部（0985-39-4321、10:00〜18:00）に連絡する",
-    "同社とやり取りした仕事のメールがあれば、内容が見られた可能性を社内で共有する"
+    "宮崎三菱を名乗る心当たりのないメールは、添付やURLを開かず削除する",
+    "不審なメールを受け取った人は、宮崎三菱自動車販売の管理部へ電話する",
+    "リンク先にIDやパスワードを入力した場合は、同じ情報を使うサービスのパスワードを変更する"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -131,5 +131,122 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/miyazaki-mitsubishi-email-breach-figure-2cc29d20.jpg"
+  },
+  "insight": [
+    {
+      "text": "不正アクセスを受けたのは、延岡店が使っていた業務ソフト「マイクロソフト365」の１メールアカウントです。",
+      "source": "https://www.miyazaki-mitsubishi-motor-sales.com/notice-261202.html"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "宮崎三菱自動車販売株式会社 管理部",
+      "url": "https://www.miyazaki-mitsubishi-motor-sales.com/notice-261202.html",
+      "source": "https://www.miyazaki-mitsubishi-motor-sales.com/notice-261202.html",
+      "howTo": [
+        "トップページ",
+        "当社店舗のメールアカウントへの不正アクセスによるなりすましメ",
+        "本件に関するお問い合わせ先"
+      ],
+      "phone": "0985-39-4321",
+      "hours": "10:00〜18:00（水曜日から土曜日、祝祭日は除く）",
+      "note": "不審なメールを受信した場合の問い合わせ先です。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "宮崎三菱を名乗る心当たりのないメールは、添付やURLを開かず削除する",
+      "source": "https://www.miyazaki-mitsubishi-motor-sales.com/notice-261202.html",
+      "steps": [
+        "宮崎三菱自動車販売の案内を開く",
+        "不審なメールへの注意事項を確認する",
+        "添付ファイルやURLを開かず削除する"
+      ],
+      "url": "https://www.miyazaki-mitsubishi-motor-sales.com/notice-261202.html"
+    },
+    {
+      "action": "不審なメールを受け取った人は、宮崎三菱自動車販売の管理部へ電話する",
+      "source": "https://www.miyazaki-mitsubishi-motor-sales.com/notice-261202.html",
+      "steps": [
+        "案内の「本件に関するお問い合わせ先」を確認する",
+        "管理部（0985-39-4321）へ電話する"
+      ],
+      "url": "https://www.miyazaki-mitsubishi-motor-sales.com/notice-261202.html"
+    },
+    {
+      "action": "リンク先にIDやパスワードを入力した場合は、同じ情報を使うサービスのパスワードを変更する",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "steps": [
+        "入力したIDやパスワードを確認する",
+        "同じ情報を使っている全てのサービスで変更する"
+      ],
+      "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html"
+    }
+  ],
+  "cause": {
+    "text": "延岡店が使っていた業務ソフト「マイクロソフト365」のメールアカウントに不正アクセスがありました。公式発表では、第三者が不正にログインしたとみられるとしていますが、侵害を受けた範囲は調査中です。",
+    "status": "stated",
+    "source": "https://www.miyazaki-mitsubishi-motor-sales.com/notice-261202.html"
+  },
+  "worries": [
+    {
+      "q": "私のメールアドレスや氏名も漏れたのでしょうか？",
+      "a": "公式発表では、なりすましメールの送信先のメールアドレスや氏名が漏えいしたとしています。一方、侵害を受けた範囲や漏えいした個人情報の件数は調査中です。",
+      "source": "https://www.miyazaki-mitsubishi-motor-sales.com/notice-261202.html",
+      "action": "心当たりのないメールを受け取ったら添付やURLを開かず削除し、管理部へ連絡してください。"
+    },
+    {
+      "q": "口座やクレジットカードの情報まで漏れた可能性は？",
+      "a": "発表では、金融機関口座・クレジットカード情報を含む決済に係る情報は含まれていないとしています。これは今回の不正アクセスについての説明です。",
+      "source": "https://www.miyazaki-mitsubishi-motor-sales.com/notice-261202.html",
+      "action": "不審なメールを受信した場合は、添付ファイルやURLを開かず削除し、管理部へ連絡してください。"
+    },
+    {
+      "q": "過去のメールを使ったなりすましメールも届きますか？",
+      "a": "過去のメール内容が攻撃者に閲覧可能な状況になった可能性があり、同社は関係者になりすましたメールが送信される可能性があるとしています。",
+      "source": "https://www.miyazaki-mitsubishi-motor-sales.com/notice-261202.html",
+      "action": "心当たりのないメールは添付やURLを開かず削除し、不審なメールを受信した場合は管理部へ連絡してください。"
+    },
+    {
+      "q": "メールのリンク先にIDやパスワードを入力してしまったら？",
+      "a": "警察庁は、フィッシングサイトなどに普段利用しているIDやパスワードを入力した場合、その情報を使う全てのサービスで速やかに変更するよう案内しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "入力したIDやパスワードを使っている全てのサービスで、速やかにパスワードを変更してください。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "不審なメールを受け取ったら、どう対応する？",
+      "situation": "心当たりのないメールが届いた",
+      "recommend": "添付やURLを開かず削除する",
+      "reason": "同社は、心当たりのないメールを受信した場合、添付ファイルやURLを開かずに削除するよう案内しています。不審なメールを受信した場合は、管理部へ連絡できます。",
+      "source": "https://www.miyazaki-mitsubishi-motor-sales.com/notice-261202.html"
+    },
+    {
+      "question": "リンク先にIDやパスワードを入力したら？",
+      "situation": "普段使うIDやパスワードを入力した",
+      "recommend": "同じ情報を使う全サービスで速やかに変更する",
+      "reason": "警察庁は、フィッシングサイトなどに普段利用しているIDやパスワードを入力した場合、その情報を利用している全てのサービスで速やかに変更するよう案内しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "general": true
+    }
+  ],
+  "depthHeadings": {
+    "cause": "第三者の不正ログインとみられる",
+    "steps": "不審メールを削除し、受信時は管理部へ",
+    "desk": "管理部の受付時間と連絡先",
+    "worries": "漏れた情報や不審メールが心配な人へ",
+    "guide": "受信したとき、リンクに入力したときの対応"
+  },
+  "depthAt": "2026-12-02T22:55:12+00:00",
+  "coverImage": "https://ai-tech-express.jp/img/miyazaki-mitsubishi-email-breach-cover-78dff7b4.jpg",
+  "coverCredit": {
+    "kind": "ai",
+    "model": "flux-2-klein-4b",
+    "prompt": "An office worker's hands typing on a laptop in a bright office, with a notification icon showing an abstract shape on the screen.",
+    "provider": "Cloudflare Workers AI",
+    "relevant": true,
+    "at": "2026-12-02T22:55:30+00:00"
   }
 }
