@@ -1,0 +1,235 @@
+{
+  "slug": "aws-project-c2-bug-detection",
+  "sourceType": "web",
+  "sourceUrl": "https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/",
+  "sourceName": "AWS ブログ（日本）",
+  "title": "「Project C2」で見えにくいバグを検出　22のソフトで800件超",
+  "seoTitle": "Project C2とは　AWSのバグ検出手法と提供状況",
+  "threadsPost": "ソフトウェア開発に携わる人に、知っておいてほしい話です。\n\nAWSのProject C2は、AIと数学を組み合わせてバグを探します。\n22のオープンソースソフトで800件を超えるバグが見つかりました。\n\nコードの確認作業は、AIにどこまで任せたいですか？",
+  "threadsHook": "callout",
+  "threadsQuestions": [
+    {
+      "pattern": "line",
+      "question": "コードの確認作業は、AIにどこまで任せたいですか？"
+    },
+    {
+      "pattern": "expert",
+      "question": "コードレビューでは、どんな種類の不具合を見つけるのが難しいですか？"
+    }
+  ],
+  "threadsStyle": 3,
+  "writingVoice": "explainer",
+  "lede": "Project C2は、AIが見逃しやすいソフトウェアの不具合を、数学の証明も使って探すAWSの手法です。22のオープンソースソフトウェアを調べ、800件を超えるバグを発見しました。現在は一部の顧客に提供されており、日本での提供条件や料金はまだ発表されていません。",
+  "description": "AWSのProject C2は、AIと自動推論を組み合わせて見つけにくいバグを検出します。22のソフトウェアから800件超を発見した仕組みと実例、利用対象、日本での提供状況を解説します。",
+  "keywords": [
+    "Project C2",
+    "AWS Project C2",
+    "Project Code Confidence",
+    "自動推論",
+    "AI バグ検出",
+    "コードレビュー",
+    "分散システム バグ",
+    "形式検証",
+    "Project C2 日本",
+    "Project C2 料金"
+  ],
+  "tags": [
+    "Project C2",
+    "AWS",
+    "生成AI",
+    "自動推論",
+    "ソフトウェア開発"
+  ],
+  "highlights": [
+    "Project C2は、AIと数学を組み合わせて見つけにくいバグを探します。",
+    "不具合を再現するテストを作り、修正の実装や正しさの証明も試みます。",
+    "AWSはAuroraやDynamoDBなど、自社の重要なサービスにも手法を適用しています。"
+  ],
+  "timetable": [],
+  "verdict": null,
+  "workMoney": {
+    "relevance": "medium",
+    "points": [
+      "システム開発者は、障害時の処理や複数の処理が重なる部分の検証に活用を検討できます。",
+      "利用を希望する企業は、AWSの公式ブログにある申し込み先を確認できます。"
+    ]
+  },
+  "body": "Project C2は、ソフトウェアを開発・運用する人向けのバグ検出サービスです。現在は一部の顧客に提供されており、一般提供ではありません。\n\nAWSの公式ブログによると、利用にAIや自動推論の専門知識は必要ありません。単一のライブラリ（共通の機能をまとめた部品）から、複数のコンピューターが連携するシステムまで調べられます。\n\n## 22のソフトで800件超を発見\n\nAWSは2026年12月2日公開の日本語ブログで、22のオープンソース（公開されたソフト）のプロジェクトを調べた結果を紹介しました。見つかったバグは800件を超え、修正内容を各プロジェクトの保守担当者と共有しています。\n\n対象には、複数の処理が同時に進むことで生じる問題が含まれます。データの一部が失われるものから、システム全体が停止するおそれのあるものまであったといいます。\n\nAWSは同じ手法を、Amazon Aurora、Amazon DynamoDB、Amazon Elastic Block Store（Amazon EBS）などのサービスにも適用しています。\n\n## AIの判断に数学の証明を組み合わせる\n\nProject C2が使う自動推論は、数学の論理を使って、システムの動作を証明したり反証したりする技術です。AWSは、文章を扱うAIと組み合わせることで、AIモデル単体では見逃すバグを探します。\n\n複数のコンピューターや処理が同時に動くシステムでは、処理の順序が数多く考えられます。AWSによると、複数のマシンで値を決めるPaxosという仕組みでは、3台による1回の合意だけで順序は9万通りを超えます。\n\nProject C2はコードと関連文書を読み、システムが本来どう動くべきかを把握します。そのうえで、実装が意図どおりに動くことを証明しようとします。\n\n不一致が見つかった場合は、仕様の理解が誤っている可能性と、実際のバグである可能性を調べます。バグなら再現用のテストを作り、重大度を評価します。その後、修正を実装してテストし、修正の正しさも証明します。\n\nAWSは、Leanのような数学の証明ツールとの組み合わせに触れています。処理順序を一つずつ試すだけでなく、考えられる順序に広く当てはまる証明を使う点が特徴です。\n\n一方、自動推論の結果は、システムや周辺環境について置いた仮定にも左右されます。AWSは別の解説で、自動推論でも完璧にはならないと説明しています。（AWS公式ブログ、12/3確認）\n\n## 保存失敗後の再試行でデータが失われる例\n\nAWSは、データをメモリー上で扱う公開データベースの例を紹介しています。このデータベースは、再起動後もデータを保てるよう、処理の記録をディスクに保存します。\n\n保存に失敗するとエラーの印を付け、その後の書き込みを拒否する仕組みでした。ところが、裏側の処理が再試行に成功すると、印が消える場合がありました。\n\n問題は、再試行の成功が、最初の失敗時のデータまで保存できたことを意味しない点です。その状態でサーバーを再起動すると、データが失われるおそれがあります。\n\n## 古い管理役が新しい予約を取り消す例\n\nもう一つは、複数のコンピューターでデータを管理する公開ソフトの例です。このソフトは、一定期間だけ資源を予約する「リース」という仕組みを使います。\n\n期限切れのリースを処理するのは、管理役のコンピューターです。しかし、処理の途中で管理役が交代しても、古い管理役が処理を続ける場合がありました。\n\n新しい管理役が別の所有者に予約を割り当てた後、古い管理役が古い情報をもとに取り消すおそれがあります。AWSは、決済処理を担う機能が重複し、二重請求につながる可能性も例に挙げています。\n\n## サイソクの見方：障害時の処理を抱える開発者は検証対象に\n\nProject C2は、通常時だけでなく、保存の失敗や管理役の交代後に起きる問題を探す選択肢と考えられます。自社のコードにこうした処理がある開発者なら申し込みを検討し、利用対象でない場合は段階的な提供拡大を待つのが現実的です。\n\n## まだ分からないこと\n\n- 日本での提供条件と料金は、まだ発表されていません。\n- 提供対象を広げる具体的な時期は、まだ発表されていません。\n\n## Project C2の利用を希望する企業へ\n\nAWSは一部の顧客への提供から始め、受け入れを進めながら対象を広げる予定です。利用を希望する場合は、[AWSの公式ブログ](https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/)にある申し込み先を確認できます。\n\nAWSは今後数カ月のうちに、バグ検出から、修正によって別の問題が起きていないかを調べるテストまで、自動推論の手法を追加する予定です。",
+  "easy": "## ひとことで言うと\n\nProject C2は、ソフトウェアの見つけにくい不具合を探すAWSの手法です。AIと数学を組み合わせ、一部の顧客への提供が始まっています。\n\n## 不具合の再現から修正まで\n\nAWSは22のオープンソースソフトウェアを調べ、800件を超える不具合を見つけました。見つけた問題を再現するテストを作り、修正とその確認も行います。\n\nたとえば、データを保存できなかった後に処理を再試行すると、保存漏れに気づかないまま書き込みを再開する問題が見つかりました。サーバーの再起動時にデータが失われるおそれがあります。",
+  "channel": "AWS ブログ（日本）",
+  "channelId": "",
+  "channelSlug": "aws-japan-blog",
+  "genre": "AI・テクノロジー",
+  "genreSlug": "ai",
+  "disclaimer": "本記事は公式発表の文章をもとにAIが要約・解説して自動生成したものです。誤りが含まれる可能性があるため、正確な仕様・料金は公式発表をご確認ください。",
+  "videoId": "",
+  "videoUrl": "",
+  "videoTitle": "Project C2: 最先端の AI モデルでも見逃すまれなバグを自動推論で検出する AWS の新しい手法",
+  "publishedAt": "2026-12-01T22:07:39+00:00",
+  "generatedAt": "2026-12-02T15:31:30.957399+00:00",
+  "thumbnail": "https://ai-tech-express.jp/img/aws-project-c2-bug-detection-4dea45d5.jpg",
+  "model": "openai-api:gpt-6.1-terra",
+  "affiliates": [],
+  "newsType": "research",
+  "faq": [
+    {
+      "q": "Project C2は単一のマシン内のバグも探せますか？",
+      "a": "はい。AWSは、単一システム内で複数の処理が重なることで起きるバグも発見しています。Rustの性能を調べるライブラリでは、9件の問題が見つかりました。"
+    }
+  ],
+  "todayActions": [
+    "利用を希望する開発者は、Project C2のサインアップ先で申し込み方法を確認する。",
+    "保存失敗後の再試行で、エラーフラグが消える処理がないかコードを確かめる。",
+    "管理役が交代した後、古い管理役が予約を取り消せないか確認する。"
+  ],
+  "qualityBar": {
+    "score": 6,
+    "missing": [
+      5,
+      6
+    ],
+    "notes": {
+      "5": "することは書いてあるが、どこで（窓口・ページ）・いつまでが無い",
+      "6": "言い換えの無い略語（EBS）"
+    },
+    "checkedAt": "2026-12-02T15:31:46+00:00",
+    "before": [
+      5,
+      6
+    ],
+    "repaired": false
+  },
+  "qualityScore": 98,
+  "sourcePublishedAt": "2026-12-01T22:07:39+00:00",
+  "detectedAt": "2026-12-02T15:21:01+00:00",
+  "layout": "noir",
+  "summaryLine": "Project C2は、AIと数学を組み合わせて見つけにくいバグを探します。",
+  "insight": [
+    {
+      "text": "AWSは2015年、100万分の1の確率で起こるエラーを1秒間に数回観測し、現在は1秒間に数千回発生していると説明しています。大規模環境では、まれな不具合も無視できない頻度になり得ます。",
+      "source": "https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/"
+    },
+    {
+      "text": "AWSはこの手法を数百のコードベースに適用し、そのほぼすべてで同様のバグを発見したと説明しています。バグ報告には、詳しい再現手順と、問題を修正するテスト済みのパッチを添えています。",
+      "source": "https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "Project C2",
+      "url": "https://aws.amazon.com/ai/agentic-ai/c2/",
+      "source": "https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/",
+      "note": "まず限られた数のお客様に提供し、利用企業の受け入れに合わせて対象を拡大する予定です。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "利用を希望する開発者は、Project C2のサインアップ先で申し込み方法を確認する。",
+      "source": "https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/",
+      "steps": [
+        "AWS公式ブログを開く",
+        "「こちらからサインアップできます」のリンクを開く"
+      ],
+      "url": "https://aws.amazon.com/ai/agentic-ai/c2/"
+    },
+    {
+      "action": "保存失敗後の再試行で、エラーフラグが消える処理がないかコードを確かめる。",
+      "source": "https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/",
+      "steps": [
+        "ディスクへの保存失敗時の処理を確認する",
+        "再試行成功時にエラーフラグを解除するか確認する",
+        "失敗した試行のデータが保存済みかを確認する"
+      ]
+    },
+    {
+      "action": "管理役が交代した後、古い管理役が予約を取り消せないか確認する。",
+      "source": "https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/",
+      "steps": [
+        "期限切れリースの処理を確認する",
+        "取り消しの実行前に管理役か再確認するか見る",
+        "新しい所有者の予約を古い情報で消さないか確かめる"
+      ]
+    }
+  ],
+  "cause": {
+    "text": "分散・並行システムでは、処理の順序や再試行、パケット損失などの組み合わせが非常に多く、まれな条件で起きる不具合を見つけにくくなります。AWSは、こうした不具合がエラーや障害を処理するコードに集中する傾向もあると説明しています。",
+    "status": "background",
+    "source": "https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/"
+  },
+  "worries": [
+    {
+      "q": "Project C2は、攻撃に使われる脆弱性も調べるの？",
+      "a": "AWSは、ここで扱うバグは攻撃者が悪用してシステム侵害やデータ窃取に使う脆弱性とは異なると説明しています。Project C2の紹介は、見つけにくいソフトウェアの不具合の検出についてです。",
+      "source": "https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/",
+      "action": "脆弱性の確認も必要なら、Project C2によるバグ検出とは分けて検討する。"
+    },
+    {
+      "q": "使うにはAIや自動推論の専門知識が必要？",
+      "a": "AWSは、Project C2を使用するのにAIや自動推論の専門家である必要はないと説明しています。調査対象は単一のライブラリから分散システム全体までとされています。",
+      "source": "https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/",
+      "action": "専門知識の有無だけで対象外と決めず、利用を希望する場合はサインアップ先を確認する。"
+    },
+    {
+      "q": "見つかったバグの再現や修正まで支援される？",
+      "a": "AWSは、バグが見つかると実装上で再現するテストを構築し、重大度を評価したうえで修正を実装・テストし、修正の正しさも証明すると説明しています。また、バグ報告には詳しい再現手順とテスト済みのパッチを添えています。",
+      "source": "https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/",
+      "action": "利用できる場合は、バグ報告に含まれる再現手順やテスト済みパッチを確認する。"
+    },
+    {
+      "q": "単一のライブラリだけでも調査を頼める？",
+      "a": "AWSは、単一のライブラリから分散システム全体まで、あらゆる対象の調査に役立つと説明しています。",
+      "source": "https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/",
+      "action": "調べたいコードがライブラリ単体の場合も、申込先で利用を希望する対象として確認する。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "今の段階で申し込むべき？",
+      "situation": "障害時の処理を含むコードを調べたい",
+      "recommend": "対象になり得るなら申込先を確認",
+      "reason": "AWSは限られた数のお客様への提供を始め、利用企業の受け入れに合わせて対象を拡大する予定です。申し込み先は案内されていますが、申し込めばすぐ利用できるとは示されていません。",
+      "source": "https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/"
+    },
+    {
+      "question": "今の段階で申し込むべき？",
+      "situation": "すぐに利用できなくてもよい",
+      "recommend": "対象拡大を待つ選択もある",
+      "reason": "AWSはまず限られた数のお客様に提供し、受け入れを進めながら対象を拡大するとしています。具体的な拡大時期は示されていないため、待つ場合は利用可能になる時期を見込めません。",
+      "source": "https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "まれなエラーも大規模環境では増える",
+    "cause": "障害時の処理にバグが潜みやすい",
+    "steps": "再試行と管理役交代の処理を確認",
+    "desk": "利用希望者はサインアップ先へ",
+    "worries": "検出できる範囲と利用条件を確認",
+    "guide": "申し込むか、提供拡大を待つか"
+  },
+  "depthAt": "2026-12-02T15:32:15+00:00",
+  "imageCredit": {
+    "kind": "official",
+    "org": "AWS",
+    "provider": "AWS ブログ（日本）",
+    "sourceUrl": "https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/",
+    "original": "https://d2908q01vomqb2.cloudfront.net/b3f0c7f6bb763af1be91d9e74eabfeb199dc1f1f/2026/12/01/ai-nerosymbo-hero1-amazon-news-1-1120x630.jpeg",
+    "width": 1120,
+    "height": 630,
+    "at": "2026-12-02T15:32:39+00:00",
+    "imageKind": "hero"
+  },
+  "heroOk": true,
+  "imageFocus": {
+    "x": 0.529,
+    "y": 0.48,
+    "box": [
+      0.225,
+      0.022,
+      0.834,
+      0.939
+    ],
+    "ar": 1.7778,
+    "src": "https://ai-tech-express.jp/img/aws-project-c2-bug-detection-4dea45d5.jpg"
+  },
+  "discoverCandidate": true
+}
