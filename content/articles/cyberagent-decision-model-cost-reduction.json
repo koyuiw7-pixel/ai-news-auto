@@ -1,0 +1,335 @@
+{
+  "slug": "cyberagent-decision-model-cost-reduction",
+  "sourceType": "web",
+  "sourceUrl": "https://developers.cyberagent.co.jp/blog/archives/67482/",
+  "sourceName": "CyberAgent Developers Blog",
+  "title": "LLMの判定コストを85%削減　サイバーエージェントが導入した「Decision Model」の仕組み",
+  "seoTitle": "Decision Modelとは？LLMの監視コストを85%削減した仕組み",
+  "threadsPost": "AIを使ったボイスチャットの監視コストで悩んでいる人に、知っておいてほしい話です。\n\n1次判定を「Decision Model」に置き換えたことで、判定コスト全体の85%削減に成功しました。\n文章を生成せず選択肢だけで評価する仕組みがポイントです。\n\n仕事でLLMのAPIコストが高いと感じたことはありますか？",
+  "threadsHook": "callout",
+  "threadsQuestions": [
+    {
+      "pattern": "count",
+      "question": "仕事でLLMのAPIコストが高いと感じたことはありますか？"
+    },
+    {
+      "pattern": "tradeoff",
+      "question": "AIの回答スピードとコスト、自分ならどちらを優先しますか？"
+    },
+    {
+      "pattern": "plain",
+      "question": "チャットや音声の監視で、AIに任せたい作業はどこまでですか？"
+    }
+  ],
+  "threadsStyle": 3,
+  "writingVoice": "senpai",
+  "lede": "ピグパーティのAIボイス監視システムを運用するサイバーエージェントは、1次判定に判断専用モデル「Microsoft-Decision-1」を導入し、AI判定全体のコストを85%削減しました。2026年12月2日に公開した取り組みで、LLMを運用する開発チームにとって、文章生成が不要な判定を専用モデルに任せる選択肢を示しています。",
+  "description": "サイバーエージェントが「ピグパーティ」のAIボイス監視システムで「Microsoft-Decision-1」を導入し、AI判定コストを85%削減した取り組みを解説します。",
+  "keywords": [
+    "Decision Model",
+    "LLM",
+    "コスト削減",
+    "サイバーエージェント",
+    "Microsoft-Decision-1",
+    "AI監視"
+  ],
+  "tags": [
+    "生成AI",
+    "LLM",
+    "コスト最適化",
+    "Azure"
+  ],
+  "highlights": [
+    "ピグパーティのAIボイス監視で専用モデルを活用し、AI判定全体のコストを85%抑えた。",
+    "1次判定を「Microsoft-Decision-1」に置き換え、文章の出力をなくすことでトークン費用を削った。",
+    "991件の検証では、実際の違反を検出できた割合はgpt-5-miniとほぼ同等で、2次判定に送る発話数も8%減少した。"
+  ],
+  "timetable": [],
+  "verdict": null,
+  "workMoney": {
+    "relevance": "high",
+    "points": [
+      "AIアプリや監視システムのAPIコストを大幅に抑えたいエンジニアや開発担当者に向いています。",
+      "文章の生成が不要な「はい・いいえ」の判定処理を専用モデルに分けることで、全体コストの削減につながる可能性があります。",
+      "プレビュー版の導入では、エラー時のフォールバック設計をあらかじめ組み込んでおくことが大切です。"
+    ]
+  },
+  "body": "サイバーエージェントは2026年12月2日、ピグパーティのAIボイス監視システムに関する取り組みを公表しました。開発者向けブログで、1次判定を「Microsoft-Decision-1」に置き換え、AI判定全体のコストを85%削減したと明らかにしています。\n\n対象はボイスチャット機能の音声監視です。同社のAIオペレーション室でバックエンドエンジニアを務めるユンス氏が紹介しています。\n\nピグパーティは2015年に始まったアバターSNSで、累計ユーザー数は1,000万人を超えています。参加者が音声で会話できるボイスパーティ機能では、安全を保つため、音声をテキストに変換します。\n\nAIは3段階で違反の可能性を判定します。最終的な違反の判断は監視チームが確認して行いますが、その手前の自動判定にかかる費用と性能の改善が課題となっていました。\n\n### 1次判定にコストが集中していた理由\n\n従来の監視システムでは、1次判定に「gpt-5-mini」を採用していました。AI判定コスト全体の約96.0%を1次判定が占めていました。\n\nそのうち87%は、出力トークン（AIが生成する文章の量）の費用だったことが分かっています（（サイソク編集部の計算））。\n\n原因は、発話ごとに判定結果だけでなく、違反の理由と該当箇所も生成していた点にありました。これらはJSON（データを決まった形式で記述する方法）形式の文章で出力されていました。\n\nしかし、1次判定の本来の役割は、後段の2次判定に送るべきかどうかを決めることです。違反判定の理由は後段の処理で改めて作るため、1次段階で理由を生成する必要はありませんでした。\n\n### 判定専用の「Decision Model」への置き換え\n\nLLM（大規模言語モデル）アプリケーションでは、問い合わせの送信先や次のステップに進むかどうかなどを決める処理にもAIが使われてきました。こうした処理では、決められた選択肢から答えを選びます。\n\n結果が「はい／いいえ」だけで十分な場合も、AIが答えを文章として生成していました。そのため、応答時間や出力トークンのコストが発生していました。\n\n今回導入された「Microsoft-Decision-1」は、Microsoft Foundryで提供されているパブリックプレビューのDecision Model（判断専用モデル）です。自由な文章を生成する代わりに、あらかじめ定義した選択肢を評価します。\n\nそして、アプリケーションが使える構造化された値を返します。\n\nMicrosoftが挙げる活用領域には、次のものが含まれます。\n\n- 顧客の意図やフィードバックの分類を行う「Classification」\n- モデルやツールを選ぶ「Routing」\n- 基準に照らして応答を評価する「Evaluation and verification」\n- ワークフローの制御を行う「Workflow control」\n\n今回の監視システムでは、分類とワークフロー制御にあたります。\n\n### 導入前後の性能とコストの比較\n\n同じ量の1次判定を処理した場合の比較では、明確な違いが見られました。\n\n出力トークンへの課金がなくなりました。プロンプトを短い質問に変更したことで、入力トークン（モデルに渡す文章の量）も約1/9に減少しました。\n\n本番導入の結果、AI判定全体のコストは85%減少しました。内訳は次の通りです。\n\n- 1次判定のコストは98.8%減少\n- 本番環境では2次・3次判定のコストが約3.1倍から約3.7倍に増加\n\nそれでも全体としては85%の削減を達成しています。\n\n### まだ分からないこと\n\n- Microsoft-Decision-1はパブリックプレビュー段階です。\n\n## 導入前後で変わった1次判定のコストと応答時間\n\n同じ量の1次判定を処理した場合の比較です。コストと入力トークンは導入前を100%とした割合で、応答時間は中央値です。\n\n| 指標 | gpt-5-mini（導入前） | Microsoft-Decision-1（導入後） |\n|---|---:|---:|\n| 入力トークン | 100% | 約11% |\n| 出力 | 判定と理由の文章を生成 | 文章出力なし |\n| 1件あたりのコスト | 100% | 約1.8% |\n| 応答時間 | 約8.3秒 | 約0.3秒 |\n\n## 本番では1次判定コストが98.8%減少\n\n以下はAzureの実績に基づく、AI判定全体に占める各段階のコストの割合です。導入後は1次判定の割合が大きく下がる一方、2次・3次判定の割合は増えました。\n\n| 判定段階 | 導入前 | 導入後 | 変化 |\n|---|---:|---:|---:|\n| 1次判定 | 95.5% | 1.2% | −98.8% |\n| 2次判定 | 4.2% | 12.8% | 約3.1倍 |\n| 3次判定 | 0.3% | 1.2% | 約3.7倍 |\n| AI判定合計 | 100% | 15.2% | −85% |\n\n## 991件の検証では、2次判定に送る発話数が8%減少\n\n監視チームが実際にOKまたはNGと判定した991件を、本番環境と同じ条件で検証しました。\n\n| 確認項目 | 結果 |\n|---|---|\n| 実際の違反を検出できた割合 | gpt-5-miniとほぼ同等 |\n| 2次判定に送る発話数 | 8%減少 |\n\n## 導入を検討する開発チームは実データと利用条件を確認\n\n自社データで見逃しと後段に送る量を検証するには、[CyberAgent Developers Blogの導入事例](https://developers.cyberagent.co.jp/blog/archives/67482/)を確認してください。Decision-1はパブリックプレビューのため、[Azureプレビューの利用条件](https://azure.microsoft.com/en-us/support/legal/preview-supplemental-terms/)で条件と適用されるSLA（サービス品質保証）も確認できます。\n\n## サイソクの見方：文章生成が不要な処理を見極める契機に\n\n今回の事例は、すべての処理に汎用的なLLMを使うのではなく、判断だけの処理を専用モデルに分けることで、コスト削減につながる可能性を示しています。991件の検証では、実際の違反を検出できた割合はgpt-5-miniとほぼ同等でした。\n\n2次判定に送る発話数も8%減少しました。\n\nプレビュー版の利用にあたっては、システム障害やエラーに備える必要があります。従来のモデルへ切り替えるフォールバック設計を、あらかじめ組んでおくことが重要です。\n\n文章を作らなくてもよい判定処理を抱えている開発チームにとって、Decision Modelの導入検討は、コストを大きく改善する有効な一手になり得ます。",
+  "easy": "## ひとことで言うと\n\nサイバーエージェントが音声の監視システムに判断専用のAIを導入し、判定にかかる費用を85%減らした事例です。\n\n導入事例（[CyberAgent Developers Blogの案内](https://developers.cyberagent.co.jp/blog/archives/67482/)）を参考にしてください。991件の検証では、実際の違反を検出できた割合はgpt-5-miniとほぼ同等で、2次判定に送る発話数は8%減少しました。",
+  "channel": "CyberAgent Developers Blog",
+  "channelId": "",
+  "channelSlug": "cyberagent-developers",
+  "genre": "AI・テクノロジー",
+  "genreSlug": "ai",
+  "disclaimer": "本記事は公式発表の文章をもとにAIが要約・解説して自動生成したものです。誤りが含まれる可能性があるため、正確な仕様・料金は公式発表をご確認ください。",
+  "videoId": "",
+  "videoUrl": "",
+  "videoTitle": "Decision Model導入記：LLM監視システム性能を向上させながらコストを85%削減するまでの話",
+  "publishedAt": "2026-12-01T23:00:37+00:00",
+  "generatedAt": "2026-12-02T16:39:04.385479+00:00",
+  "thumbnail": "https://ai-tech-express.jp/img/cyberagent-decision-model-cost-reduction-f5d2ca25.jpg",
+  "model": "gemini-3.5-flash-lite",
+  "affiliates": [],
+  "newsType": "product",
+  "faq": [
+    {
+      "q": "Microsoft-Decision-1はどのような処理に向いていますか？",
+      "a": "大量の入力をあらかじめ決められた選択肢に分類する処理や、後段に精密な判定や人の確認がある1次選別に適しています。"
+    },
+    {
+      "q": "監視システムでエラーが起きた場合の対策はどうなっていますか？",
+      "a": "今回の設計では、Decision-1側でエラーが発生した際にgpt-5-miniへフォールバックする仕組みが取り入れられています。"
+    }
+  ],
+  "todayActions": [
+    "実データで、違反の見逃しと後段に送る発話数を検証する",
+    "Azureプレビューの利用条件と適用されるSLAを確認する",
+    "Decision-1のエラー時にフォールバックできる設計か確認する"
+  ],
+  "relatedSlugs": [
+    "microsoft-foundry-complete-agent-platform-guide-matome"
+  ],
+  "qualityBar": {
+    "score": 6,
+    "missing": [
+      1,
+      5
+    ],
+    "notes": {
+      "1": "最初の3行にだれにが無い",
+      "5": "することは書いてあるが、どこで（窓口・ページ）・いつまでが無い"
+    },
+    "checkedAt": "2026-12-02T16:41:11+00:00",
+    "before": [
+      1,
+      5,
+      6
+    ],
+    "repaired": true
+  },
+  "qualityScore": 99,
+  "factSources": [
+    {
+      "label": "計算",
+      "name": "サイソク編集部の計算（元記事と上の資料の数字から）",
+      "url": "",
+      "checkedAt": ""
+    }
+  ],
+  "charts": [
+    {
+      "kind": "before_after",
+      "title": "2次判定",
+      "unit": "%",
+      "groups": [
+        {
+          "label": "2次判定",
+          "items": [
+            {
+              "label": "導入前",
+              "value": 4.2,
+              "display": "4.2%"
+            },
+            {
+              "label": "導入後",
+              "value": 12.8,
+              "display": "12.8%",
+              "highlight": true
+            }
+          ]
+        }
+      ],
+      "afterHeading": "本番では1次判定コストが98.8%減少",
+      "from": "table",
+      "source": {
+        "name": "CyberAgent Developers Blog",
+        "url": "https://developers.cyberagent.co.jp/blog/archives/67482/"
+      }
+    }
+  ],
+  "sourcePublishedAt": "2026-12-01T23:00:37+00:00",
+  "detectedAt": "2026-12-02T16:30:54+00:00",
+  "layout": "noir",
+  "summaryLine": "ピグパーティのAIボイス監視で専用モデルを活用し、AI判定全体のコストを**85%**抑えた。",
+  "changes": [
+    {
+      "label": "1次判定",
+      "before": "95.5%",
+      "after": "1.2%",
+      "note": "−98.8%"
+    },
+    {
+      "label": "2次判定",
+      "before": "4.2%",
+      "after": "12.8%",
+      "note": "約3.1倍"
+    },
+    {
+      "label": "3次判定",
+      "before": "0.3%",
+      "after": "1.2%",
+      "note": "約3.7倍"
+    },
+    {
+      "label": "AI判定合計",
+      "before": "100%",
+      "after": "15.2%",
+      "note": "−85%"
+    }
+  ],
+  "insight": [
+    {
+      "text": "判定理由がその場で必要な場合や、1回の判定が最終決定になる場合は、Decision Modelだけで置き換えるのではなく、別の仕組みも含めた検討が必要です。",
+      "source": "https://developers.cyberagent.co.jp/blog/archives/67482/"
+    },
+    {
+      "text": "今回の事例では、Decision-1のエラー時にgpt-5-miniへフォールバックする設計にしています。プレビュー利用を検討するなら、切り替え先も含めたエラー時の動きを確認できます。",
+      "source": "https://developers.cyberagent.co.jp/blog/archives/67482/"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "Azureプレビューの利用条件",
+      "url": "https://azure.microsoft.com/en-us/support/legal/preview-supplemental-terms/",
+      "source": "https://developers.cyberagent.co.jp/blog/archives/67482/",
+      "note": "Decision-1はパブリックプレビューです。利用条件と適用されるSLAを確認してください。"
+    },
+    {
+      "name": "Decision Model導入記：LLM監視システム性能を向上させながらコストを85%削減するまで",
+      "url": "https://developers.cyberagent.co.jp/blog/archives/67482/",
+      "source": "https://developers.cyberagent.co.jp/blog/archives/67482/",
+      "note": "自社データで、見逃しと後段に送る量を確認する方法が紹介されています。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "実データで、違反の見逃しと後段に送る発話数を検証する",
+      "source": "https://developers.cyberagent.co.jp/blog/archives/67482/",
+      "steps": [
+        "CyberAgent Developers Blogの導入事例を開く",
+        "「検証：見逃しと後段の負荷を確認する」を確認する",
+        "自社データで見逃しと後段に送る量を確かめる"
+      ],
+      "url": "https://developers.cyberagent.co.jp/blog/archives/67482/"
+    },
+    {
+      "action": "Azureプレビューの利用条件と適用されるSLAを確認する",
+      "source": "https://developers.cyberagent.co.jp/blog/archives/67482/",
+      "steps": [
+        "「Azureプレビューの利用条件」を開く",
+        "プレビューの利用条件と適用されるSLAを確認する"
+      ],
+      "url": "https://azure.microsoft.com/en-us/support/legal/preview-supplemental-terms/"
+    },
+    {
+      "action": "Decision-1のエラー時にフォールバックできる設計か確認する",
+      "source": "https://developers.cyberagent.co.jp/blog/archives/67482/",
+      "steps": [
+        "エラー時のフォールバックを設計に含める",
+        "gpt-5-miniへ切り替える動きを確認する"
+      ],
+      "url": "https://developers.cyberagent.co.jp/blog/archives/67482/"
+    }
+  ],
+  "cause": {
+    "text": "従来の1次判定は、2次判定に送るかどうかを決める役割でしたが、発話ごとに判定結果だけでなく違反の理由や該当箇所もJSONで生成していました。理由は後段で改めて生成するため、1次判定で文章を作る費用が発生していました。",
+    "status": "stated",
+    "source": "https://developers.cyberagent.co.jp/blog/archives/67482/"
+  },
+  "worries": [
+    {
+      "q": "専用モデルに替えると、実際の違反を見逃しやすくなる？",
+      "a": "監視チームが実際にOKまたはNGと判定した991件を使った検証では、実際の違反を検出できた割合はgpt-5-miniとほぼ同等でした。ただし、記事は自社データで見逃しを確認するよう勧めています。",
+      "source": "https://developers.cyberagent.co.jp/blog/archives/67482/",
+      "action": "自社の実データで、違反の見逃しと後段に送る発話数を検証する。"
+    },
+    {
+      "q": "本番で後段の判定コストが増えても、全体では下がる？",
+      "a": "本番では2次判定のコストが約3.1倍、3次判定が約3.7倍に増えました。一方、1次判定は98.8%減り、AI判定全体では85%減少したと報告されています。",
+      "source": "https://developers.cyberagent.co.jp/blog/archives/67482/",
+      "action": "自社の費用見積もりでは、1次判定だけでなく後段を含む全体のコストを比べる。"
+    },
+    {
+      "q": "プレビュー版がエラーになったとき、処理を続けられる？",
+      "a": "導入事例では、Decision-1のエラー時にgpt-5-miniへフォールバックする設計にしています。プレビューの利用条件と適用されるSLAも確認するよう案内されています。",
+      "source": "https://developers.cyberagent.co.jp/blog/archives/67482/",
+      "action": "エラー時に従来モデルへ切り替えるフォールバックを設計に含め、動作を確認する。"
+    },
+    {
+      "q": "パブリックプレビューを使う前に、何を確認すればいい？",
+      "a": "Decision-1はパブリックプレビューとして提供されています。導入事例では、Azureプレビューの利用条件と、適用されるSLAを確認するよう勧めています。",
+      "source": "https://developers.cyberagent.co.jp/blog/archives/67482/",
+      "action": "Azureプレビューの利用条件を開き、利用条件と適用されるSLAを確認する。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "判定理由をその場で出す必要がある？",
+      "situation": "理由がすぐ必要、または判定が最終決定になる",
+      "recommend": "単独での置き換えは慎重に検討する",
+      "reason": "Decision Modelは決められた選択肢を評価し、構造化された値を返すモデルです。判定理由がその場で必要な場合や1回の判定が最終決定になる場合は、別の仕組みも含めた検討が必要です。",
+      "source": "https://developers.cyberagent.co.jp/blog/archives/67482/"
+    },
+    {
+      "question": "後段の判定や人の確認がある処理？",
+      "situation": "大量入力を分類し、後段で精密判定や確認をする",
+      "recommend": "一次選別への適用を検討する",
+      "reason": "Decision Modelは、大量の入力を決められた選択肢に分類する処理や、後段に精密な判定・人の確認がある1次選別に適しています。自社データで見逃しと後段に送る量を確認してから判断できます。",
+      "source": "https://developers.cyberagent.co.jp/blog/archives/67482/"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "理由が必要な判定は置き換えに注意",
+    "cause": "1次判定で理由まで生成していた",
+    "steps": "導入前に実データとエラー時の動きを確認",
+    "desk": "Azureの利用条件と導入事例を確認",
+    "worries": "見逃しや後段の費用はどうなる？",
+    "guide": "判定専用モデルが合う処理か見極める"
+  },
+  "depthAt": "2026-12-02T16:41:39+00:00",
+  "bodyImages": [
+    {
+      "src": "https://ai-tech-express.jp/img/cyberagent-decision-model-cost-reduction-fig1-651b559d.jpg",
+      "width": 1200,
+      "height": 675,
+      "kind": "hero",
+      "credit": "CyberAgent Developers",
+      "sourceUrl": "https://developers.cyberagent.co.jp/blog/archives/67482/",
+      "original": "https://developers.cyberagent.co.jp/blog/wp-content/uploads/2026/11/decision-blog-0.png"
+    },
+    {
+      "src": "https://ai-tech-express.jp/img/cyberagent-decision-model-cost-reduction-fig2-a8bba76d.jpg",
+      "width": 1200,
+      "height": 427,
+      "kind": "dense",
+      "credit": "CyberAgent Developers",
+      "sourceUrl": "https://developers.cyberagent.co.jp/blog/archives/67482/",
+      "original": "https://developers.cyberagent.co.jp/blog/wp-content/uploads/2026/11/figure-1-caption.png"
+    }
+  ],
+  "imageCredit": {
+    "kind": "official",
+    "org": "CyberAgent Developers",
+    "provider": "CyberAgent Developers Blog",
+    "sourceUrl": "https://developers.cyberagent.co.jp/blog/archives/67482/",
+    "original": "https://developers.cyberagent.co.jp/blog/wp-content/uploads/2026/12/4-1.png",
+    "width": 1200,
+    "height": 675,
+    "at": "2026-12-02T16:42:53+00:00",
+    "imageKind": "hero",
+    "ownOg": true
+  },
+  "heroOk": false,
+  "imageFocus": {
+    "x": 0.5,
+    "y": 0.541,
+    "box": [
+      0.0,
+      0.083,
+      1.0,
+      1.0
+    ],
+    "ar": 1.7778,
+    "src": "https://ai-tech-express.jp/img/cyberagent-decision-model-cost-reduction-f5d2ca25.jpg"
+  }
+}
