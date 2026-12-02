@@ -14361,19 +14361,6 @@
       "trendLane": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/716f79f6e5293f7b8a3f7c039fdd87676686f32c35dfb2b49db2eeb3bb8c4324"
     },
-    "5b52b6fbc9845f31": {
-      "at": "2026-11-18T04:45:07.200563+00:00",
-      "costUsd": 0.0079,
-      "intent": "breaking",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "breach",
-      "score": 100,
-      "section": "public",
-      "slug": "uniformnext-karte-data-leak",
-      "url": "https://www.uniformnext.com/info/20261118/"
-    },
     "5b5690fb4183d0f0092dd77787e2a68a8270dd90": {
       "at": "2026-11-20T09:21:49.274459+00:00",
       "kind": "trend",
@@ -14485,6 +14472,20 @@
       "reason": "prefilter: 告知・お知らせ系",
       "skipped": true,
       "url": "https://www.softbank.jp/sbnews/entry/2026/11/27/000000"
+    },
+    "5d12653e09a5a7b1": {
+      "at": "2026-12-02T04:58:37.571324+00:00",
+      "costUsd": 0.0036,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "maple-french-recall-maebashi-egg",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036224"
     },
     "5d201a890fa335c4": {
       "at": "2026-12-01T08:11:33.580351+00:00",
@@ -18658,19 +18659,6 @@
       "reason": "dedupe: 見出しが類似（0.62）: 浜辺美波関連ニュース｜dメニューニュース（NTTドコモ）",
       "skipped": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/41a4f75ebea4fc75f3aac649553f6f07f98abfa0794803c90f79f45b7e5e8e37"
-    },
-    "a30c9eedc8c540e1": {
-      "at": "2026-11-18T04:49:15.119119+00:00",
-      "costUsd": 0.0449,
-      "foreignAi": true,
-      "intent": "breaking",
-      "major": true,
-      "mix": "quirky",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 100,
-      "section": "ai",
-      "slug": "nvidia-vera-cpu-science-rack",
-      "url": "https://blogs.nvidia.co.jp/blog/nvidia-expands-vera-cpu-platform-to-accelerate-scientific-discovery/"
     },
     "a31e557e565ea0ca": {
       "at": "2026-11-25T08:47:36.164028+00:00",
@@ -25610,55 +25598,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-11-30T16:12:07.933430+00:00",
-      "attempt": 1,
-      "id": "0f8d7c65384911c9",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 66.8,
-        "avg_sentence": 52.5,
-        "long_share": 0.357,
-        "max_paragraph": 180,
-        "paragraphs": 11,
-        "sentences": 14
-      },
-      "score": 100,
-      "source": "boj",
-      "title": "学生向けコンテスト「第22回 日銀グランプリ」決勝大会の結果について",
-      "warnings": [
-        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（VC）",
-        "読みやすさ: 文が長い（1文の平均 52.5字・60字超の文が 36% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-11-30T16:12:23.068490+00:00",
-      "attempt": 0,
-      "id": "0f8d7c65384911c9",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 61.8,
-        "avg_sentence": 41.2,
-        "long_share": 0.111,
-        "max_paragraph": 101,
-        "paragraphs": 12,
-        "sentences": 18
-      },
-      "score": 97,
-      "source": "boj",
-      "title": "学生向けコンテスト「第22回 日銀グランプリ」決勝大会の結果について",
-      "warnings": [
-        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（VC）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-11-30T16:23:22.150927+00:00",
@@ -33189,10 +33128,57 @@
       "warnings": [
         "初めて出たところで言い換えていない略語（GDP）"
       ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-02T04:58:14.881131+00:00",
+      "attempt": 1,
+      "id": "5d12653e09a5a7b1",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「アレルギーがない人でも、袋やレシートがあれば返金」→ 元記事が案内しているのは商品の持ち込みかレシート持参で、袋だけで返金を受けられるとは確認できません。"
+      ],
+      "readability": {
+        "avg_paragraph": 71.6,
+        "avg_sentence": 33.0,
+        "long_share": 0.038,
+        "max_paragraph": 123,
+        "paragraphs": 12,
+        "sentences": 26
+      },
+      "score": 95,
+      "source": "caa-recall",
+      "title": "JA全農Aコープ（JAファーマーズ前橋川原、朝日町、朝倉町）「菓子パン：メープルフレンチ」のリコール（返金／回収）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（JA・POP）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-02T04:58:30.740881+00:00",
+      "attempt": 1,
+      "id": "5d12653e09a5a7b1",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 71.6,
+        "avg_sentence": 33.0,
+        "long_share": 0.038,
+        "max_paragraph": 123,
+        "paragraphs": 12,
+        "sentences": 26
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "JA全農Aコープ（JAファーマーズ前橋川原、朝日町、朝倉町）「菓子パン：メープルフレンチ」のリコール（返金／回収）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（JA・POP）"
+      ]
     }
   ],
   "short_text_retry": {
-    "2808d552e0494e08": "2026-11-29T04:56:21.677059+00:00",
     "3372aa5041420c58": "2026-11-30T16:22:45.158553+00:00",
     "5e91c8813fcb4180": "2026-11-29T12:15:31.676768+00:00",
     "7504b305d434542a": "2026-12-01T08:24:52.522280+00:00",
