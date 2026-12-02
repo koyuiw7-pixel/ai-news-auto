@@ -53,13 +53,13 @@
   "videoTitle": "アンダーパスの冠水、カーナビで事前に分かる　11区市12か所で運用開始",
   "publishedAt": "2026-12-02T09:18:28.452600+00:00",
   "generatedAt": "2026-12-02T09:19:25.210099+00:00",
-  "thumbnail": "",
+  "thumbnail": "https://ai-tech-express.jp/img/tokyo-underpass-flood-check-figure-ea731f2e.jpg",
   "model": "openai-api:gpt-6.1-terra",
   "affiliates": [],
   "newsType": "policy",
   "todayActions": [
-    "東京都の発表ページの別紙で、普段通る区道・市道が対象か確かめる",
-    "都道のアンダーパスについては、東京都建設局保全課の03-5320-5388に問い合わせる"
+    "普段通る区道・市道が追加対象か、東京都の発表ページから別紙で照合する。",
+    "都道のアンダーパスについて確認したい場合は、案内された担当課へ電話する。"
   ],
   "angleOf": "tokyo-underpass-flood-prevention-2026",
   "deepDive": "check",
@@ -80,5 +80,111 @@
   "queryRole": "対象の確かめ方",
   "detectedAt": "2026-12-02T09:20:05+00:00",
   "layout": "noir",
-  "summaryLine": "東京都のカーナビ向け冠水情報は、区道・市道の11区市12か所にも対象を広げています"
+  "summaryLine": "東京都のカーナビ向け冠水情報は、区道・市道の11区市12か所にも対象を広げています",
+  "officialDesk": [
+    {
+      "name": "総務局総合防災部防災対策課",
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111320",
+      "source": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111320",
+      "howTo": [
+        "アンダーパスの冠水事故防止に向けた取組を強化",
+        "お問い合わせ"
+      ],
+      "phone": "03-5388-2456"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "普段通る区道・市道が追加対象か、東京都の発表ページから別紙で照合する。",
+      "source": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111320",
+      "steps": [
+        "発表ページを開く",
+        "「別紙（PDF：666KB）参照」を開く",
+        "通る地点が掲載されているか確認する"
+      ],
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111320"
+    },
+    {
+      "action": "都道のアンダーパスについて確認したい場合は、案内された担当課へ電話する。",
+      "source": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111320",
+      "steps": [
+        "発表ページの「お問い合わせ」を確認する",
+        "建設局道路管理部保全課へ電話する",
+        "03-5320-5388"
+      ],
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111320"
+    }
+  ],
+  "cause": {
+    "text": "東京都は、豪雨時のアンダーパス冠水事故を防ぎ、道路利用者の安全を確保するため、冠水情報をカーナビゲーションで提供する取組を進めています。情報表示で早期の迂回を促し、危険な場所への進入を防ぐ目的です。",
+    "status": "background",
+    "source": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111320"
+  },
+  "worries": [
+    {
+      "q": "普段通る区道・市道が追加対象か、本文だけで分かる？",
+      "a": "発表本文は地点名を列挙せず、対象は11区市12か所として別紙（PDF：666KB）を案内しています。普段の経路が対象かは、別紙の地点と照合して確認します。",
+      "source": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111320",
+      "action": "東京都の発表ページを開き、「別紙（PDF：666KB）参照」から普段通る地点を確かめる。"
+    },
+    {
+      "q": "今回の12か所には都道のアンダーパスも含まれる？",
+      "a": "今回拡大するのは区道・市道のアンダーパスです。都道のアンダーパス71か所と臨港道路5トンネルでは、従来から冠水情報を提供しています。",
+      "source": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111320",
+      "action": "都道を通る場合は、都道のアンダーパスについて案内された担当課に確認する。"
+    },
+    {
+      "q": "都道のアンダーパスの問い合わせ先はどこ？",
+      "a": "東京都は、都道のアンダーパスに関する問い合わせ先として、建設局道路管理部保全課を案内しています。電話番号は03-5320-5388です。",
+      "source": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111320",
+      "action": "都道のアンダーパスについて確認したい場合は、建設局道路管理部保全課へ電話する。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "自分の道が対象か、どこで確かめる？",
+      "situation": "区道・市道を通る",
+      "recommend": "発表ページの別紙で地点を照合する",
+      "reason": "今回の拡大対象は11区市12か所で、発表本文には地点名が並んでいません。別紙で照合すれば、通る場所が今回の追加対象か確認できます。",
+      "source": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111320"
+    },
+    {
+      "question": "自分の道が対象か、どこで確かめる？",
+      "situation": "都道のアンダーパスを確認したい",
+      "recommend": "建設局道路管理部保全課へ問い合わせる",
+      "reason": "今回の拡大対象は区道・市道です。都道のアンダーパスは従来から71か所で情報提供を実施しており、問い合わせ先として建設局道路管理部保全課が案内されています。",
+      "source": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111320"
+    }
+  ],
+  "depthHeadings": {
+    "cause": "冠水情報をカーナビで知らせる目的",
+    "steps": "自分の経路が対象か別紙で確認",
+    "desk": "道路の種類に合った問い合わせ先",
+    "worries": "対象地点や問い合わせ先の疑問",
+    "guide": "区道・市道か都道かで確認先を選ぶ"
+  },
+  "depthAt": "2026-12-02T09:36:47+00:00",
+  "imageCredit": {
+    "kind": "figure",
+    "imageKind": "cover",
+    "number": "",
+    "label": "アンダーパス冠水情報の対象はどこ？",
+    "provider": "サイソクニュース",
+    "width": 1200,
+    "height": 630,
+    "aiCapped": false,
+    "at": "2026-12-02T09:37:06+00:00"
+  },
+  "imageFocus": {
+    "x": 0.512,
+    "y": 0.408,
+    "box": [
+      0.069,
+      0.042,
+      0.956,
+      0.774
+    ],
+    "ar": 1.9048,
+    "src": "https://ai-tech-express.jp/img/tokyo-underpass-flood-check-figure-ea731f2e.jpg"
+  }
 }
