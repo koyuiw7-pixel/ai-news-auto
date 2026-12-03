@@ -158,7 +158,7 @@
     "033a0049e2162cc74532549f8b07ff300e383296": 2,
     "03420de086a09dc3ad89fe6317c3521ef0077ba8": 2,
     "0357ce98f386ad16c3aa6c3c5496d531a1196757": 2,
-    "0365e33599ace14c7c39c5ef36a08dfd57068331": 1,
+    "0365e33599ace14c7c39c5ef36a08dfd57068331": 2,
     "036b93df554c7fca82002aea66d22297d8850351": 2,
     "037139eca518393330f7a158a91f68ba477474f9": 2,
     "037e486bc15942bb6a32d0f6b3949a021c38fd6d": 2,
@@ -1346,7 +1346,7 @@
     "3bcad33d5e4ba7a547aae9f3ff95e6df58be9563": 2,
     "3bd2e7e21a7d1045dc937fed75f4367bfca1b410": 2,
     "3be13a440b351a43be92a33f151ff529e2995d05": 2,
-    "3bede5e520e1f7c3503e8810066688850a0e6151": 1,
+    "3bede5e520e1f7c3503e8810066688850a0e6151": 2,
     "3bfffefd1bff54695b5a232ced99322de37a8a1f": 2,
     "3c07a9d52097e1f2c73a0a8c78a20af7cbf1198f": 2,
     "3c1c183a7e66cce0aae08a8a2fe86e864c9c4fff": 2,
@@ -3769,6 +3769,7 @@
     "ab7a869fa1b85cd3fdb3d462f783d4f88fcc7566": 2,
     "abbe61b4915037f6271529d1c4db18f65f62fcc0": 2,
     "abc979906ba76eaacdb8ac9a7a5f184d7316f210": 2,
+    "abd13dd979a52cc69d9c69e401e99d92def27d39": 1,
     "abe2df0877ceb9a001d77da52f305bb0cbc5cbb3": 2,
     "abebbb3d25579118f23dd4db92ce53957c9eb7f2": 2,
     "abf84c5ac1dedc2fbf5309cf2004b3474558ed57": 2,
@@ -5645,6 +5646,14 @@
       "title": "令和8年度「中小企業M&A実務能力・倫理検定試験」受検案内を公表",
       "tries": 1,
       "url": "https://j-net21.smrj.go.jp/news/bt5puv0000013gmk.html"
+    },
+    "39ba710a356b011e": {
+      "first": "2026-12-03T09:59:59.067203+00:00",
+      "next": "2026-12-03T12:59:59.067203+00:00",
+      "reason": "記事の基準に足りない（自動で手直ししても残った）: 5.読者がすること（何を・どこで・期限）（することは書いてあるが、どこで（窓口・ページ）・いつまでが無い）",
+      "title": "ブラジルGDP（2026年7-9月期） －個人消費、投資ともにマイナス成長に",
+      "tries": 1,
+      "url": "https://www.nli-research.co.jp/topics_detail1/id=87464?site=nli"
     },
     "4615ef9db6098522": {
       "first": "2026-11-30T20:07:14.032685+00:00",
@@ -12643,6 +12652,17 @@
       "reason": "prefilter: 不動産の話題ではない",
       "skipped": true,
       "url": "https://www.tokyu-fudosan-hd.co.jp/news/companies/pdf/73adab72b1b6032b73a5c0a8da838eb4661bcfec.pdf"
+    },
+    "395b37ab8839506f": {
+      "at": "2026-12-03T10:02:15.840447+00:00",
+      "costUsd": 0.0585,
+      "intent": "neutral",
+      "mix": "other",
+      "model": "openai-api:gpt-6.1-terra",
+      "score": 97,
+      "section": "business",
+      "slug": "india-economic-growth-interest-rate-outlook",
+      "url": "https://www.nli-research.co.jp/topics_detail1/id=87440?site=nli"
     },
     "39644ae1589daac2": {
       "at": "2026-12-01T11:36:21.912523+00:00",
@@ -26121,86 +26141,6 @@
   "quality_log": [
     {
       "accepted": false,
-      "at": "2026-12-01T16:24:48.693075+00:00",
-      "attempt": 1,
-      "id": "c2cad13dc234e13a",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「現在は現地での野生動物との接し方や観光客のマナーが問われています」→ 元記事は餌を目当てにしたイノシシの出没などを伝えていますが、マナーが問われているという状況までは述べていません。",
-        "「至近距離に近寄ってくる」→ 元記事はイノシシが写真家の前に近寄ったとしていますが、至近距離だったとは明記していません。"
-      ],
-      "readability": {
-        "avg_paragraph": 147.0,
-        "avg_sentence": 49.0,
-        "long_share": 0.222,
-        "max_paragraph": 214,
-        "paragraphs": 6,
-        "sentences": 18
-      },
-      "score": 94,
-      "source": "radar-official",
-      "title": "ウサギの島でイノシシ増加　エサ狙いのはずが「捕食している」研究者指摘　人なれも（テレ朝NEWS）｜ｄメニューニュース",
-      "warnings": [
-        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "本文が見出しで始まっている（最初の段落は見出しなしで、だれに関係するか・関係しない人はどうかを書く）",
-        "読みやすさ: 文が長い（1文の平均 49.0字・60字超の文が 22% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-01T16:25:16.314469+00:00",
-      "attempt": 1,
-      "id": "c2cad13dc234e13a",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 147.0,
-        "avg_sentence": 49.0,
-        "long_share": 0.222,
-        "max_paragraph": 214,
-        "paragraphs": 6,
-        "sentences": 18
-      },
-      "score": 98,
-      "source": "radar-official",
-      "title": "ウサギの島でイノシシ増加　エサ狙いのはずが「捕食している」研究者指摘　人なれも（テレ朝NEWS）｜ｄメニューニュース",
-      "warnings": [
-        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "本文が見出しで始まっている（最初の段落は見出しなしで、だれに関係するか・関係しない人はどうかを書く）",
-        "読みやすさ: 文が長い（1文の平均 49.0字・60字超の文が 22% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-01T16:25:50.512894+00:00",
-      "attempt": 0,
-      "id": "c2cad13dc234e13a",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 要点「野生のイノシシが急増」→元記事が述べるのはカメラマンが今年からイノシシを目にする機会が明らかに増えたことや頻繁な出没であり、個体数が急増したとは確認できません。"
-      ],
-      "readability": {
-        "avg_paragraph": 147.0,
-        "avg_sentence": 49.0,
-        "long_share": 0.222,
-        "max_paragraph": 214,
-        "paragraphs": 6,
-        "sentences": 18
-      },
-      "score": 98,
-      "source": "radar-official",
-      "title": "ウサギの島でイノシシ増加　エサ狙いのはずが「捕食している」研究者指摘　人なれも（テレ朝NEWS）｜ｄメニューニュース",
-      "warnings": [
-        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "本文が見出しで始まっている（最初の段落は見出しなしで、だれに関係するか・関係しない人はどうかを書く）",
-        "読みやすさ: 文が長い（1文の平均 49.0字・60字超の文が 22% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
       "at": "2026-12-01T16:27:58.773729+00:00",
       "attempt": 1,
       "id": "13dfeb75fa1d41f5",
@@ -33693,6 +33633,74 @@
       "warnings": [
         "読みやすさ: 文が長い（1文の平均 50.1字・60字超の文が 33% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 120.2字・最長 228字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-03T09:59:59.065090+00:00",
+      "attempt": 1,
+      "id": "39ba710a356b011e",
+      "kind": "broad",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 64.4,
+        "avg_sentence": 32.2,
+        "long_share": 0.056,
+        "max_paragraph": 98,
+        "paragraphs": 18,
+        "sentences": 36
+      },
+      "score": 100,
+      "source": "nli-research",
+      "title": "ブラジルGDP（2026年7-9月期） －個人消費、投資ともにマイナス成長に"
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-03T10:01:42.966830+00:00",
+      "attempt": 1,
+      "id": "395b37ab8839506f",
+      "kind": "broad",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [
+        "「2026年10月には銀行の貸出金利も上昇に転じました」→元記事は貸出金利が上昇に転じたと述べていますが、時期は「足元」としており、2026年10月と特定していません。"
+      ],
+      "readability": {
+        "avg_paragraph": 75.5,
+        "avg_sentence": 37.8,
+        "long_share": 0.0,
+        "max_paragraph": 108,
+        "paragraphs": 24,
+        "sentences": 48
+      },
+      "score": 92,
+      "source": "nli-research",
+      "title": "インド経済の見通し～投資・輸出が高成長を支えるも、2027年度は金融引き締めにより減速へ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（CPI・RBI・FTA）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-03T10:02:09.168964+00:00",
+      "attempt": 1,
+      "id": "395b37ab8839506f",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 75.3,
+        "avg_sentence": 37.6,
+        "long_share": 0.0,
+        "max_paragraph": 108,
+        "paragraphs": 24,
+        "sentences": 48
+      },
+      "score": 97,
+      "source": "nli-research",
+      "title": "インド経済の見通し～投資・輸出が高成長を支えるも、2027年度は金融引き締めにより減速へ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（CPI・RBI・FTA）"
       ]
     }
   ],
