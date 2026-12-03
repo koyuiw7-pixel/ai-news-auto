@@ -64,8 +64,8 @@
   "affiliates": [],
   "newsType": "policy",
   "todayActions": [
-    "楽メールを使っている人は、楽天モバイルの障害情報で復旧状況を確認する。",
-    "楽メールで送受信する予定がある人は、起動や送受信に影響が出ていることを踏まえる。"
+    "楽メールで送受信する予定がある人は、影響を受ける機能を障害情報で確認する。",
+    "復旧時刻が気になる人は、障害情報ページで復旧予定の記載を確認する。"
   ],
   "incident": {
     "key": "outage:楽天モバイル@20261203",
@@ -131,5 +131,70 @@
     "relevant": true,
     "at": "2026-12-03T12:41:48+00:00",
     "reused": true
-  }
+  },
+  "officialDesk": [
+    {
+      "name": "[Service Disruption] Difficulty Accessing RakuMail",
+      "url": "https://network.mobile.rakuten.co.jp/information/failure/4022/",
+      "source": "https://network.mobile.rakuten.co.jp/information/failure/4022/",
+      "howTo": [
+        "Top",
+        "News",
+        "Notice of Difficulty Informati",
+        "[Service Disruption] Difficult"
+      ]
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "楽メールで送受信する予定がある人は、影響を受ける機能を障害情報で確認する。",
+      "source": "https://network.mobile.rakuten.co.jp/information/failure/4022/",
+      "steps": [
+        "障害情報ページを開く",
+        "「Affected Services and Impact」を確認する"
+      ],
+      "url": "https://network.mobile.rakuten.co.jp/information/failure/4022/"
+    },
+    {
+      "action": "復旧時刻が気になる人は、障害情報ページで復旧予定の記載を確認する。",
+      "source": "https://network.mobile.rakuten.co.jp/information/failure/4022/",
+      "steps": [
+        "障害情報ページを開く",
+        "「Scheduled date and time of restoration」を確認する"
+      ],
+      "url": "https://network.mobile.rakuten.co.jp/information/failure/4022/"
+    }
+  ],
+  "cause": {
+    "text": "楽天モバイルは、楽メールの起動・閲覧・送信・受信に影響が出ていると案内しています。発生原因については「Under investigation」とし、調査中です。",
+    "status": "investigating",
+    "source": "https://network.mobile.rakuten.co.jp/information/failure/4022/"
+  },
+  "worries": [
+    {
+      "q": "今回の障害では、楽メールのどの機能に影響が出ていますか？",
+      "a": "公式情報では、楽メールの起動、閲覧、送信、受信が影響を受けるサービスとして挙げられています。対象は楽メールを利用する一部の顧客です。",
+      "source": "https://network.mobile.rakuten.co.jp/information/failure/4022/",
+      "action": "障害情報ページの「Affected Services and Impact」で、影響を受ける機能を確認してください。"
+    },
+    {
+      "q": "いつ復旧する予定なのか、もう時間は決まっていますか？",
+      "a": "公式ページでは、復旧予定の日時は「Under review」とされています。",
+      "source": "https://network.mobile.rakuten.co.jp/information/failure/4022/",
+      "action": "障害情報ページの「Scheduled date and time of restoration」を確認してください。"
+    },
+    {
+      "q": "なぜ楽メールが使いづらくなっているのでしょうか？",
+      "a": "楽天モバイルは、楽メールで起動・閲覧・送信・受信に影響が出ていると案内しています。原因については「Under investigation」としており、調査中です。",
+      "source": "https://network.mobile.rakuten.co.jp/information/failure/4022/",
+      "action": "障害情報ページの「Cause」を確認し、原因についての案内が更新されているか確かめてください。"
+    }
+  ],
+  "depthHeadings": {
+    "cause": "なぜ使いづらいのか、原因は調査中",
+    "steps": "障害情報で影響機能と復旧予定を確認",
+    "desk": "楽天モバイルの障害情報ページ",
+    "worries": "影響する機能や復旧時刻が気になる"
+  },
+  "depthAt": "2026-12-03T12:54:40+00:00"
 }
