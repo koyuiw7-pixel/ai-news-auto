@@ -112,7 +112,8 @@ test("ノワール: 要点の箱のすぐ下（「すぐにできること」と
   const sum = layout.indexOf('className="nr-sum"');
   const quick = layout.indexOf("{slots.quick}");
   const early = layout.indexOf("{slots.adEarly");
-  assert.ok(sum > 0 && sum < quick && quick < early);
+  // 1つ目の PR は本文の最初の段落の後ろ（2026-12-03 オーナー承認）。要点の箱と「すぐにできること」はそれより前
+  assert.ok(sum > 0 && sum < quick && quick < early && layout.indexOf("html={lead}") < early);
   const noir = read("components/noir/noirArticlePage.tsx");
   const quickSlot = noir.slice(noir.indexOf("quick:"), noir.indexOf("story:"));
   assert.ok(quickSlot.indexOf("<MoneyCheckLink target={moneyLink}") < quickSlot.indexOf("<QuickActions"));

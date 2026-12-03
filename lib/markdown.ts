@@ -81,6 +81,32 @@ export function splitBeforeHeading(
   return [html, ""];
 }
 
+/**
+ * 本文の最初の段落（入れ子でない <p>…</p>）の直後で2つに分ける。段落が無ければ [html, ""]。
+ * スマホで1つ目の PR を本文の最初の段落の後ろに置くため（2026-12-03 オーナー承認「OK、全部今すぐやって」・Google の基準の点検）。
+ * 一覧・表・引用・折りたたみの中の段落では分けない（HTML を壊さない）
+ */
+export function splitAfterFirstParagraph(html: string): [string, string] {
+  const tag = /<(\/?)(p|ul|ol|table|blockquote|details|figure|div|section|aside)\b[^>]*>/gi;
+  let depth = 0;
+  let inP = false;
+  let match: RegExpExecArray | null;
+  while ((match = tag.exec(html)) !== null) {
+    const closing = match[1] === "/";
+    const name = match[2].toLowerCase();
+    if (name === "p") {
+      if (!closing && depth === 0) inP = true;
+      else if (closing && inP && depth === 0) {
+        const cut = match.index + match[0].length;
+        return [html.slice(0, cut), html.slice(cut)];
+      }
+      continue;
+    }
+    depth = Math.max(0, depth + (closing ? -1 : 1));
+  }
+  return [html, ""];
+}
+
 /** 記事本文から目次（h2）を抽出 */
 export function extractHeadings(markdown: string): { id: string; text: string }[] {
   const headings: { id: string; text: string }[] = [];

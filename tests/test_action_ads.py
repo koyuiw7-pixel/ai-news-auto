@@ -205,14 +205,16 @@ class ComponentWiringTest(unittest.TestCase):
         self.assertLess(src.index("<ActionAd ad={actionAd}") - today, 300)
         # ノワール（2026-11-09 オーナー「広告が一番下だけ」・2026-11-10 オーナー「合う広告は上のほうに」・
         # 2026-11-11 オーナー「答えを先に。1つ目の広告は答えの直後」）:
-        # 要点 → 答えの表 → すぐにできること のすぐ下が1つ目の PR（本文より前）。この話の続き・イメージ写真はその後ろ
+        # 2026-12-03 オーナー承認「OK、全部今すぐやって」: 1つ目の PR は本文の最初の段落の後ろ（表紙の写真・この話の続きより下）
         noir = (ROOT / "components/noir/NoirArticle.tsx").read_text(encoding="utf-8")
         self.assertLess(noir.index('className="nr-sum"'), noir.index("{slots.answer}"))
         self.assertLess(noir.index("{slots.answer}"), noir.index("{slots.quick}"))
-        self.assertLess(noir.index("{slots.quick}"), noir.index("{slots.adEarly"))
-        self.assertLess(noir.index("{slots.adEarly"), noir.index("{slots.story}"))
+        self.assertLess(noir.index("{slots.quick}"), noir.index("{slots.story}"))
         self.assertLess(noir.index("{slots.story}"), noir.index("{!coverOnTop && <CoverFigure"))
-        self.assertLess(noir.index("{slots.adEarly"), noir.index('id="nr-body"'))
+        self.assertLess(noir.index("{!coverOnTop && <CoverFigure"), noir.index('id="nr-body"'))
+        self.assertLess(noir.index('id="nr-body"'), noir.index("html={lead}"))
+        self.assertLess(noir.index("html={lead}"), noir.index("{slots.adEarly"))
+        self.assertLess(noir.index("{slots.adEarly"), noir.index("html={topRest}"))
         page = (ROOT / "components/noir/noirArticlePage.tsx").read_text(encoding="utf-8")
         self.assertIn("if (actionAd) adBlocks.push(<ActionAd", page)
         # 2026-11-12: AdSense の審査の期間は1つだけ・本文の後ろ（lib/ad-review.ts）。期間のあとは元の3つ

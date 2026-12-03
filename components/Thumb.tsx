@@ -176,7 +176,7 @@ function SrcSetImg({ src, srcSet, onFail, ...props }: Omit<ImageProps, "src"> & 
       srcSet={srcSet}
       sizes={sizes}
       decoding="async"
-      loading={eager ? undefined : "lazy"}
+      loading={eager ? undefined : props.loading === "eager" ? "eager" : "lazy"}
       fetchPriority={eager ? "high" : fetchPriority}
       data-nimg="fill"
       className={className}

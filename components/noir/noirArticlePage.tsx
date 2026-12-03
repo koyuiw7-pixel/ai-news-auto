@@ -256,7 +256,7 @@ export function noirArticlePage(ctx: NoirPageContext) {
       current
     );
 
-  // 本文の列の PR（最大3つ。fa0bfacd の決まり）。上から順に ①要点・すぐにできることの直後 ②本文の途中 ③記事の終わり
+  // 本文の列の PR（最大3つ。fa0bfacd の決まり）。上から順に ①本文の最初の段落の後ろ（2026-12-03 オーナー承認。以前は要点・すぐにできることの直後） ②本文の途中 ③記事の終わり
   const adBlocks: ReactNode[] = [];
   if (actionAd) adBlocks.push(<ActionAd key="action" ad={actionAd} className="mt-0" />);
   if (inlinePrBlock) adBlocks.push(<div key="inline">{inlinePrBlock}</div>);

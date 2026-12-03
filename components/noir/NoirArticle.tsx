@@ -9,6 +9,7 @@ import NoirFonts, { noirFontHref } from "@/components/noir/NoirFonts";
 import { announcedAt, formatDate, type ArticleSummary, type FullArticle } from "@/lib/articles";
 import { NOIR_AI_TAG, displayGlyphs, noirKeyFigure, splitEmphasis, type NoirCover } from "@/lib/noir";
 import { stripListNumber } from "@/lib/list-number";
+import { splitAfterFirstParagraph } from "@/lib/markdown";
 import { bylineDates } from "@/lib/byline";
 import { siteConfig } from "@/site.config";
 import { DzCardExtras, DzFigureBlock } from "@/components/noir/DesignAb";
@@ -23,7 +24,8 @@ import "./design-ab.css";
  * 2026-11-09 オーナー（PC で見て「広告が一番下だけ」「色がくすんでいる」「写真が無く文字だけ」「左右の余白が広すぎる」「続きが文字の壁」）を受けて組み直した:
  *  - サイトの帯（ロゴ・ジャンル）をそのまま出し、PC（1024px 以上）は本文 + 右の列（商品の枠・よく読まれている記事。追従）の2列。幅は最大 1160px
  *  - 題名の下に表紙の写真（16:9）と出典・AI の札。本物の写真が無い記事は写真の場所を作らない（文字だけの偽の表紙は出さない）
- *  - 要点 → すぐにできること（短い一覧）→ 1つ目の PR → なるほど → 本文。本文の途中に2つ目、記事の終わりに3つ目（本文の列は最大3つ）
+ *  - 要点 → すぐにできること（短い一覧）→ なるほど → 本文の最初の段落 → 1つ目の PR → 本文の続き。本文の途中に2つ目、記事の終わりに3つ目（本文の列は最大3つ）
+ *    （2026-12-03 オーナー承認「OK、全部今すぐやって」: 1つ目の PR を本文の最初の段落と表紙の写真の後ろへ。Google の基準〔本文より先に広告を出さない〕の点検）
  *  - 本文は章ごとに見出しの赤い線・数字の印・一覧のカード・色の付いた欄（なるほど＝黄・公式窓口＝青・判断ガイド＝緑・不安Q&A＝赤）で区切る
  * 見出し・構造化データ・広告・提携・計測・オーナーのルールの部品は、今までの記事ページ（app/articles/[slug]/page.tsx）で作った物をそのまま受け取って並べる。
  * 「このニュースを3行で」「何が起きた」「KEY NUMBERS」のような決まった型の見出しは付けない（オーナーが AI っぽいと判断）。
@@ -119,6 +121,8 @@ export default function NoirArticle(props: NoirProps) {
   const coverOnTop = cover?.kind === "official";
   const announced = announcedAt(article);
   const dates = bylineDates(article);
+  // 本文の最初の段落と、その後ろ（1つ目の PR を間に置く）
+  const [lead, topRest] = slots.adEarly ? splitAfterFirstParagraph(body.top) : [body.top, ""];
   const coverProps = { article, title, cover, photo, panel, focus, creditOf, aiShown: Boolean(aiShown), priority: coverOnTop };
 
   return (
@@ -218,8 +222,6 @@ export default function NoirArticle(props: NoirProps) {
           {/* 答えの表（早見表など。本文の最初の2章の表を要点のすぐ下へ。lib/answer-table.ts。2026-11-11 オーナー「弱点になるなら全部改善して」・読者目線レビュー 3位） */}
           {slots.answer}
           {slots.quick}
-          {/* 1つ目の PR（記事に合うものだけ）は答え（要点・答えの表・すぐにできること）のすぐ下（2026-11-11 オーナー: 答えを先に、広告は答えの直後で上のほうに） */}
-          {slots.adEarly && <div className="nr-ad nr-ad-early">{slots.adEarly}</div>}
           {slots.story}
           {/* AI のイメージ・素材の写真は、答え・1つ目の PR・この話の続きの後ろ（Discover・SNS の画像には今までどおり使う） */}
           {!coverOnTop && <CoverFigure {...coverProps} />}
@@ -231,7 +233,13 @@ export default function NoirArticle(props: NoirProps) {
           <div id="article-flow" data-read-mode="expert">
             {slots.easy}
             <div className="read-expert" id="nr-body">
-              <ArticleProse className="prose nr-prose" html={body.top} slot={props.calcSlot} priceSlot={props.priceSlot} compareSlot={props.compareSlot} />
+              <ArticleProse className="prose nr-prose" html={lead} slot={props.calcSlot} priceSlot={props.priceSlot} compareSlot={props.compareSlot} />
+              {/* 1つ目の PR（記事に合うものだけ）は、本文の最初の段落の後ろ（表紙の写真より下）。
+                  2026-12-03 オーナー承認「OK、全部今すぐやって」で、2026-11-11 の「答えの直後」から動かした（Google の基準: 本文より先に広告を出さない） */}
+              {slots.adEarly && <div className="nr-ad nr-ad-early">{slots.adEarly}</div>}
+              {topRest.trim() && (
+                <ArticleProse className="prose nr-prose" html={topRest} slot={props.calcSlot} priceSlot={props.priceSlot} compareSlot={props.compareSlot} />
+              )}
               {slots.check}
               {body.mid && slots.inlineRead}
               {body.mid && slots.adMid}
@@ -337,6 +345,8 @@ function CoverFigure({ article, title, cover, photo, panel, focus, creditOf, aiS
                   alt={title}
                   fill
                   priority={priority}
+                  // 表紙の写真は遅延読み込みにしない（2026-12-03 オーナー承認・Google の基準の点検 LCP）。題名の下の公式の写真は先読み（priority）も付ける
+                  loading={priority ? undefined : "eager"}
                   sizes="(min-width: 1024px) 760px, 100vw"
                   className={panel ? "object-contain" : "object-cover"}
                   style={panel ? undefined : { objectPosition: focus ? `${Math.round(focus.x * 100)}% ${Math.round(focus.y * 100)}%` : "50% 40%" }}

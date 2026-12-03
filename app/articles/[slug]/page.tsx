@@ -375,6 +375,10 @@ export default async function ArticlePage({ params }: Props) {
   const inlineCta = !noPr && !adReview && bodyTail && !onlyDefaultAd && !actionAd && !inlineOffer && !shopLink && getCta(article.genreSlug, "inline") ? "inline" : undefined;
   const primaryCta = !noPr && !adReview && !actionAd && !onlyDefaultAd && !inlineOffer && !shopLink && !inlineCta && getCta(article.genreSlug, "primary") ? "primary" : undefined;
   const hasInlinePr = Boolean(actionAd || inlineOffer || shopLink || inlineCta || primaryCta);
+  // スマホで見える PR の囲みは1記事3つまで（2026-12-03 オーナー承認「OK、全部今すぐやって」・Google の基準の点検）。
+  // 本文の列の PR（すぐにできることの下・本文の途中・比較の一覧）が既に3つある記事は、記事の終わりの1〜3位（スマホだけ）を出さない（PC の右側はそのまま）
+  const mobilePrCount = [actionAd, inlineOffer || shopLink || inlineCta, primaryCta, compareInline, compareEnd].filter(Boolean).length;
+  const showEndRanking = mobilePrCount < 3;
   const headings = tocOf(body, article.sectionTitles);
   // 読み終えた人に「次の1本」を大きく見せる。本文の途中にも1本だけ差し込む
   const nextReads = getNextReads(article, (a) => companyOf(a).slug);
@@ -753,12 +757,14 @@ export default async function ArticlePage({ params }: Props) {
                     className="group relative block aspect-video bg-surface-2"
                     aria-label={`出典「${article.videoTitle}」を${sourceName}で読む`}
                   >
-                    {/* 写真は要点・判定カードの下（スマホで約1,700px、PCで約1,350px下）にあり、最初の画面の LCP は見出しの文字。先読み・高優先度にすると見出しの表示に要る CSS・JS と回線を取り合うので、近づいてから読む */}
+                    {/* 写真は要点・判定カードの下（スマホで約1,700px、PCで約1,350px下）にあり、最初の画面の LCP は見出しの文字。先読み・高優先度にすると見出しの表示に要る CSS・JS と回線を取り合うので先読みはしない。
+                        ただし記事の主な写真なので遅延読み込みにもしない（2026-12-03 オーナー承認・Google の基準の点検） */}
                     <Thumb
                       src={article.thumbnail}
                       source={thumbSource(article)}
                       cover={coverPath(article)}
                       alt=""
+                      loading="eager"
                       fill
                       sizes="(max-width: 639px) calc(100vw - 40px), (max-width: 1023px) calc(100vw - 64px), 820px"
                       className="object-cover transition-transform duration-500 ease-out group-hover:scale-[1.02]"
@@ -1054,7 +1060,7 @@ export default async function ArticlePage({ params }: Props) {
 
           {/* (c) スマホ：記事の終わり・関連記事の前に1〜3位の商品枠（PC は右側に付いてくるので出さない）。
               以前は右側の枠がスマホでは関連記事より下（ページのいちばん下）に回り、ほとんど見られていなかった */}
-          {offer && (
+          {offer && showEndRanking && (
             <div className="mt-12 lg:hidden">
               <RailRanking offer={offer} pos="ranking-end" />
             </div>
