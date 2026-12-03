@@ -1,6 +1,6 @@
 """2026-12-03 オーナー承認（台帳 A81）: 自動の記事は暮らしとお金の話だけ・合計で1日30本まで。外部への通信なし。
 
-- 合計30本には axisPass・安全とお金の急ぎの話（safetyLane）・まとめ・動画も数える
+- 合計30本には axisPass・まとめ・動画も数える。安全とお金の急ぎの話（safetyLane）は S41・A75 のとおり数えない（12/3 戻し）
 - 数えないのは Muse（人の手の記事）・チームが指示した fast_url（ordered）・命にかかわる災害の速報だけ
 - 範囲の外（スポーツ・エンタメ・AI・科学など、家計のお金・注意・安全の話でないもの）は、AXIS_TOPIC_GATE の設定に関係なく作らない
 """
@@ -37,7 +37,7 @@ class HardCap(unittest.TestCase):
     def test_exempt_lanes_now_count(self):
         with tempfile.TemporaryDirectory() as tmp:
             folder = Path(tmp)
-            entries = [{"axisPass": True}] * 10 + [{"safetyLane": True}] * 10 + [{"writer": "roundup"}] * 5 + [{}] * 5
+            entries = [{"axisPass": True}] * 15 + [{"safetyLane": True}] * 10 + [{"writer": "roundup"}] * 5 + [{}] * 10
             state = state_with(folder, entries)
             self.assertEqual(30, pacing.auto_today(state, NOW, folder))
             self.assertTrue(pacing.hard_full(state, NOW, folder))
@@ -92,3 +92,9 @@ class Scope(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class SafetyStaysUncappedTest(unittest.TestCase):
+    def test_safety_lane_never_counts(self):
+        self.assertTrue(pacing.hard_exempt({"safetyLane": True}, {}))
+        self.assertFalse(pacing.hard_exempt({"axisPass": True}, {}))

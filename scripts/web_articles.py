@@ -2174,7 +2174,7 @@ def build_fast_items(urls: list[str], meta_raw: str, state: dict, now: datetime)
                 "reason": "通常の回などで処理済み",
             }
         if iid not in state["processed_web"] and not item.get("ordered") and (
-                not cap_free(item) and pacing.routine_full(state, now) or pacing.hard_full(state, now)):  # A81: 合計30本
+                not cap_free(item) and (pacing.routine_full(state, now) or pacing.hard_full(state, now))):  # A81: 合計30本（安全・お金の急ぎの話は S41 で除く）
             # 台帳 A75: Worker が見つけた企業の発表は30本の中。見送りの印は付けない（通常の回が次の日の枠で拾う）。
             # outcome を capped にすると Worker が毎回オーナーに通知するので skipped にする
             log(f"[fast] 今日の30本に達しているので通常の回に任せます（安全・お金の話ではない）: {item['title'][:60]}")
@@ -2673,7 +2673,7 @@ def main() -> int:
             if why := your_number.scope_reason({**item, "title": record.get("title") or item.get("title"),
                                                 "section": record.get("genreSlug") or item.get("section")}):
                 return why
-            if pacing.hard_full(state) and not pacing.hard_exempt({}, record):
+            if pacing.hard_full(state) and not cap_free(item) and not pacing.hard_exempt({}, record):
                 return f"今日の自動の記事が合計の上限（台帳 A81・{pacing.hard_cap()}本）に達した"
         if not args.daily_cap or cap_free(item) or generated_today(state) < args.daily_cap:
             return None
@@ -3027,8 +3027,8 @@ def main() -> int:
                 mark(state, cand, skipped=True, reason=f"axis: {why}"[:200])
                 return "drop", why
             return "next", f"話題のレーン: {why}"
-        if not cand.get("ordered") and pacing.hard_full(state):
-            # 台帳 A81: 合計30本に達したら、安全・お金の急ぎの話も作らない（見送りの印は付けず、次の日の枠で競う。生成の費用も使わない）
+        if not cap_free(cand) and pacing.hard_full(state):
+            # 台帳 A81: 合計30本に達したら作らない。安全・お金の急ぎの話（cap_free）は S41・A75 のとおり本数に関係なく作る（見送りの印は付けず、次の日の枠で競う。生成の費用も使わない）
             return "next", f"今日の自動の記事が合計の上限（台帳 A81・{pacing.hard_cap()}本）に達した"
         if not cand.get("ordered") and (why := your_number.scope_reason(cand)):
             if not trend:

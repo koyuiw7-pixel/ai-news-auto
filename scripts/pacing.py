@@ -127,9 +127,10 @@ def hard_cap() -> int:
 
 
 def hard_exempt(entry: dict, article: dict | None = None) -> bool:
-    """合計30本（台帳 A81）に数えない記事か: 人の手の記事・チームの指示・命にかかわる災害の速報だけ"""
+    """合計30本（台帳 A81）に数えない記事か: 人の手の記事・チームの指示・命にかかわる災害の速報・
+    読者の安全とお金の急ぎの話（safetyLane。S41・A75「速報は本数に関係なく出す」を守る。2026-12-03 戻し）"""
     article = article or {}
-    if entry.get("writer") == "muse" or entry.get("ordered"):
+    if entry.get("writer") == "muse" or entry.get("ordered") or entry.get("safetyLane"):
         return True
     return any(article.get(key) for key in ("disaster", "safetyAlert", "quakeEventId", "museFile"))
 
