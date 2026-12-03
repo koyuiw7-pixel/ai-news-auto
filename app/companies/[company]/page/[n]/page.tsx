@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { laterPages, parsePage } from "@/lib/paginate";
 import { companyCounts, companyOf } from "@/lib/companies";
-import CompanyView, { aiArticles, companyMetadata } from "../../view";
+import CompanyView, { aiArticles, COMPANY_PAGE_SIZE, companyMetadata } from "../../view";
 
 type Props = { params: Promise<{ company: string; n: string }> };
 
@@ -13,7 +13,7 @@ export const revalidate = 86400;
 export function generateStaticParams() {
   const all = aiArticles();
   return companyCounts(all).flatMap(({ company }) =>
-    laterPages(all.filter((a) => companyOf(a).slug === company.slug).length, 100).map((n) => ({ company: company.slug, n })),
+    laterPages(all.filter((a) => companyOf(a).slug === company.slug).length, COMPANY_PAGE_SIZE).map((n) => ({ company: company.slug, n })),
   );
 }
 

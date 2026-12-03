@@ -1,0 +1,34 @@
+{
+  "_note": "2026-12-03 オーナー承認「OK、全部今すぐやって」（Google の基準の点検）。読者の手がかり（公式の出典・具体的な日付・窓口や手続き）がどれも無い記事などを、記事は消さず公開したまま検索に出さない（robots noindex・サイトマップ・ニュース用サイトマップ・IndexNow から外す）。広告は出す。作り直しは scripts/thin_noindex.py --write。元に戻すときは slug を消すだけ。読む所: lib/indexing.ts（noindexReason の thin）・scripts/indexnow.py（noindex_reason）。exempt は app-notes・nothing-listed の規則から外す記事（検索に表示があった記事など）",
+  "decidedAt": "2026-12-03T20:47:08+09:00",
+  "criteria": "no-anchor・app-notes・nothing-listed（scripts/thin_noindex.py の説明）。Search Console の表示がある記事・目立つ所からリンクしたお金のページ・まとめ・比較は入れない",
+  "rules": {
+    "app-notes": [
+      "coinpost-app-update-features",
+      "youkai-watch-punipuni-app-store-info"
+    ],
+    "no-anchor": [
+      "labor-shortage-bankruptcies-2026",
+      "learning-cram-school-bankruptcies-2026",
+      "outdoor-security-camera-corporate-guide",
+      "softbank-business-internet-line-selection",
+      "toyoda-automotive-hall-of-fame",
+      "us-housing-starts-october-2026"
+    ],
+    "nothing-listed": [
+      "mof-disaster-food-donations"
+    ]
+  },
+  "slugs": [
+    "coinpost-app-update-features",
+    "labor-shortage-bankruptcies-2026",
+    "learning-cram-school-bankruptcies-2026",
+    "mof-disaster-food-donations",
+    "outdoor-security-camera-corporate-guide",
+    "softbank-business-internet-line-selection",
+    "toyoda-automotive-hall-of-fame",
+    "us-housing-starts-october-2026",
+    "youkai-watch-punipuni-app-store-info"
+  ],
+  "exempt": []
+}

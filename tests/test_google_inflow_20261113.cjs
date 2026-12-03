@@ -9,10 +9,15 @@ const read = (file) => fs.readFileSync(path.join(root, file), "utf8");
 
 test("ジャンルと同じ名前のタグの一覧は検索に出さず、canonical をジャンルの一覧へ向ける。サイトマップにも載せない", () => {
   const view = read("app/tags/[tag]/view.tsx");
-  assert.match(view, /const twin = genreTwinOfTag\(tag\)/);
-  assert.match(view, /canonical: twin \? pageHref\(`\/genres\/\$\{twin\}`, 1\)/);
+  // 2026-12-03 オーナー承認: 企業・製品と同じ名前のタグも同じ扱い（lib/tag-twins.ts の listingTwinOfTag。ジャンルは genreTwinOfTag を使う）
+  assert.match(view, /const twin = listingTwinOfTag\(tag\)/);
+  assert.match(view, /canonical: twin \? pageHref\(twin, 1\)/);
   assert.match(view, /twin \? \{ robots: \{ index: false, follow: true \} \}/);
-  assert.match(read("lib/sitemap.ts"), /!genreTwinOfTag\(tag\.slug\)/);
+  assert.match(read("lib/sitemap.ts"), /!listingTwinOfTag\(tag\.slug\)/);
+  const twins = read("lib/tag-twins.ts");
+  assert.match(twins, /const genre = genreTwinOfTag\(tag\);\s*if \(genre\) return `\/genres\/\$\{genre\}`;/);
+  assert.match(twins, /return `\/companies\/\$\{slug\}`/);
+  assert.match(twins, /return `\/products\/\$\{slug\}`/);
   assert.match(read("lib/articles.ts"), /export function genreTwinOfTag\(tag: string\): string \| null/);
 });
 

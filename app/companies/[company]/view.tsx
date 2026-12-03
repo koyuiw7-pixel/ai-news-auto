@@ -12,6 +12,12 @@ import { productsByCompany } from "@/lib/products";
 import Link from "next/link";
 import { peopleOfCompany } from "@/lib/people";
 
+/**
+ * 企業ページの1ページの記事数。2026-12-03 オーナー承認「OK、全部今すぐやって」（Google の基準の点検）:
+ * 100本だと /companies/google の HTML が約695KB・画像83枚と重かったので、20本ずつに分ける（約250KB）（2ページ目以降も静的に作る）
+ */
+export const COMPANY_PAGE_SIZE = 20;
+
 export const aiArticles = () => getAllArticles().filter((a) => a.genreSlug === COMPANY_PAGE_GENRE);
 
 /** 企業ページの metadata（1ページ目と2ページ目以降で共通） */
@@ -26,7 +32,8 @@ export function companyMetadata(slug: string, page: number): Metadata {
     title: `${name}の最新ニュース・発表まとめ${pageSuffix(page)}`,
     description: `${name}の新モデル・新機能・料金などの最新発表を、日本語で要点だけ時系列にまとめています（${count}本）。`,
     alternates: { canonical: pageHref(`/companies/${slug}`, page) },
-    ...listingRobots(items, `/companies/${slug}`),
+    // 「その他のAI企業」はいろいろな会社の記事を集めただけの一覧なので検索に出さない（2026-12-03 オーナー承認。サイトマップからも外す）
+    ...(slug === "other" ? { robots: { index: false, follow: true } } : listingRobots(items, `/companies/${slug}`)),
   };
 }
 
@@ -36,7 +43,7 @@ export default function CompanyView({ slug, page }: { slug: string; page: number
   const all = aiArticles();
   const articles = all.filter((a) => companyOf(a).slug === slug);
   if (!company || articles.length === 0) notFound();
-  const paged = paginate(articles, page, 100);
+  const paged = paginate(articles, page, COMPANY_PAGE_SIZE);
   if (page > paged.totalPages) notFound();
 
   const name = company.slug === "other" ? "その他のAI企業" : company.name;

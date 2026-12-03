@@ -80,6 +80,33 @@ def _short_exempt_slugs() -> frozenset[str]:
 
 
 SHORT_EXEMPT = _short_exempt_slugs()
+# 読者の手がかりが無い薄い記事の一覧（2026-12-03 オーナー承認「OK、全部今すぐやって」。作り直しは scripts/thin_noindex.py。lib/indexing.ts も同じファイルを読む）
+THIN_FILE = ROOT / "content" / "noindex_thin.json"
+
+
+def _thin_lists() -> tuple[frozenset[str], frozenset[str]]:
+    try:
+        data = json.loads(THIN_FILE.read_text("utf-8"))
+    except (OSError, ValueError):
+        return frozenset(), frozenset()
+    return frozenset(data.get("slugs") or []), frozenset(data.get("exempt") or [])
+
+
+THIN, THIN_EXEMPT = _thin_lists()
+# アプリストアのアプリのページ（App Store・Google Play）。そこから作った記事は他社のアプリの更新内容の書き直しなので検索に出さない（2026-12-03）
+APP_STORE_URL_RE = re.compile(r"^https?://(?:apps|itunes)\.apple\.com/.*/app/|^https?://play\.google\.com/store/apps/", re.I)
+# 題名が「掲載なし」の、まだ何も載っていないことを伝えるだけの記事（2026-12-03。mof-disaster-food-donations）
+NOTHING_LISTED_RE = re.compile(r"掲載(?:は)?なし|掲載されていない|掲載がない")
+
+
+def app_store_source(article: dict) -> bool:
+    """アプリストアのアプリのページから作った記事か（サイトの lib/indexing.ts の isAppStoreSourced と同じ）"""
+    return bool(APP_STORE_URL_RE.search(str(article.get("sourceUrl") or "").strip()))
+
+
+def nothing_listed(article: dict) -> bool:
+    """題名が「掲載なし」の記事か（サイトの lib/indexing.ts の isNothingListed と同じ）"""
+    return bool(NOTHING_LISTED_RE.search(unicodedata.normalize("NFKC", str(article.get("title") or ""))))
 
 
 def site_url() -> str:
@@ -650,6 +677,15 @@ def noindex_reason(article: dict, dups: set[str] | frozenset = frozenset()) -> s
     # 読まれていない記事（content/noindex_pruned.json。2026-11-28 オーナー承認。公開したまま・広告は出す）
     if article.get("slug") in PRUNED:
         return "pruned"
+    # 2026-12-03 オーナー承認「OK、全部今すぐやって」（Google の基準の点検）: アプリストアの更新内容の書き直し（app-notes）・
+    # 「掲載なし」を伝えるだけの記事（nothing-listed）・読者の手がかりが無い記事の一覧（thin。content/noindex_thin.json）は検索に出さない。記事は消さない
+    if article.get("slug") not in THIN_EXEMPT:
+        if app_store_source(article):
+            return "app-notes"
+        if nothing_listed(article):
+            return "nothing-listed"
+    if article.get("slug") in THIN:
+        return "thin"
     # 2026-11-25 AdSense の点検: 報道を出典にした記事（press）・動画だけから作った記事（video-only）は検索に出さない。記事は消さない
     if press_sourced(article):
         return "press"
@@ -668,6 +704,9 @@ NOINDEX_LABELS = {
     "duplicate": "同じ出来事・同じ切り口の記事の重複（代表の記事を検索に出す）",
     "zero-visit": "14日間訪問0の一覧",
     "pruned": "読まれていない記事の一覧（2026-11-28 オーナー承認。content/noindex_pruned.json）",
+    "app-notes": "アプリストアのアプリのページの更新内容の書き直し（2026-12-03 オーナー承認）",
+    "nothing-listed": "題名が「掲載なし」の、まだ何も載っていないことを伝えるだけの記事（2026-12-03 オーナー承認）",
+    "thin": "公式の出典・具体的な日付・窓口がどれも無い記事などの一覧（2026-12-03 オーナー承認。content/noindex_thin.json）",
     "press": "報道機関・ニュースの集約サイトを出典にした記事（2026-11-25 AdSense の点検）",
     "video-only": "動画だけから作った記事（2026-11-25 AdSense の点検）",
 }
@@ -834,6 +873,9 @@ def index_rules() -> dict:
         "notStated": _js_regex(nonanswer.NOT_STATED_RE),
         # 報道機関・ニュースの集約サイトのホスト（noindex の理由 press。lib/indexing.ts の isPressSourced が読む）
         "pressHosts": sorted(PRESS_SOURCE_HOSTS),
+        # アプリストアのページから作った記事・「掲載なし」の題名（noindex の理由 app-notes・nothing-listed。2026-12-03）
+        "appStoreUrl": _js_regex(APP_STORE_URL_RE),
+        "nothingListed": _js_regex(NOTHING_LISTED_RE),
     }
 
 

@@ -8,6 +8,8 @@ import zeroVisit from "../content/noindex_zero_visit.json";
 import pruned from "../content/noindex_pruned.json";
 // 検索に出したままにする一覧ページ（2026-11-12 AdSense 監査。読まれた一覧は、記事が少なくても外さない）
 import listGuard from "../content/list_pages_protected.json";
+// 読者の手がかりが無い薄い記事の一覧（2026-12-03 オーナー承認「OK、全部今すぐやって」。正本は content/noindex_thin.json。作り直しは scripts/thin_noindex.py）
+import thin from "../content/noindex_thin.json";
 // 検索に実際に表示されていたので、本文が短くても short にしない記事（2026-11-22・台帳 A72 の例外。scripts/indexnow.py も同じファイルを読む）
 import shortExempt from "../content/noindex_short_exempt.json";
 
@@ -164,6 +166,23 @@ export function isPruned(slug: string | undefined | null): boolean {
   return Boolean(slug) && PRUNED.has(slug as string);
 }
 
+/** 読者の手がかり（公式の出典・具体的な日付・窓口）が無い記事など（content/noindex_thin.json の slugs）。公開したまま・広告も出す */
+const THIN = new Set<string>(thin.slugs);
+/** app-notes・nothing-listed の規則から外す記事（検索に表示があった記事など。content/noindex_thin.json の exempt） */
+const THIN_EXEMPT = new Set<string>(thin.exempt);
+const APP_STORE_URL = new RegExp(rules.appStoreUrl.source, rules.appStoreUrl.flags);
+const NOTHING_LISTED = new RegExp(rules.nothingListed.source, rules.nothingListed.flags);
+
+/** アプリストアのアプリのページ（App Store・Google Play）から作った記事か（scripts/indexnow.py の app_store_source と同じ） */
+export function isAppStoreSourced(article: Pick<ArticleSummary, "sourceUrl">): boolean {
+  return APP_STORE_URL.test((article.sourceUrl ?? "").trim());
+}
+
+/** 題名が「掲載なし」の、まだ何も載っていないことを伝えるだけの記事か（scripts/indexnow.py の nothing_listed と同じ） */
+export function isNothingListed(article: Pick<ArticleSummary, "title">): boolean {
+  return NOTHING_LISTED.test((article.title ?? "").normalize("NFKC"));
+}
+
 /** 本文が無いとみなす字数（scripts/indexnow.py の NO_BODY） */
 export const NO_BODY: number = rules.noBody;
 /**
@@ -229,6 +248,13 @@ export function noindexReason(article: ArticleSummary): string | null {
   if (isZeroVisit(article.slug)) return "zero-visit";
   // 読まれていない記事（content/noindex_pruned.json。2026-11-28 オーナー承認。記事は消さない・広告は出す）
   if (isPruned(article.slug)) return "pruned";
+  // 2026-12-03 オーナー承認「OK、全部今すぐやって」（Google の基準の点検）: アプリストアの更新内容の書き直し（app-notes）・
+  // 「掲載なし」を伝えるだけの記事（nothing-listed）・読者の手がかりが無い記事の一覧（thin。content/noindex_thin.json）は検索に出さない。記事は消さない
+  if (!THIN_EXEMPT.has(article.slug)) {
+    if (isAppStoreSourced(article)) return "app-notes";
+    if (isNothingListed(article)) return "nothing-listed";
+  }
+  if (THIN.has(article.slug)) return "thin";
   // 2026-11-25 AdSense の点検: 報道を出典にした記事（press）・動画だけから作った記事（video-only）は検索に出さない（記事は消さない）
   if (isPressSourced(article)) return "press";
   if (isVideoOnly(article)) return "video-only";
@@ -325,6 +351,11 @@ export const MIN_LISTING = 3;
  * content/list_pages_protected.json にある一覧（読まれた一覧）は、この本数に届かなくても検索に出したまま
  */
 export const MIN_LISTING_LIVE = 5;
+/**
+ * タグの一覧を検索に出す、公開中の記事の最低本数（2026-12-03 オーナー承認「OK、全部今すぐやって」・Google の基準の点検）。
+ * タグは数が多く、記事が数本だけのタグは自動で作った薄い一覧に見えるため、ほかの一覧（5本）より厳しくする。守る一覧はこの条件を外す
+ */
+export const MIN_TAG_LIVE = 10;
 const LIST_PROTECTED = new Set<string>(listGuard.paths);
 
 function decodedPath(path: string): string {
@@ -345,7 +376,8 @@ export function isListingIndexable(articles: ArticleSummary[], path?: string): b
   let n = 0;
   for (const a of articles) if (isIndexable(a) && ++n >= MIN_LISTING) break;
   if (n < MIN_LISTING) return false;
-  return isProtectedListing(path) || articles.length >= MIN_LISTING_LIVE;
+  const minLive = path && decodedPath(path).startsWith("/tags/") ? MIN_TAG_LIVE : MIN_LISTING_LIVE;
+  return isProtectedListing(path) || articles.length >= minLive;
 }
 
 /**

@@ -275,5 +275,13 @@
     "www3.nhk.or.jp",
     "yomiuri.co.jp",
     "zakzak.co.jp"
-  ]
+  ],
+  "appStoreUrl": {
+    "source": "^https?://(?:apps|itunes)\\.apple\\.com/.*/app/|^https?://play\\.google\\.com/store/apps/",
+    "flags": "i"
+  },
+  "nothingListed": {
+    "source": "掲載(?:は)?なし|掲載されていない|掲載がない",
+    "flags": ""
+  }
 }

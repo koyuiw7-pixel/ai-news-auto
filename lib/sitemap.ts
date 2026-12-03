@@ -8,13 +8,13 @@ import {
   getArticlesByChannel,
   getArticlesByGenre,
   getArticlesByTag,
-  genreTwinOfTag,
   lastModifiedOf,
   tagSlug,
   type ArticleSummary,
 } from "@/lib/articles";
 import corrections from "@/content/corrections.json";
-import { companyCounts, companyOf } from "@/lib/companies";
+import { companyCounts, companyOf, OTHER } from "@/lib/companies";
+import { listingTwinOfTag } from "@/lib/tag-twins";
 import { getAllGuides, guideArticles, isThinGuide } from "@/lib/guides";
 import { getAllHowtos, isThinHowto } from "@/lib/howto";
 import { getIndexableBuyingGuides } from "@/lib/buying-guides";
@@ -220,13 +220,14 @@ export function sitemapEntries(): SitemapEntry[] {
       url: `${base}/compare/${guide.slug}`,
       lastModified: toDate(guide.updatedAt)
     })),
-    ...companyCounts(articles).filter(({ company }) => isListingIndexable(allArticles.filter((a) => a.genreSlug === "ai" && companyOf(a).slug === company.slug), `/companies/${company.slug}`)).map(({ company }) => ({
+    // 「その他のAI企業」（/companies/other）は、いろいろな会社の記事を集めただけの一覧なので載せない（ページは noindex。2026-12-03 オーナー承認）
+    ...companyCounts(articles).filter(({ company }) => company.slug !== OTHER.slug && isListingIndexable(allArticles.filter((a) => a.genreSlug === "ai" && companyOf(a).slug === company.slug), `/companies/${company.slug}`)).map(({ company }) => ({
       url: `${base}/companies/${company.slug}`,
       lastModified: newestOf(articles.filter((a) => companyOf(a).slug === company.slug))
     })),
     ...getAllTags()
-      // ジャンルと同じ名前のタグは載せない（ページは noindex・canonical はジャンルの一覧。lib/articles.ts の genreTwinOfTag）
-      .filter((tag) => liveTags.has(tag.slug) && (tagArticleCounts.get(tag.slug) ?? 0) >= 2 && !genreTwinOfTag(tag.slug) && isListingIndexable(getArticlesByTag(tag.slug), `/tags/${tag.slug}`))
+      // ジャンル・企業・製品と同じ名前のタグは載せない（ページは noindex・canonical はそちらの一覧。lib/tag-twins.ts の listingTwinOfTag）
+      .filter((tag) => liveTags.has(tag.slug) && (tagArticleCounts.get(tag.slug) ?? 0) >= 2 && !listingTwinOfTag(tag.slug) && isListingIndexable(getArticlesByTag(tag.slug), `/tags/${tag.slug}`))
       .map((tag) => ({
       url: `${base}/tags/${encodeURIComponent(tag.slug)}`,
       lastModified: newestOf(getArticlesByTag(tag.slug).filter(isIndexable))

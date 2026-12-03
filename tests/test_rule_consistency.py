@@ -222,6 +222,7 @@ PROSE_WRITERS = {
 NON_PROSE = {
     "merge_duplicates.py": "新しい文は作らない。重複の記事を代表へ 301・canonical にまとめ、代表と同じ公式ページを出典にした今ある章だけを写す（品質の門 quality.added_problems を通ったときだけ。2026-11-30 オーナー承認の一度きりの作業）",
     "caa_recall.py": "記事は書かない。記事の一覧を読んで同じリコールの記事があるかを見るだけ。書くのは読んだ項目の記録（state/caa_recall.json）で、記事は web_articles.py が同じ門を通して作る（2026-11-28）",
+    "thin_noindex.py": "記事は書かない。記事の一覧を読み、読者の手がかりが無い記事などを検索から外す一覧（content/noindex_thin.json）を書くだけ（2026-12-03 オーナー承認）",
     "prune_noindex.py": "記事は書かない。記事の一覧と訪問の数を読み、検索から外す一覧（content/noindex_pruned.json）と控えの CSV を書くだけ（2026-11-28 オーナー承認）",
     "md_markers.py": "文を足さない。読者の欄から表示されない太字の記号（**・__）を消すだけ（文字はそのまま。--apply のときだけ今ある記事を書き戻す。2026-11-27 台帳 W50）",
     "deploy_hold.py": "記事は書かない。git add 済みの記事（content/articles）の名前を読み、デプロイを保留した記事の控え（state/deploy_held.json）を書くだけ（2026-11-17）",
