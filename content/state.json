@@ -20478,19 +20478,6 @@
       "skipped": true,
       "url": "https://www.env.go.jp/press/press_05880.html"
     },
-    "a6cab5708444e3fc": {
-      "at": "2026-11-19T23:38:04.586854+00:00",
-      "breaking": true,
-      "costUsd": 0.0483,
-      "intent": "breaking",
-      "major": true,
-      "mix": "other",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 100,
-      "section": "business",
-      "slug": "japan-cpi-october-2026",
-      "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/zenkoku.pdf?period=2026-10"
-    },
     "a6dd2c7e356cd85a": {
       "at": "2026-12-03T22:32:13.580157+00:00",
       "costUsd": 0.0126,
@@ -26376,6 +26363,20 @@
       "slug": "boj-december-rate-decision",
       "url": "http://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf"
     },
+    "f8ba35aef2956141": {
+      "at": "2026-12-03T23:41:23.657618+00:00",
+      "costUsd": 0.0042,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "tsutaya-discas-data-leak-2008",
+      "url": "https://ceg.co.jp/news/corporate_release20261203/"
+    },
     "f8dd829db7d04e55": {
       "at": "2026-12-03T17:11:31.564205+00:00",
       "model": "openai-api:gpt-6.1-terra",
@@ -27878,38 +27879,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-02T16:34:30.676442+00:00",
-      "attempt": 0,
-      "id": "bf4e7772f6e74153",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 83.3,
-        "avg_sentence": 33.3,
-        "long_share": 0.04,
-        "max_paragraph": 133,
-        "paragraphs": 30,
-        "sentences": 75
-      },
-      "score": 98,
-      "source": "nli-research",
-      "title": "ウサギとウイルスの攻防－ミクソーマウイルスは、なぜ中くらいの強さに落ち着いたのか"
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-02T16:35:14.056478+00:00",
-      "attempt": 1,
-      "id": "1e95b01f9cf169f1",
-      "kind": "update",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [],
-      "score": 100,
-      "source": "digital-agency",
-      "title": "公金受取口座として登録可能な口座の金融機関・店舗一覧（銀行）を更新しました"
-    },
     {
       "accepted": false,
       "at": "2026-12-02T16:36:11.985027+00:00",
@@ -35515,6 +35484,58 @@
         "見出しが54字（目安40字以内）。一覧・カードでは前半だけを出す",
         "読みやすさ: 文が長い（1文の平均 60.2字・60字超の文が 61% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 270.8字・最長 288字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-03T23:40:52.362444+00:00",
+      "attempt": 1,
+      "id": "f8ba35aef2956141",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「退会済み、またはメールアドレスを変えた人は、連絡が来ない」→ 発表が連絡に代えるとしているのは退会済みの人や登録メールアドレスが現在有効でない人で、メールアドレスを変更した人全般に連絡が来ないとは確認できません。"
+      ],
+      "readability": {
+        "avg_paragraph": 79.1,
+        "avg_sentence": 43.5,
+        "long_share": 0.05,
+        "max_paragraph": 126,
+        "paragraphs": 11,
+        "sentences": 20
+      },
+      "score": 94,
+      "source": "fast",
+      "title": "TSUTAYA DISCAS 会員情報の漏えいの可能性に関するお詫びとお知らせ | カルチュア・エンタテインメント グループ株式会社",
+      "warnings": [
+        "見出しが54字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（DISCAS）",
+        "決まった型の見出し（「何が起きたか」）。その記事でしか使えない中身の言葉にするか、見出しを消す"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-03T23:41:14.197829+00:00",
+      "attempt": 1,
+      "id": "f8ba35aef2956141",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 80.0,
+        "avg_sentence": 41.9,
+        "long_share": 0.0,
+        "max_paragraph": 126,
+        "paragraphs": 11,
+        "sentences": 21
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "TSUTAYA DISCAS 会員情報の漏えいの可能性に関するお詫びとお知らせ | カルチュア・エンタテインメント グループ株式会社",
+      "warnings": [
+        "見出しが54字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（DISCAS）",
+        "決まった型の見出し（「何が起きたか」）。その記事でしか使えない中身の言葉にするか、見出しを消す"
       ]
     }
   ],
