@@ -1,0 +1,200 @@
+{
+  "slug": "gemini-api",
+  "name": "Gemini API",
+  "aliases": [],
+  "company": "google",
+  "companyName": "Google",
+  "category": "開発ツール",
+  "overview": {
+    "text": "Gemini APIは、Googleが提供する開発者向けのAI APIです。2026年11月に新しいモデルや判断用APIなどが発表されました。",
+    "sources": [
+      "gemini-api-tool-retrieval-preview",
+      "gemini-decisions-api-decision-1",
+      "gemini-4-hydrogen-developers"
+    ]
+  },
+  "facts": [
+    {
+      "label": "料金",
+      "value": "モデルにより従量課金あり",
+      "sources": [
+        "gemini-4-hydrogen-launch-pricing",
+        "gemini-decisions-api-decision-1"
+      ]
+    },
+    {
+      "label": "日本での提供",
+      "value": "日本で利用できます",
+      "sources": [
+        "gemini-api-key-security-guide",
+        "gemini-api-tool-retrieval-preview",
+        "gemini-decisions-api-decision-1"
+      ]
+    },
+    {
+      "label": "向いている人",
+      "value": "アプリ開発者やプログラマー",
+      "sources": [
+        "gemini-api-key-security-guide",
+        "gemini-api-tool-retrieval-preview",
+        "gemini-4-hydrogen-developers"
+      ]
+    }
+  ],
+  "capabilities": [
+    {
+      "text": "Gemini 4 Hydrogenを呼び出し、コーディングやエージェント作業に活用できます。",
+      "sources": [
+        "gemini-4-hydrogen-launch-pricing",
+        "gemini-4-hydrogen-developers"
+      ]
+    },
+    {
+      "text": "必要な道具の詳細だけを後から読み込むTool Retrieval機能を利用できます。",
+      "sources": [
+        "gemini-api-tool-retrieval-preview"
+      ]
+    },
+    {
+      "text": "選択肢の確率を返す判断専用のGemini Decisions APIを使えます。",
+      "sources": [
+        "gemini-decisions-api-decision-1"
+      ]
+    },
+    {
+      "text": "動画生成モデルのGemini Omni 1.2 Flashなどを利用できます。",
+      "sources": [
+        "gemini-omni-12-flash-ga"
+      ]
+    }
+  ],
+  "pricing": [
+    {
+      "text": "Gemini 4 Hydrogenの料金は、入力100万トークン1.5ドル、出力7.5ドルです。",
+      "sources": [
+        "gemini-4-hydrogen-launch-pricing"
+      ]
+    },
+    {
+      "text": "Gemini Decisions APIは、入力100万トークン0.10ドルで、出力は課金なしです。",
+      "sources": [
+        "gemini-decisions-api-decision-1"
+      ]
+    },
+    {
+      "text": "Gemini APIをCloud課金で使うには、最低5ドルの前払いが必要です。",
+      "sources": [
+        "google-ai-studio-cloud-credits-claim"
+      ]
+    }
+  ],
+  "japan": [
+    {
+      "text": "Gemini API自体は、Google AI Studioの対応地域一覧で日本から利用できます。",
+      "sources": [
+        "gemini-api-key-security-guide",
+        "gemini-api-tool-retrieval-preview",
+        "google-ai-studio-cloud-credits-claim"
+      ]
+    }
+  ],
+  "howto": [
+    {
+      "text": "Google AI StudioやAndroid StudioでAPIキーを取得して始められます。",
+      "sources": [
+        "gemini-decisions-api-decision-1",
+        "gemini-4-hydrogen-developers"
+      ]
+    },
+    {
+      "text": "AI Studio内でGoogle Cloudクレジットの受け取りや課金設定を行えます。",
+      "sources": [
+        "google-ai-studio-cloud-credits-claim"
+      ]
+    }
+  ],
+  "differences": [
+    {
+      "text": "Gemini 4 Hydrogenは、Gemini 3.8 Flashより2.5倍速くタスクを完了します。",
+      "sources": [
+        "gemini-4-hydrogen-launch-pricing"
+      ]
+    },
+    {
+      "text": "Gemini Decisions APIは、従来より約5分の1のコストとされています。",
+      "sources": [
+        "gemini-decisions-api-decision-1"
+      ]
+    },
+    {
+      "text": "Gemini Omni 1.2 Flashは、前の版より価格が30%安くなっています。",
+      "sources": [
+        "gemini-omni-12-flash-ga"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "q": "誰に向いている？",
+      "a": "Geminiを使ったアプリや社内システムを開発・運用する人が対象です。",
+      "sources": [
+        "gemini-api-key-security-guide",
+        "gemini-decisions-api-decision-1"
+      ]
+    },
+    {
+      "q": "APIキーが漏れたらどうなる？",
+      "a": "第三者に使われ、請求が数万ドルに膨らむおそれがあります。",
+      "sources": [
+        "gemini-api-key-security-guide"
+      ]
+    },
+    {
+      "q": "クレジットはどこで受け取れる？",
+      "a": "Google AI Studioの中で受け取りや残高確認ができます。",
+      "sources": [
+        "google-ai-studio-cloud-credits-claim"
+      ]
+    },
+    {
+      "q": "動画生成は何秒まで作れる？",
+      "a": "Gemini Omni 1.2 Flashで最長15秒までの動画を作れます。",
+      "sources": [
+        "gemini-omni-12-flash-ga"
+      ]
+    }
+  ],
+  "timeline": [
+    {
+      "date": "2026-11-20",
+      "slug": "gemini-api-tool-retrieval-preview",
+      "event": "Tool RetrievalがGemini 3.6以降に対応"
+    },
+    {
+      "date": "2026-12-02",
+      "slug": "gemini-api-key-security-guide",
+      "event": "APIキーの漏えいを防ぐ5段階の対策を紹介"
+    }
+  ],
+  "related": [
+    "gemini",
+    "google-ai-studio",
+    "antigravity",
+    "gemini-4-hydrogen"
+  ],
+  "articles": [
+    "gemini-api-key-security-guide",
+    "gemini-api-tool-retrieval-preview",
+    "gemini-4-hydrogen-launch-pricing",
+    "google-ai-studio-cloud-credits-claim",
+    "gemini-decisions-api-decision-1",
+    "gemini-4-hydrogen-developers",
+    "gemini-omni-12-flash-ga"
+  ],
+  "linkFrom": [],
+  "signature": "2fdedd59b626abdb",
+  "primarySignature": "588ae59323c4c2b9",
+  "model": "gemini-3.5-flash-lite",
+  "createdAt": "2026-12-03T17:44:59+00:00",
+  "updatedAt": "2026-12-03T17:44:59+00:00"
+}

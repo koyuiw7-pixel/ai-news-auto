@@ -1,0 +1,231 @@
+{
+  "slug": "gemini-api-key-security-guide",
+  "sourceType": "web",
+  "sourceUrl": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-fix-your-teams-api-keys/",
+  "sourceName": "Google Cloud 公式ブログ（日本）",
+  "title": "APIキーの漏えいを防ぐ5段階の対策　Gemini開発で高額請求を避けるには",
+  "seoTitle": "Gemini APIキーの漏えい対策と高額請求を防ぐ方法",
+  "threadsPost": "Geminiでアプリを開発する人に、知っておいてほしい話です。\n\nGoogle Cloudは、共有キーを使い続けないための対策を紹介しています。\n利用額上限はプレビュー版で、設定額を超えた分も請求されます。\n\n開発チームの認証情報は、普段どのように管理していますか？",
+  "threadsHook": "callout",
+  "threadsQuestions": [
+    {
+      "pattern": "plain",
+      "question": "開発チームの認証情報は、普段どのように管理していますか？"
+    },
+    {
+      "pattern": "tradeoff",
+      "question": "開発の手軽さと認証情報の管理、どちらを優先して設計しますか？"
+    }
+  ],
+  "threadsStyle": 3,
+  "writingVoice": "explainer",
+  "lede": "Geminiでアプリを開発する人は、共有したAPIキーを使い続けず、個人やアプリごとの認証に切り替える方法を選べます。Google Cloudは、キーが漏れた場合の例として、月180ドル程度の利用が数万ドルの請求に膨らむケースを示しました。まずはコードや共有先にキーが残っていないか確かめることから始められます。",
+  "description": "GeminiのAPIキーが漏れると、不正利用による高額請求につながるおそれがあります。Google Cloudが示した、個人認証への切り替え、権限の絞り込み、残るキーの保管方法と利用額上限の注意点を解説します。",
+  "keywords": [
+    "Gemini APIキー 漏えい",
+    "APIキー 高額請求",
+    "Google Cloud APIキー 対策",
+    "Google AI Studio キー 削除",
+    "ADC 認証 設定",
+    "サービスアカウント 権限",
+    "Secret Manager キー管理",
+    "Google Cloud 利用額上限",
+    "Gemini API セキュリティ",
+    "APIキー スキャン"
+  ],
+  "tags": [
+    "生成AI",
+    "Google Cloud",
+    "Gemini",
+    "API",
+    "セキュリティ"
+  ],
+  "highlights": [
+    "Gemini開発のAPIキー対策として、Google Cloudは認証の切り替えなど5段階を紹介",
+    "残るStripeやSlackなどのキーはSecret Managerに保存し、読む権限を絞る",
+    "利用額上限はプレビュー版で、推定費用に基づくため設定額を超えた分も請求される"
+  ],
+  "timetable": [],
+  "verdict": {
+    "status": "demo",
+    "japan": "unknown",
+    "price": "不明",
+    "free": null,
+    "audience": "開発者",
+    "take": "共有したキーの所在を調べ、個人とアプリの認証を分ける方法を確認できます。",
+    "judgedAt": "2026-12-03T17:43:44.598045+00:00"
+  },
+  "workMoney": {
+    "relevance": "high",
+    "points": [
+      "Geminiを使う開発チームは、共有キーを個人とアプリ別の認証に置き換える方法を確認できます。",
+      "利用額上限は設定額で即座に止まる仕組みではなく、超過分も請求される点に注意が必要です。",
+      "外部に出たAI Studioのキーは、移行後も有効なため、削除まで作業を進める必要があります。"
+    ]
+  },
+  "body": "Geminiを使うアプリを、チームで開発・運用している人向けの対策です。特に、キーを共有した場合や、有料ユーザーに提供する前に関係します。\n\nGoogle AI Studioのキーは、そのサービスを使うための認証情報です。Google AI Studioのキーは、持っている人なら使えるとGoogle Cloudは説明しています。\n\n## 月180ドルの利用でも、キー流出で数万ドルの例\n\nGoogle Cloudの公式ブログは、公開リポジトリ（コードの保管場所）やチャットにキーが紛れ込む危険を挙げています。モバイルアプリに含まれたキーも対象です。\n\nたとえば普段の利用が月180ドル程度でも、漏れたキーを第三者が使えば、請求が数万ドルに膨らむ場合があるとしています。これは被害の実績ではなく、仕組みを説明するための仮定の例です。\n\n有効な認証情報を使って発生した料金は、顧客が負担するとGoogle Cloudは説明しています。通常の予算アラートはメールで知らせる仕組みで、通知だけでは利用を止めません。\n\nGoogleは、次のどれかに当てはまる場合、認証の切り替えを勧めています。\n\n- キーを自分のパソコンの外に出した\n- 複数人がAPIを使う\n- 月々の利用料が数百ドルを超える、または有料ユーザーを受け入れようとしている\n\n## Google AI Studioのキーを探す\n\n切り替える前に、コードや共有先にキーが残っていないかを調べます。Google Cloudが紹介する関連リポジトリには、キーらしい文字列を探すスキャナーがあります。\n\nこのスキャナーは、キーそのものではなくファイル名と行番号を表示します。キーを検出するとエラーを返すため、コードの自動検査にも組み込めます。\n\n```bash\npython -m step1_keyless_auth.scan_for_keys .\n```\n\nスキャナーのコードと実行可能なサンプルは、[Google Cloudの公式ブログ](https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-fix-your-teams-api-keys/)から案内されています。\n\n## 個人のログインとアプリのIDを分ける\n\nGoogle Cloudが勧めるのは、開発者ごとのログインと、アプリ専用のIDを使う方法です。共有したままのキーと違い、操作する人やアプリごとに権限を管理できます。\n\n開発者は、アプリケーションのデフォルト認証情報（ADC。アプリが利用する認証情報を自動で探す仕組み）を使います。仕事用アカウントでログインし、アクセス権が付いたプロジェクトを指定します。\n\n```bash\ngcloud auth application-default login\nexport GOOGLE_CLOUD_PROJECT=my-startup-dev\n```\n\nプロジェクトへのアクセス権は、あらかじめ付与してもらう必要があります。Google Cloudは、チームメンバーの認証を設定する作業を約5分と説明しています。\n\n同じ認証情報は、Model Gardenで提供されるGeminiやClaudeなどのモデルにも使えます。Claudeなどのパートナーモデルは、プロジェクトごとに一度有効化する必要があります。\n\n日本ではGemini API自体を利用できます（Google AI Studioの対応地域一覧、11/3確認）。この対応地域の情報だけで、Model Gardenの個々のモデルの提供条件まで決まるわけではありません。\n\nアプリには、サービスアカウント（アプリ専用のID）を割り当てます。Cloud Runなどでは、アプリに付けたIDの短期間有効な認証情報が自動で更新されます。\n\nGoogle Cloudは、開発用と本番用のプロジェクトを分ける方法も示しています。開発者は開発用で作業し、本番のアプリは専用のサービスアカウントで動かします。\n\n## モデルを呼ぶ権限と残ったキーを絞る\n\nGoogle Cloudによると、モデルの呼び出しには「roles/aiplatform.user」の権限で足ります。開発者にはGoogleグループを通じて付与し、アプリにはサービスアカウントに付与する方法を紹介しています。\n\nグループで管理すれば、退職した人をメンバーから外すことで、グループを通じたアクセスを止められます。組織の設定では、呼び出せるモデルや新しいキーの作成を制限する方法も示されています。\n\n一方、StripeやSlackなど、引き続きキーが必要なサービスもあります。Google Cloudは、それらをファイルやチャットではなく、Secret Manager（秘密情報の保管サービス）に保存するよう勧めています。\n\nテスト用のキーは開発者グループに、本番用はアプリのサービスアカウントに読み取り権限を与えます。キーを移しただけでは元のキーは有効なままです。切り替え後、外部に出たAI Studioのキーを削除します。\n\nGoogleの別の公式資料は、キーを交換する場合、新しいキーにアプリを更新してから古いキーを削除する手順を示しています（Google Cloud公式「APIキーの概要」、12/4確認）。\n\n## 利用額上限はプレビュー版、超過分も請求\n\n利用額上限の予算は、現在プレビュー版です。対象は、1つのプロジェクト内の1つのサービスです。\n\n推定支出が設定額を超えると、そのサービスへの新しいリクエストが一時停止されます。上限を解除するか、翌月になるまで停止します。\n\nただし、適用は即時ではありません。上限を超えた分も通常どおり請求されます。Google Cloudは、損失を許容できる金額より低く設定するよう勧めています。\n\nアラートは設定額の50%、80%、100%に達した時点で送られます。上限を解除した後、サービスの復旧には最大1時間かかる場合があります。\n\n対象サービスにはAgent Platform、Gemini API、Cloud Run、Cloud Run functionsが含まれます。Google Cloudは、開発用と本番用のプロジェクトにそれぞれ上限を設ける方法も紹介しています。\n\n## Model Armorと監査ログで運用を補う\n\nGoogle Cloudは、キーの管理に加え、アプリへの入力と回答を調べるModel Armorを紹介しています。指示を書き換えようとする入力や、機密データの漏えいなどを検出する仕組みです。\n\nAIが作ったコードを実行する場合は、Googleが管理するサンドボックス（隔離された実行環境）でPythonを動かす方法も示しています。\n\nまた、Security Command Centerは、サービスアカウントの普段と異なるAPI呼び出しなどを可視化します。Cloud Audit Logsと組み合わせると、誰が何をいつ変更したかを記録できます。\n\n## サイソクの見方：共有キーと費用上限は別々に備える\n\n複数人でGeminiを使うなら、共有キーを探し、個人ごとのログインに切り替えるところから着手できます。一方、Stripeなどのキーが残るなら、Secret Managerに保管し、読む権限を分ける必要があります。\n\n利用額上限は急増への備えになりますが、設定額で必ず止まるわけではありません。サービスの停止も伴うため、本番用に設定する場合は、許容できる支出と停止の両方を考えて金額を決める必要があると考えられます。",
+  "easy": "## ひとことで言うと\n\nGeminiを使うアプリでは、共有したAPIキーを使い続けない方法があります。Google Cloudは、開発者とアプリを別々に認証する対策を紹介しています。\n\n## 共有したキーが漏れると\n\nGoogle AI Studioのキーは、そのサービスを使うためのものです。Google Cloudは、持っている人なら使えると説明しています。\n\nGoogle Cloudは、普段は月180ドル程度の利用でも、キーが悪用されると数万ドルの請求になりうる例を示しています。これは実際の被害額ではなく、説明のための例です。\n\n## 個人とアプリを別々に認証する\n\n開発者は仕事用アカウントでログインし、アプリには専用の身分証にあたるサービスアカウントを使います。それぞれに必要な権限だけを渡します。\n\nどうしても必要な外部サービスのキーは、Secret Managerに保管します。移しただけでは古いキーは無効にならないため、切り替え後に削除します。\n\n費用の利用額上限はプレビュー版です。設定額を超えた分も請求されるため、上限額ぴったりで止まるわけではありません。",
+  "channel": "Google Cloud 公式ブログ（日本）",
+  "channelId": "",
+  "channelSlug": "google-cloud-blog-ja",
+  "genre": "AI・テクノロジー",
+  "genreSlug": "ai",
+  "disclaimer": "本記事は公式発表の文章をもとにAIが要約・解説して自動生成したものです。誤りが含まれる可能性があるため、正確な仕様・料金は公式発表をご確認ください。",
+  "videoId": "",
+  "videoUrl": "",
+  "videoTitle": "API キー問題を解決するための究極ガイド",
+  "publishedAt": "2026-12-02T01:30:00+00:00",
+  "generatedAt": "2026-12-03T17:43:44.598035+00:00",
+  "thumbnail": "https://ai-tech-express.jp/img/gemini-api-key-security-guide-figure-75156479.jpg",
+  "model": "openai-api:gpt-6.1-terra",
+  "affiliates": [],
+  "newsType": "explainer",
+  "faq": [
+    {
+      "q": "Google CloudでAPIキーの新規作成を制限できますか？",
+      "a": "Google Cloudは、組織のポリシーでAPIキーの作成を禁止する方法を紹介しています。サービスアカウントのキー作成にも、別の制限を設定できます。"
+    }
+  ],
+  "todayActions": [
+    "関連リポジトリのスキャナーで、コード内にキーらしい文字列が残っていないか調べる。",
+    "開発者ごとに、共有キーから仕事用アカウントのログインへ切り替える。",
+    "モデルを呼び出す開発者とアプリに、必要な権限だけを付与する。"
+  ],
+  "qualityBar": {
+    "score": 7,
+    "missing": [
+      5
+    ],
+    "notes": {
+      "5": "することは書いてあるが、どこで（窓口・ページ）・いつまでが無い"
+    },
+    "checkedAt": "2026-12-03T17:44:29+00:00",
+    "before": [
+      5
+    ],
+    "repaired": false
+  },
+  "qualityScore": 100,
+  "sourcePublishedAt": "2026-12-02T01:30:00+00:00",
+  "detectedAt": "2026-12-03T17:19:04+00:00",
+  "searchTitle": "Gemini APIキーの漏えい対策は？　利用額上限の注意点",
+  "layout": "noir",
+  "summaryLine": "Gemini開発のAPIキー対策として、Google Cloudは認証の切り替えなど5段階を紹介",
+  "insight": [
+    {
+      "text": "Cloud Run、GKE、Compute Engineでは、サービスアカウントの短期間有効なトークンが自動更新されます。漏えいしたトークンも通常は1時間程度しか有効ではなく、長期保存されるAPIキーとは性質が異なります。",
+      "source": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-fix-your-teams-api-keys/"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "関連リポジトリのスキャナーで、コード内にキーらしい文字列が残っていないか調べる。",
+      "source": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-fix-your-teams-api-keys/",
+      "steps": [
+        "関連リポジトリを開く",
+        "python -m step1_keyless_auth.scan_for_keys . を実行する",
+        "表示されたファイル名と行番号を確認する"
+      ],
+      "url": "https://github.com/sergiov8/secure-your-keys-demo"
+    },
+    {
+      "action": "開発者ごとに、共有キーから仕事用アカウントのログインへ切り替える。",
+      "source": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-fix-your-teams-api-keys/",
+      "steps": [
+        "プロジェクトへのアクセス権を付与してもらう",
+        "gcloud auth application-default login を実行する",
+        "利用するチームのプロジェクトを指定する"
+      ],
+      "url": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-fix-your-teams-api-keys/"
+    },
+    {
+      "action": "モデルを呼び出す開発者とアプリに、必要な権限だけを付与する。",
+      "source": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-fix-your-teams-api-keys/",
+      "steps": [
+        "開発者にはGoogleグループを使う",
+        "アプリにはサービスアカウントを使う",
+        "モデルの呼び出しには roles/aiplatform.user を使う"
+      ],
+      "url": "https://cloud.google.com/vertex-ai/docs/general/access-control"
+    }
+  ],
+  "cause": {
+    "text": "Google Cloudによると、AI Studioのキーは署名のないトークンで、持っている人なら誰でも使えます。自動で期限切れにならず、特定の人や端末、ワークロードにも結び付かないため、共有・公開後も第三者に利用される余地があります。",
+    "status": "background",
+    "source": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-fix-your-teams-api-keys/"
+  },
+  "worries": [
+    {
+      "q": "漏えいしたキーで使われた料金も自分たちが払うの？",
+      "a": "Google Cloudは、有効な認証情報を使って発生した利用料金は顧客自身が負担すると説明しています。通常の予算アラートはメールで知らせる仕組みで、通知だけでは利用を止めません。",
+      "source": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-fix-your-teams-api-keys/",
+      "action": "関連リポジトリのスキャナーを実行し、コード内にキーらしい文字列が残っていないか確認してください。"
+    },
+    {
+      "q": "スキャナーを実行するとキーそのものが表示される？",
+      "a": "Google Cloudが紹介するスキャナーは、検出したキーそのものは表示せず、ファイル名と行番号だけを報告します。キーを検出するとエラーを返すため、CIパイプラインに組み込むこともできます。",
+      "source": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-fix-your-teams-api-keys/",
+      "action": "関連リポジトリからスキャナーを確認し、作業中のコードで実行して報告内容を確かめてください。"
+    },
+    {
+      "q": "開発者が退職したら、その人の利用を止められる？",
+      "a": "開発者への権限をGoogleグループに付与しておけば、退職した人をグループから削除することで、グループを通じたアクセスを一斉に停止できます。",
+      "source": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-fix-your-teams-api-keys/",
+      "action": "開発者の権限が個人ではなくGoogleグループに付与されているか確認してください。"
+    },
+    {
+      "q": "アプリに設定した認証情報は長く有効なまま？",
+      "a": "Cloud Run、GKE、Compute Engineでは、アプリに付けたサービスアカウントの短期間有効なトークンが自動で更新されます。Google Cloudは、漏えいしたトークンも通常は1時間程度しか有効ではないと説明しています。",
+      "source": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-fix-your-teams-api-keys/",
+      "action": "アプリにサービスアカウントを割り当て、長期保存するキーではなく短期間有効な認証情報を使う構成を検討してください。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "共有キーをこのまま使ってよい？",
+      "situation": "自分のノートパソコンだけで、自分だけが使う",
+      "recommend": "急いで切り替えなくてもよい",
+      "reason": "Google Cloudは、自分のノートパソコンで自分だけが使う限り、AI Studioのキーは問題ないと説明しています。ただし、キーが端末の外に出たり、利用者が増えたりした場合は状況が変わります。",
+      "source": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-fix-your-teams-api-keys/"
+    },
+    {
+      "question": "共有キーをこのまま使ってよい？",
+      "situation": "キーを外部に出した、複数人で使う、または有料ユーザーを受け入れる",
+      "recommend": "認証の切り替えを進める",
+      "reason": "Google Cloudは、キーがノートパソコンの外に出た場合、複数人がAPIを使う場合、月々の利用料が数百ドルを超える場合などは、すぐに切り替えるよう勧めています。共有キーを使い続けるリスクを減らせます。",
+      "source": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-fix-your-teams-api-keys/"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "アプリの認証情報は通常1時間程度で期限が切れる",
+    "cause": "共有キーが第三者にも使われる理由",
+    "steps": "キーの残存確認から始める",
+    "worries": "請求や退職後のアクセスはどうなる？",
+    "guide": "共有キーを続けるか切り替えるか"
+  },
+  "depthAt": "2026-12-03T17:45:48+00:00",
+  "imageCredit": {
+    "kind": "figure",
+    "imageKind": "cover",
+    "number": "",
+    "label": "APIキーの漏えいを防ぐ5段階の対策",
+    "provider": "サイソクニュース",
+    "width": 1200,
+    "height": 630,
+    "aiCapped": false,
+    "at": "2026-12-03T17:47:20+00:00"
+  },
+  "imageFocus": {
+    "x": 0.511,
+    "y": 0.378,
+    "box": [
+      0.087,
+      0.042,
+      0.934,
+      0.714
+    ],
+    "ar": 1.9048,
+    "src": "https://ai-tech-express.jp/img/gemini-api-key-security-guide-figure-75156479.jpg"
+  },
+  "discoverCandidate": true
+}

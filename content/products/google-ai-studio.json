@@ -6,22 +6,23 @@
   "companyName": "Google",
   "category": "開発ツール",
   "overview": {
-    "text": "Google AI Studioは、Googleが提供する開発者向けの作業画面です。Geminiのモデルを試したり、アプリを作ったりするために使われます。",
+    "text": "Google AI Studioは、GoogleのGeminiモデルを試したりアプリを作ったりするための作業画面です。Googleが開発者向けに提供しています。",
     "sources": [
-      "google-ai-studio-cloud-credits-claim"
+      "google-ai-studio-cloud-credits-claim",
+      "gemini-decisions-api-decision-1"
     ]
   },
   "facts": [
     {
-      "label": "料金",
-      "value": "無料利用枠あり、従量課金対応",
+      "label": "提供開始",
+      "value": "提供中",
       "sources": [
-        "google-gemini-live-sprout-plant-robot"
+        "google-ai-studio-cloud-credits-claim"
       ]
     },
     {
       "label": "日本での提供",
-      "value": "利用できる",
+      "value": "日本で利用できる",
       "sources": [
         "google-ai-studio-cloud-credits-claim"
       ]
@@ -30,69 +31,69 @@
       "label": "向いている人",
       "value": "開発者",
       "sources": [
-        "google-ai-studio-cloud-credits-claim"
+        "gemini-decisions-api-decision-1",
+        "gemini-4-hydrogen-developers"
       ]
     }
   ],
   "capabilities": [
     {
-      "text": "Geminiのモデルを試したりアプリを作成したりできます。",
+      "text": "Google AI Studioの中でプロファイルの作成、課金のひもづけ、残高の確認ができる。",
       "sources": [
         "google-ai-studio-cloud-credits-claim"
       ]
     },
     {
-      "text": "AI Studioの中でGoogle Cloudクレジットの受け取りや課金設定を行えます。",
+      "text": "Gemini Decisions APIを使い、最大1,000問を同時に評価して確率と確信度を返せる。",
       "sources": [
-        "google-ai-studio-cloud-credits-claim"
+        "gemini-decisions-api-decision-1"
       ]
     },
     {
-      "text": "Gemini APIのキーを取得し、さまざまな機能を試すことができます。",
+      "text": "Gemini 4 Hydrogenの思考レベルを4段階から選んでコーディングに使える。",
       "sources": [
-        "gemini-decisions-api-decision-1",
-        "google-gemini-live-sprout-plant-robot"
+        "gemini-4-hydrogen-developers"
       ]
     },
     {
-      "text": "AIに資料を読ませてプログラムや3Dビジュアライザーのコードを作らせることができます。",
+      "text": "ロボットアームの遠隔制御や3Dビジュアライザーのコードを生成できる。",
       "sources": [
-        "building-digital-synth-with-google-gemini",
         "operating-real-hardware-with-gemini-ai"
       ]
     }
   ],
   "pricing": [
     {
-      "text": "試作用のAPI無料枠が用意されています。",
+      "text": "試作用のAPI無料枠がある。",
       "sources": [
         "gemini-decisions-api-decision-1",
         "google-gemini-live-sprout-plant-robot"
       ]
     },
     {
-      "text": "無料枠を超えた分は、トークン数に応じた従量課金となります。",
+      "text": "Gemini APIをCloud課金で使うには、最低5ドルの前払いと残高が必要。",
       "sources": [
-        "google-gemini-live-sprout-plant-robot"
+        "google-ai-studio-cloud-credits-claim"
       ]
     },
     {
-      "text": "Gemini APIをCloud課金で使うには、最低5ドルの前払いと残高が必要です。",
+      "text": "Gemini Decisions APIの料金は入力100万トークンあたり0.10ドルで、出力は課金なし。",
       "sources": [
-        "google-ai-studio-cloud-credits-claim"
+        "gemini-decisions-api-decision-1"
       ]
     }
   ],
   "japan": [
     {
-      "text": "Gemini APIは日本で利用できます。",
+      "text": "Gemini APIは日本で使える。",
       "sources": [
         "google-ai-studio-cloud-credits-claim",
-        "gemini-decisions-api-decision-1"
+        "gemini-decisions-api-decision-1",
+        "gemini-4-hydrogen-developers"
       ]
     },
     {
-      "text": "日本語でのテキスト入力や音声対話にも標準で対応しています。",
+      "text": "日本語でのテキスト入力や音声対話にも標準で対応している。",
       "sources": [
         "google-gemini-live-sprout-plant-robot"
       ]
@@ -100,13 +101,7 @@
   ],
   "howto": [
     {
-      "text": "公式サイト（ai.google.dev）にアクセスし、Googleアカウントでログインして始めます。",
-      "sources": [
-        "google-gemini-live-sprout-plant-robot"
-      ]
-    },
-    {
-      "text": "APIキーを発行し、各種モデルや機能を有効化して呼び出します。",
+      "text": "Google AI Studioにアクセスし、GoogleアカウントでログインしてAPIキーを発行する。",
       "sources": [
         "gemini-decisions-api-decision-1",
         "google-gemini-live-sprout-plant-robot"
@@ -117,35 +112,44 @@
   "faq": [
     {
       "q": "無料で使える？",
-      "a": "試作用のAPI無料枠が用意されており、超えた分は従量課金になります。",
+      "a": "試作用のAPI無料枠が用意されています。",
       "sources": [
+        "gemini-decisions-api-decision-1",
         "google-gemini-live-sprout-plant-robot"
       ]
     },
     {
       "q": "誰に向いている？",
-      "a": "アプリケーションやシステムを作る開発者に向いています。",
+      "a": "Geminiのモデルを使ってアプリやシステムを作る開発者が対象です。",
       "sources": [
         "gemini-decisions-api-decision-1",
+        "gemini-4-hydrogen-developers"
+      ]
+    },
+    {
+      "q": "クレジットはどこで受け取れる？",
+      "a": "Google AI Studioの中でプロファイルの作成とクレジットの受け取りを行います。",
+      "sources": [
         "google-ai-studio-cloud-credits-claim"
       ]
     },
     {
-      "q": "クレジットの受け取りはどう行う？",
-      "a": "Google AI Studioの中でプロフィールの作成や課金のひもづけを行い、受け取ることができます。",
+      "q": "APIキーが漏れたらどうなる？",
+      "a": "第三者が使って高額な請求に膨らむおそれがあります。",
       "sources": [
-        "google-ai-studio-cloud-credits-claim"
+        "gemini-api-key-security-guide"
       ]
     }
   ],
   "timeline": [],
   "related": [
     "gemini",
+    "gemini-api",
     "antigravity",
-    "gemini-4-carbon",
-    "gemini-live"
+    "gemini-4-carbon"
   ],
   "articles": [
+    "gemini-api-key-security-guide",
     "google-ai-studio-cloud-credits-claim",
     "gemini-decisions-api-decision-1",
     "gemini-4-hydrogen-developers",
@@ -155,9 +159,9 @@
     "gemini-remote-robotics-low-latency-control"
   ],
   "linkFrom": [],
-  "signature": "8de6e0689b93d0d0",
+  "signature": "452a7581a71dc379",
   "primarySignature": "e1d35a6f7182bfba",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-10-27T10:46:46+00:00",
-  "updatedAt": "2026-11-15T13:02:16+00:00"
+  "updatedAt": "2026-12-03T17:45:16+00:00"
 }
