@@ -637,7 +637,7 @@ def autofix(record: dict) -> list[str]:
 
     fixed, _ambiguous = stale_words.absolutize(record)
     changes += [f"{key}: 「本日・来週」などに日付を添えた" for key in fixed]
-    # 報道向けの窓口を読者の窓口にしない・出典を個別のページにする（scripts/contact_gate.py。台帳 A82）
+    # 報道向けの窓口を読者の窓口にしない・出典を個別のページにする（scripts/contact_gate.py。台帳 A83）
     import contact_gate  # noqa: PLC0415
 
     changes += contact_gate.repair(record)

@@ -1,4 +1,4 @@
-"""2026-12-03 オーナー承認（台帳 A80）: 自動の記事は暮らしとお金の話だけ・合計で1日30本まで。外部への通信なし。
+"""2026-12-03 オーナー承認（台帳 A81）: 自動の記事は暮らしとお金の話だけ・合計で1日30本まで。外部への通信なし。
 
 - 合計30本には axisPass・安全とお金の急ぎの話（safetyLane）・まとめ・動画も数える
 - 数えないのは Muse（人の手の記事）・チームが指示した fast_url（ordered）・命にかかわる災害の速報だけ
@@ -87,7 +87,7 @@ class Scope(unittest.TestCase):
         self.assertIn("your_number.scope_reason(cand)", web)  # 生成の前（_pick）
         self.assertIn("pacing.hard_full(state)", web)
         ledger = (ROOT / "docs" / "owner_rules.md").read_text("utf-8")
-        self.assertIn("| A80 |", ledger)
+        self.assertIn("| A81 |", ledger)
 
 
 if __name__ == "__main__":

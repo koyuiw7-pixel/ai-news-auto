@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""読者の窓口と出典の URL の機械の点検（2026-12-03 台帳 A82。Google のコア更新の前の点検で見つかった3つのうちの2つ）。
+"""読者の窓口と出典の URL の機械の点検（2026-12-03 台帳 A83。Google のコア更新の前の点検で見つかった3つのうちの2つ）。
 
 1. 報道向けの窓口を読者の窓口にしない（repair_contacts）
    値上げ・回収・給付など読者が動く記事で、公式の窓口（officialDesk）や本文の「問い合わせ先」が会社の広報部・報道関係者向けの窓口
@@ -120,7 +120,7 @@ def index_source_problems(record: dict) -> list[str]:
     url = str(record.get("sourceUrl") or "")
     if record.get("type") == "roundup" or not is_list_page(url):
         return []
-    return [f"出典が一覧のページ（{url[:80]}）。個別の告知・発表のページの URL が要る（台帳 A82）"]
+    return [f"出典が一覧のページ（{url[:80]}）。個別の告知・発表のページの URL が要る（台帳 A83）"]
 
 
 # --------------------------------------------------------------------------- #
@@ -210,7 +210,7 @@ def press_contact_problems(record: dict) -> list[str]:
     if not consumer_action(record):
         return []
     if any(isinstance(d, dict) and press_desk(d) for d in record.get("officialDesk") or []):
-        return ["読者の窓口が報道向けの窓口（広報部・報道関係者）。読者向けのお知らせのページか相談窓口にする（台帳 A82）"]
+        return ["読者の窓口が報道向けの窓口（広報部・報道関係者）。読者向けのお知らせのページか相談窓口にする（台帳 A83）"]
     return []
 
 

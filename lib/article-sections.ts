@@ -395,7 +395,7 @@ function plainNumbers(text: string): string[] {
   return text.normalize("NFKC").replace(DATE_NUM_RE, "").match(NUM_RE) ?? [];
 }
 
-// 「## まだ分からないこと」は、記事ならではの中身があるときだけ出す（2026-12-03 台帳 A82）。scripts/section_gate.py の unknown_section_empty と同じ
+// 「## まだ分からないこと」は、記事ならではの中身があるときだけ出す（2026-12-03 台帳 A83）。scripts/section_gate.py の unknown_section_empty と同じ
 const UNKNOWN_META_RE = /抜粋|今回開いた|今回の(?:資料|ページ|発表|記事)では確認でき|統計表で見る必要|元記事|この記事では/;
 const UNKNOWN_NA_RE =
   /(?:発表|公表|公開|明らかに|決まって|示されて|書かれて|載って|触れられて|分かって|わかって|案内されて|説明されて)(?:されて|して)?(?:い)?(?:ません|ない)|未定|未発表|未公表|不明/;

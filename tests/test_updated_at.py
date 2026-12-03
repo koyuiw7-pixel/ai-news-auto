@@ -28,7 +28,7 @@ NOT_ARTICLE_WRITERS = {
     "muse_queue.py",  # Muse の依頼の列
     "pricing_watch.py",  # 公式の料金の表（料金が変わった日だけ。checkedAt と分けている）
     "products.py",  # 製品の名簿
-    "date_only_check.py",  # 中身の変わらない更新日時を元の値に戻すだけ（進めない。台帳 A81）
+    "date_only_check.py",  # 中身の変わらない更新日時を元の値に戻すだけ（進めない。台帳 A82）
 }
 WRITE = re.compile(r"""\[["']updatedAt["']\]\s*=(?!=)""")
 
@@ -150,7 +150,7 @@ class Sitemap(unittest.TestCase):
             "updated_at.py", "buying_guides.py", "deep_dive.py", "evergreen.py", "morning_digest.py", "muse_images.py", "muse_ingest.py",
             "muse_queue.py", "muse_articles.py", "popular_articles.py", "pricing.py", "pricing_table.py", "products.py", "pricing_watch.py",
             "sns_plan_actual.py", "threads_learn.py",
-            "date_only_check.py",  # 進めず、元の値に戻すだけ（台帳 A81）
+            "date_only_check.py",  # 進めず、元の値に戻すだけ（台帳 A82）
         }
         writes = re.compile(r"""\[["']updatedAt["']\]\s*=|["']updatedAt["']\s*:""")
         offenders = sorted(p.name for p in (ROOT / "scripts").glob("*.py") if p.name not in not_articles and writes.search(p.read_text("utf-8")))

@@ -73,7 +73,7 @@ jobs:
         run: |
           timeout 300 python -u scripts/stale_words.py --sweep --apply | tail -5
           timeout 600 python -u scripts/stale_words.py --passed --apply
-      # 中身（題名・要約・本文・事実の欄）が変わらずに更新日時だけ動いた記事は、更新日時を元に戻す（台帳 A81。Google: 日付だけの更新をしない）
+      # 中身（題名・要約・本文・事実の欄）が変わらずに更新日時だけ動いた記事は、更新日時を元に戻す（台帳 A82。Google: 日付だけの更新をしない）
       - name: Date-only update guard
         if: ${{ !cancelled() }}
         run: python scripts/date_only_check.py --diff HEAD --fix
