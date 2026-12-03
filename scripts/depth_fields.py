@@ -659,6 +659,10 @@ def apply_fields(record: dict, fields: dict) -> dict:
         record["todayActions"] = [s["action"] for s in fields["todaySteps"]][:3]
     record["depthAt"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     record.pop("museDepthNotes", None)
+    # 読者が動く記事では、会社の広報部・報道関係者の窓口を読者の窓口にしない（scripts/contact_gate.py。台帳 A82）
+    import contact_gate  # noqa: PLC0415
+
+    contact_gate.repair_desks(record)
     # 公式のページで確かめた事実の欄を足したので、公開の準備（公開から30分以内）でなければ更新日時と更新履歴を残す（SEO A16）
     import updated_at  # noqa: PLC0415
 

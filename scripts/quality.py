@@ -33,6 +33,7 @@ import ui_claims  # noqa: E402
 import genre_focus  # noqa: E402  投資助言・売買のすすめ・取引のやり方の門（2026-11-03・台帳 A22）
 import public_interest  # noqa: E402  事件・災害・政治の書き方の門（2026-11-04・台帳 A39）
 import facts_bundle  # noqa: E402  読めなかった開示資料があるときに「未発表」と書かせない（台帳 A44）
+import contact_gate  # noqa: E402  報道向けの窓口・一覧のページの出典（台帳 A82）
 import nonanswer  # noqa: E402  答えになっていない答え（「書かれていません」）の式（SEO A4・LLMO-A4）
 import release_quality  # noqa: E402  発表時刻が決まった速報（統計・決算）の数字の門（2026-11-05・台帳 W35）
 
@@ -146,7 +147,7 @@ def every_path_problems(record: dict) -> list[str]:
     1つでもあれば書き出さない（作り直すか見送る）。tests/test_rule_consistency.py が、記事を書くすべての段がこれを通るかを確かめる"""
     return (article_style.problems(record) + genre_focus.advice_problems(record) + first_person_problems(record)
             + public_interest.sensitive_problems(record) + public_interest.press_source_problems(record)
-            + facts_bundle.undisclosed_problems(record))
+            + facts_bundle.undisclosed_problems(record) + contact_gate.problems(record))
 
 
 def added_problems(before: dict, after: dict) -> list[str]:
@@ -884,6 +885,7 @@ def pre_gate_repair(record: dict, source_text: str = "", log=print) -> list[str]
     3. 中国語・訳し残しの英単語・誤訳・まだ始まっていないことを始まったと書いた文だけ直す。ここで直らなかったものは evaluate の形のチェックで不合格になる"""
     notes = align_verdict(record) + align_future_verdict(record, source_text)
     notes += public_interest.autofix(record)  # ミサイル・災害の記事に公式の安全情報のリンク（台帳 A39）
+    notes += contact_gate.repair(record)  # 報道向けの窓口・一覧のページの出典を直す（台帳 A82）
     if summary_opener_problems(record):
         if fix_summary_opener(record):
             notes.append("紹介文の「要約すると、」を外した")
@@ -1127,6 +1129,7 @@ def structural_problems(record: dict, kind: str, source_text: str = "", context:
     problems += public_interest.sensitive_problems(record)
     problems += public_interest.press_source_problems(record)  # 報道が出典の記事は書かない（W31。すべての経路）
     problems += facts_bundle.undisclosed_problems(record)  # 読めなかった開示資料があるのに「未発表」と書かない（A44）
+    problems += contact_gate.problems(record)  # 報道向けの窓口・一覧のページの出典（台帳 A82。すべての経路）
     problems += language_problems(record, source_text)
     # 文体の門（報告「記事の文章レベル比較_2026-11-03」の自動ゲート17項目・台帳 A1〜A6・A18〜A21。scripts/article_style.py が1か所で持つ）:
     # 決まった型の見出し・見出しの多すぎ・中身のない章・指示文の漏れ・割った文・一問一答・幼い言い方・宣伝の言葉・つなぎ・くり返し・英語の画面名

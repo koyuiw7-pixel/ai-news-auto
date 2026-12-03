@@ -395,6 +395,45 @@ function plainNumbers(text: string): string[] {
   return text.normalize("NFKC").replace(DATE_NUM_RE, "").match(NUM_RE) ?? [];
 }
 
+// 「## まだ分からないこと」は、記事ならではの中身があるときだけ出す（2026-12-03 台帳 A82）。scripts/section_gate.py の unknown_section_empty と同じ
+const UNKNOWN_META_RE = /抜粋|今回開いた|今回の(?:資料|ページ|発表|記事)では確認でき|統計表で見る必要|元記事|この記事では/;
+const UNKNOWN_NA_RE =
+  /(?:発表|公表|公開|明らかに|決まって|示されて|書かれて|載って|触れられて|分かって|わかって|案内されて|説明されて)(?:されて|して)?(?:い)?(?:ません|ない)|未定|未発表|未公表|不明/;
+const UNKNOWN_NEXT_RE =
+  /[0-9０-９]|予定|見込み|見通し|ごろ|次回|今後.{0,10}(?:発表|公表|更新|知らせ)|で確認でき|確認して|確認する|確認が必要|問い合わせ|https?:\/\/|ため|ので|可能性/;
+const UNKNOWN_ACTION_RE =
+  /返金|返品|交換|補償|賠償|対象|期限|締め?切|申請|申し込|手続き|窓口|連絡|原因|被害|件数|人数|範囲|影響|復旧|再開|再発防止|安全|健康|支給|振込|負担|割引|ポイント|解約|違約金|上限|条件/;
+const UNKNOWN_SUBJECT_RE = /^(.{1,24}?)(?:は|が|も)、?/;
+
+function unknownItems(content: string): string[] | null {
+  const out: string[] = [];
+  for (const line of content.split("\n")) {
+    const t = line.trim();
+    if (t.startsWith("|") || t.startsWith("### ")) return null;
+    if (!t || t.startsWith(">")) continue;
+    if (LIST_RE.test(t)) {
+      out.push(t.replace(LIST_RE, "").trim());
+      continue;
+    }
+    out.push(...t.split(/(?<=。)/).map((x) => x.trim()).filter(Boolean));
+  }
+  return out;
+}
+
+function unknownItemReal(item: string): boolean {
+  if (UNKNOWN_META_RE.test(item)) return false;
+  if (!UNKNOWN_NA_RE.test(item) || UNKNOWN_NEXT_RE.test(item)) return true;
+  const m = item.match(UNKNOWN_SUBJECT_RE);
+  return UNKNOWN_ACTION_RE.test(m ? m[1] : item);
+}
+
+/** 「まだ分からないこと」の章が、価格・時期などの「未発表」を並べただけか（記事ならではの中身が無いか） */
+export function unknownSectionEmpty(content: string): boolean {
+  const items = unknownItems(content);
+  if (items === null) return false;
+  return !items.some(unknownItemReal);
+}
+
 export function sectionVerdict(heading: string, content: string): "keep" | "hide" {
   const h = (heading ?? "").trim();
   if (h === DATA_RIVAL_HEADING || PROTECTED_RE.test(h)) return "keep";
@@ -455,6 +494,10 @@ export function cleanSections(markdown: string, titles?: Record<string, string>)
     }
     const cleaned = cleanBlock(content);
     if (sectionVerdict(heading, cleaned) === "hide") {
+      hidden.push(heading);
+      continue;
+    }
+    if (/^まだ分からないこと/.test(heading) && unknownSectionEmpty(cleaned)) {
       hidden.push(heading);
       continue;
     }

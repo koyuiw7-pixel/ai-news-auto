@@ -124,6 +124,53 @@ NONANSWER_TITLE_RE = re.compile(
 UNKNOWN_HEADING_RE = re.compile(r"^まだ分からないこと")
 
 
+# 「## まだ分からないこと」は、記事ならではの中身があるときだけ出す（2026-12-03 台帳 A82。Google のコア更新の前の点検で、
+# 検索に出す606本がこの章を持ち、900本のうち169本は「価格・時期・日本での提供はまだ発表されていません」だけだった）。
+# 中身がある = 表・小見出しがある、または「未発表」ではない文、数字・次の予定・確かめ先のある文、読者の行動にかかわる主語
+# （返金・対象・期限・窓口・原因・被害・復旧など）の未定の点が1つでもある。lib/article-sections.ts の unknownSectionEmpty と同じ
+UNKNOWN_META_RE = re.compile(r"抜粋|今回開いた|今回の(?:資料|ページ|発表|記事)では確認でき|統計表で見る必要|元記事|この記事では")
+UNKNOWN_NA_RE = re.compile(
+    r"(?:発表|公表|公開|明らかに|決まって|示されて|書かれて|載って|触れられて|分かって|わかって|案内されて|説明されて)(?:されて|して)?(?:い)?(?:ません|ない)|未定|未発表|未公表|不明")
+UNKNOWN_NEXT_RE = re.compile(
+    r"[0-9０-９]|予定|見込み|見通し|ごろ|次回|今後.{0,10}(?:発表|公表|更新|知らせ)|で確認でき|確認して|確認する|確認が必要|問い合わせ|https?://|ため|ので|可能性")
+UNKNOWN_ACTION_RE = re.compile(
+    r"返金|返品|交換|補償|賠償|対象|期限|締め?切|申請|申し込|手続き|窓口|連絡|原因|被害|件数|人数|範囲|影響|復旧|再開|再発防止|安全|健康|支給|振込|負担|割引|ポイント|解約|違約金|上限|条件")
+UNKNOWN_SUBJECT_RE = re.compile(r"^(.{1,24}?)(?:は|が|も)、?")
+
+
+def _unknown_items(content: str) -> list[str] | None:
+    """章の項目（箇条書き・文）。表か小見出しがあれば None（中身があるとみなす）"""
+    out: list[str] = []
+    for line in content.split("\n"):
+        t = line.strip()
+        if t.startswith("|") or t.startswith("### "):
+            return None
+        if not t or t.startswith(">"):
+            continue
+        if LIST_RE.match(t):
+            out.append(LIST_RE.sub("", t, count=1).strip())
+            continue
+        out.extend(x.strip() for x in re.split(r"(?<=。)", t) if x.strip())
+    return out
+
+
+def _unknown_item_real(item: str) -> bool:
+    if UNKNOWN_META_RE.search(item):
+        return False
+    if not UNKNOWN_NA_RE.search(item) or UNKNOWN_NEXT_RE.search(item):
+        return True
+    m = UNKNOWN_SUBJECT_RE.match(item)
+    return bool(UNKNOWN_ACTION_RE.search(m.group(1) if m else item))
+
+
+def unknown_section_empty(content: str) -> bool:
+    """「まだ分からないこと」の章が、価格・時期などの「未発表」を並べただけか（記事ならではの中身が無いか）"""
+    items = _unknown_items(content)
+    if items is None:
+        return False
+    return not any(_unknown_item_real(x) for x in items)
+
+
 def is_nonanswer_title(title: str) -> bool:
     t = (title or "").strip()
     return bool(t) and not UNKNOWN_HEADING_RE.match(t) and bool(NONANSWER_TITLE_RE.search(t))
@@ -560,6 +607,9 @@ def clean_markdown(markdown: str, keep_index_headings: bool = False, titles: dic
         report["dropped"] += max(0, before - len(_prose_sentences(cleaned)))
         protect = keep_index_headings and KEEP_FOR_INDEX_RE.search(head)
         if section_verdict(head, cleaned) == "hide" and not protect:
+            report["hidden"].append(head)
+            continue
+        if UNKNOWN_HEADING_RE.match(head) and unknown_section_empty(cleaned):
             report["hidden"].append(head)
             continue
         own = titles.get(head) if isinstance(titles.get(head), str) else ""
