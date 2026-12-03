@@ -110,11 +110,17 @@ export function eventArticles(event: TechEvent): ArticleSummary[] {
 /**
  * 行事のページを検索に出すか（2026-11-21 の AdSense の点検）。終わった行事で、記事が1本も無いページは
  * 「終了しました」と「まだ記事はありません」だけの空のページになるので、検索とサイトマップから外す（ページは残す）。
- * 開催前・開催中のページは日程（日本時間）と見方の案内があるので出す。あとから記事が付けば、また出す
+ * 記事が1本以上あるか、開催中・開催まで30日以内なら出す（2026-12-03）。あとから記事が付けば、また出す
  */
 export function isEventIndexable(event: TechEvent, now = Date.now()): boolean {
-  return eventStatus(event, now) !== "ended" || eventArticles(event).length > 0;
+  if (eventArticles(event).length > 0) return true;
+  // 2026-12-03 オーナー承認「OK、全部今すぐやって」（Google の基準の点検）: 記事の無い行事は、開催中か、開催まで30日以内のときだけ出す。
+  // 何か月も先の行事のページは日程だけの薄いページになるため（ページは残す。近づけば、また出す）
+  return eventStatus(event, now) !== "ended" && Date.parse(event.startUtc) - now <= EVENT_INDEX_LEAD_DAYS * DAY;
 }
+
+/** 記事の無い行事を検索に出し始める、開催の何日前か */
+export const EVENT_INDEX_LEAD_DAYS = 30;
 
 /** 開催前の文脈: 直前45日の関連ニュース（主催企業・製品の最近の動き） */
 export function eventLeadUp(event: TechEvent, limit = 6): ArticleSummary[] {

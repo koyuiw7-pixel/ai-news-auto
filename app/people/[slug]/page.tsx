@@ -36,7 +36,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     description,
     ...(indexable ? {} : { robots: { index: false, follow: true } }),
     alternates: { canonical: `/people/${person.slug}` },
-    openGraph: { siteName: siteConfig.siteName, locale: siteConfig.locale, type: "profile", url: `/people/${person.slug}`, title, description,
+    openGraph: { siteName: siteConfig.siteName, locale: siteConfig.locale, type: "website", url: `/people/${person.slug}`, title, description,
       images: [{ url: pageShareImage("people"), width: 1200, height: 630, alt: title }] },
     twitter: { card: "summary_large_image", images: [pageShareImage("people")] },
   };
@@ -50,12 +50,17 @@ export default async function PersonPage({ params }: Props) {
   const { own: articles, org: orgArticles } = personPage(person);
   const url = `${siteConfig.url}/people/${person.slug}`;
   const jsonLd = [
+    // ProfilePage はサイトに関わる人（書き手など）のページ用。外部の人物のまとめなので、WebPage の about に Person を書く
+    // （2026-12-03 オーナー承認「OK、全部今すぐやって」・Google の構造化データの基準の点検）
     {
       "@context": "https://schema.org",
-      "@type": "ProfilePage",
+      "@type": "WebPage",
       url,
+      name: titleOf(person.nameJa, person.organization, person.jobTitle, articles.length),
+      inLanguage: "ja",
       dateModified: person.verifiedAt,
-      mainEntity: {
+      isPartOf: { "@type": "WebSite", name: siteConfig.siteName, url: siteConfig.url },
+      about: {
         "@type": "Person",
         name: person.name,
         alternateName: [person.nameJa, ...person.aliases],
