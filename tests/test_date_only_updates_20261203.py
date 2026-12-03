@@ -74,5 +74,35 @@ class DateOnly(unittest.TestCase):
         self.assertIn("python scripts/date_only_check.py --diff HEAD --fix", wf)
 
 
+class RoundupDates(unittest.TestCase):
+    def test_rebuild_keeps_first_publish_date(self):
+        import roundup  # noqa: PLC0415
+
+        old = {"slug": "x-matome", "generatedAt": "2026-11-15T06:15:06+00:00", "publishedAt": "2026-11-11T06:03:40+00:00",
+               "title": "まとめ", "body": "古い本文", "sources": [{"slug": "a"}]}
+        new = {"slug": "x-matome", "generatedAt": "2026-12-03T00:00:00+00:00", "publishedAt": "2026-12-02T00:00:00+00:00",
+               "title": "まとめ", "body": "新しい本文"}
+        roundup.carry_dates(new, old, [{"slug": "a"}, {"slug": "b"}])
+        self.assertEqual(old["generatedAt"], new["generatedAt"])
+        self.assertEqual(old["publishedAt"], new["publishedAt"])
+        self.assertTrue(new["updatedAt"] > old["generatedAt"])
+        self.assertEqual("新しい記事1本を加えて、まとめを書き直しました", new["updates"][-1]["title"])
+
+    def test_rebuild_without_content_change_keeps_updated_at(self):
+        import roundup  # noqa: PLC0415
+
+        old = {"generatedAt": "g0", "publishedAt": "p0", "updatedAt": "u0", "title": "まとめ", "body": "同じ"}
+        new = {"generatedAt": "g1", "publishedAt": "p1", "title": "まとめ", "body": "同じ", "easy": "かんたん版"}
+        roundup.carry_dates(new, old, [])
+        self.assertEqual(("g0", "p0", "u0"), (new["generatedAt"], new["publishedAt"], new["updatedAt"]))
+        self.assertNotIn("updates", new)
+
+    def test_new_roundup_untouched(self):
+        import roundup  # noqa: PLC0415
+
+        rec = {"generatedAt": "g1"}
+        self.assertEqual({"generatedAt": "g1"}, roundup.carry_dates(rec, None, []))
+
+
 if __name__ == "__main__":
     unittest.main()

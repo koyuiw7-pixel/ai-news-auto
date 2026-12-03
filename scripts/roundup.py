@@ -362,6 +362,27 @@ def build_record(topic: str, data: dict, members: list[dict]) -> dict:
     }
 
 
+def carry_dates(record: dict, old: dict | None, members: list[dict]) -> dict:
+    """作り直したまとめの日時（2026-12-03 台帳 A81）。公開日（generatedAt＝構造化データの datePublished・publishedAt）は
+    最初に載せた日時のまま。中身（題名・要約・本文・事実の欄）が変わったときだけ更新日時を進めて更新履歴に1行残す。
+    これまでは作り直すたびに公開日が新しくなり、同じ URL の公開日が何度も動いていた"""
+    if not old:
+        return record
+    import date_only_check  # noqa: PLC0415
+    import updated_at  # noqa: PLC0415
+
+    for key in ("generatedAt", "publishedAt", "updatedAt", "updates"):
+        if old.get(key):
+            record[key] = old[key]
+        else:
+            record.pop(key, None)
+    if date_only_check.content_of(old) != date_only_check.content_of(record):
+        added = len(members) - len(old.get("sources") or [])
+        title = f"新しい記事{added}本を加えて、まとめを書き直しました" if added > 0 else "構成の記事が変わったので、まとめを書き直しました"
+        updated_at.touch_updated(record, "followup", at=datetime.now(timezone.utc), title=title)
+    return record
+
+
 def review_skips(cluster, by_slug: dict[str, dict]) -> bool:
     """AdSense の審査の期間に、このまとめを自動で作らないか（海外の AI の発表の記事だけを束ねたまとめ。
     scripts/news_mix.py の review_ai_blocks。2026-11-13）"""
@@ -455,6 +476,7 @@ def main() -> int:
         headline_normalize.apply(record)
         # 中身のない章・事実を含まないつなぎの文を消す（scripts/section_gate.py）
         section_gate.apply(record)
+        carry_dates(record, old, members)  # 公開日は最初のまま・中身が変わったときだけ更新日時（台帳 A81）
         path = ARTICLES_DIR / f"{record['slug']}.json"
         path.write_text(
             json.dumps(record, ensure_ascii=False, indent=2) + "\n", encoding="utf-8"
