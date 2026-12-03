@@ -111,14 +111,54 @@ def total_today(state: dict, now: datetime | None = None, articles_dir: Path | N
     return sum(1 for _, v in _today_entries(state, now) if v.get("writer") != "muse" and is_live(v["slug"], articles_dir))
 
 
+# 2026-12-03 オーナー承認（「OK、全部今すぐやって」・台帳 A80）: 自動の記事は「合計で」1日30本まで（Google のコア更新の前に量産に見える形をやめる）。
+# A74 の30本は数えない記事（axisPass・安全とお金の急ぎの話）があり、11/26〜12/3 は1日 32〜47本（平均 42本）出ていた。
+# この上限は数えない記事を作らない「合計の上限」。数えないのは、人の手の記事（Muse）・チームが指示した fast_url（ordered）・
+# 命にかかわる災害の速報（地震・津波など。disaster / safetyAlert / quakeEventId の印）だけ。変数 AUTO_HARD_DAILY_CAP は下げるときだけ効く
+HARD_DAILY_CAP = 30
+
+
+def hard_cap() -> int:
+    try:
+        value = int(os.environ.get("AUTO_HARD_DAILY_CAP") or HARD_DAILY_CAP)
+    except ValueError:
+        value = HARD_DAILY_CAP
+    return max(0, min(value, HARD_DAILY_CAP))
+
+
+def hard_exempt(entry: dict, article: dict | None = None) -> bool:
+    """合計30本（台帳 A80）に数えない記事か: 人の手の記事・チームの指示・命にかかわる災害の速報だけ"""
+    article = article or {}
+    if entry.get("writer") == "muse" or entry.get("ordered"):
+        return True
+    return any(article.get(key) for key in ("disaster", "safetyAlert", "quakeEventId", "museFile"))
+
+
+def auto_today(state: dict, now: datetime | None = None, articles_dir: Path | None = None) -> int:
+    """合計30本（台帳 A80）に数える本数: 今日作って、いま公開中の自動の記事（axisPass・安全とお金の急ぎの話・まとめ・動画も数える）"""
+    now = now or datetime.now(JST)
+    return sum(1 for _, v in _today_entries(state, now)
+               if is_live(v["slug"], articles_dir) and not hard_exempt(v, _article(v["slug"], articles_dir)))
+
+
+def hard_full(state: dict, now: datetime | None = None, articles_dir: Path | None = None) -> bool:
+    """今日の自動の記事が合計の上限（台帳 A80 の30本）に達したか"""
+    return auto_today(state, now, articles_dir) >= hard_cap()
+
+
 def axis_room(state: dict, now: datetime | None = None, articles_dir: Path | None = None) -> bool:
-    """軸の記事を30本の外に上乗せしてよいか（1日の安全上限 AXIS_DAILY_CEILING の手前か）"""
+    """軸の記事を30本の外に上乗せしてよいか（1日の安全上限 AXIS_DAILY_CEILING の手前か）。
+    2026-12-03 から（台帳 A80）は合計30本に達していたら上乗せしない"""
+    if hard_full(state, now, articles_dir):
+        return False
     return total_today(state, now, articles_dir) < axis_ceiling()
 
 
 def routine_full(state: dict, now: datetime | None = None, articles_dir: Path | None = None) -> bool:
-    """今日のふだんの自動の記事が上限に達したか（上限を引数で受け取らない経路: 動画の記事・まとめ記事）"""
+    """今日のふだんの自動の記事が上限に達したか（上限を引数で受け取らない経路: 動画の記事・まとめ記事）。合計30本（A80）も見る"""
     now = now or datetime.now(JST)
+    if hard_full(state, now, articles_dir):
+        return True
     return live_today(state, now, articles_dir) >= ramp.routine_cap(now.astimezone(JST).strftime("%Y-%m-%d"))
 
 

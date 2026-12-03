@@ -2173,7 +2173,8 @@ def build_fast_items(urls: list[str], meta_raw: str, state: dict, now: datetime)
                 **base, "outcome": "duplicate", "slug": done.get("slug") or done.get("updated") or "",
                 "reason": "通常の回などで処理済み",
             }
-        if not cap_free(item) and iid not in state["processed_web"] and pacing.routine_full(state, now):
+        if iid not in state["processed_web"] and not item.get("ordered") and (
+                not cap_free(item) and pacing.routine_full(state, now) or pacing.hard_full(state, now)):  # A80: 合計30本
             # 台帳 A75: Worker が見つけた企業の発表は30本の中。見送りの印は付けない（通常の回が次の日の枠で拾う）。
             # outcome を capped にすると Worker が毎回オーナーに通知するので skipped にする
             log(f"[fast] 今日の30本に達しているので通常の回に任せます（安全・お金の話ではない）: {item['title'][:60]}")
@@ -2667,6 +2668,13 @@ def main() -> int:
     def over_cap_hold(item: dict, record: dict) -> str | None:
         """30本（台帳 A74）に達したあとに公開してよいか。安全・お金の急ぎの話（cap_free）と、軸の記事で中身の門を全部通ったもの
         （axis_pass・1日の安全上限 AXIS_DAILY_CEILING まで）だけ。それ以外は出さない理由（2026-11-28 オーナー承認・台帳 A79）"""
+        if not item.get("ordered"):
+            # 台帳 A80（2026-12-03）: 自動の記事は暮らしとお金の話だけ・合計で1日30本まで（安全・お金の急ぎの話や axisPass も数える）
+            if why := your_number.scope_reason({**item, "title": record.get("title") or item.get("title"),
+                                                "section": record.get("genreSlug") or item.get("section")}):
+                return why
+            if pacing.hard_full(state) and not pacing.hard_exempt({}, record):
+                return f"今日の自動の記事が合計の上限（台帳 A80・{pacing.hard_cap()}本）に達した"
         if not args.daily_cap or cap_free(item) or generated_today(state) < args.daily_cap:
             return None
         if not axis_pass(record):
@@ -3017,6 +3025,14 @@ def main() -> int:
         if why := your_number.topic_block(cand, breaking=major or bool(cand.get("fast")) or breaking_candidate(cand), log=log):
             if not trend:  # 話題のレーンの候補は印を付けない（ふつうのレーンの判定に任せる）
                 mark(state, cand, skipped=True, reason=f"axis: {why}"[:200])
+                return "drop", why
+            return "next", f"話題のレーン: {why}"
+        if not cand.get("ordered") and pacing.hard_full(state):
+            # 台帳 A80: 合計30本に達したら、安全・お金の急ぎの話も作らない（見送りの印は付けず、次の日の枠で競う。生成の費用も使わない）
+            return "next", f"今日の自動の記事が合計の上限（台帳 A80・{pacing.hard_cap()}本）に達した"
+        if not cand.get("ordered") and (why := your_number.scope_reason(cand)):
+            if not trend:
+                mark(state, cand, skipped=True, reason=f"scope: {why}"[:200])
                 return "drop", why
             return "next", f"話題のレーン: {why}"
         if major and not cap_free(cand) and args.daily_cap and generated_today(state) >= args.daily_cap:

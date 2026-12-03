@@ -89,7 +89,8 @@ class CapTest(unittest.TestCase):
     def test_every_path_is_wired(self):
         src = (ROOT / "scripts" / "web_articles.py").read_text("utf-8")
         self.assertIn("if major and not cap_free(cand) and args.daily_cap and generated_today(state) >= args.daily_cap:", src)
-        self.assertIn("if not cap_free(item) and iid not in state[\"processed_web\"] and pacing.routine_full(state, now):", src)
+        # 2026-12-03（台帳 A80）から、速報レーンも合計30本（pacing.hard_full）で止まる。チームの指示（ordered）だけ止めない
+        self.assertIn("not cap_free(item) and pacing.routine_full(state, now) or pacing.hard_full(state, now)", src)
         self.assertIn('item["ordered"] = True', src)
 
 

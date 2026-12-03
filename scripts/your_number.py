@@ -142,6 +142,29 @@ def topic_kind(title: str, summary: str = "", *, section: str = "", lang: str = 
     return None
 
 
+SCOPE_REASON = "暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A80・scripts/your_number.py の scope_reason）"
+
+
+def scope_reason(item: dict) -> str | None:
+    """自動の記事の範囲（台帳 A80・2026-12-03 オーナー承認）: 暮らしとお金の話だけ。外なら理由、範囲の中なら None。
+    範囲の外 = 役所・会社の中の話（HARD_OFF_RE）か、分野が AI・スポーツ・エンタメ・科学・ガジェット・車（OFF_SECTIONS）で
+    家計のお金・注意・安全の話（topic_kind）でないもの、海外の発表で日本の利用者の注意の話でないもの。
+    話題の門（topic_block）より狭い「最低限の範囲」で、AXIS_TOPIC_GATE の設定に関係なく止める。
+    チームが指示した fast_url（ordered）と Muse の記事は呼び出し側で外す"""
+    title = _nfkc(str(item.get("title") or ""))
+    section = str(item.get("section") or item.get("genreSlug") or "")
+    if not title:
+        return None
+    if HARD_OFF_RE.search(title):
+        return SCOPE_REASON
+    kind = topic_kind(title, str(item.get("summary") or item.get("lede") or ""), section=section, lang=_lang_of(item))
+    if kind:
+        return None
+    if section in OFF_SECTIONS or _lang_of(item) != "ja":
+        return SCOPE_REASON
+    return None
+
+
 def item_kind(item: dict) -> str | None:
     return topic_kind(str(item.get("title") or ""), str(item.get("summary") or ""),
                       section=str(item.get("section") or item.get("genreSlug") or ""), lang=_lang_of(item))
