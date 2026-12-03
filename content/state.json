@@ -20088,6 +20088,20 @@
       "slug": "mhlw-pneumococcal-rs-virus-summary-2026",
       "url": "https://www.mhlw.go.jp/stf/newpage_77498.html"
     },
+    "bbc7e2168b81d25c": {
+      "at": "2026-12-03T00:03:43.957452+00:00",
+      "costUsd": 0.0052,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 98,
+      "section": "public",
+      "slug": "tsumura-medical-site-data-leak",
+      "url": "https://www.tsumura.co.jp/news/topics/2026/202612011500.html"
+    },
     "bbcaf7d7afa8261610495244331c1de5565f7d13": {
       "at": "2026-11-23T22:26:12.425593+00:00",
       "reason": "trend: 公式の発表で記事にした（lemino-champions-league-2026-27）",
@@ -25787,38 +25801,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-01T04:45:37.223045+00:00",
-      "attempt": 0,
-      "id": "a6dd2c7e356cd85a",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 77.4,
-        "avg_sentence": 40.8,
-        "long_share": 0.056,
-        "max_paragraph": 111,
-        "paragraphs": 38,
-        "sentences": 72
-      },
-      "score": 98,
-      "source": "nli-research",
-      "title": "医療提供体制改革の「喰い合わせ」の悪さは解消される？－診療報酬改定と地域医療構想の整合性を再考する"
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-01T04:46:14.912385+00:00",
-      "attempt": 1,
-      "id": "85e54bbf9183b42c",
-      "kind": "update",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [],
-      "score": 100,
-      "source": "radar-official",
-      "title": "史上初!「どん兵衛」 があったか~い “ドリンク” とつめた~い “アイス” に!「日清の飲むどん兵衛 出汁缶」 と 「日清のどん兵衛 おあげ風アイス」 を数量"
-    },
     {
       "accepted": false,
       "at": "2026-12-01T04:46:51.827222+00:00",
@@ -33324,6 +33306,62 @@
       "title": "【お知らせ】エコ・アクション・ポイントにおける不正アクセス及び個人情報漏えいの可能性に関するご報告とお詫び 滋賀県長浜市にあるティーエムエルデ株式会社",
       "warnings": [
         "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-03T00:03:14.263392+00:00",
+      "attempt": 1,
+      "id": "bbc7e2168b81d25c",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「サイトの利用者でない人には、この件で変わることはありません」→ 元記事はサイト利用者に関する事案としていますが、非利用者への影響がないとまでは述べていません。",
+        "「KARTEは、サイトの利用状況を分析する外部サービスです」→ 元記事にKARTEの機能説明はなく、この説明は確認できません。",
+        "「メールアドレスが含まれるのは77件で、システムユニークIDの5万2,933件と比べて少数です」→ 77件はメールアドレス・閲覧履歴などの対象件数、5万2,933件はID数で、異なる情報の件数を単純に比較しています。対象者や情報の一部が重複する点も踏まえ、比較可能な数字ではないことを明確にする必要があります。"
+      ],
+      "readability": {
+        "avg_paragraph": 82.1,
+        "avg_sentence": 37.1,
+        "long_share": 0.0,
+        "max_paragraph": 152,
+        "paragraphs": 14,
+        "sentences": 31
+      },
+      "score": 83,
+      "source": "fast",
+      "title": "医療関係者向けサイトで利用する外部サービスへの不正アクセスに関するお知らせ - お知らせ - ニュース - 株式会社ツムラ",
+      "warnings": [
+        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（IP・KARTE・SMS）",
+        "決まった型の見出し（「何が起きたか」）。その記事でしか使えない中身の言葉にするか、見出しを消す"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-03T00:03:38.809501+00:00",
+      "attempt": 1,
+      "id": "bbc7e2168b81d25c",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [
+        "「本件による情報の不正利用や二次被害は確認されていません」→ 元記事が確認していないとしているのは「具体的な二次被害」であり、二次被害全般について確認されていないとするのはやや広い表現です。"
+      ],
+      "readability": {
+        "avg_paragraph": 80.9,
+        "avg_sentence": 37.7,
+        "long_share": 0.0,
+        "max_paragraph": 152,
+        "paragraphs": 14,
+        "sentences": 30
+      },
+      "score": 98,
+      "source": "fast",
+      "title": "医療関係者向けサイトで利用する外部サービスへの不正アクセスに関するお知らせ - お知らせ - ニュース - 株式会社ツムラ",
+      "warnings": [
+        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（IP・KARTE・SMS）",
+        "決まった型の見出し（「何が起きたか」）。その記事でしか使えない中身の言葉にするか、見出しを消す"
       ]
     }
   ],
