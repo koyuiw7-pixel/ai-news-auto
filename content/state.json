@@ -5860,14 +5860,6 @@
       "tries": 1,
       "url": "http://www.mlit.go.jp/report/press/kaiji03_hh_000235.html"
     },
-    "d9c99db01a10d653": {
-      "first": "2026-12-03T12:38:53.252089+00:00",
-      "next": "2026-12-03T15:38:53.252089+00:00",
-      "reason": "元記事・確認済みの資料に無い画面の手順・メニュー名・ボタン名がある（「「障害情報」ページ」）。資料にある道順だけを書くか、「公式ヘルプの手順を確認してください」と書く",
-      "title": "【障害発生】楽メールがご利用しづらい状況について（12月3日午後9時20分時点）",
-      "tries": 1,
-      "url": "https://network.mobile.rakuten.co.jp/information/failure/4022/"
-    },
     "e1c113cf7eac76ad": {
       "first": "2026-12-01T15:24:40.826835+00:00",
       "next": "2026-12-01T18:24:40.826835+00:00",
@@ -22503,6 +22495,19 @@
       "trendLane": true,
       "url": "https://www.jfa.jp/news/00037102/"
     },
+    "d9c99db01a10d653": {
+      "at": "2026-12-03T12:41:21.827224+00:00",
+      "costUsd": 0.0412,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "openai-api:gpt-6.1-terra",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "rakuten-raku-mail-service-disruption",
+      "url": "https://network.mobile.rakuten.co.jp/information/failure/4022/"
+    },
     "d9dcb816306191ee": {
       "at": "2026-11-29T18:03:49.241726+00:00",
       "reason": "dedupe: 見出しが類似（0.60）: キム・ユジョン関連ニュース｜dメニューニュース（NTTドコモ）",
@@ -26111,31 +26116,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-01T20:23:15.571524+00:00",
-      "attempt": 1,
-      "id": "cdf752492106795b",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 122.7,
-        "avg_sentence": 49.1,
-        "long_share": 0.133,
-        "max_paragraph": 203,
-        "paragraphs": 6,
-        "sentences": 15
-      },
-      "score": 100,
-      "source": "radar-official",
-      "title": "江藤愛関連ニュース｜dメニューニュース（NTTドコモ）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（MC・TBS）",
-        "読みやすさ: 文が長い（1文の平均 49.1字・60字超の文が 13% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 122.7字・最長 203字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-01T20:23:47.586250+00:00",
@@ -33651,6 +33631,26 @@
         "初めて出たところで言い換えていない略語（SMS）",
         "読みやすさ: 文が長い（1文の平均 48.2字・60字超の文が 20% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-03T12:41:21.788367+00:00",
+      "attempt": 1,
+      "id": "d9c99db01a10d653",
+      "kind": "broad",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 59.5,
+        "avg_sentence": 34.0,
+        "long_share": 0.0,
+        "max_paragraph": 103,
+        "paragraphs": 4,
+        "sentences": 7
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "【障害発生】楽メールがご利用しづらい状況について（12月3日午後9時20分時点） | 障害情報 | 楽天モバイル"
     }
   ],
   "short_text_retry": {
