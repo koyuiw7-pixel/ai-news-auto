@@ -36,6 +36,8 @@ export type RoundupSource = {
 /** 続報で既存記事に足した章（scripts/followup.py） */
 export type ArticleUpdate = {
   at: string;
+  /** facts / correction / followup / refresh（更新日時を進めた）・check（確かめただけ。更新日時は進めない。台帳 A81） */
+  kind?: string;
   title: string;
   sourceUrl: string;
   sourceName: string;

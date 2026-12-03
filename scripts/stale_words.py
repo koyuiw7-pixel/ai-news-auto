@@ -14,7 +14,7 @@
    「11月6日施行へ」「11月3日発売」のように、題名の日付が公開より後で、今日より前の記事。
    公式のページを読み直し、その日付が今も書かれていて「延期・中止」などの案内が無いときだけ、
    「予定の11月6日を過ぎました。11月10日時点の公式ページでは、日付の変更や延期の案内はありません」の更新履歴を足す
-   （確かめた日の事実。updated_at.touch_updated の kind="followup"）。読めない・日付が無い・延期の言葉があるページは一覧に出すだけ。
+   （確かめた日の確認のメモ。updated_at.touch_updated の kind="check"。2026-12-03 台帳 A81 から更新日時は動かさない＝中身は変わっていないため）。読めない・日付が無い・延期の言葉があるページは一覧に出すだけ。
 
   python3 scripts/stale_words.py --sweep            # 7日以上前の記事で直せるところと、あいまいな文の一覧（下見）
   python3 scripts/stale_words.py --sweep --apply
@@ -217,7 +217,7 @@ def planned_date(record: dict) -> tuple[date, str] | None:
 
 
 def passed_note_exists(record: dict, when: date) -> bool:
-    return any(u.get("kind") == "followup" and f"予定の{_md(when)}を過ぎました" in str(u.get("title") or "")
+    return any(u.get("kind") in ("followup", "check") and f"予定の{_md(when)}を過ぎました" in str(u.get("title") or "")
                for u in record.get("updates") or [])
 
 
@@ -256,7 +256,7 @@ def apply_passed(record: dict, when: date, page_text: str, checked: datetime) ->
     ok, why = judge_page(page_text, when)
     if not ok:
         return False, why
-    updated_at.touch_updated(record, "followup", at=checked.astimezone(timezone.utc), title=passed_note(when, checked.astimezone(JST).date()),
+    updated_at.touch_updated(record, "check", at=checked.astimezone(timezone.utc), title=passed_note(when, checked.astimezone(JST).date()),
                              source_url=str(record.get("sourceUrl") or ""), source_name=str(record.get("sourceName") or ""))
     return True, ""
 

@@ -89,10 +89,10 @@ class Passed(unittest.TestCase):
         ok, _ = sw.apply_passed(rec, when, "施行日は令和８年１１月６日です。", at)
         self.assertTrue(ok)
         note = rec["updates"][-1]
-        self.assertEqual("followup", note["kind"])
+        self.assertEqual("check", note["kind"])  # 2026-12-03 台帳 A81: 確認のメモ（更新日時は動かさない）
         self.assertEqual("予定の11月6日を過ぎました。11月10日時点の公式ページでは、日付の変更や延期の案内はありません", note["title"])
         self.assertEqual("https://www.mhlw.go.jp/a", note["sourceUrl"])
-        self.assertEqual(note["at"], rec["updatedAt"])
+        self.assertNotIn("updatedAt", rec)
         self.assertEqual([], sw.passed_candidates(date(2026, 11, 10), [rec]), "同じ予定に2回付けない")
         for text, why in (("施行日を延期します。11月6日", "延期"), ("お知らせ", "日付"), ("", "読めない")):
             r = self.rec("11月6日施行へ")

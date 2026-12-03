@@ -6,6 +6,10 @@
       kind = "facts"（公式の資料から事実の欄を足した） / "correction"（誤りを直した） /
              "followup"（続報） / "refresh"（公式の資料を読み直して本文を書き直した。台帳 A68 の週1回の書き直し）
   - 言い回し・題名・章立て・見た目だけの直し（kind = "style" / "title" / "sections"）では、更新日時を動かさない。
+  - 2026-12-03（台帳 A81）: 「確かめたが変わっていない」という確認のメモ（kind = "check"。例「予定の◯日を過ぎました。…変更や延期の案内はありません」）は
+    更新履歴に1行残すだけで、更新日時（updatedAt・dateModified・サイトマップの lastmod）は動かさない。Google は中身の変わらない日付の更新を
+    嫌うため。事実の種類（facts など）でも題名が「変わっていない」の決まり文句なら、確認のメモとして扱う（NO_CHANGE_RE）。
+    見張りは scripts/date_only_check.py（記事ぜんぶ・コミットの差分）と tests/test_date_only_updates_20261203.py。
   - 表示側（lib/article-index.mjs の trustedUpdatedAt）は、2026-11-12 までの更新履歴の無い updatedAt を「最終更新」として使わない。
     11/04 に一括で押された43本のような、中身の変わらない更新日時を Google と読者に見せないため。
   - 2026-11-13 から: 手で事実を足した・直したときは、updatedAt だけでも「最終更新」として出る（載せた時刻より10分を超えて新しいとき）。
@@ -20,6 +24,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import re
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -30,6 +35,10 @@ ARTICLES_DIR = ROOT / "content" / "articles"
 CONTENT_KINDS = {"facts", "correction", "followup", "refresh"}
 # 進めない種類（言い回し・題名・章立てだけ）
 STYLE_KINDS = {"style", "title", "sections"}
+# 更新履歴に残すが更新日時は進めない種類（確かめたが中身は変わっていない。台帳 A81）
+NOTE_KINDS = {"check"}
+# 「変わっていない」ことだけを伝える決まり文句（事実の種類で書かれていても、更新日時を進めない）
+NO_CHANGE_RE = re.compile(r"を過ぎました。.*(?:案内|発表|変更)はありません|変更や延期の案内はありません|新しい発表はありません|内容に変更はありません")
 MAX_UPDATES = 20
 
 DEFAULT_TITLES = {
@@ -67,18 +76,33 @@ def touch_updated(record: dict, kind: str, *, at: datetime | str | None = None, 
     note=False は更新履歴の欄が無い種類の記録（ガイドなど。自前の履歴を持つ）のときだけ使う。"""
     if kind in STYLE_KINDS:
         return False
-    if kind not in CONTENT_KINDS:
+    if kind not in CONTENT_KINDS | NOTE_KINDS:
         raise ValueError(f"更新の種類が分からない: {kind}")
+    if kind in CONTENT_KINDS and NO_CHANGE_RE.search(title or ""):
+        kind = "check"  # 「変わっていない」の決まり文句は確認のメモ（更新日時を動かさない。台帳 A81）
     stamp = _iso(at)
+    if kind in NOTE_KINDS:
+        if note:
+            add_note(record, kind, stamp, title, source_url, source_name)
+        return False
     record["updatedAt"] = stamp
     if note:
-        entry = {"at": stamp, "kind": kind, "title": title.strip() or DEFAULT_TITLES[kind]}
-        if source_url:
-            entry["sourceUrl"] = source_url
-        if source_name:
-            entry["sourceName"] = source_name
-        record["updates"] = [*(record.get("updates") or []), entry][-MAX_UPDATES:]
+        add_note(record, kind, stamp, title, source_url, source_name)
     return True
+
+
+def add_note(record: dict, kind: str, stamp: str, title: str = "", source_url: str = "", source_name: str = "") -> None:
+    entry = {"at": stamp, "kind": kind, "title": title.strip() or DEFAULT_TITLES.get(kind, "")}
+    if source_url:
+        entry["sourceUrl"] = source_url
+    if source_name:
+        entry["sourceName"] = source_name
+    record["updates"] = [*(record.get("updates") or []), entry][-MAX_UPDATES:]
+
+
+def is_note_only(entry: dict) -> bool:
+    """更新履歴の1行が、中身の変わらない確認のメモか（更新日時の根拠にならない）"""
+    return entry.get("kind") in NOTE_KINDS or bool(NO_CHANGE_RE.search(str(entry.get("title") or "")))
 
 
 def depth_note(fields: dict) -> str:
