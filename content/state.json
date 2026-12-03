@@ -9276,6 +9276,12 @@
       "slug": "fsa-ifiars-report-on-audit-investments",
       "url": "https://www.fsa.go.jp/ifiar/20261127.html"
     },
+    "033658e50be7d021": {
+      "at": "2026-12-03T05:15:47.963496+00:00",
+      "reason": "public-interest: 資料が短い 1086字",
+      "skipped": true,
+      "url": "https://www.mhlw.go.jp/stf/newpage_77767.html"
+    },
     "03500803637f13a9": {
       "at": "2026-11-29T01:38:07.959353+00:00",
       "reason": "prefilter: 扱わない話題（事件・ゴシップ・選挙・医療効果・噂）",
@@ -14523,12 +14529,6 @@
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026112706"
     },
-    "58a13e19ddc133a8c72c0ea59ef6fc3251270f47": {
-      "at": "2026-11-19T05:12:17.927781+00:00",
-      "reason": "trend: 重複: 同じ言葉の記事がある（tetsuko-no-heya-guest-inoue-naoya）",
-      "skipped": true,
-      "url": "https://news.yahoo.co.jp/articles/148312905fa1338198151b3ead2c65a5fa0ccdd5"
-    },
     "5907c8d694b32e40b551e50d406fc8f5d8a6ccb1": {
       "at": "2026-11-21T19:54:33.004622+00:00",
       "kind": "trend",
@@ -15295,6 +15295,20 @@
       "reason": "trend: 重複: 固有名詞が一致（イレブン・セブン）: donbei-dashi-can-ice",
       "skipped": true,
       "url": "https://news.yahoo.co.jp/expert/articles/b9c88c2d7af7e98e3eaab21d0a483dbbeb94d31e"
+    },
+    "662f817379842c5b": {
+      "at": "2026-12-03T05:18:35.256701+00:00",
+      "costUsd": 0.0071,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "business",
+      "slug": "mitsubishi-ek-dayz-recall-alternator-pulley",
+      "url": "http://www.mlit.go.jp/report/press/jidosha08_hh_005908.html"
     },
     "663dd144d1c5327b122a9194ebe05c6d758edc7e": {
       "at": "2026-11-23T15:22:21.774461+00:00",
@@ -22954,6 +22968,21 @@
       "trendLane": true,
       "url": "https://www.cyberagent.co.jp/news/detail/id=34041"
     },
+    "e2a33c065fa4f103": {
+      "at": "2026-12-03T05:17:03.026494+00:00",
+      "axisPass": true,
+      "costUsd": 0.0054,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 94,
+      "section": "business",
+      "slug": "mitsubishi-triton-recall-ground-bolt",
+      "url": "http://www.mlit.go.jp/report/press/jidosha08_hh_005909.html"
+    },
     "e2a657e37d32182c": {
       "at": "2026-11-21T21:43:29.337837+00:00",
       "reason": "review: AdSense の審査の期間は海外の AI の発表を自動で記事にしない（速報だけ。scripts/news_mix.py review_ai_blocks）",
@@ -25888,95 +25917,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-01T08:07:13.918221+00:00",
-      "attempt": 1,
-      "id": "354ac7fbba60f35a",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 71.4,
-        "avg_sentence": 57.1,
-        "long_share": 0.3,
-        "max_paragraph": 135,
-        "paragraphs": 8,
-        "sentences": 10
-      },
-      "score": 98,
-      "source": "megmilk",
-      "title": "商品・キャンペーン 12月15日を「カツゲンの日」に記念日登録！ 「雪印ソフトカツゲン」は、今年も受験生を応援します",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 57.1字・60字超の文が 30% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-01T08:07:31.322064+00:00",
-      "attempt": 0,
-      "id": "354ac7fbba60f35a",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 75.2,
-        "avg_sentence": 43.0,
-        "long_share": 0.071,
-        "max_paragraph": 135,
-        "paragraphs": 8,
-        "sentences": 14
-      },
-      "score": 100,
-      "source": "megmilk",
-      "title": "商品・キャンペーン 12月15日を「カツゲンの日」に記念日登録！ 「雪印ソフトカツゲン」は、今年も受験生を応援します",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-01T08:09:14.217475+00:00",
-      "attempt": 1,
-      "id": "ae27988a23f21c4c",
-      "kind": "update",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [],
-      "score": 100,
-      "source": "hiroshima-u",
-      "title": "【研究成果】日本初、食虫性コウモリの腸内細菌叢を包括解析！ ―鳥類に類似した特有の細菌叢を発見、人獣共通感染症サーベイランスの新たな基盤へ―"
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-01T08:10:23.874222+00:00",
-      "attempt": 1,
-      "id": "5d201a890fa335c4",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "タイトルの「深刻な脆弱性」→ 元記事は脆弱性の深刻度を評価しておらず、深刻度の断定は裏付けがありません。",
-        "かんたん版の「削除することで攻撃を防げます」→ 元記事が示す効果は攻撃の影響を軽減することであり、攻撃を防げると断定するのは過大です。",
-        "本文末の「サイトの改ざんやサーバー内情報の流出につながる」→ 元記事に記載のない被害を具体的に挙げています。",
-        "「『mt-wizard.cgi』の削除を優先して実施するとよい」→ 元記事は早期対策が難しい場合の回避策として紹介しており、修正版への更新より優先するよう求めてはいません。"
-      ],
-      "readability": {
-        "avg_paragraph": 73.9,
-        "avg_sentence": 52.8,
-        "long_share": 0.333,
-        "max_paragraph": 127,
-        "paragraphs": 15,
-        "sentences": 21
-      },
-      "score": 76,
-      "source": "jpcert",
-      "title": "注意喚起: Movable TypeにおけるOSコマンドインジェクションの脆弱性（CVE-2026-125615）に関する注意喚起 (公開)",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（JPCERT・CVE）",
-        "かんたん版に決まった型の見出し（「自分に関係ある？」）。中身の言葉にするか見出しを消す",
-        "読みやすさ: 文が長い（1文の平均 52.8字・60字超の文が 33% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-01T08:20:07.269894+00:00",
@@ -33476,6 +33416,105 @@
         "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
         "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
         "読みやすさ: 文が長い（1文の平均 71.2字・60字超の文が 80% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-03T05:16:32.075827+00:00",
+      "attempt": 1,
+      "id": "e2a33c065fa4f103",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「対象は製作期間が約5か月」→製作期間から算出した数値ですが、記事内で編集部の計算と明記されていません。",
+        "「公式ヘルプの手順を確認してください」→リンク先の国土交通省の報道発表ページは問い合わせ先を案内していますが、確認手順を説明するヘルプページではありません。"
+      ],
+      "readability": {
+        "avg_paragraph": 68.5,
+        "avg_sentence": 37.1,
+        "long_share": 0.042,
+        "max_paragraph": 109,
+        "paragraphs": 13,
+        "sentences": 24
+      },
+      "score": 88,
+      "source": "mlit-press",
+      "title": "リコールの届出について（三菱 トライトン）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（DF・LC）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-03T05:16:58.800371+00:00",
+      "attempt": 1,
+      "id": "e2a33c065fa4f103",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [
+        "「トライトンは三菱自動車のピックアップトラック」→元記事と確認済み資料には車種の分類が記載されておらず、今回の資料からは確認できません。"
+      ],
+      "readability": {
+        "avg_paragraph": 70.8,
+        "avg_sentence": 38.3,
+        "long_share": 0.042,
+        "max_paragraph": 109,
+        "paragraphs": 13,
+        "sentences": 24
+      },
+      "score": 94,
+      "source": "mlit-press",
+      "title": "リコールの届出について（三菱 トライトン）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（DF・LC）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-03T05:17:48.975122+00:00",
+      "attempt": 1,
+      "id": "662f817379842c5b",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「は4型式で、DAYZは計166,196台」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
+      ],
+      "readability": {
+        "avg_paragraph": 82.6,
+        "avg_sentence": 37.7,
+        "long_share": 0.086,
+        "max_paragraph": 172,
+        "paragraphs": 16,
+        "sentences": 35
+      },
+      "score": null,
+      "source": "mlit-press",
+      "title": "リコールの届出について（三菱 eK 他）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（DAYZ）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-03T05:18:30.000696+00:00",
+      "attempt": 1,
+      "id": "662f817379842c5b",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 83.8,
+        "avg_sentence": 38.3,
+        "long_share": 0.114,
+        "max_paragraph": 172,
+        "paragraphs": 16,
+        "sentences": 35
+      },
+      "score": 100,
+      "source": "mlit-press",
+      "title": "リコールの届出について（三菱 eK 他）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（DAYZ）"
       ]
     }
   ],
