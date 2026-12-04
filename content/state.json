@@ -17464,13 +17464,6 @@
       "slug": "docomo-snow-disaster-support",
       "url": "https://www.docomo.ne.jp/info/news_release/detail/20261123_00_m.html?cid=CRP_INF_news_release_detail_20261123_00_m_from_RSS_news_release"
     },
-    "747c1a174e909ffe": {
-      "at": "2026-11-20T09:35:45.878065+00:00",
-      "model": "gemini-3.5-flash",
-      "reason": "検索急上昇キーワード「柏 対 千葉」に関する記述が資料に存在せず、また元記事の発表内容も官房長官と3県知事の面会・要請受領の事実のみで、具体的に国民や読者の手続き・お金・暮らしに関わる制度や金額等の詳細情報が確認できないため。",
-      "skipped": true,
-      "url": "https://www.kantei.go.jp/jp/pages/20261119choukan_yousei.html"
-    },
     "7500efee6703d509cc21c5eae0369570b42907ca": {
       "at": "2026-11-22T04:21:53.508779+00:00",
       "reason": "trend: 公式の発表で記事にした（phase-free-disaster-prevention）",
@@ -18128,6 +18121,20 @@
       "reason": "trend: 公式の発表で記事にした（soumu-tv-infrastructure-future）",
       "skipped": true,
       "url": "https://japan.cnet.com/article/35255356/"
+    },
+    "7ee1ed9f3b0db14f": {
+      "at": "2026-12-04T09:38:08.393096+00:00",
+      "costUsd": 0.0066,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 98,
+      "section": "public",
+      "slug": "rakuten-sec-leak-report-3",
+      "url": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html"
     },
     "7f0fc59c92edd50a": {
       "at": "2026-12-03T17:05:18.520588+00:00",
@@ -28142,57 +28149,6 @@
   },
   "quality_log": [
     {
-      "accepted": false,
-      "at": "2026-12-03T09:49:53.592868+00:00",
-      "attempt": 1,
-      "id": "cf1b74ae80df8fb6",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「地域包括ケアシステムの深化や関係機関との連携強化に向けた要望が手交されています」→元記事は提言の受領のみを伝えており、提言に盛り込まれた要望の内容は確認できません。",
-        "「高齢化が進む中で医療と介護の連携をどう進めるか、今後の政策議論の土台となる動きです」→医療と介護の連携が提言のテーマであることや、政策議論の土台となることは元記事に記載されていません。"
-      ],
-      "readability": {
-        "avg_paragraph": 120.2,
-        "avg_sentence": 50.1,
-        "long_share": 0.333,
-        "max_paragraph": 228,
-        "paragraphs": 5,
-        "sentences": 12
-      },
-      "score": 72,
-      "source": "kantei",
-      "title": "高市総理は自由民主党・地域包括ケアシステム・介護推進議員連盟による提言を受け取りました",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 50.1字・60字超の文が 33% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 120.2字・最長 228字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-03T09:50:09.234638+00:00",
-      "attempt": 1,
-      "id": "cf1b74ae80df8fb6",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 120.2,
-        "avg_sentence": 50.1,
-        "long_share": 0.333,
-        "max_paragraph": 228,
-        "paragraphs": 5,
-        "sentences": 12
-      },
-      "score": 98,
-      "source": "kantei",
-      "title": "高市総理は自由民主党・地域包括ケアシステム・介護推進議員連盟による提言を受け取りました",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 50.1字・60字超の文が 33% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 120.2字・最長 228字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
       "accepted": true,
       "at": "2026-12-03T09:50:28.511886+00:00",
       "attempt": 0,
@@ -35712,6 +35668,55 @@
       "warnings": [
         "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（FAX・SMS・WAF）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-04T09:37:37.066851+00:00",
+      "attempt": 1,
+      "id": "7ee1ed9f3b0db14f",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「今日やること：ログイン後、セキュリティ設定ページで『パスキー認証』を設定する」→元記事は一時停止の設定場所を示していますが、パスキーの設定場所は示しておらず、画面の場所を補っています。",
+        "「パスキー認証（暗証番号の代わりに端末の認証でログインする方式）」→元記事はパスキーをフィッシング詐欺に強い認証方式と説明するにとどまり、この仕組みの説明は確認できません。"
+      ],
+      "readability": {
+        "avg_paragraph": 79.6,
+        "avg_sentence": 39.8,
+        "long_share": 0.118,
+        "max_paragraph": 142,
+        "paragraphs": 17,
+        "sentences": 34
+      },
+      "score": 89,
+      "source": "fast",
+      "title": "お客様情報漏えいに関する経緯と今後の対応について（第3報）:楽天証券",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（FAX・STG・BCP）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-04T09:38:02.346733+00:00",
+      "attempt": 1,
+      "id": "7ee1ed9f3b0db14f",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 79.6,
+        "avg_sentence": 39.8,
+        "long_share": 0.118,
+        "max_paragraph": 142,
+        "paragraphs": 17,
+        "sentences": 34
+      },
+      "score": 98,
+      "source": "fast",
+      "title": "お客様情報漏えいに関する経緯と今後の対応について（第3報）:楽天証券",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（FAX・STG・BCP）"
       ]
     }
   ],
