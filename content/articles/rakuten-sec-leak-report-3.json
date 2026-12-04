@@ -121,7 +121,8 @@
       6
     ],
     "repaired": false,
-    "repairLater": true
+    "repairLater": true,
+    "laterTriedAt": "2026-12-04T09:51:00+00:00"
   },
   "qualityScore": 98,
   "factSources": [
@@ -175,5 +176,121 @@
     "original": "https://www.rakuten-sec.co.jp/web/shared/images/og-image.gif",
     "at": "2026-12-04T09:38:55+00:00",
     "reused": true
-  }
+  },
+  "insight": [
+    {
+      "text": "楽天証券は11月20日から25日にかけて、本番・テスト環境を含む全システムを再点検したと公表しています。",
+      "source": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html"
+    },
+    {
+      "text": "楽天グループのセキュリティ専門チームと連携し、ダークウェブ等の監視を24時間体制で続けているとしています。",
+      "source": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "楽天証券カスタマーサポートセンター",
+      "url": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html",
+      "source": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html",
+      "howTo": [
+        "ホーム",
+        "お知らせ一覧",
+        "お客様情報漏えいに関する経緯と今後の対応について（第3報）"
+      ],
+      "phone": "0120-862-274（無料）",
+      "hours": "平日8：30～17：00 土日9：00～17：00"
+    },
+    {
+      "name": "パスキー認証（FIDO2）操作ガイド",
+      "url": "https://www.rakuten-sec.co.jp/web/security/passkey/guide/",
+      "source": "https://www.rakuten-sec.co.jp/web/info/info20261117-02.html"
+    },
+    {
+      "name": "取引やサービスの一時的な利用停止",
+      "url": "https://www.rakuten-sec.co.jp/web/security/account_lock/",
+      "source": "https://www.rakuten-sec.co.jp/web/info/info20261117-02.html"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "楽天証券の口座があり、パスキー未設定なら、操作ガイドを見て設定する。",
+      "source": "https://www.rakuten-sec.co.jp/web/info/info20261117-02.html",
+      "steps": [
+        "「パスキー認証（FIDO2）操作ガイド」を開く",
+        "案内を確認してパスキーを設定する"
+      ],
+      "url": "https://www.rakuten-sec.co.jp/web/security/passkey/guide/"
+    },
+    {
+      "action": "しばらく取引や出金をしない人は、ログイン後に一時停止を設定する。",
+      "source": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html",
+      "steps": [
+        "楽天証券にログインする",
+        "「セキュリティ設定ページ」を開く",
+        "取引やサービスの一時的な利用停止を設定する"
+      ],
+      "url": "https://www.rakuten-sec.co.jp/web/security/account_lock/"
+    }
+  ],
+  "cause": {
+    "text": "STG環境の一部で、WAFを経由しないアクセスを遮断する設定が漏れ、APIの脆弱性を突かれました。さらに、例外的にマスキングしていない本番データを使った試験で、社内規定が定める異例申請と保全措置が行われていませんでした。",
+    "status": "stated",
+    "source": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html"
+  },
+  "worries": [
+    {
+      "q": "ログインパスワードや取引暗証番号も漏れたのでしょうか？",
+      "a": "第3報では、ログインパスワードと取引暗証番号の漏えいは確認されていません。また、本件に起因するお客様口座への不正アクセスや不正取引も、現時点で確認されていないとしています。",
+      "source": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html",
+      "action": "心配が続く場合は、ログイン後のセキュリティ設定で取引や出金の一時停止を検討してください。"
+    },
+    {
+      "q": "楽天証券を名乗るメールや電話は、どう見分ければいい？",
+      "a": "楽天証券は、送るメールにURLを記載せず、電話で個人情報やログイン情報を尋ねることもないと案内しています。不審なメール、SMS、電話、郵送物に注意するよう呼びかけています。",
+      "source": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html",
+      "action": "不審な連絡のURLを開いたり情報を入力・回答したりせず、心配ならカスタマーサポートセンターへ相談してください。"
+    },
+    {
+      "q": "楽天証券の口座を持っていなくても対象になりますか？",
+      "a": "第2報では、約441万件の個人情報のうち約119万件が口座未開設の人の情報とされています。ログインIDなどだけの漏えいは別に約1,198万口座と公表されています。",
+      "source": "https://www.rakuten-sec.co.jp/web/info/info20261124-04.html",
+      "action": "口座の有無にかかわらず、楽天証券を名乗る不審な連絡ではURLを開かず、個人情報を入力・回答しないでください。",
+      "actionSource": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html"
+    },
+    {
+      "q": "預り資産に被害が出たら、補償してもらえるのでしょうか？",
+      "a": "楽天証券は、本件に起因して預り資産に被害が発生した場合、お客様ごとの事情に応じた被害補償を真摯に検討するとしています。",
+      "source": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html",
+      "action": "預り資産に被害がある場合は、楽天証券カスタマーサポートセンターへ状況を相談してください。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "パスキーは今設定したほうがいい？",
+      "situation": "楽天証券口座があり、未設定",
+      "recommend": "案内に沿って設定する",
+      "reason": "楽天証券はフィッシング詐欺などへの耐性が高い「パスキー認証」によるログインの必須化を進め、未設定の人に設定を求めています。ログイン時の対策で、漏えいした個人情報そのものを取り消す手続きではありません。",
+      "source": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html"
+    },
+    {
+      "question": "取引や出金を一時停止したほうがいい？",
+      "situation": "しばらく取引や出金をしない",
+      "recommend": "一時停止の設定を検討する",
+      "reason": "ログイン後のセキュリティ設定ページで、取引や出金などの一時停止を自分で設定できます。取引・出金を一時的に止める選択肢ですが、漏えいした情報を取り戻すものではありません。",
+      "source": "https://www.rakuten-sec.co.jp/smartphone/info/info20261204-02.html"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "全システムの再点検と24時間監視",
+    "cause": "設定漏れと異例申請の不備",
+    "steps": "パスキー設定と一時停止を確認",
+    "desk": "楽天証券への相談先",
+    "worries": "口座や不審な連絡、補償はどうなる？",
+    "guide": "パスキー設定や一時停止を選ぶ目安"
+  },
+  "todayActions": [
+    "楽天証券の口座があり、パスキー未設定なら、操作ガイドを見て設定する。",
+    "しばらく取引や出金をしない人は、ログイン後に一時停止を設定する。"
+  ],
+  "depthAt": "2026-12-04T09:50:59+00:00"
 }
