@@ -83,9 +83,8 @@
     }
   ],
   "todayActions": [
-    "AOKIまたはORIHICAのオンラインショップに登録しているか、自分の会員情報を確認する",
-    "AOKI・ORIHICAを名乗る不審なメールや電話が来たら、本文のリンクを開かず公式サイトで確かめる",
-    "AOKIホールディングスの続報で、対象件数や会員への連絡方法を確かめる"
+    "AOKIまたはORIHICAのショップ会員か確認し、登録情報が対象項目に含まれるか見ます。",
+    "AOKIやORIHICAを名乗るメール・SMSは、本文のリンクを使わず公式サイトで確かめます。"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -121,7 +120,8 @@
       1
     ],
     "repaired": false,
-    "repairLater": true
+    "repairLater": true,
+    "laterTriedAt": "2026-12-04T06:30:05+00:00"
   },
   "qualityScore": 100,
   "late": true,
@@ -160,5 +160,74 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/aoki-orihica-online-shop-data-leak-figure-f9d27841.jpg"
-  }
+  },
+  "insight": [
+    {
+      "text": "発表に載った電話番号は広報室の「マスコミ各社からのお問い合わせ先」です。受付は平日9時30分～18時30分で、利用者向け窓口とは区別が必要です。",
+      "source": "https://ir.aoki-hd.co.jp/ja/news/news/auto_20261202590494/pdfFile.pdf"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "AOKIまたはORIHICAのショップ会員か確認し、登録情報が対象項目に含まれるか見ます。",
+      "source": "https://ir.aoki-hd.co.jp/ja/news/news/auto_20261202590494/pdfFile.pdf",
+      "steps": [
+        "AOKIまたはORIHICA公式オンラインショップを自分で開く",
+        "会員登録の有無を確認する",
+        "登録があれば発表の対象情報一覧を確認する"
+      ]
+    },
+    {
+      "action": "AOKIやORIHICAを名乗るメール・SMSは、本文のリンクを使わず公式サイトで確かめます。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "steps": [
+        "メールやSMS内のリンクはクリックしない",
+        "ブックマークや公式アプリから正しいサイトに接続する"
+      ]
+    }
+  ],
+  "cause": {
+    "text": "AOKI及びORIHICA公式オンラインショップに導入されているアクル社提供のシステムが、第三者から不正アクセスを受けました。アクル社は侵入口を遮断する措置を取り、原因と影響範囲の調査を続けています。",
+    "status": "investigating",
+    "source": "https://ir.aoki-hd.co.jp/ja/news/news/auto_20261202590494/pdfFile.pdf"
+  },
+  "worries": [
+    {
+      "q": "今回の件でクレジットカード情報も漏れた可能性がある？",
+      "a": "AOKIホールディングスは、クレジットカード情報は漏えいの可能性がある個人情報に含まれていないことを確認したと発表しています。",
+      "source": "https://ir.aoki-hd.co.jp/ja/news/news/auto_20261202590494/pdfFile.pdf",
+      "action": "発表の対象情報一覧を確認し、カード情報が対象外と記載されていることを確かめます。"
+    },
+    {
+      "q": "情報が外部に持ち出されたことは、もう確認されたの？",
+      "a": "発表時点では、お客様情報が外部に持ち出された事実や痕跡は確認されていません。一方で漏えいを完全に否定できないため、調査が続いています。",
+      "source": "https://ir.aoki-hd.co.jp/ja/news/news/auto_20261202590494/pdfFile.pdf",
+      "action": "AOKIホールディングスの発表を確認し、調査結果や対象件数の続報を確かめます。"
+    },
+    {
+      "q": "AOKIを名乗るメールは、送信元を見れば本物か分かる？",
+      "a": "メールは送信元名称や送信元メールアドレスを変更して実在の企業になりすませるため、それらの表示だけで真偽を判断するのは困難です。偽サイトへ誘導し、情報を盗む手口もあります。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "メールやSMSのリンクは開かず、ブックマークや公式アプリから正しいサイトに接続します。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "不審なメールのリンクを開いて確認する？",
+      "situation": "AOKIやORIHICAを名乗る連絡が届いた",
+      "recommend": "リンクは開かず公式サイトで確かめる",
+      "reason": "メール等のリンクは偽装されることがあり、送信元名称やメールアドレスだけで真偽を判断するのも困難です。ブックマークや公式アプリから正しいサイトに接続できます。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "general": true
+    }
+  ],
+  "depthHeadings": {
+    "insight": "発表の電話番号は利用者窓口ではない",
+    "cause": "不正アクセスの侵入口と調査状況",
+    "steps": "会員登録と不審な連絡を確認",
+    "worries": "カード情報や不審な連絡が心配",
+    "guide": "不審なメールのリンクを開くか迷ったら"
+  },
+  "depthAt": "2026-12-04T06:29:44+00:00"
 }

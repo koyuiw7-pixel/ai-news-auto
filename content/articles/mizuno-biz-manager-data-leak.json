@@ -73,9 +73,8 @@
     }
   ],
   "todayActions": [
-    "日環アリーナ栃木か香陵アリーナに登録した人は、ミズノからの個別連絡が届くか確認する",
-    "ミズノや施設を名乗る返金や契約確認のメール・SMSは、URLを開かず返信もしない",
-    "不審な連絡が届いたら、ミズノのお問い合わせフォームに相談する"
+    "対象施設の利用者は、ミズノのお知らせで個別連絡や追加発表を確認する",
+    "不審なメール・SMS・電話を受けた人は、ミズノのフォームから相談する"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -143,5 +142,87 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/mizuno-biz-manager-data-leak-figure-25396772.jpg"
-  }
+  },
+  "officialDesk": [
+    {
+      "name": "お問い合わせフォーム",
+      "url": "https://mqhb.f.msgs.jp/webapp/form/22736_mqhb_7/index.do?_fsi=OLuLQP3B",
+      "source": "https://corp.mizuno.com/jp/news/20261127",
+      "howTo": [
+        "本件に関するお問い合わせ",
+        "お問い合わせフォーム"
+      ]
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "対象施設の利用者は、ミズノのお知らせで個別連絡や追加発表を確認する",
+      "source": "https://corp.mizuno.com/jp/news/20261127",
+      "steps": [
+        "ミズノホームページの「お知らせ」を開く",
+        "「BIZ MANAGER」への不正アクセスに関するお知らせを確認する"
+      ],
+      "url": "https://corp.mizuno.com/jp/news"
+    },
+    {
+      "action": "不審なメール・SMS・電話を受けた人は、ミズノのフォームから相談する",
+      "source": "https://corp.mizuno.com/jp/news/20261127",
+      "steps": [
+        "ミズノの「お問い合わせフォーム」を開く",
+        "受けた連絡について問い合わせる"
+      ],
+      "url": "https://mqhb.f.msgs.jp/webapp/form/22736_mqhb_7/index.do?_fsi=OLuLQP3B"
+    }
+  ],
+  "cause": {
+    "text": "2026年11月25日、第三者が「BIZ MANAGER」の管理画面に不正にログインし、会員情報の閲覧とCSVファイルのダウンロードを行いました。ミズノは不正アクセスの原因と影響範囲を調査中です。",
+    "status": "investigating",
+    "source": "https://corp.mizuno.com/jp/news/20261127"
+  },
+  "worries": [
+    {
+      "q": "クレジットカード番号やセキュリティコードも漏れた？",
+      "a": "ミズノは、「BIZ MANAGER」ではクレジットカード番号やセキュリティコードなどの決済情報を保有しておらず、今回の情報漏えいには含まれていないとしています。",
+      "source": "https://corp.mizuno.com/jp/news/20261127",
+      "action": "心当たりのないメールやSMSに決済情報を入力せず、疑問があればミズノの窓口に相談してください。"
+    },
+    {
+      "q": "保護者の名前や学校名も漏えいの対象になった？",
+      "a": "ミズノの発表では、登録状況に応じて保護者氏名や学校名が流出した情報に含まれます。対象は日環アリーナ栃木と香陵アリーナに会員情報を登録していた人です。",
+      "source": "https://corp.mizuno.com/jp/news/20261127",
+      "action": "対象施設の利用者は、ミズノからの個別連絡と公式のお知らせを確認してください。"
+    },
+    {
+      "q": "不審な連絡にIDやパスワードを入力したらどうする？",
+      "a": "警察庁は、フィッシングサイトなどに普段使うIDやパスワードを入力した場合、それらを利用している全サービスで速やかに変更するよう案内しています。被害に遭ったサービスの提供会社への相談も案内しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "入力したIDやパスワードを使っているすべてのサービスで、速やかに変更してください。",
+      "general": true
+    },
+    {
+      "q": "送信元にミズノと表示されていれば本物と考えていい？",
+      "a": "警察庁によると、メールは送信元の名称やメールアドレスを変更し、実在する企業などになりすますことができます。表示された送信元だけで真偽を判断するのは困難です。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "メール内のリンクは開かず、ミズノのお知らせを公式ページから確認してください。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "IDやパスワードを入力してしまったら？",
+      "situation": "不審なメールなどのリンク先で入力した",
+      "recommend": "使っている全サービスで速やかに変更する",
+      "reason": "警察庁は、フィッシングサイトなどに普段使うIDやパスワードを入力した場合、それらを利用している全サービスで速やかに変更するよう案内しています。被害に遭ったサービスがあれば、その提供会社への相談も案内しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "general": true
+    }
+  ],
+  "depthHeadings": {
+    "cause": "不正ログインの原因は調査中",
+    "steps": "公式情報の確認と相談先",
+    "desk": "不審な連絡の相談先",
+    "worries": "カードや家族の情報は大丈夫？",
+    "guide": "入力したIDやパスワードの対応"
+  },
+  "depthAt": "2026-12-04T06:30:05+00:00"
 }
