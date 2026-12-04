@@ -11848,6 +11848,20 @@
       "skipped": true,
       "url": "https://www.apple.com/jp/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/"
     },
+    "27ff418f1d402773": {
+      "at": "2026-12-04T02:25:40.239597+00:00",
+      "costUsd": 0.0042,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 99,
+      "section": "public",
+      "slug": "daiso-bessyu-system-data-leak",
+      "url": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf"
+    },
     "280776c925ce3714d85d43393e304fdf8d0db744": {
       "at": "2026-11-22T16:33:33.932879+00:00",
       "model": "gemini-3.5-flash",
@@ -27990,54 +28004,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-12-02T22:38:56.444659+00:00",
-      "attempt": 1,
-      "id": "bd964bb5cfea86fa",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [
-        "「メールのアカウント1つが不正にログインされました」→ 元記事は第三者が不正にログインしたとみられるとしており、確定した事実のように書いています。"
-      ],
-      "readability": {
-        "avg_paragraph": 53.5,
-        "avg_sentence": 32.7,
-        "long_share": 0.0,
-        "max_paragraph": 95,
-        "paragraphs": 11,
-        "sentences": 18
-      },
-      "score": 96,
-      "source": "fast",
-      "title": "宮崎三菱自動車販売の情報流出に関するお知らせ",
-      "warnings": [
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-02T23:14:01.668376+00:00",
-      "attempt": 1,
-      "id": "ac1594076fccb5cb",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 66.6,
-        "avg_sentence": 39.2,
-        "long_share": 0.059,
-        "max_paragraph": 123,
-        "paragraphs": 10,
-        "sentences": 17
-      },
-      "score": 100,
-      "source": "fast",
-      "title": "サーバご登録情報の流出の可能性に関するお詫びとお知らせ",
-      "warnings": [
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す"
-      ]
-    },
-    {
       "accepted": false,
       "at": "2026-12-02T23:14:58.667419+00:00",
       "attempt": 1,
@@ -35585,6 +35551,56 @@
         "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
         "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（SUV）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-04T02:25:06.937294+00:00",
+      "attempt": 1,
+      "id": "27ff418f1d402773",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 91.2,
+        "avg_sentence": 45.6,
+        "long_share": 0.083,
+        "max_paragraph": 208,
+        "paragraphs": 12,
+        "sentences": 24
+      },
+      "score": 99,
+      "source": "fast",
+      "title": "店舗別注システムへの不正アクセスによる個人情報漏洩のお詫びとお知らせ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（DAISO・SMS・IPA）",
+        "読みやすさ: 文が長い（1文の平均 45.6字・60字超の文が 8% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-04T02:25:29.875717+00:00",
+      "attempt": 0,
+      "id": "27ff418f1d402773",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「対象の人には12月4日から順次連絡が届き」および「対象の人には12月4日から順次、SMS、電話、メールで連絡が届きます」→個別連絡が難しい人には公式ホームページ・店頭掲示で案内するとされており、対象者全員に個別の連絡が届くように読めます。; 「対象は2021年"
+      ],
+      "readability": {
+        "avg_paragraph": 91.2,
+        "avg_sentence": 45.6,
+        "long_share": 0.083,
+        "max_paragraph": 208,
+        "paragraphs": 12,
+        "sentences": 24
+      },
+      "score": 99,
+      "source": "fast",
+      "title": "店舗別注システムへの不正アクセスによる個人情報漏洩のお詫びとお知らせ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（DAISO・SMS・IPA）",
+        "読みやすさ: 文が長い（1文の平均 45.6字・60字超の文が 8% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
