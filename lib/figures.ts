@@ -25,7 +25,7 @@ const plain = (html: string) =>
     .replace(/[\s「」『』、。・:：]/g, "");
 
 export function usableFigures(figures: ArticleFigure[] | undefined): ArticleFigure[] {
-  return (figures ?? []).filter((f) => f && typeof f.src === "string" && OK_SRC.test(f.src)).slice(0, 6);
+  return (figures ?? []).filter((f) => f && typeof f.src === "string" && OK_SRC.test(f.src)).slice(0, 12);
 }
 
 export function figureHtml(fig: ArticleFigure, title: string): string {
