@@ -14770,6 +14770,21 @@
       "skipped": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/78fb28d443afcc0826ec0abdc2d3a6c8e5c83d174fe338d74b4afe4bce7df65a"
     },
+    "52338898dfd167c4": {
+      "at": "2026-12-04T06:34:03.820328+00:00",
+      "axisPass": true,
+      "costUsd": 0.0063,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 93,
+      "section": "public",
+      "slug": "autobacs-autostyle-data-leak",
+      "url": "https://www.autobacs.co.jp/ja/news/news-202612041000.html"
+    },
     "524adee02c6d3ad1": {
       "at": "2026-12-01T15:54:37.068935+00:00",
       "reason": "prefilter: 扱わない話題（事件・ゴシップ・選挙・医療効果・噂）",
@@ -28022,56 +28037,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-12-03T06:09:56.736638+00:00",
-      "attempt": 1,
-      "id": "21683adb804da7c3",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 107.2,
-        "avg_sentence": 48.0,
-        "long_share": 0.276,
-        "max_paragraph": 196,
-        "paragraphs": 13,
-        "sentences": 29
-      },
-      "score": 99,
-      "source": "rakuten",
-      "title": "「楽天ラクマ」、主要フリマアプリにおける顧客満足度調査において5つの項目で1位を獲得",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（SALE）",
-        "読みやすさ: 文が長い（1文の平均 48.0字・60字超の文が 28% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-03T06:10:14.220785+00:00",
-      "attempt": 0,
-      "id": "21683adb804da7c3",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「楽天グループは…特別賞を受賞した」→元記事では「楽天ラクマ」が受賞したと記載しており、受賞主体が異なります。"
-      ],
-      "readability": {
-        "avg_paragraph": 107.2,
-        "avg_sentence": 48.0,
-        "long_share": 0.276,
-        "max_paragraph": 196,
-        "paragraphs": 13,
-        "sentences": 29
-      },
-      "score": 99,
-      "source": "rakuten",
-      "title": "「楽天ラクマ」、主要フリマアプリにおける顧客満足度調査において5つの項目で1位を獲得",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（SALE）",
-        "読みやすさ: 文が長い（1文の平均 48.0字・60字超の文が 28% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
       "accepted": false,
       "at": "2026-12-03T06:26:15.771780+00:00",
       "attempt": 1,
@@ -35579,6 +35544,62 @@
       "score": 97,
       "source": "jnet21",
       "title": "物価高騰の影響を受ける中小企業・小規模事業者等に最大20万円を支援"
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-04T06:33:34.094549+00:00",
+      "attempt": 1,
+      "id": "52338898dfd167c4",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "タイトル「不審メールは開かず削除」→元記事が求めているのは本文中のURLへのアクセスや返信を避けて削除することで、メール自体を開かないよう求めたとは書かれていません。",
+        "「オートスタイルは、オートバックスのカー用品などを買えるネット通販サイト」→元記事はECサイトであることのみを説明しており、販売商品については確認できません。",
+        "「パスワードを尋ねる連絡は偽物です」→元記事が述べているのは、オートバックスがメールや電話でパスワード等を尋ねることはないという点で、すべての連絡を偽物と断定してはいません。"
+      ],
+      "readability": {
+        "avg_paragraph": 74.3,
+        "avg_sentence": 37.1,
+        "long_share": 0.059,
+        "max_paragraph": 240,
+        "paragraphs": 17,
+        "sentences": 34
+      },
+      "score": 86,
+      "source": "fast",
+      "title": "オートバックスの情報流出に関するお知らせ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（EC・SMS・KARTE）",
+        "読みやすさ: 段落が長い（平均 74.3字・最長 240字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-04T06:33:57.933480+00:00",
+      "attempt": 1,
+      "id": "52338898dfd167c4",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [
+        "タイトル「会員38,510名の情報」→元記事は対象を「最大38,510名」としており、タイトルだけでは上限ではなく確定人数のように読めます。",
+        "「自分で退会していなければ、退会の処理は行われていません」→元記事は退会処理が実施された事実は「確認されていない」としており、処理されていないと断定するのは強すぎます。"
+      ],
+      "readability": {
+        "avg_paragraph": 73.9,
+        "avg_sentence": 37.0,
+        "long_share": 0.059,
+        "max_paragraph": 240,
+        "paragraphs": 17,
+        "sentences": 34
+      },
+      "score": 93,
+      "source": "fast",
+      "title": "オートバックスの情報流出に関するお知らせ",
+      "warnings": [
+        "見出しが50字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（EC・SMS・KARTE）",
+        "読みやすさ: 段落が長い（平均 73.9字・最長 240字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
     }
   ],
   "short_text_retry": {
