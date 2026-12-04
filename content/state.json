@@ -731,6 +731,7 @@
     "1d0822699827cb53863ac030c922761fb7c74fa9": 2,
     "1d1512b3165e55918e7450dd7d18b51994668def": 2,
     "1d221644cde0ce508fd12b5b5863bcff45bc968f": 2,
+    "1d2502ccdb7064e42800be65fb2d047908ca12ef": 1,
     "1d410099d7b84a37afd1de780d2c15bd4e4d7d17": 2,
     "1d417c43cf51b70339af66d8581a02290d0cc9ad": 2,
     "1d4207c477dc134a4046dd5efb3593fda4b3a95a": 2,
@@ -3189,7 +3190,7 @@
     "8b55fa624872288289b93804720e4b104c1a9824": 2,
     "8b744af4535f9fad28f8158efa6ef9c5f61662be": 2,
     "8b996aa2b0cdadfb5a8faad295cd810dfa690ed1": 2,
-    "8b9a188849ffd9c4a445bae4f6413cadfaebda6e": 1,
+    "8b9a188849ffd9c4a445bae4f6413cadfaebda6e": 2,
     "8ba64b645b96ef806a4c243614380f08ff828566": 2,
     "8bbf0aa60d77b1900ef4ef2dab4f6d178a5671d9": 2,
     "8bca4fa0634561d1a3e6a68bda2a248caa77ed44": 2,
@@ -3513,6 +3514,7 @@
     "991675bada032317ae9d642851666561a1b91e47": 2,
     "991b4616a88e69dbc174395c65966188bfc632a1": 2,
     "9927a2a15db09f295300180656c9eb6886017314": 2,
+    "992bd63fe44b094fbf114f2a67a1e3afccf623b5": 1,
     "993ac8b30db4b931ab9ecca7955b837000d2f911": 2,
     "993dca240344589c8f31de6fbf3a550b325f2aef": 1,
     "9944efe9d9876e87bcd5e25945b598afb64538f6": 2,
@@ -5814,6 +5816,14 @@
       "title": "【挨拶】植田総裁「最近の金融経済情勢と金融政策運営」（名古屋）",
       "tries": 1,
       "url": "http://www.boj.or.jp/about/press/koen_2026/ko261130a.htm"
+    },
+    "15996707f463a16b": {
+      "first": "2026-12-04T02:55:42.633614+00:00",
+      "next": "2026-12-04T05:55:42.633614+00:00",
+      "reason": "「サイソクの見方」の章が無い・足りない（自動で足しても事実確認で残らなかった）: 「サイソクの見方」の章に読者の判断の目安が無い（「〜ならA、〜ならB」の形で、確かめる・申し込む・待つ・見送るを書く）",
+      "title": "物価高騰の影響を受ける中小企業・小規模事業者等に最大20万円を支援",
+      "tries": 1,
+      "url": "https://j-net21.smrj.go.jp/news/bt5puv0000013tsm.html"
     },
     "1a6a69ef0d718603": {
       "first": "2026-12-02T16:16:03.531215+00:00",
@@ -11543,19 +11553,6 @@
       "reason": "dedupe: 見出しが類似（0.92）: マネックス証券口座とはじめてのdアカウント連携でポイントがザクザクたまる新たな施",
       "skipped": true,
       "url": "https://www.docomo.ne.jp/binary/pdf/info/news_release/docomofg/20261201101000_2.pdf"
-    },
-    "235d79472336bbb0": {
-      "at": "2026-11-20T02:48:58.675789+00:00",
-      "costUsd": 0.054,
-      "foreignAi": true,
-      "intent": "breaking",
-      "major": true,
-      "mix": "other",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 100,
-      "section": "ai",
-      "slug": "windows-rdma-usb4-local-ai",
-      "url": "https://techcommunity.microsoft.com/blog/microsoftusbblog/introducing-rdma-over-usb4%C2%AE-on-windows-run-larger-local-ai-models-across-pcs/4574602"
     },
     "2367706aacc64722": {
       "at": "2026-11-28T07:35:29.096010+00:00",
@@ -27988,74 +27985,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-03T00:35:57.211512+00:00",
-      "attempt": 0,
-      "id": "c45815f266210a35",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 68.8,
-        "avg_sentence": 33.5,
-        "long_share": 0.077,
-        "max_paragraph": 107,
-        "paragraphs": 19,
-        "sentences": 39
-      },
-      "score": 100,
-      "source": "maff",
-      "title": "「農林水産省自然災害対策本部」の開催について"
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-03T00:53:55.661257+00:00",
-      "attempt": 1,
-      "id": "67c7302fca87cc82",
-      "kind": "broad",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「## 額面100万円」、「された元本額)なら年額は3万4,420円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 100.9,
-        "avg_sentence": 44.4,
-        "long_share": 0.16,
-        "max_paragraph": 216,
-        "paragraphs": 11,
-        "sentences": 25
-      },
-      "score": null,
-      "source": "mof",
-      "title": "第555回日本高速道路保有・債務返済機構債券（ソーシャルボンド）に対する政府保証の付与"
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-03T00:55:13.763333+00:00",
-      "attempt": 1,
-      "id": "0e4c1b184b9e3916",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [
-        "「国・都・区市町村などの職員が現地参加できる」→現地参加の対象者として元記事が挙げているのは都内区市町村・東京都・GovTech東京・政策連携団体などの職員で、国の職員は含まれていません。"
-      ],
-      "readability": {
-        "avg_paragraph": 74.9,
-        "avg_sentence": 37.5,
-        "long_share": 0.115,
-        "max_paragraph": 107,
-        "paragraphs": 13,
-        "sentences": 26
-      },
-      "score": 90,
-      "source": "tokyo-metro",
-      "title": "国・都・区市町村の各部署がつながる「Tokyo DX／AX Connect Day 2026」の詳細を発表！",
-      "warnings": [
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（AX）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-03T00:55:29.777094+00:00",
       "attempt": 1,
       "id": "0e4c1b184b9e3916",
@@ -35582,6 +35511,83 @@
         "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
         "見出しが49字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（NY・EP・MA）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-04T02:54:25.736011+00:00",
+      "attempt": 1,
+      "id": "15996707f463a16b",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [
+        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「の計算例:直近の仕入高が300万円」、「円×0.065×0.5=9万7,500円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
+      ],
+      "readability": {
+        "avg_paragraph": 151.2,
+        "avg_sentence": 71.2,
+        "long_share": 0.706,
+        "max_paragraph": 251,
+        "paragraphs": 8,
+        "sentences": 17
+      },
+      "score": null,
+      "source": "jnet21",
+      "title": "物価高騰の影響を受ける中小企業・小規模事業者等に最大20万円を支援",
+      "warnings": [
+        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "要点の1つ目がリードの文の写し。一番のニュースを、リードとは違う言い方で書く",
+        "読みやすさ: 文が長い（1文の平均 71.2字・60字超の文が 71% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-04T02:55:23.602378+00:00",
+      "attempt": 1,
+      "id": "15996707f463a16b",
+      "kind": "broad",
+      "model": "strike:本文 1 文",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 150.3,
+        "avg_sentence": 70.1,
+        "long_share": 0.667,
+        "max_paragraph": 251,
+        "paragraphs": 7,
+        "sentences": 15
+      },
+      "score": 100,
+      "source": "jnet21",
+      "title": "物価高騰の影響を受ける中小企業・小規模事業者等に最大20万円を支援",
+      "warnings": [
+        "見出しが77字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "title の長さ（76字 / 目安 18〜64字）",
+        "要点の1つ目がリードの文の写し。一番のニュースを、リードとは違う言い方で書く"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-04T02:55:42.633317+00:00",
+      "attempt": 0,
+      "id": "15996707f463a16b",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 72.2,
+        "avg_sentence": 37.4,
+        "long_share": 0.074,
+        "max_paragraph": 102,
+        "paragraphs": 14,
+        "sentences": 27
+      },
+      "score": 98,
+      "source": "jnet21",
+      "title": "物価高騰の影響を受ける中小企業・小規模事業者等に最大20万円を支援",
+      "warnings": [
+        "見出しが77字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "title の長さ（76字 / 目安 18〜64字）",
+        "要点の1つ目がリードの文の写し。一番のニュースを、リードとは違う言い方で書く"
       ]
     }
   ],
