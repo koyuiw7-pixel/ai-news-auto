@@ -1,26 +1,30 @@
 {
- "checkedAt": "2026-12-04T14:53:21+09:00",
+ "checkedAt": "2026-12-04T23:43:19+09:00",
  "ok": false,
  "alerts": [
   {
+   "kind": "no_article",
+   "message": "新しい記事が 202 分出ていません（最後の記事 12/04 20:20・基準 90 分）"
+  },
+  {
    "kind": "tests_failed",
-   "message": "main のテスト（All tests） の最新の回が失敗しています（12/03 21:27 開始・failure）: https://github.com/koyuiw7-pixel/ai-news-auto/actions/runs/47105842706"
+   "message": "main のテスト（All tests） の最新の回が失敗しています（12/04 15:45 開始・failure）: https://github.com/koyuiw7-pixel/ai-news-auto/actions/runs/47283765085"
   },
   {
    "kind": "sns_missed_threads",
-   "message": "threads の枠 12:15・13:45 を30分以上過ぎても投稿がありません"
+   "message": "threads の枠 20:45・21:45・22:45 を30分以上過ぎても投稿がありません"
   },
   {
    "kind": "sns_missed_bluesky",
-   "message": "bluesky の枠 12:15・13:45 を30分以上過ぎても投稿がありません"
+   "message": "bluesky の枠 20:45・21:45・22:45 を30分以上過ぎても投稿がありません"
   },
   {
    "kind": "sns_missed_x",
-   "message": "x の枠 12:30・13:45 を30分以上過ぎても投稿がありません"
+   "message": "x の枠 21:30・22:15・23:00 を30分以上過ぎても投稿がありません"
   },
   {
    "kind": "sns_missed_facebook",
-   "message": "facebook の枠 12:30・13:45 を30分以上過ぎても投稿がありません"
+   "message": "facebook の枠 21:30・22:15・23:00 を30分以上過ぎても投稿がありません"
   }
  ],
  "log": [
@@ -1483,6 +1487,25 @@
     "bluesky の枠 12:15・13:45 を30分以上過ぎても投稿がありません",
     "x の枠 12:30・13:45 を30分以上過ぎても投稿がありません",
     "facebook の枠 12:30・13:45 を30分以上過ぎても投稿がありません"
+   ]
+  },
+  {
+   "at": "2026-12-04T23:43:19+09:00",
+   "kinds": [
+    "no_article",
+    "sns_missed_bluesky",
+    "sns_missed_facebook",
+    "sns_missed_threads",
+    "sns_missed_x",
+    "tests_failed"
+   ],
+   "messages": [
+    "新しい記事が 202 分出ていません（最後の記事 12/04 20:20・基準 90 分）",
+    "main のテスト（All tests） の最新の回が失敗しています（12/04 15:45 開始・failure）: https://github.com/koyuiw7-pixel/ai-news-auto/actions/runs/47283765085",
+    "threads の枠 20:45・21:45・22:45 を30分以上過ぎても投稿がありません",
+    "bluesky の枠 20:45・21:45・22:45 を30分以上過ぎても投稿がありません",
+    "x の枠 21:30・22:15・23:00 を30分以上過ぎても投稿がありません",
+    "facebook の枠 21:30・22:15・23:00 を30分以上過ぎても投稿がありません"
    ]
   }
  ]
