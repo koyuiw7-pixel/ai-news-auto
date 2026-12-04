@@ -2282,7 +2282,7 @@
     "5fad11976397de40ddc38d670f467fcfadd33ced": 2,
     "5faf92532e6c6701983d8f8225b3054d4cc4bb54": 2,
     "5fb8ad5aaed56b458b21564d682cb9ff7b61a807": 2,
-    "5fbc95a78386f99a034b13a8dba30688f304d3df": 1,
+    "5fbc95a78386f99a034b13a8dba30688f304d3df": 3,
     "5fc6be7dc30a36fd19f9fb6c7863537db0727bcb": 2,
     "5fc8cdd6561b905bbf8a8b80965e3a1044ca2852": 2,
     "5fce9e686c1b62b7fdd6592e4386f5767e8e8bd7": 2,
@@ -6199,6 +6199,7 @@
     "a00731a71bfd8acb": "2026-12-02T15:41:14.122343+00:00",
     "a0d4c32af28954a0": "2026-12-04T07:30:56.564036+00:00",
     "b0fc69f1d02bcb2d": "2026-12-02T16:45:08.637072+00:00",
+    "bd2eedaacb1342df": "2026-12-04T17:41:00.149969+00:00",
     "c1f54045ad379f19": "2026-12-01T03:06:56.001394+00:00",
     "c94f47382b8fdccb": "2026-12-01T08:18:50.101378+00:00",
     "d23a041ffe088714": "2026-12-01T05:51:56.683946+00:00",
@@ -9990,12 +9991,6 @@
       "reason": "trend: 公式の発表で記事にした（hachinohe-vs-niigata-j2-preview-sec19）",
       "skipped": true,
       "url": "https://sports.yahoo.co.jp/official/detail/2026112300058-spnaviow"
-    },
-    "088402b21ee38e3b733c34474257604be89e7233": {
-      "at": "2026-11-20T17:42:12.865351+00:00",
-      "reason": "trend: 扱わない話題: 事件・被害者（関連報道1/2本に「拘束」）",
-      "skipped": true,
-      "url": "https://news.yahoo.co.jp/articles/e419ac39aaee2af3507f012eb66a83790237c565"
     },
     "089844061e017c99": {
       "at": "2026-12-03T17:05:18.570819+00:00",
@@ -20344,13 +20339,6 @@
       "slug": "consumer-affairs-agency-csf-updates",
       "url": "https://www.caa.go.jp/notice/entry/048248/"
     },
-    "a1626b781ba14e53": {
-      "at": "2026-11-20T17:44:18.559533+00:00",
-      "model": "gemini-3.5-flash",
-      "reason": "イベントの参加者募集だけのお知らせであるため（「スマートターミナル技術フォーラム2026」の開催案内および現地・オンライン参加者の募集）。",
-      "skipped": true,
-      "url": "http://www.mlit.go.jp/report/press/port02_hh_000240.html"
-    },
     "a164a3e2265ae6a4": {
       "at": "2026-12-02T05:51:32.923855+00:00",
       "costUsd": 0.0491,
@@ -22084,12 +22072,6 @@
       "skipped": true,
       "url": "https://news.yahoo.co.jp/articles/58c3ddd242f29708927ab5ea6a18fc32f95253cf"
     },
-    "bc954c7b3b9d27ed58f1127e8553b278525c5c9c": {
-      "at": "2026-11-20T17:42:27.145857+00:00",
-      "reason": "trend: 重複: 報道の見出しと同じ話題の記事がある（同じ出典URL）",
-      "skipped": true,
-      "url": "https://www.sanga-fc.jp/news/detail/22147"
-    },
     "bcbcba5c6f0d7142": {
       "at": "2026-11-23T10:24:38.431370+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（を掲載しました）",
@@ -22147,12 +22129,6 @@
       "section": "tech-gadget",
       "slug": "au-pay-app-store-ponta-2026",
       "url": "https://www.au.com/information/topic/auwallet/2026-037/"
-    },
-    "bd2eedaacb1342df": {
-      "at": "2026-12-04T17:24:57.701380+00:00",
-      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
-      "skipped": true,
-      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120408"
     },
     "bd35d459c4ee0548c5556f39e938cb1f5103e466": {
       "at": "2026-12-04T02:22:05.761646+00:00",
@@ -22992,6 +22968,17 @@
       "reason": "prefilter: 価値の薄いお知らせ（周年）",
       "skipped": true,
       "url": "https://jr-central.co.jp/news/release/nws000001_00672.html"
+    },
+    "c75f02d569744d26": {
+      "at": "2026-12-04T17:44:49.672812+00:00",
+      "costUsd": 0.0124,
+      "intent": "neutral",
+      "mix": "other",
+      "model": "gemini-3.5-flash",
+      "score": 100,
+      "section": "business",
+      "slug": "mlit-small-concession-seminar-2026",
+      "url": "http://www.mlit.go.jp/report/press/sogo21_hh_000315.html"
     },
     "c794660dc50f3523": {
       "at": "2026-12-03T16:30:50.241840+00:00",
@@ -28324,82 +28311,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-03T17:28:48.014171+00:00",
-      "attempt": 1,
-      "id": "fd734c65c7990b58",
-      "kind": "ai",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [
-        "題名で料金・価格を約束しているのに、本文に金額（円・ドル・無料など）が無い。元記事の金額を書くか、題名から料金の話を外す"
-      ],
-      "readability": {
-        "avg_paragraph": 82.9,
-        "avg_sentence": 41.4,
-        "long_share": 0.079,
-        "max_paragraph": 153,
-        "paragraphs": 19,
-        "sentences": 38
-      },
-      "score": null,
-      "source": "google-cloud-blog-ja",
-      "title": "Vodafone が Data Engineering Agent を活用してデータ パイプラインを改善した事例"
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-03T17:30:10.705753+00:00",
-      "attempt": 1,
-      "id": "7a397bb0f5cdd1f3",
-      "kind": "ai",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "リード・本文の「現在の契約のままで自動的に切り替わることはありません」→ 元記事に契約の自動切り替えに関する説明はなく、この条件は裏付けられません。",
-        "リードの「AWSでの提供は順次進められており」→ Ergoは元記事でAmazon Bedrock上の一般提供開始とされており、順次提供という説明は提供状況と食い違います。",
-        "タイトルの「100万トークン対応」→ 元記事にはコンテキスト長の記載がありません。確認済みの文脈にあるのはKiro有料プランで実験的に提供する際の情報であり、Bedrockでの提供も含む一般的な機能として示すのは範囲が不明瞭です。"
-      ],
-      "readability": {
-        "avg_paragraph": 148.3,
-        "avg_sentence": 69.2,
-        "long_share": 0.6,
-        "max_paragraph": 235,
-        "paragraphs": 7,
-        "sentences": 15
-      },
-      "score": 68,
-      "source": "aws-japan-blog",
-      "title": "AWS はより野心的なエージェントの実現に向けて構築",
-      "warnings": [
-        "見出しが57字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（SR・GA）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-03T17:32:12.881981+00:00",
-      "attempt": 1,
-      "id": "68baa5cd9e1e598e",
-      "kind": "ai",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [
-        "題名で使い方・手順を約束しているのに、本文に手順（番号つきの手順や「使い方」の章）が無い。手順を書くか、題名から外す"
-      ],
-      "readability": {
-        "avg_paragraph": 89.1,
-        "avg_sentence": 41.3,
-        "long_share": 0.098,
-        "max_paragraph": 141,
-        "paragraphs": 19,
-        "sentences": 41
-      },
-      "score": null,
-      "source": "google-cloud-blog-ja",
-      "title": "AlloyDB の新しい AI 関数、ai.classify と ai.extract のご紹介",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（WHERE）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-03T17:33:19.428959+00:00",
@@ -35896,6 +35807,85 @@
       "warnings": [
         "初めて出たところで言い換えていない略語（MK・OC・GW）",
         "読みやすさ: 文が長い（1文の平均 44.2字・60字超の文が 21% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-04T17:43:38.335840+00:00",
+      "attempt": 1,
+      "id": "c75f02d569744d26",
+      "kind": "broad",
+      "model": "gemini-3.5-flash",
+      "problems": [
+        "「民間主導で小規模に利活用」→ 元記事と確認済みの文脈が示すのは官民連携の仕組みであり、民間主導と断定するのは実施主体の説明を強めています。"
+      ],
+      "readability": {
+        "avg_paragraph": 146.3,
+        "avg_sentence": 68.3,
+        "long_share": 0.667,
+        "max_paragraph": 243,
+        "paragraphs": 7,
+        "sentences": 15
+      },
+      "score": 95,
+      "source": "mlit-press",
+      "title": "スモールコンセッションプラットフォーム～産・官・金の連携による地域課題解決に向けて～",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（YMFG・ZONE・PPP）",
+        "読みやすさ: 文が長い（1文の平均 68.3字・60字超の文が 67% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 146.3字・最長 243字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-04T17:44:29.251717+00:00",
+      "attempt": 1,
+      "id": "c75f02d569744d26",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 145.1,
+        "avg_sentence": 67.7,
+        "long_share": 0.667,
+        "max_paragraph": 243,
+        "paragraphs": 7,
+        "sentences": 15
+      },
+      "score": 100,
+      "source": "mlit-press",
+      "title": "スモールコンセッションプラットフォーム～産・官・金の連携による地域課題解決に向けて～",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（YMFG・ZONE・PPP）",
+        "読みやすさ: 文が長い（1文の平均 67.7字・60字超の文が 67% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 145.1字・最長 243字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-04T17:44:49.642677+00:00",
+      "attempt": 0,
+      "id": "c75f02d569744d26",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「事業を始めたい民間事業者や自治体職員が対象」→ 元記事は地域金融機関や地方公共団体、民間事業者など、スモールコンセッションに関心を持つ人の参加を歓迎しており、事業開始の意向を参加対象の条件とはしていません。"
+      ],
+      "readability": {
+        "avg_paragraph": 145.1,
+        "avg_sentence": 67.7,
+        "long_share": 0.667,
+        "max_paragraph": 243,
+        "paragraphs": 7,
+        "sentences": 15
+      },
+      "score": 100,
+      "source": "mlit-press",
+      "title": "スモールコンセッションプラットフォーム～産・官・金の連携による地域課題解決に向けて～",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（YMFG・ZONE・PPP）",
+        "読みやすさ: 文が長い（1文の平均 67.7字・60字超の文が 67% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 145.1字・最長 243字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
       ]
     }
   ],
