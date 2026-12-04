@@ -163,30 +163,49 @@
     }
   ],
   "todayActions": [
-    "物確の電話が多い物件を1つ選び、7日間の無料のお試しで物確ワンタップを公開する。",
-    "受け取り先をLINEにして、代理の方もつないでおく。"
+    "物確の電話が多い物件を1つ選び、無料お試しでQR付きの図面を公開する。",
+    "受け取り先をLINEに設定し、担当者と代理の方の2人で確認を受けられるようにする。",
+    "配布する相手に合わせ、業者向けはQRあり、お客様向けはQRなしの図面を選ぶ。"
   ],
   "officialDesk": [
     {
-      "name": "不動産業務エクスプレス 物確ワンタップ",
-      "url": "https://maisoku-maker.jp/bukkaku-qr",
-      "source": "https://maisoku-maker.jp/bukkaku-qr"
-    },
-    {
-      "name": "国土交通省 レインズの機能強化（売主向けリーフレット）",
-      "url": "https://www.mlit.go.jp/totikensangyo/const/1_6_bf_000013.html",
-      "source": "https://www.mlit.go.jp/report/press/content/001853467.pdf"
+      "name": "物確ワンタップ「無料で試す」",
+      "url": "https://maisoku-maker.jp/?start=1",
+      "source": "https://maisoku-maker.jp/bukkaku-qr",
+      "howTo": [
+        "物確ワンタップ",
+        "無料で試す"
+      ]
     }
   ],
   "todaySteps": [
     {
-      "action": "物確の電話が多い物件で、物確ワンタップを試す",
+      "action": "物確の電話が多い物件を1つ選び、無料お試しでQR付きの図面を公開する。",
       "source": "https://maisoku-maker.jp/bukkaku-qr",
       "steps": [
-        "公式ページの「無料で試す」から登録する",
-        "図面を作り、出すときに物確ワンタップを公開する",
-        "受け取り先をLINEにして、サイトのQRをスマホで読む",
-        "業者用（QRあり）の図面を配る"
+        "「無料で試す」から登録する",
+        "販売図面を作る",
+        "物確ワンタップを公開する"
+      ],
+      "url": "https://maisoku-maker.jp/?start=1"
+    },
+    {
+      "action": "受け取り先をLINEに設定し、担当者と代理の方の2人で確認を受けられるようにする。",
+      "source": "https://maisoku-maker.jp/bukkaku-qr",
+      "steps": [
+        "サイトに表示されるQRをスマホで読む",
+        "番号を送る",
+        "代理の方もLINEにつなぐ"
+      ],
+      "url": "https://maisoku-maker.jp/bukkaku-qr"
+    },
+    {
+      "action": "配布する相手に合わせ、業者向けはQRあり、お客様向けはQRなしの図面を選ぶ。",
+      "source": "https://maisoku-maker.jp/bukkaku-qr",
+      "steps": [
+        "図面を出すときに用途を確認する",
+        "業者用（QRあり）を選ぶ",
+        "お客様用（QRなし）を選ぶ"
       ],
       "url": "https://maisoku-maker.jp/bukkaku-qr"
     }
@@ -203,5 +222,65 @@
   ],
   "sourcePublishedAt": "2026-12-04T06:32:52+00:00",
   "detectedAt": "2026-12-04T06:32:52+00:00",
-  "summaryLine": "物確の電話を、図面のQRとLINEのボタン1つに置きかえる機能です。"
+  "summaryLine": "物確の電話を、図面のQRとLINEのボタン1つに置きかえる機能です。",
+  "cause": {
+    "text": "公式ページによると、物確の電話は答えが一言で済むことが多くても、かける側と受ける側の両方がそのたびに手を止めます。この確認を図面のQRとLINEやメールで受け答えできるようにする機能として案内されています。",
+    "status": "background",
+    "source": "https://maisoku-maker.jp/bukkaku-qr"
+  },
+  "worries": [
+    {
+      "q": "QRを読んだ人に、物件の価格や番地まで見えてしまう？",
+      "a": "QRを読んだ会社に表示されるのは、丁目までの所在地、物件の種別、確認を頼む欄、会社名、免許番号、取引態様、営業時間などです。番地、価格、写真、売主の情報は表示されません。",
+      "source": "https://maisoku-maker.jp/bukkaku-qr",
+      "action": "配布前に業者用とお客様用の図面を見比べ、QRを載せる相手と表示内容を確認する。"
+    },
+    {
+      "q": "確認を頼んだ会社の連絡先は、元付にも伝わる？",
+      "a": "会社名、担当者、電話番号は元付に伝わります。メールアドレスは回答を送るためだけに使い、元付には見せません。入力した内容は、依頼から30日以内に削除されます。",
+      "source": "https://maisoku-maker.jp/bukkaku-qr",
+      "action": "依頼フォームに入力する前に、元付へ伝わる項目とメールアドレスの扱いを担当者に確認する。"
+    },
+    {
+      "q": "前に回答された内容が、今の募集状況として残らない？",
+      "a": "客付の会社はいつでも元付に確認を頼めます。前に答えた内容が今の状況として表示され続けることはなく、回答には回答した時刻が一緒に表示されます。最終判断は元付の会社に確認します。",
+      "source": "https://maisoku-maker.jp/bukkaku-qr",
+      "action": "図面を見たらQRからその都度確認を依頼し、回答と回答時刻を見て最終判断は元付に確かめる。"
+    },
+    {
+      "q": "7日間のお試しのあと、自動で料金が発生する？",
+      "a": "登録から7日間のお試し中も物確ワンタップを使えます。お試し中は3物件まで公開でき、カード入力は不要で、自動課金もありません。",
+      "source": "https://maisoku-maker.jp/bukkaku-qr",
+      "action": "お試し開始前に公開したい物件数を決め、7日間のうちに継続利用するか判断する。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "お客様に渡す図面にもQRを付ける？",
+      "situation": "お客様に配る図面を作る",
+      "recommend": "QRなしの「お客様用」を選ぶ",
+      "reason": "図面を出すときに、業者用（QRあり）とお客様用（QRなし）を選べます。QRは会社情報の帯に入るため、客付の会社が帯を自社のものに差し替えた図面には残りません。",
+      "source": "https://maisoku-maker.jp/bukkaku-qr"
+    }
+  ],
+  "depthHeadings": {
+    "cause": "物確の電話が両方の手を止める背景",
+    "steps": "試す物件と受け取り方を決める",
+    "desk": "無料お試しの入口",
+    "worries": "QRの表示や連絡先の扱いは？",
+    "guide": "図面を誰に渡すかでQRを選ぶ"
+  },
+  "depthAt": "2026-12-04T06:50:13+00:00",
+  "imageFocus": {
+    "x": 0.512,
+    "y": 0.45,
+    "box": [
+      0.037,
+      0.054,
+      0.988,
+      0.845
+    ],
+    "ar": 1.9048,
+    "src": "https://ai-tech-express.jp/fig/bukkaku-onetap-line-qr-cover.png"
+  }
 }
