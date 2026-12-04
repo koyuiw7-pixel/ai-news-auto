@@ -259,6 +259,12 @@ BROAD_FEEDS: list[dict] = [
     # --- 2026-11-02 追加（お金・仕事・不動産の一次情報。robots.txt 許可・当日の更新・日付ありを確認） ---
     {"slug": "mof", "name": "財務省", "url": "https://www.mof.go.jp/news.rss", "section": "business", "kind": "gov", "priority": 2,
      "exclude_re": "入札|発行予定|発行額|落札|国庫短期証券|利付国債|応札"},  # 約7件/日（国債の入札結果を除く）
+    # 国交省の住宅局・不動産・建設経済局（地価公示・都道府県地価調査・不動産取引のルール・住宅の支援）の発表は、題名が住まい・土地の話なら
+    #   不動産のレーンへ（2026-12-04。同じ RDF を mlit-press より先に読み、ここで取った項目は mlit-press では重複として飛ばす。
+    #   題名が住まい・土地の話でないもの（建設業の海外セミナーなど）はここで取らず、今までどおり mlit-press の business に回る）
+    {"slug": "mlit-housing", "name": "国土交通省 報道発表（住宅局・不動産・建設経済局）", "url": "https://www.mlit.go.jp/pressrelease.rdf", "section": "real-estate", "kind": "gov", "priority": 1,
+     "include_url_re": r"/report/press/(?:house|tochi_fudousan|totikensangyo)",
+     "include_re": r"不動産|住宅|住まい|マンション|戸建|分譲|地価|公示|路線価|家賃|賃貸|空き家|宅地|宅建|土地|建物|登記|借地|リフォーム|既存住宅|中古住宅|省エネ|耐震"},
     {"slug": "mlit-press", "name": "国土交通省 報道発表", "url": "https://www.mlit.go.jp/pressrelease.rdf", "section": "business", "kind": "gov", "priority": 2},  # 約7件/日（Shift_JIS）。不動産・住宅・交通の政策
     {"slug": "jnet21", "name": "J-Net21（中小機構）", "url": "https://j-net21.smrj.go.jp/news/info.xml", "section": "business", "kind": "gov", "priority": 3},  # 約3件/日
     # 不動産の会社は 2026-11-03 から不動産のレーンへ（scripts/genre_focus.py。店舗の開業・イベントは足切り）
@@ -287,6 +293,25 @@ BROAD_FEEDS: list[dict] = [
     # 不動産
     {"slug": "tokyu-fudosan", "name": "東急不動産ホールディングス", "url": "https://www.tokyu-fudosan-hd.co.jp/news/companies/rss", "section": "real-estate", "kind": "company", "priority": 3},  # 約0.8件/日（グループ各社）
     {"slug": "lifull", "name": "LIFULL", "url": "https://lifull.com/news/feed/", "section": "real-estate", "kind": "company", "priority": 3},  # 約0.3件/日（不動産テック・住まいのデータ）
+    # --- 2026-12-04 追加（不動産の一次情報を増やす。家賃・住宅ローン・マンション価格・地価・相続した土地・賃貸のトラブル） ---
+    # robots.txt 許可・一覧の各行に日付あり・記事ページ（PDF を含む）の本文が取れることを 2026-12-04 に確かめた。
+    # 同じ日に確かめたが使えなかったもの: 住宅金融支援機構 jhf.go.jp の報道発表（URL が案内ページへ飛ぶ。フラット35 側の一覧を採用）、
+    #   REINS（Python から証明書の検証に失敗）、法務省（新着の民事局の項目が古い・日付に年が無い）、不動産流通推進センター（一覧に日付なし）、
+    #   国税庁（報道発表は日付に日が無い・新着情報は路線価が載らず住まいの税の項目が8か月で1件）、国民生活センター（一覧は取れるが住まいのトラブルが半年で0件）、
+    #   不動産適正取引推進機構（宅建試験の合格発表が一覧の項目にならない）、住宅リフォーム・紛争処理支援センター（自団体の催し・販売の告知が中心）
+    # 不動産経済研究所は民間の調査会社（lib/research-firms.json。「〇〇の調べによると」と書く）。首都圏・近畿圏のマンション市場動向（毎月中旬）
+    {"slug": "fudousan-keizai", "name": "不動産経済研究所", "type": "html", "url": "https://www.fudousankeizai.co.jp/mansion",
+     "link_re": r"fudousankeizai\.co\.jp/share/mansion/\d+/[^/]+\.pdf$", "title_strip_re": r"\s*※修正が入りました", "section": "real-estate", "kind": "company", "priority": 2},  # 月4〜6件
+    # 住宅金融支援機構（フラット35）の記者発表・制度改正（金利の優遇・中古住宅の融資・ポイントの増量など）
+    {"slug": "jhf-flat35", "name": "住宅金融支援機構（フラット35）", "type": "html", "url": "https://www.flat35.com/topics/index.html",
+     "link_re": r"flat35\.com/(?:files/topics/\d+_ext_\d+_\d+\.pdf|topics/topics_\d{8}\.html)$",
+     "title_strip_re": r"^(?:記者発表|制度改正|お知らせ)\s*\d{4}年\d{1,2}月\d{1,2}日\s*", "section": "real-estate", "kind": "gov", "priority": 1},  # 月2〜3件
+    # 東京カンテイ（民間の不動産データ会社。lib/research-firms.json）の中古マンション70㎡価格・分譲マンション賃料・一戸建て価格の月次（駅別の週報は薄いので外す）
+    {"slug": "tokyo-kantei", "name": "東京カンテイ", "type": "html", "url": "https://www.kantei.ne.jp/report/",
+     "link_re": r"kantei\.ne\.jp/report/(?!wayside_station/|category/|date/|page/)[a-z0-9_]+/\d+/$", "section": "real-estate", "kind": "company", "priority": 2},  # 月6件前後
+    # アットホームの家賃動向・中古マンション／新築戸建の価格動向・空き家の調査（街ランキング・サイトのお知らせ・業界の景況感は外す）
+    {"slug": "athome", "name": "アットホーム", "url": "https://athome-inc.jp/feed/", "section": "real-estate", "kind": "company", "priority": 2,
+     "exclude_re": r"ランキング|再開|お知らせ|景況感|採用|受賞|お詫び|ご報告"},  # 約0.3件/日
     # エンタメ（ビジネスの目線: 決算・販売本数・産業の数字）
     {"slug": "capcom-ir", "name": "カプコン IRニュース", "url": "https://www.capcom.co.jp/ir/news/feed", "section": "entertainment", "kind": "company", "priority": 2},  # 約0.4件/日
     {"slug": "aja", "name": "日本動画協会", "url": "https://aja.gr.jp/feed", "section": "entertainment", "kind": "company", "priority": 3},  # 月数件（アニメ産業レポートなど）
@@ -826,6 +851,8 @@ def parse_html_list(feed: dict, data: bytes | None = None) -> list[dict]:
             title = _HTML_DATE_RE.sub("", strip_html(seg)).strip(" 　|：:-")[:120]
         title = re.sub(r"\s+", " ", title).strip()
         title = re.sub(rf"^(?:{_HTML_DATE_RE.pattern})\s*|\s*(?:{_HTML_DATE_RE.pattern})$", "", title).strip(" 　|：:-")  # 頭・末尾の日付を外す
+        if feed.get("title_strip_re"):  # 一覧の見出しに付く種別・日付・注記（「記者発表 2026年12月04日」「※修正が入りました」）を外す
+            title = re.sub(feed["title_strip_re"], "", title).strip(" 　|：:-")
         title = clean_title(title)
         if len(title) < min_title or url in seen:
             continue
@@ -1012,6 +1039,9 @@ def collect(lookback_days: int = 3, state: dict | None = None, feeds: list[dict]
                 continue
             if feed.get("ai_only") and not is_ai_related(item, feed.get("title_only", False)):
                 counts["not_ai"] += 1
+                continue
+            if feed.get("include_url_re") and not re.search(feed["include_url_re"], item["url"]):
+                counts["include_exclude"] += 1
                 continue
             if feed.get("include_re") and not re.search(feed["include_re"], item["title"]):
                 counts["include_exclude"] += 1

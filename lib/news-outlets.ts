@@ -30,6 +30,8 @@ export const RESEARCH_FIRM_CHANNELS: Record<string, string> = {
   tsr: "東京商工リサーチ",
   tdb: "帝国データバンク",
   "nli-research": "ニッセイ基礎研究所",
+  "fudousan-keizai": "不動産経済研究所",
+  "tokyo-kantei": "東京カンテイ",
 };
 
 /** 調査会社・情報会社の発信元か */
