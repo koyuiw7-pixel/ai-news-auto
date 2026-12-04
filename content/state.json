@@ -1256,6 +1256,7 @@
     "34ee0ad9a27caa2ac324ce72470756a261312446": 2,
     "3507fbe4c7581c7dfd9f7a819a8b9d2a837f57b9": 2,
     "350b3c7d143bf0dab8a330606c81a76f49cdb80b": 2,
+    "350dd4f1f483d98a3b94e73b2a917633259ad3e5": 1,
     "352165a2b702306acbd17f063fef2fa107fad91d": 2,
     "3528d220ca67c336041f9e785a22433cbb86ea72": 2,
     "352a4919825ee12c02d09f006927e1f0fc54d6ae": 2,
@@ -1663,6 +1664,7 @@
     "46c988d94c24381963e0f62dc365921f4ac2b200": 2,
     "46cbccaa6bee9c8df150ba562cbd3c0b3f65f229": 2,
     "46fa8480918e574d3028db9423bd0391ba310a84": 2,
+    "4707d74ccd3742a5957a427364c81faf27933e7d": 1,
     "47135b0b4308f930227eac756bbc3d6f9c6e2942": 2,
     "4728e1e3e0c1cb4f34c2d5c1a91f281dd2049c61": 2,
     "472d56eea08979296d19ded158a3ff1da3f3e986": 2,
@@ -2487,7 +2489,7 @@
     "6c67147bd5368a84eba6974b4f479910d49e0bc9": 2,
     "6c693fe42ba21d8c91cb51e4ff81910ed8403a4a": 2,
     "6c6d03aecbd0cc8773a40e9bf9cf55921cab8e8f": 2,
-    "6c802e56642950f4f05c01a12a1a71b772135beb": 1,
+    "6c802e56642950f4f05c01a12a1a71b772135beb": 2,
     "6c8b9db6471a9ad2076ffb16b34df98a42a8885a": 2,
     "6c8ccf64aa2506f3b4e4e7bfd40d92c25844c294": 2,
     "6c95586cbc5c3e9c0cebe1a93e8a1c90b06af0bc": 2,
@@ -5170,6 +5172,7 @@
     "e3074818ba021717508c606b6253f2e3fbcc4054": 2,
     "e3343e305d606f9e69761d1a5eea874bacaee533": 2,
     "e34608b7ee1f85cf9ef320fc2a6dca5e2ff2861f": 2,
+    "e3466d017509631a749462b063ee8b5304f2b313": 1,
     "e34a1dc0290657e331d809ca7d55f9d1a22cf5d0": 2,
     "e34d115350e577434e5e31d3972f6b225059a3e4": 2,
     "e35ddee174351630740f534ba57e444d41d76cd0": 2,
@@ -6053,6 +6056,14 @@
       "tries": 1,
       "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
     },
+    "f73134342101d321": {
+      "first": "2026-12-04T06:09:27.838646+00:00",
+      "next": "2026-12-04T09:09:27.838646+00:00",
+      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い）",
+      "title": "振込（他の金融機関口座への送金）の休止予定のお知らせ",
+      "tries": 1,
+      "url": "https://www.jp-bank.japanpost.jp/aboutus/press/2026/abt_prs_id002147.html"
+    },
     "f8c4dc378eeb39a2": {
       "first": "2026-12-03T18:38:20.803856+00:00",
       "next": "2026-12-03T21:38:20.803856+00:00",
@@ -6070,9 +6081,7 @@
       "url": "https://developers.cyberagent.co.jp/blog/archives/67560/"
     }
   },
-  "major_tries": {
-    "d15cbb196a931b68": 2
-  },
+  "major_tries": {},
   "pi_reopened": {
     "0d547d0702770037": "2026-12-03T01:05:03.574924+00:00",
     "16570e0d271025ea": "2026-11-30T16:41:03.437235+00:00",
@@ -11062,19 +11071,6 @@
       "slug": "japan-aml-cft-policy-revised",
       "url": "https://www.mof.go.jp/policy/international_policy/councils/aml_cft_policy/20261119_2.html"
     },
-    "1bb380bcba521a26": {
-      "at": "2026-11-20T05:59:08.013401+00:00",
-      "costUsd": 0.0052,
-      "intent": "query",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "recall",
-      "score": 100,
-      "section": "real-estate",
-      "slug": "ducati-recall-o2-sensor-wiring",
-      "url": "http://www.mlit.go.jp/report/press/jidosha08_hh_005897.html"
-    },
     "1bc3abbd972e44d1": {
       "at": "2026-11-20T17:30:28.025762+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（表彰）",
@@ -15077,17 +15073,6 @@
       "reason": "prefilter: タイトルが短すぎる（一覧リンク等）",
       "skipped": true,
       "url": "https://www.mhlw.go.jp/bunya/roudoukijun/anzeneisei11/rousai-hassei/index.html"
-    },
-    "560f6d363391b891cb63751c4e5fc5d68d15f15f": {
-      "at": "2026-11-20T06:01:14.983833+00:00",
-      "kind": "trend",
-      "model": "gemini-flash-latest",
-      "pressReport": true,
-      "score": 97,
-      "slug": "ana-pokemon-jet-blue-noto-flight",
-      "trendKeyword": "ポケモンジェット",
-      "trendLane": true,
-      "url": "https://pokemongo.com/ja/news/2026_ana_blue"
     },
     "56263c41a8ba19bd": {
       "at": "2026-11-29T15:47:11.502084+00:00",
@@ -23559,6 +23544,12 @@
       "skipped": true,
       "url": "https://news.yahoo.co.jp/articles/a3aafb7861364766363453168ff167c88dbce8dd"
     },
+    "d15cbb196a931b68": {
+      "at": "2026-12-04T06:06:47.809260+00:00",
+      "reason": "major gave up x3: reject: 元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「LION 6 DM-i」1,699台」、「2026年8月1日 | 1,342台」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える",
+      "skipped": true,
+      "url": "http://www.mlit.go.jp/report/press/jidosha08_hh_005910.html"
+    },
     "d1776909d1fb5ce8": {
       "at": "2026-11-24T12:24:14.770948+00:00",
       "costUsd": 0.0079,
@@ -27997,112 +27988,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-03T05:37:09.580760+00:00",
-      "attempt": 1,
-      "id": "6eeb602628cc98f4",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [
-        "「変速に時間がかかる、ギヤが入りにくいといった症状が出たら、運行を続けず速やかに入庫する」→ 元資料は異常が発生した場合に速やかな入庫を促すとしているが、運行を中止するよう求めてはいません。"
-      ],
-      "readability": {
-        "avg_paragraph": 60.9,
-        "avg_sentence": 36.1,
-        "long_share": 0.074,
-        "max_paragraph": 137,
-        "paragraphs": 16,
-        "sentences": 27
-      },
-      "score": 93,
-      "source": "mlit-press",
-      "title": "リコールの届出について（スカニア スカニア（LPRGSシリーズトラック））",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（LPRGS・YS）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-03T05:38:01.741943+00:00",
-      "attempt": 1,
-      "id": "0dfaacba9b39f565",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [
-        "「改善措置は無償のプログラム更新が基本」→ 元資料は更新や部品交換の措置を示していますが、無償とは記載していません。",
-        "「統合ブレーキユニットとは、ブレーキの制御をまとめて担う装置」→ 元資料は部品名を示すのみで、この装置の機能説明までは確認できません。",
-        "「フォールバックモード（異常時の限定動作）」→ 元資料に「限定動作」という説明はなく、補足が資料で裏付けられていません。"
-      ],
-      "readability": {
-        "avg_paragraph": 84.4,
-        "avg_sentence": 39.2,
-        "long_share": 0.071,
-        "max_paragraph": 171,
-        "paragraphs": 13,
-        "sentences": 28
-      },
-      "score": 84,
-      "source": "mlit-press",
-      "title": "リコールの届出について（BMW BMW X7 xDrive40d 他）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（BMW）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-03T05:38:31.632567+00:00",
-      "attempt": 1,
-      "id": "0dfaacba9b39f565",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [
-        "タイトル「警告灯が点いたら踏力が増すおそれ」→警告灯の点灯後に走行を続けるとフォールバックモードになり、踏力が増すおそれがあるという条件が省かれ、警告灯が点けば直ちに踏力が増すように読めます。"
-      ],
-      "readability": {
-        "avg_paragraph": 79.7,
-        "avg_sentence": 39.8,
-        "long_share": 0.077,
-        "max_paragraph": 171,
-        "paragraphs": 13,
-        "sentences": 26
-      },
-      "score": 96,
-      "source": "mlit-press",
-      "title": "リコールの届出について（BMW BMW X7 xDrive40d 他）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（BMW）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-03T05:40:52.395093+00:00",
-      "attempt": 1,
-      "id": "7b428e8861453aa0",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「海外でもEUや英国、ドイツなどで企業年金の自動加入や老後資金の優遇制度が導入されており」→ EUの自動加入は加盟国への勧告で、ドイツの子ども向け制度も法案通過の段階であり、導入済みとするのは状況の取り違えです。",
-        "「その成果を確実に老後につなげる」→ 元記事は長期的な視点が欠かせないと述べていますが、運用成果が確実に老後資金につながるとはしていません。",
-        "「短期的な市場の変動にとらわれず」→ 元記事は長期的視点の重要性を述べるにとどまり、市場変動への対処を具体的に論じていません。",
-        "「個人の資産形成や企業の資金循環に大きな影響を与えます」→ 政策が企業の資金循環に大きな影響を与えるという規模・効果は、元記事に記載されていません。"
-      ],
-      "readability": {
-        "avg_paragraph": 123.8,
-        "avg_sentence": 61.9,
-        "long_share": 0.5,
-        "max_paragraph": 182,
-        "paragraphs": 6,
-        "sentences": 12
-      },
-      "score": 78,
-      "source": "nli-research",
-      "title": "私的年金と資産運用立国",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 61.9字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 123.8字・最長 182字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-03T05:41:46.210497+00:00",
@@ -35571,6 +35456,111 @@
         "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
         "同じ数字が多い（「210億円」が5回）",
         "同じ数字のくり返し（「1,050億円」が8回）。本文では2〜3回までにする"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-04T06:06:13.676342+00:00",
+      "attempt": 1,
+      "id": "d15cbb196a931b68",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「LION 6 DM-i」1,699台」、「2026年8月1日 | 1,342台」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
+      ],
+      "readability": {
+        "avg_paragraph": 82.7,
+        "avg_sentence": 38.4,
+        "long_share": 0.071,
+        "max_paragraph": 143,
+        "paragraphs": 13,
+        "sentences": 28
+      },
+      "score": null,
+      "source": "mlit-press",
+      "title": "リコールの届出について（BYD SEALION 6 DM-i 他）",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（BYD・DM・EV）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-04T06:08:07.369518+00:00",
+      "attempt": 1,
+      "id": "f73134342101d321",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [
+        "「2027年10月改め2027年1月8日から12日まで」→「2027年10月」は元資料にない日付で、振込休止の開始日を誤記しています。",
+        "「スマホアプリの『ゆうちょダイレクト』」→元資料では「ゆうちょダイレクト」と「ゆうちょ通帳アプリ」は別サービスとして列挙されており、ダイレクトをスマホアプリとするのは誤りです。",
+        "「ATMによる他の金融機関への送金は休止期間中はご利用いただけません」→休止期間中でも振込操作ができ、入金が1月12日8時30分以降となる時間帯があるため、期間中ずっと利用不可とするのは誤りです。"
+      ],
+      "readability": {
+        "avg_paragraph": 112.2,
+        "avg_sentence": 56.1,
+        "long_share": 0.364,
+        "max_paragraph": 172,
+        "paragraphs": 11,
+        "sentences": 22
+      },
+      "score": 68,
+      "source": "jp-bank",
+      "title": "振込（他の金融機関口座への送金）の休止予定のお知らせ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（ATM）",
+        "要点の1つ目がリードの文の写し。一番のニュースを、リードとは違う言い方で書く",
+        "読みやすさ: 文が長い（1文の平均 56.1字・60字超の文が 36% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-04T06:09:13.996253+00:00",
+      "attempt": 1,
+      "id": "f73134342101d321",
+      "kind": "broad",
+      "model": "strike:本文 3 文・要点 1 個・よくある質問",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 106.0,
+        "avg_sentence": 55.5,
+        "long_share": 0.333,
+        "max_paragraph": 173,
+        "paragraphs": 11,
+        "sentences": 21
+      },
+      "score": 100,
+      "source": "jp-bank",
+      "title": "振込（他の金融機関口座への送金）の休止予定のお知らせ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（ATM）",
+        "要点の1つ目がリードの文の写し。一番のニュースを、リードとは違う言い方で書く",
+        "読みやすさ: 文が長い（1文の平均 55.5字・60字超の文が 33% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-04T06:09:27.832507+00:00",
+      "attempt": 0,
+      "id": "f73134342101d321",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 90.8,
+        "avg_sentence": 49.2,
+        "long_share": 0.292,
+        "max_paragraph": 139,
+        "paragraphs": 13,
+        "sentences": 24
+      },
+      "score": 100,
+      "source": "jp-bank",
+      "title": "振込（他の金融機関口座への送金）の休止予定のお知らせ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（ATM）",
+        "要点の1つ目がリードの文の写し。一番のニュースを、リードとは違う言い方で書く",
+        "読みやすさ: 文が長い（1文の平均 49.2字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
