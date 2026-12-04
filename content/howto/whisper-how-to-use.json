@@ -6,97 +6,72 @@
   "company": "openai",
   "intent": "使い方",
   "keyword": "whisper 使い方",
-  "title": "Whisperの使い方：pipで導入し、コマンド1行で文字起こし",
-  "seoTitle": "Whisperの使い方：pipで導入し1行で文字起こし",
-  "description": "Whisperは、音声を文字に変えるOpenAIのオープンソースの音声認識モデルです。pipでインストールし、ffmpegを入れたうえで、コマンド1行から文字起こしできます。日本語の音声は --language Japanese で指定します。",
+  "title": "Whisperの使い方：日本語の文字起こしを4手順で始める方法と注意点",
+  "seoTitle": "Whisperの使い方：日本語を文字起こしする4手順",
+  "description": "Whisperで日本語の音声を文字起こしするには、Pythonとffmpegを用意し、Whisperをインストールしてコマンドを実行します。導入手順とモデルの選び方、英語への翻訳方法を公式情報に沿って紹介します。",
   "conclusion": [
-    "Whisperは、pipで導入し、ffmpegを入れてから、コマンド1行で音声ファイルを文字起こしできます。",
-    "コードとモデルの重みはMIT Licenseで公開されており、手元のパソコンで動かせます。",
-    "日本語の音声は --language Japanese を付けると文字起こしできます。モデルは turbo が既定です。",
-    "英語への翻訳をしたいときは turbo ではなく medium か large を使います。"
+    "Whisperの文字起こしは、必要なソフトを用意し、音声ファイルを指定するコマンドで実行できます。",
+    "日本語の音声は「--language Japanese」を指定して文字起こしできます。",
+    "日本語の音声を英語に翻訳する場合は、turboではなくmediumなどの多言語モデルを使います。"
   ],
-  "intro": "Whisperは、OpenAIが2022年9月に公開した音声認識（音声を文字にする技術）のモデルです。このページでは、パソコンへの導入から、音声ファイルの文字起こし、日本語の指定、Pythonからの利用までを順に説明します。公式ページ（OpenAIの紹介ページとGitHub）の記載だけを根拠にしています。",
+  "intro": "Whisperは、音声を文章に変える音声認識モデルです。日本語を含む多言語の文字起こしや、音声の英語への翻訳に対応しています。公開されたコードを使うには、Pythonなどの準備とコマンドの入力が必要です。ここでは、公式の手順を基に、日本語の音声を文字起こしする流れと注意点を紹介します。",
   "steps": [
     {
-      "title": "Pythonとffmpegを用意する",
-      "body": "Whisperは Python 上で動きます。公式ページでは Python 3.8〜3.11 と、新しめの PyTorch で互換性が見込まれると書かれています。音声を読み込むには ffmpeg も必要です。Ubuntu や Debian なら sudo apt install ffmpeg、MacOS なら Homebrew で brew install ffmpeg、Windows なら Chocolatey か Scoop で入れられます。"
+      "title": "Pythonの環境を用意する",
+      "body": "Whisperを動かすため、Pythonを使える環境を用意します。Pythonはプログラムを動かすための言語です。公式ページでは、WhisperのコードはPython 3.8〜3.11と新しいPyTorchに対応するとされています。PyTorchはAIモデルを動かすためのソフトです。"
     },
     {
-      "title": "pipでWhisperを入れる",
-      "body": "ターミナルやコマンドプロンプトで pip install -U openai-whisper を実行します。-U は、すでに入っている場合に最新版へ更新する指定です。公式ページでは、pip install git+https://github.com/openai/whisper.git で最新のコミットを入れる方法も案内されています。"
+      "title": "ffmpegをインストールする",
+      "body": "音声を扱うため、ffmpegもインストールします。MacでHomebrewを使う場合は、ターミナルで「brew install ffmpeg」を実行します。WindowsでChocolateyを使う場合は「choco install ffmpeg」を実行します。"
     },
     {
-      "title": "モデルのサイズを知る",
-      "body": "Whisperには tiny、base、small、medium、large、turbo の6つのモデルがあります。サイズが大きいほど精度と引き換えに処理は遅くなります。turbo は large-v3 を最適化したモデルで、large より速く処理できると公式ページに書かれています。"
+      "title": "Whisperをインストールする",
+      "body": "コマンドを入力する画面で「pip install -U openai-whisper」を実行します。pipはPythonのソフトを導入するためのツールです。インストール中にエラーが出た場合は、Rustなどの追加が必要になることがあります。"
     },
     {
-      "title": "音声ファイルを文字起こしする",
-      "body": "ターミナルで whisper audio.mp3 --model turbo と入力します。audio.flac や audio.wav のように、複数のファイルを並べて指定することもできます。全オプションは whisper --help で確認できます。"
-    },
-    {
-      "title": "日本語の音声を指定する",
-      "body": "日本語の音声は --language Japanese を付けます。公式ページには whisper japanese.wav --language Japanese という例が載っています。対応する言語の一覧は tokenizer.py で確認できます。"
-    },
-    {
-      "title": "Pythonから呼び出す",
-      "body": "Pythonでは whisper.load_model('turbo') でモデルを読み込み、model.transcribe('audio.mp3') を実行します。結果の文章は result['text'] で取り出せます。transcribe() は30秒の窓をずらしながら音声を処理すると説明されています。"
+      "title": "日本語の音声を文字起こしする",
+      "body": "音声ファイルを指定し、「whisper japanese.wav --language Japanese」を実行します。この例ではjapanese.wavが音声ファイル名です。「--language Japanese」は、音声の言語を日本語として指定します。ほかの設定は「whisper --help」で確認できます。"
     }
   ],
   "pricing": [],
-  "freeTier": [
-    "ソフトウェアは MIT License で公開されており、pip で入れて手元の環境で実行できます。",
-    "モデルは tiny から large まで6サイズあり、処理速度と精度のバランスを選べます。",
-    "日本語を含む多言語の文字起こしに対応しています。日本語は --language Japanese で指定します。",
-    "英語以外の音声を英語に翻訳する機能があります。翻訳には turbo 以外のモデルを使います。",
-    "英語専用の .en モデル（tiny.en、base.en、small.en、medium.en）もあり、英語だけを扱う場合に向いています。",
-    "処理の速さは言語、話す速さ、ハードウェアによって大きく変わると公式ページに書かれています。"
-  ],
+  "freeTier": [],
   "japan": {
-    "answer": "日本語の音声を扱えます（言語指定）",
-    "body": "日本国内での提供状況や、日本語の問い合わせ窓口は、公式ページでは案内されていません。一方、日本語の音声は --language Japanese を付けて文字起こしできることが、GitHubの例で示されています。Whisperは手元のパソコンに導入して使うソフトウェアです。円での支払いについては、公式ページに料金の記載がありません。"
+    "answer": "公式ページで確認を",
+    "body": "Whisperは日本語の音声を文字起こしできます。公式のコード案内には、日本語を指定するコマンドもあります。一方、日本での提供状況や円での支払いについては、公式ページでは案内されていません。公開コードを導入する場合の費用も、公式ページでは案内されていません。"
   },
   "tips": [
     {
-      "title": "ffmpegが入っていないとエラーになる",
-      "body": "音声ファイルを読み込むには ffmpeg が必要です。インストールできていないと、文字起こしの前の段階で止まります。先に ffmpeg が使える状態かを確かめてから、Whisperを実行するとよいでしょう。"
+      "title": "インストールエラーを確認する",
+      "body": "pipでのインストール時にエラーが出る場合、Rustという開発環境が必要になることがあります。「No module named 'setuptools_rust'」と表示された場合は、「pip install setuptools-rust」で追加できます。"
     },
     {
-      "title": "pip installでエラーが出る場合がある",
-      "body": "tiktoken に対応する事前ビルド済みのパッケージがない環境では、Rust の開発環境が必要になることがあります。公式ページには、PATH の設定や setuptools-rust の導入方法も案内されています。"
+      "title": "モデルと言語を選ぶ",
+      "body": "モデルには複数のサイズがあり、速度と精度が異なります。日本語には、英語専用の「.en」ではなく、多言語モデルを使います。処理速度は言語や話す速さ、使う機器などによって大きく変わります。"
     },
     {
-      "title": "社外秘や個人情報の音声は確認してから使う",
-      "body": "会議や面談の録音には、社外秘や個人情報が含まれることがあります。社内のルールや契約を確認してから、文字起こしに使うとよいでしょう。"
-    },
-    {
-      "title": "翻訳には turbo を使わない",
-      "body": "turbo は翻訳のタスクで学習されていないと、公式ページに書かれています。翻訳をするときは medium か large を選びます。turbo で --task translate を指定しても、元の言語のまま返されます。"
+      "title": "文字起こしの内容を見直す",
+      "body": "Whisperの性能は言語によって大きく異なります。仕事の記録として使う場合は、特に人名や専門用語を音声と照らして確認します。機密情報を含む音声は、勤務先の取り扱いルールも確認してください。"
     }
   ],
   "faq": [
     {
-      "q": "Whisperは無料で使える？",
-      "a": "Whisperのコードとモデルの重みは、MIT License で公開されています。pipで導入し、手元のパソコンで文字起こしできます。ライセンスの条件は、GitHubのLICENSEファイルで確認できます。"
+      "q": "Whisperで日本語を文字起こしできますか？",
+      "a": "できます。公式ページでは「whisper japanese.wav --language Japanese」という例が案内されています。japanese.wavの部分に、対象の音声ファイルを指定します。"
     },
     {
-      "q": "日本語の音声も文字起こしできる？",
-      "a": "できます。whisper japanese.wav --language Japanese のように、--language Japanese を付けて指定します。多言語のモデルは、日本語を含む多言語の文字起こしに対応しています。"
+      "q": "日本語の音声を英語に翻訳できますか？",
+      "a": "できます。たとえば「whisper japanese.wav --model medium --language Japanese --task translate」を使います。turboは翻訳用に学習されておらず、翻訳を指定しても元の言語を返します。"
     },
     {
-      "q": "英語以外の音声を英語に翻訳できる？",
-      "a": "できます。--task translate を付けて、medium か large を使うと、翻訳の結果がもっとも良いと公式ページに書かれています。turbo は翻訳には使わない方がよいとされています。"
-    },
-    {
-      "q": "Whisperはどうやってインストールする？",
-      "a": "pip を使います。pip install -U openai-whisper で導入できます。音声を読むための ffmpeg は、別にインストールが必要です。"
+      "q": "Whisperのモデルはどう選べばよいですか？",
+      "a": "速度と精度の違いを踏まえて選びます。日本語には多言語モデルを使います。英語への翻訳では、公式ページはmediumまたはlargeを使うよう案内しています。"
     }
   ],
   "workMoney": {
     "relevance": "high",
     "points": [
-      "会議や取材の録音を文字にし、議事録の下書きを作るときに使えます。",
-      "英語の動画や講義の音声を、英語のテキストにする作業に使えます。",
-      "業務の音声を入れる前に、短い音声でモデルの精度と処理時間を確かめるとよいでしょう。"
+      "会議などの音声は、日本語を指定して文字起こしし、内容を音声と照らして確認できます。",
+      "公開コードを導入する前に、必要なソフトと勤務先の音声データの取り扱いルールを確認できます。"
     ]
   },
   "match": "Whisper|文字起こし",
@@ -106,23 +81,22 @@
     {
       "url": "https://openai.com/ja-JP/index/whisper/",
       "title": "Whisper が登場",
-      "checkedAt": "2026-11-13T10:24:12+09:00"
+      "checkedAt": "2026-12-04T19:39:35+09:00"
     },
     {
       "url": "https://github.com/openai/whisper",
       "title": "GitHub - openai/whisper: Robust Speech Recognition via Large-Scale Weak Supervision",
-      "checkedAt": "2026-11-13T10:24:12+09:00"
+      "checkedAt": "2026-12-04T19:39:35+09:00"
     }
   ],
-  "sourceHash": "923359c70de782cf",
+  "sourceHash": "75101bd30f8a0dd3",
   "fact": {
-    "score": 84,
-    "model": "anthropic-api:claude-haiku-5-5"
+    "score": 100,
+    "model": "openai-api:gpt-6-luna"
   },
-  "model": "anthropic-api:claude-haiku-5-5",
+  "model": "openai-api:gpt-6.1-terra",
   "promptVersion": 1,
   "createdAt": "2026-11-13T10:24:12+09:00",
-  "updatedAt": "2026-11-13T10:24:12+09:00",
-  "checkedAt": "2026-11-13T10:24:12+09:00",
-  "needsReview": "2026-12-04T19:34:16+09:00"
+  "updatedAt": "2026-12-04T19:39:35+09:00",
+  "checkedAt": "2026-12-04T19:39:35+09:00"
 }
