@@ -1094,6 +1094,7 @@
     "2cf15727522c8c9f2d1955030f63b7b1acc742d2": 2,
     "2d03ee8ac969ce9dfab04aa995f966cb8216adfe": 2,
     "2d0529641cad224e1ca22d8a0f6fff15e24e7cae": 2,
+    "2d05adc5ab0f04851afdd2495b7045a8db48d727": 1,
     "2d0e7c21df9b25cba10b77b60437d141bd2e58ea": 2,
     "2d17cb7dc64f27ff6651d61092654ff25d2e1d15": 2,
     "2d1a6cba3247c117fb955e5e54b178673bad3f5e": 2,
@@ -4083,7 +4084,7 @@
     "ac48d87ef95667af04c1cbabc60226197e281e8a": 2,
     "ac5472570f4c31c09083536a9def9fa94634364f": 3,
     "ac5a5cb75fb984ce669e1bc65349b5d6bf58f13f": 2,
-    "ac5cba42f69a98f3df323cefa4c24939f2eebe57": 1,
+    "ac5cba42f69a98f3df323cefa4c24939f2eebe57": 2,
     "ac5f3704eca9bb6d9d55c6a9a68ab1fe834b0862": 2,
     "ac69e0ca582ebef22228a2c87a62bb5738b284fa": 2,
     "ac6a7b6ba768a1effa9ba32dc676c2b9bffbb768": 2,
@@ -11445,6 +11446,17 @@
       "slug": "new-balance-japan-karte-data-leak",
       "url": "https://company.newbalance.jp/press/2026/p-74134"
     },
+    "200fd51da9c3841e": {
+      "at": "2026-12-04T18:46:28.631545+00:00",
+      "costUsd": 0.0135,
+      "intent": "query",
+      "mix": "other",
+      "model": "gemini-3.5-flash-lite",
+      "score": 97,
+      "section": "business",
+      "slug": "mof-portfolio-investment-nov-2026",
+      "url": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf"
+    },
     "206e49250f73b8f0d8594c7650b04db28585aacb": {
       "at": "2026-11-26T22:44:15.631230+00:00",
       "reason": "trend: 重複: 同じ言葉の記事がある（walkman-flagship-price-release）",
@@ -12472,20 +12484,6 @@
       "reason": "prefilter: 価値の薄いお知らせ（公募）",
       "skipped": true,
       "url": "https://www.mext.go.jp/b_menu/houdou/mext_01705.html"
-    },
-    "2ef902c4582a1ae8": {
-      "at": "2026-11-20T18:38:10.968849+00:00",
-      "breaking": true,
-      "costUsd": 0.0457,
-      "foreignAi": true,
-      "intent": "breaking",
-      "major": true,
-      "mix": "other",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 100,
-      "section": "ai",
-      "slug": "meta-uma-nitro-science-summit",
-      "url": "https://about.fb.com/news/2026/11/advancing-science-together-highlights-from-the-open-source-ai-for-science-summit/"
     },
     "2f1840ec2bf32065": {
       "at": "2026-11-24T17:53:17.984511+00:00",
@@ -28295,82 +28293,6 @@
   "quality_log": [
     {
       "accepted": false,
-      "at": "2026-12-03T17:44:02.451343+00:00",
-      "attempt": 1,
-      "id": "a24f705bb0e0131b",
-      "kind": "ai",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [
-        "「APIのキーは、そのサービスを使うための認証情報です」→ APIキー全般を認証情報と断定していますが、Google Cloudの資料では公開データへの匿名アクセスや課金・割り当て用のプロジェクト紐付けにも使うと説明されており、本人やアプリの認証とは限りません。ここではAI Studioのキーに範囲を絞ると正確です。"
-      ],
-      "readability": {
-        "avg_paragraph": 83.7,
-        "avg_sentence": 42.5,
-        "long_share": 0.082,
-        "max_paragraph": 114,
-        "paragraphs": 31,
-        "sentences": 61
-      },
-      "score": 97,
-      "source": "google-cloud-blog-ja",
-      "title": "API キー問題を解決するための究極ガイド",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（ADC）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-03T17:44:29.915890+00:00",
-      "attempt": 1,
-      "id": "a24f705bb0e0131b",
-      "kind": "ai",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 83.4,
-        "avg_sentence": 42.4,
-        "long_share": 0.082,
-        "max_paragraph": 114,
-        "paragraphs": 31,
-        "sentences": 61
-      },
-      "score": 100,
-      "source": "google-cloud-blog-ja",
-      "title": "API キー問題を解決するための究極ガイド",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（ADC）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-03T17:55:51.326654+00:00",
-      "attempt": 1,
-      "id": "8c0288125a73ed48",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "タイトル「AIサイバーセキュリティでも協力」およびリード「…サイバーセキュリティなどでも協力を強化」→元記事が述べるのは同分野などについての意見交換で、協力強化は来年の米国のG7議長就任を踏まえた両国間の協力として記されており、同分野で協力を強化するとした発表ではありません。",
-        "「個人や企業への直接的な制度変更や手続きの予定はありません」→元記事は今回の発表内容を記すのみで、今後の予定がないとは述べていません。発表がないことと予定がないことを同一視しています。"
-      ],
-      "readability": {
-        "avg_paragraph": 147.0,
-        "avg_sentence": 53.5,
-        "long_share": 0.364,
-        "max_paragraph": 210,
-        "paragraphs": 8,
-        "sentences": 22
-      },
-      "score": 83,
-      "source": "mof",
-      "title": "日米財務大臣会談（令和8年12月3日（木））",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 53.5字・60字超の文が 36% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 147.0字・最長 210字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
       "at": "2026-12-03T17:57:09.118629+00:00",
       "attempt": 1,
       "id": "682a3d6aa5bd15c7",
@@ -35860,6 +35782,83 @@
       "score": 97,
       "source": "salesforce-jp",
       "title": "SalesforceとOpenAI、「ChatGPTforce」を発表 No.1 AI CRMの力をChatGPTに"
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-04T18:45:52.483566+00:00",
+      "attempt": 1,
+      "id": "200fd51da9c3841e",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [
+        "タイトルの「株式を3,055億円買い越し」→元記事の3,055億円は「株式・投資ファンド持分」の合計で、株式だけの買い越し額とは確認できません。",
+        "リードの「非居住者による日本株の処分超は4,684億円」→元記事の4,684億円も株式・投資ファンド持分の合計であり、日本株だけの売り越し額としては確認できません。",
+        "「日本人が外国の株を買い、外国人が日本の株を売る」→元記事が示すのは居住者・非居住者の区分で、国籍は示していません。また、数値は株式だけでなく投資ファンド持分も含みます。",
+        "本文などの「居住者（日本の投資家）」「非居住者（海外の投資家）」→居住者・非居住者を国籍や投資家の所在地と同一視する表現は、元記事の区分を正確に示していません。"
+      ],
+      "readability": {
+        "avg_paragraph": 101.9,
+        "avg_sentence": 51.0,
+        "long_share": 0.3,
+        "max_paragraph": 292,
+        "paragraphs": 10,
+        "sentences": 20
+      },
+      "score": 75,
+      "source": "mof",
+      "title": "対外及び対内証券売買契約等の状況(週次・指定報告機関ベース)",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 51.0字・60字超の文が 30% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 101.9字・最長 292字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-04T18:46:12.426747+00:00",
+      "attempt": 1,
+      "id": "200fd51da9c3841e",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 102.7,
+        "avg_sentence": 51.4,
+        "long_share": 0.25,
+        "max_paragraph": 316,
+        "paragraphs": 10,
+        "sentences": 20
+      },
+      "score": 100,
+      "source": "mof",
+      "title": "対外及び対内証券売買契約等の状況(週次・指定報告機関ベース)",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "読みやすさ: 文が長い（1文の平均 51.4字・60字超の文が 25% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 102.7字・最長 316字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-04T18:46:28.581232+00:00",
+      "attempt": 0,
+      "id": "200fd51da9c3841e",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 86.9,
+        "avg_sentence": 36.0,
+        "long_share": 0.034,
+        "max_paragraph": 147,
+        "paragraphs": 12,
+        "sentences": 29
+      },
+      "score": 97,
+      "source": "mof",
+      "title": "対外及び対内証券売買契約等の状況(週次・指定報告機関ベース)",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す"
+      ]
     }
   ],
   "short_text_retry": {
