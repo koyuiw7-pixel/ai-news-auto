@@ -77,9 +77,9 @@
     }
   ],
   "todayActions": [
-    "2021年2月以降にDAISO店舗で別注を頼んだか思い出し、SMS・メール・着信を確認する",
-    "不安な点は、お客さま相談室（0120-152-206、日祝除く9時〜17時30分）に問い合わせる",
-    "ダイソーを名乗る連絡のURLや添付ファイルは開かず、カード番号などを求められても応じない"
+    "対象期間に別注を頼んだ人は、登録した連絡先に案内が届いているか確認する",
+    "対象期間内に申し込んだのに案内が見当たらない人は、お客さま相談室に確認する",
+    "不審なSMSを減らすため、携帯電話会社の迷惑メッセージブロック機能を確認する"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -145,5 +145,111 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/daiso-bessyu-system-data-leak-figure-b1d1f0e0.jpg"
-  }
+  },
+  "insight": [
+    {
+      "text": "流出した注文内容には商品名・数量・受取店舗名も含まれます。商品名を挙げた連絡が届いても、本物とは限りません。",
+      "source": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf"
+    },
+    {
+      "text": "電話番号を登録した人にはSMSまたは電話、メールアドレスを登録した人にはメールで連絡。個別連絡が難しい人には公式ホームページ・店頭掲示で案内されます。",
+      "source": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "株式会社大創産業 お客さま相談室",
+      "url": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf",
+      "source": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf",
+      "phone": "0120-152-206",
+      "hours": "日祝日を除く午前9時より午後5時30分まで"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "対象期間に別注を頼んだ人は、登録した連絡先に案内が届いているか確認する",
+      "source": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf",
+      "steps": [
+        "2021年2月18日〜2026年11月30日に申し込んだか思い出す",
+        "電話番号を登録した人はSMSと着信を確認する",
+        "メールアドレスを登録した人はメールを確認する"
+      ],
+      "url": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf"
+    },
+    {
+      "action": "対象期間内に申し込んだのに案内が見当たらない人は、お客さま相談室に確認する",
+      "source": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf",
+      "steps": [
+        "0120-152-206に電話する",
+        "受付時間は日祝日を除く午前9時から午後5時30分まで"
+      ],
+      "url": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf"
+    },
+    {
+      "action": "不審なSMSを減らすため、携帯電話会社の迷惑メッセージブロック機能を確認する",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "steps": [
+        "携帯電話会社などが提供する機能を確認する",
+        "迷惑メッセージブロック機能を活用する"
+      ],
+      "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html"
+    }
+  ],
+  "cause": {
+    "text": "第三者が、サーバー上の店舗別注システムの管理者権限を不正に取得し、顧客情報を閲覧・取得したことがアクセスログで確認されています。侵入経路は外部専門機関などが調査中です。",
+    "status": "stated",
+    "source": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf"
+  },
+  "worries": [
+    {
+      "q": "クレジットカードや銀行口座の情報も漏れたの？",
+      "a": "大創産業は、クレジットカード情報と銀行口座情報はシステム上に保有していないため、漏洩した情報に含まれていないと説明しています。",
+      "source": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf",
+      "action": "不審な連絡でカード番号や暗証番号を求められても答えず、お客さま相談室に確認してください。"
+    },
+    {
+      "q": "対象期間に頼んだのに連絡が届かない場合は？",
+      "a": "対象者には2026年12月4日から順次連絡します。電話番号を登録した人にはSMSまたは電話、メールアドレスを登録した人にはメールで連絡し、個別連絡が難しい人には公式ホームページ・店頭掲示で案内するとしています。",
+      "source": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf",
+      "action": "登録した電話番号のSMS・着信とメールを確認し、見当たらなければお客さま相談室に問い合わせてください。"
+    },
+    {
+      "q": "注文した商品名まで言われたら信じていい？",
+      "a": "大創産業は、注文商品名などを挙げて接触する不審なメール、SMS、電話が届く可能性があると注意しています。心当たりのない連絡のURLや添付ファイルは開かず、個人情報の入力にも応じないよう呼びかけています。",
+      "source": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf",
+      "action": "URLや添付ファイルは開かず、カード番号などを求められても入力せず、お客さま相談室に確認してください。"
+    },
+    {
+      "q": "メールの差出人表示だけで本物か見分けられる？",
+      "a": "警察庁によると、メールは送信元名称や送信元メールアドレスを変更して実在の企業になりすますことが容易です。表示だけでメールの真偽を判断することは困難としています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "メールやSMSのリンクを安易に開かず、あらかじめ登録した公式サイトや公式アプリから確認してください。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "カードを作り直すべき？",
+      "situation": "別注を頼んだがカード情報が心配",
+      "recommend": "差し替えを急がず、公式の説明を確認",
+      "reason": "大創産業はクレジットカード情報や銀行口座情報をシステム上に保有しておらず、今回の漏洩情報には含まれないと説明しています。不審な連絡で情報を求められた場合は応じないでください。",
+      "source": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf"
+    },
+    {
+      "question": "連絡が来ないなら対象外？",
+      "situation": "対象期間内に店舗別注を申し込んだ",
+      "recommend": "期間に当てはまるなら相談室へ確認",
+      "reason": "対象者への連絡は2026年12月4日から順次行われます。個別連絡が難しい人には公式ホームページ・店頭掲示で案内するとしているため、連絡が見当たらない場合は相談室に確認できます。",
+      "source": "https://www.daiso-sangyo.co.jp/wp-content/uploads/2026/12/cebb524ac5ae51e506d5a38c002c45b7.pdf"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "商品名を言われても本物とは限らない",
+    "cause": "管理者権限の不正取得が確認された",
+    "steps": "対象期間と案内の届き方を確かめる",
+    "desk": "不安なときの問い合わせ先",
+    "worries": "流出情報や不審な連絡が心配なとき",
+    "guide": "カードの差し替えや連絡確認で迷ったら"
+  },
+  "depthAt": "2026-12-04T02:45:00+00:00"
 }
