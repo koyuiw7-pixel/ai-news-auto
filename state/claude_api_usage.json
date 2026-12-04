@@ -1,5 +1,7 @@
 {
-  "history": {},
+  "history": {
+    "2026-11": 10.6053
+  },
   "openai": {
     "history": {},
     "runs": {
@@ -22580,559 +22582,36 @@
           "in": 9151,
           "out": 3002,
           "usd": 0.002416
+        },
+        "gh-47233369797-1": {
+          "by": {
+            "check|gpt-6-luna": {
+              "n": 4,
+              "usd": 0.004393
+            },
+            "helper|gpt-6-luna": {
+              "n": 5,
+              "usd": 0.006262
+            },
+            "repair|gpt-6-luna": {
+              "n": 1,
+              "usd": 0.00067
+            }
+          },
+          "cached": 0,
+          "calls": {
+            "check": 4,
+            "helper": 5,
+            "repair": 1
+          },
+          "in": 40692,
+          "out": 14514,
+          "usd": 0.011325
         }
       }
     }
   },
   "runs": {
-    "2026-11-03": {
-      "gh-41493684573-1": {
-        "cache_read": 0,
-        "cache_write": 5377,
-        "calls": {
-          "breaking": 1
-        },
-        "in": 12719,
-        "out": 6241,
-        "usd": 0.202581
-      },
-      "gh-41495530407-1": {
-        "cache_read": 5054,
-        "cache_write": 5054,
-        "calls": {
-          "breaking": 2
-        },
-        "in": 28683,
-        "out": 23111,
-        "usd": 0.603233
-      },
-      "gh-41499623215-1": {
-        "cache_read": 0,
-        "cache_write": 5054,
-        "calls": {
-          "sns": 1
-        },
-        "in": 10955,
-        "out": 4394,
-        "usd": 0.078485
-      },
-      "gh-41502803273-1": {
-        "cache_read": 0,
-        "cache_write": 5059,
-        "calls": {
-          "breaking": 1
-        },
-        "in": 15408,
-        "out": 7916,
-        "usd": 0.245247
-      },
-      "gh-41510556555-1": {
-        "cache_read": 5059,
-        "cache_write": 5059,
-        "calls": {
-          "sns": 2
-        },
-        "in": 24253,
-        "out": 8020,
-        "usd": 0.142365
-      },
-      "gh-41528948415-1": {
-        "cache_read": 0,
-        "cache_write": 6324,
-        "calls": {
-          "sns": 1
-        },
-        "in": 14858,
-        "out": 4944,
-        "usd": 0.094966
-      },
-      "gh-41531984436-1": {
-        "cache_read": 6324,
-        "cache_write": 6324,
-        "calls": {
-          "sns": 2
-        },
-        "in": 33538,
-        "out": 12420,
-        "usd": 0.208351
-      },
-      "gh-41534939909-1": {
-        "cache_read": 0,
-        "cache_write": 6283,
-        "calls": {
-          "sns": 1
-        },
-        "in": 17298,
-        "out": 5071,
-        "usd": 0.101014
-      },
-      "gh-41538403129-1": {
-        "cache_read": 0,
-        "cache_write": 6675,
-        "calls": {
-          "breaking": 1
-        },
-        "in": 12801,
-        "out": 8869,
-        "usd": 0.261959
-      },
-      "gh-41540059081-1": {
-        "cache_read": 6673,
-        "cache_write": 6673,
-        "calls": {
-          "breaking": 2
-        },
-        "in": 35184,
-        "out": 17155,
-        "usd": 0.518536
-      },
-      "gh-41541140309-1": {
-        "cache_read": 0,
-        "cache_write": 6664,
-        "calls": {
-          "breaking": 1
-        },
-        "in": 17524,
-        "out": 9182,
-        "usd": 0.287056
-      },
-      "gh-41542209915-1": {
-        "cache_read": 0,
-        "cache_write": 6669,
-        "calls": {
-          "breaking": 1
-        },
-        "in": 17524,
-        "out": 7904,
-        "usd": 0.261521
-      },
-      "gh-41545941683-1": {
-        "cache_read": 0,
-        "cache_write": 6311,
-        "calls": {
-          "sns": 1
-        },
-        "in": 15398,
-        "out": 4987,
-        "usd": 0.096444
-      },
-      "gh-41560163171-1": {
-        "cache_read": 0,
-        "cache_write": 6660,
-        "calls": {
-          "breaking": 1
-        },
-        "in": 12761,
-        "out": 2473,
-        "usd": 0.133804
-      },
-      "gh-41567958168-1": {
-        "by": {
-          "breaking|3": {
-            "n": 1,
-            "usd": 0.218269
-          }
-        },
-        "cache_read": 0,
-        "cache_write": 6641,
-        "calls": {
-          "breaking": 1
-        },
-        "in": 10536,
-        "out": 7146,
-        "req": {
-          "breaking": 1
-        },
-        "usd": 0.218269
-      },
-      "gh-41568566320-1": {
-        "by": {
-          "breaking|3": {
-            "n": 1,
-            "usd": 0.215124
-          }
-        },
-        "cache_read": 0,
-        "cache_write": 6632,
-        "calls": {
-          "breaking": 1
-        },
-        "in": 10536,
-        "out": 6991,
-        "req": {
-          "breaking": 1
-        },
-        "usd": 0.215124
-      },
-      "gh-41568964849-1": {
-        "by": {
-          "breaking|3": {
-            "n": 1,
-            "usd": 0.17063
-          }
-        },
-        "cache_read": 6632,
-        "cache_write": 0,
-        "calls": {
-          "breaking": 1
-        },
-        "in": 10536,
-        "out": 6358,
-        "req": {
-          "breaking": 1
-        },
-        "usd": 0.17063
-      },
-      "gh-41571616106-1": {
-        "by": {
-          "core|3": {
-            "n": 1,
-            "usd": 0.227816
-          }
-        },
-        "cache_read": 0,
-        "cache_write": 6632,
-        "calls": {
-          "core": 1
-        },
-        "in": 10534,
-        "out": 7626,
-        "req": {
-          "core": 1
-        },
-        "usd": 0.227816
-      },
-      "gh-41573246123-1": {
-        "by": {
-          "core|3": {
-            "n": 1,
-            "usd": 0.125649
-          }
-        },
-        "cache_read": 0,
-        "cache_write": 6333,
-        "calls": {
-          "core": 1
-        },
-        "in": 11071,
-        "out": 2485,
-        "req": {
-          "core": 1
-        },
-        "usd": 0.125649
-      },
-      "gh-41576549105-1": {
-        "by": {
-          "check|2": {
-            "n": 3,
-            "usd": 0.09265
-          },
-          "core|3": {
-            "n": 2,
-            "usd": 0.699823
-          }
-        },
-        "cache_read": 6346,
-        "cache_write": 6346,
-        "calls": {
-          "check": 3,
-          "core": 2
-        },
-        "in": 73086,
-        "out": 27989,
-        "req": {
-          "check": 3,
-          "core": 2
-        },
-        "usd": 0.792473
-      },
-      "gh-41582331609-1": {
-        "by": {
-          "check|2": {
-            "n": 2,
-            "usd": 0.057272
-          },
-          "sns|3": {
-            "n": 2,
-            "usd": 0.71039
-          }
-        },
-        "cache_read": 6342,
-        "cache_write": 6342,
-        "calls": {
-          "check": 2,
-          "sns": 2
-        },
-        "in": 53869,
-        "out": 28824,
-        "req": {
-          "check": 2,
-          "sns": 2
-        },
-        "usd": 0.767662
-      },
-      "gh-41584296459-1": {
-        "by": {
-          "check|2": {
-            "n": 1,
-            "usd": 0.019858
-          },
-          "sns|3": {
-            "n": 1,
-            "usd": 0.238014
-          }
-        },
-        "cache_read": 0,
-        "cache_write": 6346,
-        "calls": {
-          "check": 1,
-          "sns": 1
-        },
-        "in": 20705,
-        "out": 8159,
-        "req": {
-          "check": 1,
-          "sns": 1
-        },
-        "usd": 0.257872
-      },
-      "gh-41586253886-1": {
-        "by": {
-          "check|2": {
-            "n": 4,
-            "usd": 0.100994
-          },
-          "core|3": {
-            "n": 1,
-            "usd": 0.152173
-          },
-          "sns|3": {
-            "n": 4,
-            "usd": 0.941997
-          }
-        },
-        "cache_read": 12651,
-        "cache_write": 18984,
-        "calls": {
-          "check": 4,
-          "core": 1,
-          "sns": 4
-        },
-        "in": 113217,
-        "out": 37292,
-        "req": {
-          "check": 4,
-          "core": 1,
-          "sns": 4
-        },
-        "usd": 1.195164
-      },
-      "gh-41594551022-1": {
-        "by": {
-          "core|3": {
-            "n": 2,
-            "usd": 0.556314
-          }
-        },
-        "cache_read": 6342,
-        "cache_write": 6342,
-        "calls": {
-          "core": 2
-        },
-        "in": 27144,
-        "out": 20738,
-        "req": {
-          "core": 2
-        },
-        "usd": 0.556314
-      },
-      "gh-41604778697-1": {
-        "by": {
-          "breaking|3": {
-            "n": 1,
-            "usd": 0.219556
-          },
-          "check|2": {
-            "n": 2,
-            "usd": 0.044164
-          },
-          "helper|1": {
-            "n": 1,
-            "usd": 0.003203
-          }
-        },
-        "cache_read": 0,
-        "cache_write": 6660,
-        "calls": {
-          "breaking": 1,
-          "check": 2,
-          "helper": 1
-        },
-        "in": 43076,
-        "out": 11519,
-        "req": {
-          "breaking": 1,
-          "check": 2,
-          "helper": 1
-        },
-        "usd": 0.266923
-      },
-      "gh-41643459994-1": {
-        "by": {
-          "check|2": {
-            "n": 3,
-            "usd": 0.059066
-          },
-          "helper|1": {
-            "n": 4,
-            "usd": 0.005344
-          },
-          "rest|2": {
-            "n": 1,
-            "usd": 0.084459
-          },
-          "sns|3": {
-            "n": 1,
-            "usd": 0.257351
-          }
-        },
-        "cache_read": 0,
-        "cache_write": 14728,
-        "calls": {
-          "check": 3,
-          "helper": 4,
-          "rest": 1,
-          "sns": 1
-        },
-        "in": 70704,
-        "out": 20085,
-        "req": {
-          "check": 3,
-          "helper": 4,
-          "rest": 1,
-          "sns": 1
-        },
-        "usd": 0.40622
-      },
-      "gh-41646432003-1": {
-        "by": {
-          "check|2": {
-            "n": 2,
-            "usd": 0.06208
-          },
-          "helper|1": {
-            "n": 2,
-            "usd": 0.001409
-          }
-        },
-        "cache_read": 0,
-        "cache_write": 0,
-        "calls": {
-          "check": 2,
-          "helper": 2
-        },
-        "in": 26157,
-        "out": 3793,
-        "req": {
-          "check": 2,
-          "helper": 2
-        },
-        "usd": 0.063489
-      },
-      "gh-41649443268-1": {
-        "by": {
-          "check|2": {
-            "n": 4,
-            "usd": 0.081118
-          },
-          "helper|1": {
-            "n": 2,
-            "usd": 0.004931
-          },
-          "sns|3": {
-            "n": 5,
-            "usd": 1.034066
-          }
-        },
-        "cache_read": 24794,
-        "cache_write": 16539,
-        "calls": {
-          "check": 4,
-          "helper": 2,
-          "sns": 5
-        },
-        "in": 103474,
-        "out": 44600,
-        "req": {
-          "check": 4,
-          "helper": 2,
-          "sns": 5
-        },
-        "usd": 1.120115
-      },
-      "gh-41652710142-1": {
-        "by": {
-          "check|2": {
-            "n": 7,
-            "usd": 0.170362
-          },
-          "helper|1": {
-            "n": 4,
-            "usd": 0.014995
-          },
-          "rest|2": {
-            "n": 2,
-            "usd": 0.157878
-          },
-          "sns|3": {
-            "n": 2,
-            "usd": 0.476122
-          }
-        },
-        "cache_read": 17149,
-        "cache_write": 17149,
-        "calls": {
-          "check": 7,
-          "helper": 4,
-          "rest": 2,
-          "sns": 2
-        },
-        "in": 173724,
-        "out": 47329,
-        "req": {
-          "check": 7,
-          "helper": 4,
-          "rest": 2,
-          "sns": 2
-        },
-        "usd": 0.819357
-      },
-      "gh-41657660810-1": {
-        "by": {
-          "check|2": {
-            "n": 1,
-            "usd": 0.019346
-          },
-          "rest|2": {
-            "n": 2,
-            "usd": 0.147278
-          }
-        },
-        "cache_read": 8811,
-        "cache_write": 8811,
-        "calls": {
-          "check": 1,
-          "rest": 2
-        },
-        "in": 37702,
-        "out": 6743,
-        "req": {
-          "check": 1,
-          "rest": 2
-        },
-        "usd": 0.166624
-      }
-    },
     "2026-11-04": {
       "gh-41671433472-1": {
         "by": {
@@ -49299,6 +48778,27 @@
           "helper": 4
         },
         "usd": 0.03675
+      }
+    },
+    "2026-12-04": {
+      "gh-47233369797-1": {
+        "by": {
+          "helper|1": {
+            "n": 3,
+            "usd": 0.003409
+          }
+        },
+        "cache_read": 0,
+        "cache_write": 0,
+        "calls": {
+          "helper": 3
+        },
+        "in": 31355,
+        "out": 546,
+        "req": {
+          "helper": 4
+        },
+        "usd": 0.003409
       }
     }
   }
