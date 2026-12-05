@@ -437,7 +437,7 @@
     "0e884bdc5e732eb0ab5463ef867c3a16748379df": 2,
     "0e9643591c49acfe565135417fa6262487bb891a": 2,
     "0ea3c3fc8caa60eeb574dc4a2b85ffaf6cc88517": 2,
-    "0ea8261e1080fac4bfb39f48695b08fa8bcbeeaa": 1,
+    "0ea8261e1080fac4bfb39f48695b08fa8bcbeeaa": 2,
     "0eb283380dbdfbf3b8e73a01fe1060a6a01aec11": 2,
     "0ec02a40ea6f4f704835a325824e38bbd943c45f": 2,
     "0ecfc9ebb6b77ed885714e1ccac3e8fae5aed49d": 2,
@@ -1696,6 +1696,7 @@
     "428ce68a41d991ffced76a0649b795bda344ea80": 2,
     "429ffdb5f1b99ea5ff00282723ea7d66f6a9b355": 2,
     "42aa71fb9f4790359bc9326d800f933a7127eb6e": 2,
+    "42af35c2adeed9a7b82ab37e328b4113eb8bc33c": 1,
     "42c0df3c9dfb7b5484b956e2728d6cf597eea5a2": 2,
     "42e106b034e93e4ca3f2818863379e4b1f71bfde": 2,
     "42f4638197b61e3da8a8091b6d500790003fa65f": 2,
@@ -3183,6 +3184,7 @@
     "7e822848f6171570b1aad12934d5e55fdc4eca88": 2,
     "7e86591517a17efdba02235e44a8a69654bb6e84": 2,
     "7e87c3386fe21b54e9da711b569191a37eb430cb": 2,
+    "7e8a0b2b46b48fb98a907403da3121e63c4bfa63": 1,
     "7e993c50aec91f437c298dc1b78357db9a2666e5": 2,
     "7eb70102e52f317b0ee9baaaa481e9849b46a73d": 2,
     "7eb99d417a9d61010d9784f569232d4d442ad474": 2,
@@ -3320,6 +3322,7 @@
     "8411d1f97c6f272e509af6be6518db5289dfe001": 2,
     "8411d8c823a19d20d25eed754b50a45131316cab": 2,
     "8414f3eba122a3590762c90322ce01fcdd6538de": 2,
+    "841b1410ec95ce7d811ba5f7720f74daed2a899a": 1,
     "842fef86cbb9a14561ac5dd7ff7dd9312ff3ed59": 2,
     "843f0414058b2b3815c380af42eee1fd2ca08ffb": 2,
     "843f5f14a2184fa444ec859b1195f74dc00d3e20": 2,
@@ -5316,6 +5319,7 @@
     "d7c29d8473e13381ed46cb352a3b77e54776105f": 2,
     "d7dc8bd42843a1a79e5b7497450271ea2c6b2963": 2,
     "d7dd2c69bccf564edff99252680dd211627f1a58": 2,
+    "d7ebdf94f6a0cdd8edeb8e7ff4cd01a747782134": 1,
     "d7f28e99897446982e97452d9f79c3dbb9721ea6": 2,
     "d801776127cd3cf5b35d3499aec489f6400da09a": 2,
     "d8046bbc982b8ab29d998456f0cdd22f1a9fba39": 2,
@@ -6366,14 +6370,6 @@
       "title": "主税局公式キャラクターの印象",
       "tries": 1,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120316"
-    },
-    "100b5c42c55e79ef": {
-      "first": "2026-12-05T16:45:40.686307+00:00",
-      "next": "2026-12-05T19:45:40.686307+00:00",
-      "reason": "記事の基準に足りない（自動で手直ししても残った）: 5.読者がすること（何を・どこで・期限）（することは書いてあるが、どこで（窓口・ページ）・いつまでが無い）",
-      "title": "インターネットにおける健康食品等の虚偽・誇大表示に対する改善指導について(令和8年7月～9月)",
-      "tries": 1,
-      "url": "https://www.caa.go.jp/notice/entry/048375/"
     },
     "279d85a5b69be156": {
       "first": "2026-12-05T16:48:10.378655+00:00",
@@ -10259,12 +10255,6 @@
       "skipped": true,
       "url": "https://topics.smt.docomo.ne.jp/article/sponichi/entertainment/sponichi-spngoo-20261202-0184"
     },
-    "08409882ff1191ac": {
-      "at": "2026-11-21T19:54:34.066290+00:00",
-      "reason": "short text 0",
-      "skipped": true,
-      "url": "https://jr-central.co.jp/news/release/nws000001_00658.html"
-    },
     "08479a0194d913a5": {
       "at": "2026-11-23T16:33:51.060971+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
@@ -10787,6 +10777,14 @@
       "reason": "trend: 公式の発表で記事にした（playstation-partner-awards-2026-details）",
       "skipped": true,
       "url": "https://blog.playstation.com/2026/12/03/playstation-partner-awards-2026-japan-asia-winners-announced/"
+    },
+    "100b5c42c55e79ef": {
+      "at": "2026-12-05T20:03:40.348466+00:00",
+      "costUsd": 0.0107,
+      "model": "openai-api:gpt-6-luna",
+      "reason": "quality: かんたん版「人を誤解させる表示を禁じています」→健康増進法が禁じるのは「著しく人を誤認させる」表示であり、要件を省いて広く言い換えています。",
+      "skipped": true,
+      "url": "https://www.caa.go.jp/notice/entry/048375/"
     },
     "103fed778922e063": {
       "at": "2026-11-22T18:34:22.449743+00:00",
@@ -11812,17 +11810,6 @@
       "reason": "prefilter: 価値の薄いお知らせ（キャンペーン）",
       "skipped": true,
       "url": "https://www.docomo-fg.com/info/news_release/20261130_001.html"
-    },
-    "20d54a17669d2756e9b20fd7816142dc5b75dc43": {
-      "at": "2026-11-21T19:57:24.620881+00:00",
-      "kind": "trend",
-      "model": "gemini-3.6-flash",
-      "pressReport": true,
-      "score": 98,
-      "slug": "chuo-shinkansen-tunnel-water-spout",
-      "trendKeyword": "中央新幹線",
-      "trendLane": true,
-      "url": "https://newsdig.tbs.co.jp/articles/-/3102836"
     },
     "213fa46041bf215a": {
       "at": "2026-11-27T02:22:35.086360+00:00",
@@ -15835,17 +15822,6 @@
       "reason": "prefilter: 価値の薄いお知らせ（審議会）",
       "skipped": true,
       "url": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00985.html"
-    },
-    "5907c8d694b32e40b551e50d406fc8f5d8a6ccb1": {
-      "at": "2026-11-21T19:54:33.004622+00:00",
-      "kind": "trend",
-      "model": "gemini-3.6-flash",
-      "pressReport": true,
-      "score": 100,
-      "slug": "maebashi-bear-sightings-road-closure",
-      "trendKeyword": "前橋市",
-      "trendLane": true,
-      "url": "https://www.jomo-news.co.jp/articles/-/1070838"
     },
     "5926f00f4973058a": {
       "at": "2026-11-28T05:20:07.212888+00:00",
@@ -29024,31 +29000,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-04T02:55:23.602378+00:00",
-      "attempt": 1,
-      "id": "15996707f463a16b",
-      "kind": "broad",
-      "model": "strike:本文 1 文",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 150.3,
-        "avg_sentence": 70.1,
-        "long_share": 0.667,
-        "max_paragraph": 251,
-        "paragraphs": 7,
-        "sentences": 15
-      },
-      "score": 100,
-      "source": "jnet21",
-      "title": "物価高騰の影響を受ける中小企業・小規模事業者等に最大20万円を支援",
-      "warnings": [
-        "見出しが77字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "title の長さ（76字 / 目安 18〜64字）",
-        "要点の1つ目がリードの文の写し。一番のニュースを、リードとは違う言い方で書く"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-04T02:55:42.633317+00:00",
       "attempt": 0,
       "id": "15996707f463a16b",
@@ -36551,6 +36502,33 @@
         "見出しが48字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（VIVANT）",
         "本文に煽りの言葉（「衝撃」）。落ち着いた言葉で事実を書く"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-05T20:03:28.175000+00:00",
+      "attempt": 1,
+      "id": "100b5c42c55e79ef",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [
+        "かんたん版「人を誤解させる表示を禁じています」→健康増進法が禁じるのは「著しく人を誤認させる」表示であり、要件を省いて広く言い換えています。"
+      ],
+      "readability": {
+        "avg_paragraph": 138.0,
+        "avg_sentence": 55.2,
+        "long_share": 0.3,
+        "max_paragraph": 228,
+        "paragraphs": 8,
+        "sentences": 20
+      },
+      "score": 97,
+      "source": "caa",
+      "title": "インターネットにおける健康食品等の虚偽・誇大表示に対する改善指導について(令和8年7月～9月)",
+      "warnings": [
+        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
+        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
+        "読みやすさ: 文が長い（1文の平均 55.2字・60字超の文が 30% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
