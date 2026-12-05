@@ -817,7 +817,7 @@
     "1dda6ff77d83e0022f2a893f36d73cd20483424b": 2,
     "1de6e78c75048fa43fcda34336731ac0bffc3d21": 3,
     "1deeaf7c0b1fe7918b490727c73b4b6597fa3c56": 2,
-    "1def44999e181974964f0daf70b8a33ede7ef9e6": 1,
+    "1def44999e181974964f0daf70b8a33ede7ef9e6": 2,
     "1dfacc6e95c28d7ee9f93ac61db6032f16d245ef": 2,
     "1e00434ccdea54f466be87aaac007da533412fa5": 2,
     "1e012bce42721945b508f052cee6a8ea9eef8828": 2,
@@ -2014,7 +2014,7 @@
     "4f7857ea983c9d4e7ef051f0bf6add2d07b7f929": 2,
     "4f7e46fab3596726356f79b9e12f6b7816328d90": 2,
     "4f8387caa3639f347d654c347ffba6ddb50e4dea": 2,
-    "4f878bcc0242bfaa3799340e98ab146510716f15": 1,
+    "4f878bcc0242bfaa3799340e98ab146510716f15": 2,
     "4f894c3a6eba1b0b77bc3c47e000a45ecaaeba2f": 2,
     "4f9162176e87e700f2466aa7abadd737a5e4ce67": 2,
     "4f9d7172ff827eb5260d609e691a30b4bac65593": 2,
@@ -5521,6 +5521,7 @@
     "df890d1e56e5be6649d653801a8afedd76557bbf": 2,
     "df9e0f6db972df33152f01b9ac203d8b295d5ce0": 2,
     "dfb386d2132c7b7f201f2dd0f45e55a158708410": 2,
+    "dfc2a26ca8d42b9fda816fc087eb24009076e313": 1,
     "dfd427c5ce692ad73cb3cb075c0a3cca185117a4": 2,
     "dfdebd74669f4c90646cb31122767805130281a5": 2,
     "dfe71818df2a2793e56f0d8adcb6204384c2c9b6": 2,
@@ -6372,14 +6373,6 @@
       "title": "インターネットにおける健康食品等の虚偽・誇大表示に対する改善指導について(令和8年7月～9月)",
       "tries": 1,
       "url": "https://www.caa.go.jp/notice/entry/048375/"
-    },
-    "169681270fa9b298": {
-      "first": "2026-12-05T16:04:06.802270+00:00",
-      "next": "2026-12-05T19:04:06.802270+00:00",
-      "reason": "元記事・確認済みの資料に無い画面の手順・メニュー名・ボタン名がある（「マイページ」）。資料にある道順だけを書くか、「公式ヘルプの手順を確認してください」と書く",
-      "title": "「ニトリメンバーズ規約」「ニトリ法人会員規約」改定のお知らせ",
-      "tries": 1,
-      "url": "https://www.nitorihd.co.jp/news/items/2714a24a7ab9eaad58adc5965cc8d0d0.pdf"
     },
     "279d85a5b69be156": {
       "first": "2026-12-05T16:48:10.378655+00:00",
@@ -11232,6 +11225,17 @@
       "skipped": true,
       "url": "https://news.yahoo.co.jp/articles/3e72f5c1700b6fd5ae5c621fb41236077de0af7f"
     },
+    "169681270fa9b298": {
+      "at": "2026-12-05T19:18:16.170815+00:00",
+      "costUsd": 0.0096,
+      "intent": "query",
+      "mix": "brand",
+      "model": "openai-api:gpt-6-luna",
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "nitori-members-terms-change",
+      "url": "https://www.nitorihd.co.jp/news/items/2714a24a7ab9eaad58adc5965cc8d0d0.pdf"
+    },
     "16e8028a10c4ac84d03845ae771c5f0696deea48": {
       "at": "2026-11-25T22:33:59.811567+00:00",
       "reason": "trend: 公式の発表で記事にした（nissui-frozen-food-price-hike-2027）",
@@ -11448,12 +11452,6 @@
       "reason": "quality: 記事の基準に足りない（自動で手直ししても残った）: 1.最初の3行で、だれに・どのくらい・いつから（最初の3行にだれにが無い）",
       "skipped": true,
       "url": "https://www.maff.go.jp/j/press/syouan/douei/261118.html"
-    },
-    "1a7867b3a729efa2": {
-      "at": "2026-11-21T19:04:46.626932+00:00",
-      "reason": "dedupe: 固有名詞が一致（microsoft・windows）: windows-rdma-usb4-local-ai",
-      "skipped": true,
-      "url": "https://blogs.nvidia.com/blog/microsoft-ignite-accelerated-computing-azure-windows-pcs/"
     },
     "1ac3f0b853ec72cd8c23bc14badff1dd4bdc7f82": {
       "at": "2026-11-24T11:56:42.413856+00:00",
@@ -19579,14 +19577,6 @@
       "skipped": true,
       "url": "http://www.mlit.go.jp/report/press/kouku05_hh_000255.html"
     },
-    "8c75250c41d8a277": {
-      "at": "2026-11-21T19:09:56.668711+00:00",
-      "costUsd": 0.0074,
-      "model": "gemini-3.6-flash",
-      "reason": "quality: 「職場や学校のアカウントで使っているタスクはMicrosoft Plannerに集約」「機能が引き継がれます」→既存のTo DoタスクやリストはPlannerに移行されず、新しいMy tasksで扱う個人タスクもPlannerのプライベートプランに保存されるため、タスク全般や機能が集約・引き継がれるとの説明は誤解を招きます。; 「自分で書き出したり引越しさせたりする必要があります",
-      "skipped": true,
-      "url": "https://support.microsoft.com/en-us/planner/to-do-to-planner"
-    },
     "8c7a53dcfebabe83": {
       "at": "2026-11-30T16:06:18.220448+00:00",
       "costUsd": 0.0216,
@@ -20356,12 +20346,6 @@
       "trendKeyword": "ロケットニュース",
       "trendLane": true,
       "url": "https://podcasts.apple.com/jp/podcast/%E7%BE%BD%E9%B3%A5%E3%81%AE%E5%AF%9D%E3%81%8C%E3%81%9F%E3%82%8Apodcast/id6794472282"
-    },
-    "97693a13d3bae188": {
-      "at": "2026-11-21T19:09:59.652041+00:00",
-      "reason": "dedupe: 固有名詞が一致（copilot・microsoft）: microsoft-ai-transparency-initiative",
-      "skipped": true,
-      "url": "https://techcommunity.microsoft.com/blog/plannerblog/introducing-unified-tasks-and-plans-for-copilot-and-microsoft-365/4573958"
     },
     "9771d0d9aed51c5a6b289ec8951e82d81ced187e": {
       "at": "2026-12-04T06:44:07.993093+00:00",
@@ -29038,55 +29022,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-12-04T02:41:48.025615+00:00",
-      "attempt": 1,
-      "id": "983648a1178642b5",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 210.5,
-        "avg_sentence": 58.1,
-        "long_share": 0.414,
-        "max_paragraph": 303,
-        "paragraphs": 8,
-        "sentences": 29
-      },
-      "score": 100,
-      "source": "nli-research",
-      "title": "免税制度のリファンド方式への移行で、インバウンド消費は減少するのか",
-      "warnings": [
-        "見出しが47字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "同じ数字が多い（「210億円」が5回）",
-        "読みやすさ: 文が長い（1文の平均 58.1字・60字超の文が 41% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-04T02:42:11.128657+00:00",
-      "attempt": 0,
-      "id": "983648a1178642b5",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 96.3,
-        "avg_sentence": 38.5,
-        "long_share": 0.022,
-        "max_paragraph": 133,
-        "paragraphs": 18,
-        "sentences": 45
-      },
-      "score": 95,
-      "source": "nli-research",
-      "title": "免税制度のリファンド方式への移行で、インバウンド消費は減少するのか",
-      "warnings": [
-        "見出しが47字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "同じ数字が多い（「210億円」が5回）"
-      ]
-    },
-    {
       "accepted": false,
       "at": "2026-12-04T02:43:07.195048+00:00",
       "attempt": 1,
@@ -36572,6 +36507,50 @@
         "読みやすさ: 文が長い（1文の平均 87.5字・60字超の文が 82% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 192.6字・最長 274字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
       ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-05T19:17:59.965811+00:00",
+      "attempt": 1,
+      "id": "169681270fa9b298",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 147.4,
+        "avg_sentence": 51.0,
+        "long_share": 0.385,
+        "max_paragraph": 250,
+        "paragraphs": 9,
+        "sentences": 26
+      },
+      "score": 100,
+      "source": "nitori",
+      "title": "「ニトリメンバーズ規約」「ニトリ法人会員規約」改定のお知らせ",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 51.0字・60字超の文が 38% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 147.4字・最長 250字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-05T19:18:11.794988+00:00",
+      "attempt": 0,
+      "id": "169681270fa9b298",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 86.1,
+        "avg_sentence": 37.2,
+        "long_share": 0.054,
+        "max_paragraph": 131,
+        "paragraphs": 16,
+        "sentences": 37
+      },
+      "score": 100,
+      "source": "nitori",
+      "title": "「ニトリメンバーズ規約」「ニトリ法人会員規約」改定のお知らせ"
     }
   ],
   "short_text_retry": {
