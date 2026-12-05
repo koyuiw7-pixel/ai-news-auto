@@ -20409,13 +20409,6 @@
       "skipped": true,
       "url": "https://global.toyota/jp/company/profile/production-sales-figures/202610.html"
     },
-    "9ca3fa0674a32cf4aa70350d294691edce4981fe": {
-      "at": "2026-11-21T03:07:13.790583+00:00",
-      "model": "openai-api:gpt-6.1-terra",
-      "reason": "TBS NEWS DIGは東海道新幹線の運行本数を、日テレNEWSは秋田新幹線の遅れを報じています。遅延の中心事実を2社以上の共通報道では確認できません。",
-      "skipped": true,
-      "url": "https://news.yahoo.co.jp/pickup/6603269"
-    },
     "9cdb4161bc6b0b88df7a28126706d620708be16a": {
       "at": "2026-12-01T12:04:03.509081+00:00",
       "reason": "trend: 公式の発表で記事にした（mitsubishi-asx-vre-ev-launch）",
@@ -20892,6 +20885,20 @@
       "reason": "dedupe: 見出しが類似（0.62）: 浜辺美波関連ニュース｜dメニューニュース（NTTドコモ）",
       "skipped": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/41a4f75ebea4fc75f3aac649553f6f07f98abfa0794803c90f79f45b7e5e8e37"
+    },
+    "a3178255413bb2f1": {
+      "at": "2026-12-05T03:07:33.381666+00:00",
+      "costUsd": 0.0053,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 96,
+      "section": "public",
+      "slug": "valuehr-unauthorized-access-health-checkup",
+      "url": "https://www.valuehr.com/news/news_20261125.html"
     },
     "a31e557e565ea0ca": {
       "at": "2026-11-25T08:47:36.164028+00:00",
@@ -28763,55 +28770,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-12-03T19:05:58.514530+00:00",
-      "attempt": 1,
-      "id": "d6d164ce87ab41c6",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 132.5,
-        "avg_sentence": 46.1,
-        "long_share": 0.174,
-        "max_paragraph": 288,
-        "paragraphs": 8,
-        "sentences": 23
-      },
-      "score": 98,
-      "source": "mlit-press",
-      "title": "一般社団法人日本海上交通安全協会を登録更新講習機関として登録しました～海上運送法に基づく更新講習の実施に向けて～",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 46.1字・60字超の文が 17% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-03T19:06:19.746926+00:00",
-      "attempt": 0,
-      "id": "d6d164ce87ab41c6",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 82.4,
-        "avg_sentence": 39.7,
-        "long_share": 0.074,
-        "max_paragraph": 134,
-        "paragraphs": 13,
-        "sentences": 27
-      },
-      "score": 100,
-      "source": "mlit-press",
-      "title": "一般社団法人日本海上交通安全協会を登録更新講習機関として登録しました～海上運送法に基づく更新講習の実施に向けて～",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
       "accepted": false,
       "at": "2026-12-03T19:07:38.996716+00:00",
       "attempt": 1,
@@ -36187,6 +36145,54 @@
       "warnings": [
         "読みやすさ: 文が長い（1文の平均 80.4字・60字超の文が 81% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 183.7字・最長 369字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-05T03:06:40.820186+00:00",
+      "attempt": 1,
+      "id": "a3178255413bb2f1",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "推測で書かない（「ではないかと」）。公式の発表にあることだけを書き、分からないことは分からないと書く"
+      ],
+      "readability": {
+        "avg_paragraph": 80.6,
+        "avg_sentence": 34.1,
+        "long_share": 0.038,
+        "max_paragraph": 159,
+        "paragraphs": 11,
+        "sentences": 26
+      },
+      "score": null,
+      "source": "fast",
+      "title": "バリューHRの情報流出に関するお知らせ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（HR・IPA）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-05T03:07:21.175724+00:00",
+      "attempt": 1,
+      "id": "a3178255413bb2f1",
+      "kind": "broad",
+      "model": "strike:本文 1 文",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 53.9,
+        "avg_sentence": 33.7,
+        "long_share": 0.062,
+        "max_paragraph": 93,
+        "paragraphs": 10,
+        "sentences": 16
+      },
+      "score": 96,
+      "source": "fast",
+      "title": "バリューHRの情報流出に関するお知らせ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（HR・IPA）"
       ]
     }
   ],
