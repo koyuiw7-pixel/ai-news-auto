@@ -64,9 +64,9 @@
   "newsType": "policy",
   "faq": [],
   "todayActions": [
-    "会社で健診予約にバリューカフェテリアを使っているか、総務や人事に確認する",
-    "バリューHRを装うメールのURL・添付ファイルは開かず、ID・パスワードも入力しない",
-    "不安があれば、警察相談専用電話「#9110」（24時間）に相談する"
+    "バリューHRを装う不審メールを受け取ったら、リンクや添付を開かず、認証情報も入力しない",
+    "メールにIDやパスワードを入力した人は、同じ情報を使う全サービスで速やかに変更する",
+    "対象システムの利用有無や個別の不明点を、バリューHRの個人情報窓口に問い合わせる"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -137,5 +137,103 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/valuehr-unauthorized-access-health-checkup-figure-5afbe9ea.jpg"
-  }
+  },
+  "insight": [
+    {
+      "text": "問い合わせ先として「株式会社バリューＨＲ 個人情報保護に関するお問い合わせ窓口」が示され、発表ページからリンクされています。",
+      "source": "https://www.valuehr.com/news/news_20261125.html"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "株式会社バリューＨＲ 個人情報保護に関するお問い合わせ窓口",
+      "url": "https://service.valuehr.com/vc/servlet/question.corporate.QuestionServ/corp.form?mode=privacy",
+      "source": "https://www.valuehr.com/news/news_20261125.html",
+      "howTo": [
+        "当社サービスに対する不正アクセスに関するお知らせ",
+        "株式会社バリューＨＲ 個人情報保護に関するお問い合わせ窓口"
+      ]
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "バリューHRを装う不審メールを受け取ったら、リンクや添付を開かず、認証情報も入力しない",
+      "source": "https://www.valuehr.com/news/news_20261125.html",
+      "steps": [
+        "メール内のURLにアクセスしない",
+        "添付ファイルを開かず、ID・パスワードを入力しない"
+      ],
+      "url": "https://www.valuehr.com/news/news_20261125.html"
+    },
+    {
+      "action": "メールにIDやパスワードを入力した人は、同じ情報を使う全サービスで速やかに変更する",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "steps": [
+        "入力したID・パスワードを使うサービスを確認する",
+        "該当する全サービスでパスワード等を変更する"
+      ],
+      "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html"
+    },
+    {
+      "action": "対象システムの利用有無や個別の不明点を、バリューHRの個人情報窓口に問い合わせる",
+      "source": "https://www.valuehr.com/news/news_20261125.html",
+      "steps": [
+        "発表ページの問い合わせ窓口リンクを開く",
+        "個人情報保護に関するお問い合わせ窓口から問い合わせる"
+      ],
+      "url": "https://service.valuehr.com/vc/servlet/question.corporate.QuestionServ/corp.form?mode=privacy"
+    }
+  ],
+  "cause": {
+    "text": "2026年11月21日に外部の第三者による不正アクセスが発生し、同日中に検知して遮断措置を実施しました。原因究明と影響範囲の調査は、外部の専門機関と連携して進めています。",
+    "status": "investigating",
+    "source": "https://www.valuehr.com/news/news_20261125.html"
+  },
+  "worries": [
+    {
+      "q": "健診予約情報が第三者に見られた可能性はある？",
+      "a": "健診予約情報は、外部の第三者に閲覧または取得された可能性があると発表されています。漏えいの有無と影響範囲は、外部の専門機関と連携して調査中です。",
+      "source": "https://www.valuehr.com/news/news_20261125.html",
+      "action": "調査の進展で新たな事実が分かれば同社Webサイト等で知らせるとしているため、発表ページを確認してください。"
+    },
+    {
+      "q": "健診結果などの要配慮個人情報も漏れたの？",
+      "a": "健診結果情報等の要配慮個人情報は、現時点で漏えいを確認していないとしています。ただし、情報漏えいの有無や影響範囲は調査中です。",
+      "source": "https://www.valuehr.com/news/news_20261125.html",
+      "action": "今後、新たな事実が公表される場合に備え、バリューHRのお知らせを確認してください。"
+    },
+    {
+      "q": "メールにIDやパスワードを入力したら何をすればいい？",
+      "a": "フィッシングサイト等に普段使っているIDやパスワードを入力した場合、警察庁は、それらを使っている全サービスで速やかに変更するよう案内しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "入力したIDやパスワードを使っている全サービスで、速やかにパスワード等を変更してください。",
+      "general": true
+    },
+    {
+      "q": "バリューHRを名乗るメールの送信元表示は信用できる？",
+      "a": "警察庁によると、メールの送信元名称やメールアドレスは変更が容易で、表示だけで真偽を判断することは困難です。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "メール内のリンクは開かず、公式サイトをブックマークやお気に入りから開いて確認してください。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "メールに認証情報を入力したら変更すべき？",
+      "situation": "普段使うIDやパスワードを入力した",
+      "recommend": "同じ情報を使う全サービスで速やかに変更する",
+      "reason": "警察庁は、フィッシングサイト等に普段使うIDやパスワードを入力した場合、それらを使っている全サービスで速やかに変更するよう案内しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "general": true
+    }
+  ],
+  "depthHeadings": {
+    "insight": "問い合わせ窓口のリンクも公表済み",
+    "cause": "原因と影響範囲は調査中",
+    "steps": "メールを受け取った人と入力した人の対応",
+    "desk": "バリューHRへの問い合わせ先",
+    "worries": "予約情報や健診結果はどうなる？",
+    "guide": "認証情報を入力したかで対応を分ける"
+  },
+  "depthAt": "2026-12-05T03:29:09+00:00"
 }
