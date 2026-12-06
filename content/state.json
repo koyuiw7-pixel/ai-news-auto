@@ -224,6 +224,7 @@
     "05601d50f0dec4ef1a1a9156161ef688d15f6504": 2,
     "0560f5b4c31fbdf733e0bb926ef451b1239a2707": 2,
     "0580dacf38b979d5c0e71519862482aa1cdf47c1": 2,
+    "058752a58ec1157c5bbe812cbd07887c43482d2e": 1,
     "05972f33775efa8cbdf5449b77ac5dace2d57c6e": 2,
     "059a92bad1bca8351c7d478f8983705eb5539eea": 2,
     "05b310adaf37dd5c16c542c981f14a22b2fe5d55": 2,
@@ -4793,7 +4794,7 @@
     "b77a8d4a33dcd908bcfadcd3a635e24a32dcd59c": 2,
     "b77fe901a2ce9706efd51b3e7267734f47a5ad5e": 2,
     "b783a95b1ef010c01f65168677112847837e57b2": 2,
-    "b786c04dd0401f7862b7e25c5c8a801583693b11": 1,
+    "b786c04dd0401f7862b7e25c5c8a801583693b11": 2,
     "b78b1e8351792032519de78abc192ed408946c51": 2,
     "b78d1977870014c649a6acd3da5daa27ce1a0c0b": 2,
     "b7963e32eebd0c5f56a781c2fd6609b552b50f82": 2,
@@ -12706,17 +12707,6 @@
       "slug": "radio-license-online-application",
       "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000606.html"
     },
-    "2aacda6e1d4fd362": {
-      "at": "2026-11-22T17:17:22.917887+00:00",
-      "costUsd": 0.0159,
-      "intent": "neutral",
-      "mix": "other",
-      "model": "gemini-3.5-flash-lite",
-      "score": 100,
-      "section": "business",
-      "slug": "mof-financial-support-20261119",
-      "url": "https://www.mof.go.jp/policy/financial_system/fiscal_finance/torikumi/20261117163749.html"
-    },
     "2ab51adfc8ce6b71": {
       "at": "2026-12-03T01:54:04.671054+00:00",
       "model": "gemini-3.5-flash-lite",
@@ -15502,6 +15492,17 @@
       "reason": "prefilter: スポーツの対象外（海外のスポーツ（プレミアリーグ）で日本の選手・チームの話ではない）",
       "skipped": true,
       "url": "https://www.jfa.jp/news/00037071/"
+    },
+    "54257e88cbc0c8a4": {
+      "at": "2026-12-06T17:23:19.522728+00:00",
+      "costUsd": 0.0127,
+      "intent": "neutral",
+      "mix": "life",
+      "model": "openai-api:gpt-6-luna",
+      "score": 99,
+      "section": "public",
+      "slug": "school-flu-absence-report",
+      "url": "https://id-info.jihs.go.jp/surveillance/idwr/diseases/influenza/school/flulike.html"
     },
     "5426dbf2153e8979": {
       "at": "2026-12-03T17:09:09.900378+00:00",
@@ -19617,12 +19618,6 @@
       "skipped": true,
       "url": "https://www.mext.go.jp/b_menu/houdou/mext_01707.html"
     },
-    "8d41cde502ea7841": {
-      "at": "2026-11-22T17:12:39.253130+00:00",
-      "reason": "prefilter: 価値の薄いお知らせ（メンテナンス）",
-      "skipped": true,
-      "url": "https://www.mof.go.jp/public_relations/ohter/2026111901.html"
-    },
     "8d4da4639013c5e3": {
       "at": "2026-12-04T22:35:55.549274+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（を掲載しました）",
@@ -23071,6 +23066,12 @@
       "reason": "trend: 公式の発表で記事にした（mariya-takeuchi-sutekina-holiday-guinness）",
       "skipped": true,
       "url": "https://news.yahoo.co.jp/articles/79bcf5efcdc0224c80894e6df66fdda7b5ddf010"
+    },
+    "bf2ae4b67817f277": {
+      "at": "2026-12-06T17:22:09.679745+00:00",
+      "reason": "prefilter: 価値の薄いお知らせ（を掲載しました）",
+      "skipped": true,
+      "url": "https://www.digital.go.jp/policies/mynumber/private-business/info"
     },
     "bf4e7772f6e74153": {
       "at": "2026-12-03T18:59:34.400122+00:00",
@@ -28481,56 +28482,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-04T05:19:19.797010+00:00",
-      "attempt": 1,
-      "id": "d1a27d7262749bf4",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 188.5,
-        "avg_sentence": 60.3,
-        "long_share": 0.44,
-        "max_paragraph": 275,
-        "paragraphs": 8,
-        "sentences": 25
-      },
-      "score": 100,
-      "source": "city-yokohama",
-      "title": "【記者発表】地震時の上下水道早期復旧に向け、 民間団体８者と災害対応訓練を実施します！～上下水道・官民連携の更なる強化～",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 60.3字・60字超の文が 44% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 188.5字・最長 275字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-04T05:19:37.361397+00:00",
-      "attempt": 0,
-      "id": "d1a27d7262749bf4",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「道路やマンホールの壊れ方を調べ」→元資料は周辺道路でマンホールや流末下水道管などの被害状況を調査するとしており、道路自体の損傷を調べるとは明記していません。"
-      ],
-      "readability": {
-        "avg_paragraph": 188.5,
-        "avg_sentence": 60.3,
-        "long_share": 0.44,
-        "max_paragraph": 275,
-        "paragraphs": 8,
-        "sentences": 25
-      },
-      "score": 100,
-      "source": "city-yokohama",
-      "title": "【記者発表】地震時の上下水道早期復旧に向け、 民間団体８者と災害対応訓練を実施します！～上下水道・官民連携の更なる強化～",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 60.3字・60字超の文が 44% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 188.5字・最長 275字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-04T05:20:12.729912+00:00",
@@ -35980,13 +35931,53 @@
       "warnings": [
         "初めて出たところで言い換えていない略語（TBS）"
       ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-06T17:23:07.357052+00:00",
+      "attempt": 1,
+      "id": "54257e88cbc0c8a4",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 146.8,
+        "avg_sentence": 53.8,
+        "long_share": 0.333,
+        "max_paragraph": 240,
+        "paragraphs": 11,
+        "sentences": 30
+      },
+      "score": 100,
+      "source": "jihs",
+      "title": "「インフルエンザ様疾患発生報告（学校欠席者数）」の記事を更新しました",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 53.8字・60字超の文が 33% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 146.8字・最長 240字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-06T17:23:19.474200+00:00",
+      "attempt": 0,
+      "id": "54257e88cbc0c8a4",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 74.4,
+        "avg_sentence": 43.1,
+        "long_share": 0.079,
+        "max_paragraph": 115,
+        "paragraphs": 22,
+        "sentences": 38
+      },
+      "score": 99,
+      "source": "jihs",
+      "title": "「インフルエンザ様疾患発生報告（学校欠席者数）」の記事を更新しました"
     }
   ],
-  "short_text_retry": {
-    "682a3d6aa5bd15c7": "2026-12-03T17:05:14.453159+00:00",
-    "8c0288125a73ed48": "2026-12-03T17:05:12.696204+00:00",
-    "e87a26051216b0b0": "2026-12-03T17:05:18.475634+00:00"
-  },
+  "short_text_retry": {},
   "undated_first_seen": {
     "google-cloud-blog": {
       "5416011d3855e7ca": "baseline",
