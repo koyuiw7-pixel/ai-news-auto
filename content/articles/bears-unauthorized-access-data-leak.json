@@ -68,9 +68,9 @@
     }
   ],
   "todayActions": [
-    "ベアーズから個別メールが届いていないか、迷惑メールも含めて確認する",
-    "不明点は代表電話03-5640-0211（10〜17時）かsupport@happy-bears.comに問い合わせる",
-    "ベアーズを装うメールのURLや添付ファイルは開かない"
+    "ベアーズからの対象者向け個別メールが、迷惑メールも含め届いているか確認する。",
+    "漏えいした項目が自分に当てはまるか確認したい人は、窓口へ問い合わせる。",
+    "不審なメールに普段使うIDやパスワードを入力した人は、同じ情報を使う全サービスで変更する。"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -132,5 +132,94 @@
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/bears-unauthorized-access-data-leak-919fc1b7.jpg"
   },
-  "discoverCandidate": true
+  "discoverCandidate": true,
+  "officialDesk": [
+    {
+      "name": "株式会社ベアーズ お客様お問い合わせ窓口",
+      "url": "https://www.happy-bears.com/news/detail36041/",
+      "source": "https://www.happy-bears.com/news/detail36041/",
+      "phone": "03-5640-0211・休日専用特別回線：03-6778-1317",
+      "hours": "10時～17時",
+      "note": "メールでの問い合わせ先はsupport@happy-bears.comです。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "ベアーズからの対象者向け個別メールが、迷惑メールも含め届いているか確認する。",
+      "source": "https://www.happy-bears.com/news/detail36041/",
+      "steps": [
+        "メールの受信箱を確認する",
+        "迷惑メールも確認する"
+      ],
+      "url": "https://www.happy-bears.com/news/detail36041/"
+    },
+    {
+      "action": "漏えいした項目が自分に当てはまるか確認したい人は、窓口へ問い合わせる。",
+      "source": "https://www.happy-bears.com/news/detail36041/",
+      "steps": [
+        "受付時間内に電話する",
+        "メールで問い合わせる場合はsupport@happy-bears.comを使う"
+      ],
+      "url": "https://www.happy-bears.com/news/detail36041/"
+    },
+    {
+      "action": "不審なメールに普段使うIDやパスワードを入力した人は、同じ情報を使う全サービスで変更する。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "steps": [
+        "入力したIDやパスワードを確認する",
+        "同じ情報を使うサービスで変更する"
+      ],
+      "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html"
+    }
+  ],
+  "cause": {
+    "text": "第三者による不正アクセスで、2026年12月1日に個人情報が不正に取得されました。異常を検知した2日にアクセス経路の遮断などを行い、ベアーズは引き続き原因究明と再発防止措置を進めています。",
+    "status": "investigating",
+    "source": "https://www.happy-bears.com/news/detail36041/"
+  },
+  "worries": [
+    {
+      "q": "今回、クレジットカード番号も流出したのでしょうか？",
+      "a": "ベアーズは、決済に必要なクレジットカード情報を保持しておらず、その情報の漏えいはないと発表しています。",
+      "source": "https://www.happy-bears.com/news/detail36041/",
+      "action": "カード情報以外の漏えい項目は人によって異なるため、対象者向けの個別メールも確認する。"
+    },
+    {
+      "q": "自分の口座情報も漏れたのか、どう確認すればいいですか？",
+      "a": "口座情報は漏えいした情報に含まれていますが、どの項目が漏れたかは対象者ごとに異なるとベアーズは説明しています。対象の方には個別電子メールで連絡するとしています。",
+      "source": "https://www.happy-bears.com/news/detail36041/",
+      "action": "個別メールを確認し、漏えい項目が分からない場合はベアーズのお客様お問い合わせ窓口へ問い合わせる。"
+    },
+    {
+      "q": "自宅の鍵管理情報まで漏れてしまったのでしょうか？",
+      "a": "鍵管理情報は漏えいした情報に含まれています。ただし、どの項目が漏れたかは対象者によって異なるため、対象者向けの個別連絡で確認する必要があります。",
+      "source": "https://www.happy-bears.com/news/detail36041/",
+      "action": "対象者向けの個別メールを確認し、自分の漏えい項目が分からない場合は窓口へ問い合わせる。"
+    },
+    {
+      "q": "ベアーズを名乗るメールは差出人表示で見分けられますか？",
+      "a": "警察庁によると、メールの送信元名称やメールアドレスは変更が容易で、表示だけで真偽を判断することは困難です。ベアーズも、同社などを装った不審なメールが届く可能性を案内しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "メール内のリンクを使わず、公式サイトや公式アプリから正しいサイトに接続して確認する。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "届いたメールのリンクから手続きしてよい？",
+      "situation": "ベアーズを名乗るメールを受信した",
+      "recommend": "リンクを使わず公式窓口で確認する",
+      "reason": "警察庁は、メールの送信元名称やメールアドレスは偽装でき、表示だけで真偽を判断するのは困難としています。メール内リンクを使わず、公式サイトや公式アプリから接続する方法が案内されています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "general": true
+    }
+  ],
+  "depthHeadings": {
+    "cause": "不正アクセスの原因は引き続き調査中",
+    "steps": "個別メールと漏えい項目を確認する",
+    "desk": "ベアーズへの問い合わせ先",
+    "worries": "カードや口座、鍵の情報はどうなる？",
+    "guide": "届いたメールにどう対応するか"
+  },
+  "depthAt": "2026-12-06T01:00:43+00:00"
 }
