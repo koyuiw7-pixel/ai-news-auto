@@ -967,6 +967,7 @@
     "23939861c2b42b9ebd74b4d59551e70e9c984d75": 1,
     "239d42ef7fe0922fbb9991c6357786e4db7a1438": 2,
     "23b8c0a3cb9ad29398519ef39240012e476fdb6c": 2,
+    "23f8c5c5c7084f057fd1ec440bd3392accd4618d": 1,
     "23f8fd13b9a6be9ce99810e37a34c2e240369c00": 2,
     "23fdf59f81ebc0dcb74ed24f88a3ce57a89c959d": 2,
     "2406ecabbea9bc7eb24ad3370a9d94b4d7542ae2": 2,
@@ -2918,7 +2919,7 @@
     "722f44ff201b031536cd8aa70f134ed0fd8498b0": 2,
     "7230810ffd767173925d8adfd1828aa832f102fd": 2,
     "72310b3ec08616ef336f4ac13dc27f15fc3b624e": 2,
-    "72325d1fc89b7aca2af644e7e46d4d3666110cf3": 1,
+    "72325d1fc89b7aca2af644e7e46d4d3666110cf3": 2,
     "725f0525b7e09cddafbddedc347de2ba70a1f8c0": 2,
     "7271c162adaf7807f9b19e7938ccef7f2bc24727": 3,
     "727598b3114ea8477cafa5ad3362cd4b03f28440": 2,
@@ -3071,6 +3072,7 @@
     "77b36a8fda3ac45819f3bb6602a1d2d823da1339": 2,
     "77c0ebd434a23f7263ac3d6a42d342b11db631e0": 2,
     "77ddd25fcdeebf0084706a3d12930b3cca250d6c": 2,
+    "77e68f2326e3ab60c6d33b4890a8a79aa90118d8": 1,
     "77fc305fc907c2a751bd8ac2250dd5e9cae9e2d7": 2,
     "77fc551f0c8216fb0e157f5e26649d6f389a9ba9": 2,
     "781ad6ad004cd7c97f06df89abeca77959721b79": 2,
@@ -3797,6 +3799,7 @@
     "94e93a518ff4a85bccfb0dc9e9fb354d783755de": 2,
     "94ea286affc9bb9e37b0695b79b52cddd60c9190": 2,
     "94eed6ff6c3495680ed25a58f9e91b4f7d880e07": 2,
+    "94f811be9299385ffc59c54dfe052290163a580b": 1,
     "95129dc768a2db4b2781d613c6268e9432bec5f8": 2,
     "9542856dd453603603c991b6dfc262df353463fd": 2,
     "95430257fbc73b69d542543596656221fa9155c4": 2,
@@ -6014,6 +6017,7 @@
     "ef3f02ab6e9f5f29dbe283284baee4af35f5b8d4": 2,
     "ef4b1dbf78392e0f47046b669b156907ecf30b3a": 2,
     "ef5f82c4b747e55eb016546b00b8652aeaaf11e0": 2,
+    "ef602552639c3be4bd0557d366bd9c4acb59f6b5": 1,
     "ef608cd0e1ad11fa5979be36e1f4b584de1d53ca": 2,
     "ef6e575ee39d5e6662b5f878a08dc7a1fb64b435": 2,
     "ef732af380f6095584a115d4a58e9d26d54a84cb": 2,
@@ -18801,6 +18805,12 @@
       "trendLane": true,
       "url": "https://www.jfa.jp/news/00037074/"
     },
+    "7f91facfee77ecd1": {
+      "at": "2026-12-06T02:38:36.137746+00:00",
+      "reason": "dedupe: 見出しが類似（0.65）: 藤浪晋太郎関連ニュース｜dメニューニュース（NTTドコモ）",
+      "skipped": true,
+      "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/3c3d8d494d1e62b5008371952f08ac1fe1e09b8555ae8f3008e8f34cd3a24475"
+    },
     "7f9e3bf2c74a0e36": {
       "at": "2026-12-02T13:25:14.815730+00:00",
       "model": "openai-api:gpt-6-luna",
@@ -23004,6 +23014,13 @@
       "reason": "short text 329",
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120318"
+    },
+    "be2934db9ecfa8ca": {
+      "at": "2026-12-06T02:38:35.621525+00:00",
+      "model": "openai-api:gpt-6-luna",
+      "reason": "cap: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/39c9e1bf428ee6a4100913609f75796ff6cb496b7d51dac21b878db21bd607c2"
     },
     "be3725aabb6f30aa": {
       "at": "2026-11-29T10:18:13.976142+00:00",
@@ -28988,36 +29005,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-04T04:47:57.126603+00:00",
-      "attempt": 1,
-      "id": "d7c31a933606cbdf",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「Alibabaは12月4日」→ 元記事の公開日時は不明で、12月4日は確認済み文脈にある関連ページの確認日であり、発表日としては裏付けられません。",
-        "「35Bのパラメータに加え、3Bのアクティベートされたパラメータ」→ 元記事は「35B with 3B activated」としており、3Bを35Bに加算する表現は誤解を招きます。",
-        "「これまでのモデルよりもコストを抑えながら」→ 元記事はタスク完了コストの低減を述べていますが、従来モデルとの比較とは明記していません。",
-        "「提供状況=available 価格=オープンソース／従量課金」→ 元記事はモデル重みの公開とQwen Cloud APIの提供を記載していますが、オープンソースというライセンス上の位置付けや従量課金の価格体系は示していません。"
-      ],
-      "readability": {
-        "avg_paragraph": 137.4,
-        "avg_sentence": 77.3,
-        "long_share": 0.875,
-        "max_paragraph": 177,
-        "paragraphs": 9,
-        "sentences": 16
-      },
-      "score": 70,
-      "source": "radar-official",
-      "title": "Qwen/Qwen4-35B-A3B · Hugging Face",
-      "warnings": [
-        "見出しが48字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 77.3字・60字超の文が 88% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 137.4字・最長 177字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-04T04:48:44.440859+00:00",
@@ -36498,6 +36485,26 @@
       "warnings": [
         "同じ数字が多い（「1,000万円」が5回）"
       ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-06T02:38:35.607855+00:00",
+      "attempt": 1,
+      "id": "be2934db9ecfa8ca",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 87.5,
+        "avg_sentence": 29.2,
+        "long_share": 0.0,
+        "max_paragraph": 106,
+        "paragraphs": 6,
+        "sentences": 18
+      },
+      "score": 100,
+      "source": "radar-official",
+      "title": "藤浪晋太郎関連ニュース｜dメニューニュース（NTTドコモ）"
     }
   ],
   "short_text_retry": {
