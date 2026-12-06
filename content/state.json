@@ -12616,6 +12616,20 @@
       "skipped": true,
       "url": "https://www.cfa.go.jp/press/24a26d83-a865-4ec7-923a-43cd89a66344"
     },
+    "2b02d54cfe8b2d0f": {
+      "at": "2026-12-06T00:45:13.627533+00:00",
+      "costUsd": 0.0066,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "bears-unauthorized-access-data-leak",
+      "url": "https://www.happy-bears.com/news/detail36041/"
+    },
     "2b2a7c5bd774d298": {
       "at": "2026-11-23T16:03:58.738618+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
@@ -29017,54 +29031,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-04T04:34:56.236859+00:00",
-      "attempt": 0,
-      "id": "2731c76b0ae52218",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 71.6,
-        "avg_sentence": 36.9,
-        "long_share": 0.091,
-        "max_paragraph": 123,
-        "paragraphs": 17,
-        "sentences": 33
-      },
-      "score": 100,
-      "source": "tsr",
-      "title": "全国254信金 「総資金利ざや（中央値）」は0.24％ 金利引き上げで、「資金運用利回り」は253金庫が上昇"
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-04T04:35:38.590961+00:00",
-      "attempt": 1,
-      "id": "5cd8c7fa00818368",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「これは、値上げによる販売減を避けるため」→ 値上げ幅を抑える取り組みは元記事にありますが、販売減を避けるためという各社の動機は示されていません。",
-        "「価格を抑えた量販店のケーキ」→ 元記事は量販店で値上げや仕様変更によるコスト対応がみられたと説明しており、量販店のケーキを一律に「価格を抑えた」とするのは根拠が不足しています。"
-      ],
-      "readability": {
-        "avg_paragraph": 142.3,
-        "avg_sentence": 62.6,
-        "long_share": 0.48,
-        "max_paragraph": 198,
-        "paragraphs": 11,
-        "sentences": 25
-      },
-      "score": 90,
-      "source": "tdb",
-      "title": "マーケット 物価・価格 2026年冬シーズン「クリスマスケーキ」価格調査 今年のXmasケーキ、 平均4857円 5年で約1000円上昇",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 62.6字・60字超の文が 48% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 142.3字・最長 198字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-04T04:36:00.976384+00:00",
       "attempt": 1,
       "id": "5cd8c7fa00818368",
@@ -36536,6 +36502,49 @@
       "score": 100,
       "source": "tsr",
       "title": "2026年11月の「後継者難」倒産 40件 1-11月累計484件、年間最多を更新"
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-06T00:44:33.895172+00:00",
+      "attempt": 1,
+      "id": "2b02d54cfe8b2d0f",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「個人情報が盗まれました」→ 元発表は第三者に不正取得されたと説明しており、「盗まれた」は発表より踏み込んだ表現です。",
+        "「顧客と従業員の情報を管理する基幹システムが狙われました」→ 不正アクセスの事実は確認できますが、システムが意図的に狙われたという説明までは元発表にありません。"
+      ],
+      "readability": {
+        "avg_paragraph": 75.2,
+        "avg_sentence": 37.6,
+        "long_share": 0.091,
+        "max_paragraph": 113,
+        "paragraphs": 11,
+        "sentences": 22
+      },
+      "score": 92,
+      "source": "fast",
+      "title": "当社システムへの不正アクセスによる個人情報漏洩に関するお詫びとお知らせ | ベアーズ - 家事代行"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-06T00:45:07.818313+00:00",
+      "attempt": 1,
+      "id": "2b02d54cfe8b2d0f",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 71.7,
+        "avg_sentence": 35.9,
+        "long_share": 0.045,
+        "max_paragraph": 107,
+        "paragraphs": 11,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "当社システムへの不正アクセスによる個人情報漏洩に関するお詫びとお知らせ | ベアーズ - 家事代行"
     }
   ],
   "short_text_retry": {
