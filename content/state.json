@@ -16048,17 +16048,6 @@
       "slug": "cleansui-goqsystem-data-leak",
       "url": "https://cleansui.com/info/11560.html"
     },
-    "5b1a297c8679bbb62d524efca55d1be2e5e430fd": {
-      "at": "2026-11-22T23:47:53.541457+00:00",
-      "kind": "trend",
-      "model": "gemini-3.6-flash",
-      "pressReport": true,
-      "score": 97,
-      "slug": "championship-sumo-ekiden-softbank-2026",
-      "trendKeyword": "優勝",
-      "trendLane": true,
-      "url": "https://news.yahoo.co.jp/articles/5ff27ec10c874f56c0e2bd6885e9c0b7ed04cad0"
-    },
     "5b245d3c9f420c37": {
       "at": "2026-11-24T22:51:33.117507+00:00",
       "costUsd": 0.0107,
@@ -23496,6 +23485,21 @@
       "slug": "frandore-jiwaman-recall",
       "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036226"
     },
+    "c701ba04f2ae1184": {
+      "at": "2026-12-06T23:49:30.279374+00:00",
+      "axisPass": true,
+      "costUsd": 0.0455,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "openai-api:gpt-6.1-terra",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "nisshinbo-personal-data-leak",
+      "url": "https://www.nisshinbo.co.jp/news/news20241213_1.html"
+    },
     "c70593fc0ca195cb": {
       "at": "2026-11-30T02:48:31.982094+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（職員）",
@@ -28284,31 +28288,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-04T05:22:32.415878+00:00",
-      "attempt": 1,
-      "id": "901f96535728fc7e",
-      "kind": "broad",
-      "model": "strike:よくある質問",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 152.5,
-        "avg_sentence": 67.1,
-        "long_share": 0.72,
-        "max_paragraph": 320,
-        "paragraphs": 11,
-        "sentences": 25
-      },
-      "score": 100,
-      "source": "e-nexco",
-      "title": "本社 高速道路の深夜割引の変更日時について",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（NEXCO・ETC）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 67.1字・60字超の文が 72% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-04T05:22:51.241762+00:00",
@@ -35760,6 +35739,26 @@
       "warnings": [
         "初めて出たところで言い換えていない略語（ABEMA・OCR・VMC）"
       ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-06T23:49:24.046057+00:00",
+      "attempt": 1,
+      "id": "c701ba04f2ae1184",
+      "kind": "broad",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 64.2,
+        "avg_sentence": 35.4,
+        "long_share": 0.034,
+        "max_paragraph": 118,
+        "paragraphs": 16,
+        "sentences": 29
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "日清紡の情報流出に関するお知らせ"
     }
   ],
   "short_text_retry": {},
