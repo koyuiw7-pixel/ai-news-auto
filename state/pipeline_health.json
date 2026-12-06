@@ -1,8 +1,8 @@
 {
-  "candidates": 1,
-  "consecutive_zero": 5,
+  "candidates": 2,
+  "consecutive_zero": 6,
   "issue": "247",
-  "last_zero_at": "2026-12-06T03:10:20+00:00",
+  "last_zero_at": "2026-12-06T03:27:26+00:00",
   "llmo_access": {
     "failures": [
       "(c) /articles/uniqlo-saimatsu-sale-down-pants: meta robots に max-snippet:-1 がありません: noindex,follow"
@@ -11,14 +11,14 @@
     "since": "2026-12-05T08:06:30+00:00",
     "status": "failed"
   },
-  "reason": "候補 1 件があったのに1件も試していない（見送りの内訳: 海外の AI の発表は自動で記事にしない 1件）",
+  "reason": "品質ゲート不合格: 記事の基準に足りない（自動で手直ししても残った）: 3.自分の場合（早見の表・計算・判断の目安）（早見の表・式つきの計算・「〜の人は〜」の判断の目安が無い）",
   "recovered_at": "2026-12-06T01:38:15+00:00",
-  "rescue_failed": 4,
+  "rescue_failed": 5,
   "stalled_since": "2026-12-06T02:21:50+00:00",
   "status": "stalled",
   "tried": [
     "最初から Claude（有料の AI）の段で書いた",
-    "候補を 0 件試した（生成 0 回・上限 6 回）",
+    "候補を 1 件試した（生成 1 回・上限 6 回）",
     "短い原稿は元記事の事実だけで書き足し（Haiku）→ だめなら書き直し（Sonnet）",
     "候補を広げた（同じ発信元 4 本・配信 3 本・一般の話題 5 本まで）"
   ]
