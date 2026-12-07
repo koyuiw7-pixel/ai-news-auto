@@ -58,14 +58,14 @@
   "videoTitle": "名鉄犬山線の踏切事故で運転見合わせ　ミューチケットは1時間以上の遅れで手数料なしの払い戻し、振替輸送の対象は切符を先に持つ人",
   "publishedAt": "2026-12-07T00:02:11.326904+00:00",
   "generatedAt": "2026-12-07T00:04:44.998341+00:00",
-  "thumbnail": "",
+  "thumbnail": "https://ai-tech-express.jp/img/meitetsu-inuyama-line-disruption-refunds-figure-e507b1af.jpg",
   "model": "openai-api:gpt-6.1-terra",
   "affiliates": [],
   "newsType": "general",
   "todayActions": [
-    "犬山線などを利用する人は、名鉄の列車走行位置で遅延状況を確認する。",
-    "チケットレス購入分は、通常の払い戻しと申請のどちらに当たるか確認する。",
-    "振替輸送を使う人は、運行不能区間の乗車券を持っているか確認する。"
+    "犬山線などの遅延・一部運休を、名鉄の列車走行位置で確認する。",
+    "チケットレス購入分は、自動払いもどしか申請が必要なケースか確認する。",
+    "振替輸送を利用する前に、運行不能区間の乗車券を持っているか確かめる。"
   ],
   "writer": "muse",
   "refreshMode": "editorial",
@@ -96,5 +96,147 @@
   "qualityScore": 100,
   "detectedAt": "2026-12-07T00:05:26+00:00",
   "layout": "noir",
-  "summaryLine": "名鉄犬山線は踏切事故により布袋駅〜犬山駅間で運転を見合わせ、再開は10時ごろの見込みです。"
+  "summaryLine": "名鉄犬山線は踏切事故により布袋駅〜犬山駅間で運転を見合わせ、再開は10時ごろの見込みです。",
+  "insight": [
+    {
+      "text": "チケットレスの無手数料払いもどしは、処理完了後に名鉄から「払いもどしのご案内メール」が届きます。返金後の案内として確認できます。",
+      "source": "https://www.meitetsu.co.jp/train/ticket_fare/mu/commuter_pass/index.html"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "列車走行位置",
+      "url": "https://top.meitetsu.co.jp/trainlocation/",
+      "source": "https://top.meitetsu.co.jp/em/",
+      "howTo": [
+        "列車運行情報",
+        "列車 走行位置"
+      ]
+    },
+    {
+      "name": "特別車両券の払いもどし",
+      "url": "https://www.meitetsu.co.jp/train/ticket_fare/mu/commuter_pass/index.html",
+      "source": "https://top.meitetsu.co.jp/em/",
+      "howTo": [
+        "列車運行情報",
+        "特別車両券の払いもどし"
+      ],
+      "note": "無手数料の条件を満たしていても、自分で「払いもどし」の手続きをすると手数料が発生します。"
+    },
+    {
+      "name": "振替輸送のご案内",
+      "url": "https://www.meitetsu.co.jp/train/trouble_case/transportation/index.html",
+      "source": "https://www.meitetsu.co.jp/train/trouble_case/transportation/index.html",
+      "note": "運行不能区間の乗車券をあらかじめ持つ人が対象です。その他の乗車券は係員におたずねください。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "犬山線などの遅延・一部運休を、名鉄の列車走行位置で確認する。",
+      "source": "https://top.meitetsu.co.jp/em/",
+      "steps": [
+        "名鉄の「列車運行情報」を開く",
+        "「列車 走行位置」を選ぶ"
+      ],
+      "url": "https://top.meitetsu.co.jp/trainlocation/"
+    },
+    {
+      "action": "チケットレス購入分は、自動払いもどしか申請が必要なケースか確認する。",
+      "source": "https://www.meitetsu.co.jp/train/ticket_fare/mu/commuter_pass/index.html",
+      "steps": [
+        "「購入内容の確認・変更・払いもどし」を開く",
+        "予定列車に乗り継げなかった場合などは「払いもどし申請」をする"
+      ],
+      "url": "https://www.meitetsu.co.jp/train/ticket_fare/mu/commuter_pass/index.html"
+    },
+    {
+      "action": "振替輸送を利用する前に、運行不能区間の乗車券を持っているか確かめる。",
+      "source": "https://www.meitetsu.co.jp/train/trouble_case/transportation/index.html",
+      "steps": [
+        "「振替輸送のご案内」を確認する",
+        "その他の乗車券は駅の係員にたずねる"
+      ],
+      "url": "https://www.meitetsu.co.jp/train/trouble_case/transportation/index.html"
+    }
+  ],
+  "cause": {
+    "text": "名鉄の発表では、犬山線の扶桑駅～柏森駅間の踏切で車と衝突する事故がありました。警察による実況見分と車両の処置が行われ、運転再開は10時00分頃の見込みですが、状況により前後するとしています。",
+    "status": "stated",
+    "source": "https://top.meitetsu.co.jp/em/"
+  },
+  "worries": [
+    {
+      "q": "チケットレスの返金は、いつどこに戻る？",
+      "a": "無手数料の払いもどしに該当すれば、名鉄が2週間を目安に処理し、購入時に利用したクレジットカード口座へ返金します。ポイントを使った場合はポイントも返却され、返金後に案内メールが届きます。",
+      "source": "https://www.meitetsu.co.jp/train/ticket_fare/mu/commuter_pass/index.html",
+      "action": "購入時に使ったクレジットカード口座と、返金後に届く名鉄からの案内メールを確認する。"
+    },
+    {
+      "q": "払いもどしの条件に当てはまるのに手続きしていい？",
+      "a": "チケットレス購入で無手数料の条件に該当する場合、利用者自身の手続きは不要です。条件を満たしていても、自分で通常の「払いもどし」を手続きすると払いもどし手数料が発生します。",
+      "source": "https://www.meitetsu.co.jp/train/ticket_fare/mu/commuter_pass/index.html",
+      "action": "運休や1時間以上の遅れによる無手数料の払いもどしなら、通常の「払いもどし」は操作せず名鉄の処理を待つ。"
+    },
+    {
+      "q": "振替輸送は、手持ちの乗車券で利用できる？",
+      "a": "振替輸送の対象は、運行不能となった区間の乗車券をあらかじめ持っている人です。その他の乗車券で利用できるかは、駅の係員にたずねるよう案内されています。",
+      "source": "https://www.meitetsu.co.jp/train/trouble_case/transportation/index.html",
+      "action": "運行不能区間の乗車券を用意し、その他の乗車券の場合は駅の係員に対象か確認する。"
+    },
+    {
+      "q": "列車が遅れて飛行機に乗れなかったら費用は戻る？",
+      "a": "列車の運転休止や遅延で、他の鉄道や航空機に乗車・搭乗できなかった場合でも、名鉄は交通費や宿泊費などを補償しないと案内しています。",
+      "source": "https://www.meitetsu.co.jp/train/trouble_case/transportation/index.html",
+      "action": "飛行機や他社鉄道に乗る予定がある場合は、運休・遅延で乗れなかった際の交通費や宿泊費を補償対象外として予定を考える。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "チケットレスの払いもどしを自分でする？",
+      "situation": "列車の運休や1時間以上の遅れに該当する",
+      "recommend": "通常の払いもどしはせず、名鉄の処理を待つ",
+      "reason": "無手数料の条件に当てはまる場合、名鉄が2週間を目安に払いもどしを処理します。自分で「払いもどし」を手続きすると、払いもどし手数料が発生します。",
+      "source": "https://www.meitetsu.co.jp/train/ticket_fare/mu/commuter_pass/index.html"
+    },
+    {
+      "question": "チケットレスの払いもどしを自分でする？",
+      "situation": "名鉄線の遅れで予定列車に乗り継げなかった",
+      "recommend": "「払いもどし申請」をする",
+      "reason": "予定列車に乗り継げなかった場合などは、利用者自身の申請が必要です。名鉄が運行記録を確認し、事実を確認できた場合は無手数料で返金します。確認には複数日かかる場合があります。",
+      "source": "https://www.meitetsu.co.jp/train/ticket_fare/mu/commuter_pass/index.html"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "返金後の案内メールも確認",
+    "cause": "踏切事故で運転を見合わせ",
+    "steps": "今日確認すること",
+    "desk": "名鉄の確認先",
+    "worries": "返金や振替輸送で気になること",
+    "guide": "払いもどしを自分でするか迷ったら"
+  },
+  "depthAt": "2026-12-07T00:25:50+00:00",
+  "imageCredit": {
+    "kind": "figure",
+    "imageKind": "cover",
+    "number": "",
+    "label": "名鉄犬山線が運転見合わせ",
+    "provider": "サイソクニュース",
+    "width": 1200,
+    "height": 630,
+    "aiCapped": false,
+    "at": "2026-12-07T00:26:36+00:00"
+  },
+  "imageFocus": {
+    "x": 0.443,
+    "y": 0.402,
+    "box": [
+      0.016,
+      0.042,
+      0.869,
+      0.762
+    ],
+    "ar": 1.9048,
+    "src": "https://ai-tech-express.jp/img/meitetsu-inuyama-line-disruption-refunds-figure-e507b1af.jpg"
+  },
+  "discoverCandidate": true
 }
