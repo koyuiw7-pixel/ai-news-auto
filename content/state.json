@@ -19785,6 +19785,21 @@
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120320"
     },
+    "87d792071f62867e": {
+      "at": "2026-12-07T10:13:07.055852+00:00",
+      "axisPass": true,
+      "costUsd": 0.0051,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 91,
+      "section": "public",
+      "slug": "elecom-healthcare-cloud-data-exposure",
+      "url": "https://app.elecom.co.jp/hello/news.html"
+    },
     "87f3b9579264a133": {
       "at": "2026-12-02T21:09:41.114565+00:00",
       "costUsd": 0.005,
@@ -29383,43 +29398,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-12-04T20:47:02.440280+00:00",
-      "attempt": 0,
-      "id": "79548999f33c3c12",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 72.0,
-        "avg_sentence": 37.8,
-        "long_share": 0.05,
-        "max_paragraph": 133,
-        "paragraphs": 21,
-        "sentences": 40
-      },
-      "score": 98,
-      "source": "tokyo-metro",
-      "title": "「叶えたい」を支えたい ショートドラマを公開！ 結婚後のライフプランに不安を感じる若者の一歩を後押し",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（MY・TAMA・NEW）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-04T20:47:44.163285+00:00",
-      "attempt": 1,
-      "id": "a76d67dec75802ce",
-      "kind": "update",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [
-        "「2026年12月4日のニュースリリースで、家具5部門に加え、寝具やカーテン、ラグなど7部門の売れ筋1位を発表」→元記事のリリースが発表したのは7部門で、家具5部門は別の発表であり、同じリリースで発表したかのような記述です。"
-      ],
-      "score": 92,
-      "source": "nitori",
-      "title": "【年間ヒットランキング2026】寝具・カーテン・ラグカテゴリーの『ニトリ部門別売れ筋1位』を発表。機能性が高く快適に過ごせる商品がトレンド"
-    },
-    {
       "accepted": false,
       "at": "2026-12-04T20:48:51.279065+00:00",
       "attempt": 1,
@@ -36859,6 +36837,65 @@
       "warnings": [
         "同じ数字が多い（「8円」が5回）",
         "答えになっていない見出し（「2026年12月21日に全国発売、購入手順は発表に記載なし」）。未定のことは「## まだ分からないこと」に1行で書き、章は作らない"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-07T10:12:35.777108+00:00",
+      "attempt": 1,
+      "id": "87d792071f62867e",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "タイトルの「第三者の取得痕跡は未確認」→ 元記事が痕跡を確認していないのは、第三者による「無作為または網羅的な取得」に限られ、取得全般について痕跡がないとは述べていません。",
+        "「ELECOM Healthcare Cloudは、体組成計や血圧計の測定データをサーバーに保存し、アプリと同期するためのサービスです」→ 元記事には、このサービスの具体的な機能としてその説明はありません。",
+        "「サービスを使っていない人には、この件で何も変わりません」→ 利用していない人への影響について、元記事は説明していません。",
+        "「アカウントがなければ、特に対応は必要ありません」→ アカウントの有無によって必要な対応が変わるとは、元記事に書かれていません。",
+        "かんたん版の「第三者が情報を取得した痕跡は確認されていません」→ 元記事の限定（無作為または網羅的な取得）を省いており、取得全般の痕跡がないかのように読めます。"
+      ],
+      "readability": {
+        "avg_paragraph": 84.9,
+        "avg_sentence": 39.9,
+        "long_share": 0.176,
+        "max_paragraph": 125,
+        "paragraphs": 8,
+        "sentences": 17
+      },
+      "score": 76,
+      "source": "fast",
+      "title": "エレコムの情報流出に関するお知らせ",
+      "warnings": [
+        "見出しが54字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（ELECOM・HELLO）",
+        "決まった型の見出し（「何が起きたか」）。その記事でしか使えない中身の言葉にするか、見出しを消す"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-07T10:12:56.442052+00:00",
+      "attempt": 1,
+      "id": "87d792071f62867e",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [
+        "「サービスを使っていない人には、この件で何も変わりません」→ 影響がないと断定する根拠は元記事にありません。",
+        "「件数・対象の範囲 まだ発表されていません」→ 元記事には詳細への案内があり、リンク先の内容は確認できないため、発表されていないと断定できません。"
+      ],
+      "readability": {
+        "avg_paragraph": 76.8,
+        "avg_sentence": 38.4,
+        "long_share": 0.125,
+        "max_paragraph": 125,
+        "paragraphs": 8,
+        "sentences": 16
+      },
+      "score": 91,
+      "source": "fast",
+      "title": "エレコムの情報流出に関するお知らせ",
+      "warnings": [
+        "見出しが65字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（ELECOM・HELLO）",
+        "title の長さ（65字 / 目安 18〜64字）"
       ]
     }
   ],
