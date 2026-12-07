@@ -22805,6 +22805,13 @@
       "skipped": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/445a5ae8a9e09a5df609b042b69fc22b62f278b412d79c4abe39453742f16b33"
     },
+    "b4402f386d2d079f": {
+      "at": "2026-12-07T07:48:20.431762+00:00",
+      "model": "openai-api:gpt-6.1-terra",
+      "reason": "cap: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://www.lycorp.co.jp/ja/news/release/021041/"
+    },
     "b46494343e545cb3": {
       "at": "2026-11-27T18:41:38.599351+00:00",
       "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
@@ -29111,29 +29118,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-04T19:23:38.999980+00:00",
-      "attempt": 0,
-      "id": "ceeb426a1e949af8",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 92.7,
-        "avg_sentence": 36.6,
-        "long_share": 0.026,
-        "max_paragraph": 167,
-        "paragraphs": 15,
-        "sentences": 38
-      },
-      "score": 97,
-      "source": "mlit-press",
-      "title": "地域価値共創 産官学プラットフォームの開設について～「地域とくらしのパートナー」施策パッケージ、３つ目の施策がいよいよスタート！～",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-04T19:31:32.733476+00:00",
@@ -36561,6 +36545,29 @@
       "title": "情報漏洩に関するお詫びとお知らせ - ザ・クラシックゴルフ倶楽部",
       "warnings": [
         "初めて出たところで言い換えていない略語（ORDER・SMS・CC）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-07T07:48:20.415542+00:00",
+      "attempt": 1,
+      "id": "b4402f386d2d079f",
+      "kind": "ai",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 75.3,
+        "avg_sentence": 35.7,
+        "long_share": 0.026,
+        "max_paragraph": 111,
+        "paragraphs": 18,
+        "sentences": 38
+      },
+      "score": 99,
+      "source": "lycorp-press",
+      "title": "いつもの「LINE」のトークルームで「＠Agent i」に話しかけるだけ。友だちと一緒に使えるAI、「お願い」機能を本日より提供開始｜LINEヤフー株式会社",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（JAPAN・LYP）"
       ]
     }
   ],
