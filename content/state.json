@@ -18110,17 +18110,6 @@
       "skipped": true,
       "url": "https://www.env.go.jp/press/press_05890.html"
     },
-    "6ec3bf424b36fc84": {
-      "at": "2026-11-23T12:36:14.221646+00:00",
-      "costUsd": 0.0118,
-      "intent": "query",
-      "mix": "brand",
-      "model": "gemini-3.5-flash-lite",
-      "score": 100,
-      "section": "lifestyle",
-      "slug": "meiji-essel-strawberry-choco-cookie",
-      "url": "https://www.meiji.co.jp/corporate/pressrelease/2026/11_04/index.html?link=rss"
-    },
     "6ec925ebfc4a9aa4": {
       "at": "2026-12-05T16:02:29.664181+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（審議会）",
@@ -26553,6 +26542,21 @@
       "slug": "aoki-orihica-online-shop-data-leak",
       "url": "https://ir.aoki-hd.co.jp/ja/news/news/auto_20261202590494/pdfFile.pdf"
     },
+    "e0139eb4b5a72ccc": {
+      "at": "2026-12-07T12:39:18.582644+00:00",
+      "axisPass": true,
+      "costUsd": 0.0038,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 96,
+      "section": "public",
+      "slug": "seibu-prince-club-data-leak",
+      "url": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf"
+    },
     "e04a2e071769bd30": {
       "at": "2026-11-29T10:12:02.444354+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（懇談会）",
@@ -29320,43 +29324,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-05T00:41:33.437650+00:00",
-      "attempt": 1,
-      "id": "548c20e5d0e0a2c5",
-      "kind": "update",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [
-        "「2026年12月4日」→ 元記事に公表日が記載されておらず、確認済みの文脈にもない日付です。"
-      ],
-      "score": 82,
-      "source": "mof",
-      "title": "令和8年度第2・四半期国庫の状況の概要"
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-05T00:42:35.533348+00:00",
-      "attempt": 1,
-      "id": "ae1a20f9bd7597d9",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 91.6,
-        "avg_sentence": 33.3,
-        "long_share": 0.0,
-        "max_paragraph": 144,
-        "paragraphs": 12,
-        "sentences": 33
-      },
-      "score": 100,
-      "source": "mhlw",
-      "title": "令和７（2025）年産業連関構造調査（医療業・社会福祉事業等投入調査）にご協力ください",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（CCN）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-05T00:43:58.216449+00:00",
@@ -36851,6 +36818,58 @@
       "title": "新潟県で確認された高病原性鳥インフルエンザ（国内5例目）の遺伝子解析結果並びに患畜及びNA亜型の確定について",
       "warnings": [
         "初めて出たところで言い換えていない略語（NA）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-07T12:38:54.365301+00:00",
+      "attempt": 1,
+      "id": "e0139eb4b5a72ccc",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「SEIBU PRINCE CLUBは、西武グループのホテルやレジャーで使う会員制度です」→ 元記事には会員制度の用途が書かれておらず、確認できないサービス内容を補っています。"
+      ],
+      "readability": {
+        "avg_paragraph": 81.0,
+        "avg_sentence": 40.5,
+        "long_share": 0.107,
+        "max_paragraph": 173,
+        "paragraphs": 14,
+        "sentences": 28
+      },
+      "score": 94,
+      "source": "fast",
+      "title": "SEIBU PRINCE CLUB会員情報への不正アクセスに関するお詫びとお知らせ",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SEIBU・PRINCE・CLUB）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-07T12:39:12.838835+00:00",
+      "attempt": 1,
+      "id": "e0139eb4b5a72ccc",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [
+        "「つまり、パスワードそのものが盗まれたわけではありません」→元記事が確認しているのは漏えい情報にログインパスワードが含まれないことまでで、別の形で盗まれていないとまでは断定できません。"
+      ],
+      "readability": {
+        "avg_paragraph": 78.0,
+        "avg_sentence": 40.4,
+        "long_share": 0.111,
+        "max_paragraph": 131,
+        "paragraphs": 14,
+        "sentences": 27
+      },
+      "score": 96,
+      "source": "fast",
+      "title": "SEIBU PRINCE CLUB会員情報への不正アクセスに関するお詫びとお知らせ",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SEIBU・PRINCE・CLUB）"
       ]
     }
   ],
