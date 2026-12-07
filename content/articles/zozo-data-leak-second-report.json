@@ -72,9 +72,9 @@
     }
   ],
   "todayActions": [
-    "登録メールの迷惑メールフォルダも含め、mag@zozo.jpからの個別連絡を確認する。",
-    "WEAR by ZOZOの利用者は、アプリ内のメッセージも確認する。",
-    "自分が対象か不安な場合は、利用サービスの公式問い合わせ窓口に連絡する。"
+    "ZOZOTOWN利用者は、11月27日の個別連絡を登録メールで探す",
+    "WEAR by ZOZO利用者は、メールとアプリ内メッセージを確認する",
+    "連絡が見当たらず対象か不安なら、利用サービスの窓口へ問い合わせる"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -143,5 +143,122 @@
     "original": "https://corp.zozo.com/assets/images/sns-zozo.png",
     "at": "2026-12-07T02:17:14+00:00",
     "reused": true
-  }
+  },
+  "insight": [
+    {
+      "text": "ZOZOは、開発環境のアクセス記録から確認できる範囲が限られていたため、外部の専門機関にも調査を依頼し、保存情報全体を対象に利用者の特定を進めたと説明しています。",
+      "source": "https://corp.zozo.com/information/20261204-742162/"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "ZOZOTOWNをご利用のお客様",
+      "url": "https://zozo.jp/_help/help_faq_info.html",
+      "source": "https://corp.zozo.com/information/20261204-742162/",
+      "howTo": [
+        "当社システムへの不正アクセスによる情報漏えいに関するお詫びと",
+        "ZOZOTOWNをご利用のお客様"
+      ],
+      "note": "ご自身が対象かどうか不安な場合にお問い合わせください。"
+    },
+    {
+      "name": "WEAR by ZOZOをご利用のお客様",
+      "url": "https://wear.jp/contact/",
+      "source": "https://corp.zozo.com/information/20261204-742162/",
+      "howTo": [
+        "当社システムへの不正アクセスによる情報漏えいに関するお詫びと",
+        "WEAR by ZOZOをご利用のお客様"
+      ],
+      "note": "ご自身が対象かどうか不安な場合にお問い合わせください。"
+    },
+    {
+      "name": "お取引先様向け問い合わせ窓口",
+      "url": "https://corp.zozo.com/contact/a-answer/",
+      "source": "https://corp.zozo.com/information/20261204-742162/",
+      "howTo": [
+        "当社システムへの不正アクセスによる情報漏えいに関するお詫びと",
+        "当社担当がご不明なお取引先様"
+      ],
+      "note": "当社担当が分からないお取引先様はこちらを利用できます。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "ZOZOTOWN利用者は、11月27日の個別連絡を登録メールで探す",
+      "source": "https://corp.zozo.com/information/20261204-742162/",
+      "steps": [
+        "登録メールアドレスの受信箱を確認する",
+        "迷惑メールフォルダも確認する",
+        "送信元「mag@zozo.jp」の連絡を探す"
+      ]
+    },
+    {
+      "action": "WEAR by ZOZO利用者は、メールとアプリ内メッセージを確認する",
+      "source": "https://corp.zozo.com/information/20261204-742162/",
+      "steps": [
+        "登録メールアドレスの受信箱を確認する",
+        "迷惑メールフォルダも確認する",
+        "アプリ内のメッセージを確認する"
+      ]
+    },
+    {
+      "action": "連絡が見当たらず対象か不安なら、利用サービスの窓口へ問い合わせる",
+      "source": "https://corp.zozo.com/information/20261204-742162/",
+      "steps": [
+        "ZOZOTOWNまたはWEAR by ZOZOの窓口を選ぶ",
+        "公式の問い合わせページを開く"
+      ],
+      "url": "https://zozo.jp/_help/help_faq_info.html"
+    }
+  ],
+  "cause": {
+    "text": "ZOZOTOWNでは、第三者が開発環境のシステムの脆弱性を悪用して情報を取得し、管理用ページから得た認証情報などを使って本番環境にも不正アクセスしました。WEAR by ZOZOでは、検証環境への不正アクセスがありました。",
+    "status": "stated",
+    "source": "https://corp.zozo.com/information/20261204-742162/"
+  },
+  "worries": [
+    {
+      "q": "クレジットカードや口座、パスワードも漏れたの？",
+      "a": "ZOZOは、漏えいした、またはそのおそれがある利用者情報に、クレジットカード情報・口座情報・パスワードは含まれないとしています。発表時点で、本件による二次被害も確認されていません。",
+      "source": "https://corp.zozo.com/information/20261204-742162/",
+      "action": "対象範囲に不安が残る場合は、ZOZOTOWNまたはWEAR by ZOZOの公式窓口に問い合わせてください。"
+    },
+    {
+      "q": "11月27日のメールが来ていないなら対象外なの？",
+      "a": "個別連絡が届いていない人は、漏えいが確認されたZOZOTOWN利用者1人の対象ではありません。",
+      "source": "https://corp.zozo.com/information/20261204-742162/",
+      "action": "登録メールの迷惑メールフォルダも確認し、対象か不安が残る場合は利用サービスの窓口へ問い合わせてください。"
+    },
+    {
+      "q": "ギフトのメッセージや撮影場所まで漏れたの？",
+      "a": "対象はメッセージカードの添付画像データです。メッセージや氏名・連絡先などの登録情報、撮影場所や撮影日時などの撮影情報は含まれず、保存していた画像は二次被害防止のため削除したとしています。",
+      "source": "https://corp.zozo.com/information/20261204-742162/",
+      "action": "ギフト画像について確認したいことがある場合は、ZOZOTOWNの問い合わせ窓口に問い合わせてください。"
+    },
+    {
+      "q": "ZOZOを装う連絡にパスワードを入力してしまったら？",
+      "a": "警察庁は、フィッシングサイトなどに普段使っているIDやパスワードを入力した場合、そのIDやパスワードを利用しているすべてのサービスで、速やかに変更するよう案内しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "入力したIDやパスワードを使っているすべてのサービスで、パスワードを速やかに変更してください。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "対象か不安なら窓口に問い合わせる？",
+      "situation": "11月27日のメールが見当たらない",
+      "recommend": "心配が残るなら利用サービスの窓口へ",
+      "reason": "11月27日の連絡が届いていない人は、漏えいが確認された1人の対象ではありません。ただし、漏えいのおそれがある対象者とは連絡の対象が異なるため、メールの有無だけで判断せず、心配が残る場合は窓口に確認できます。",
+      "source": "https://corp.zozo.com/information/20261204-742162/"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "調査に時間がかかった理由も公表",
+    "cause": "開発環境から本番環境へ広がった不正アクセス",
+    "steps": "11月27日の連絡をサービス別に確認",
+    "desk": "利用サービスごとの問い合わせ先",
+    "worries": "カードや通知、ギフト画像の不安",
+    "guide": "メールが見つからないときの判断"
+  },
+  "depthAt": "2026-12-07T02:41:37+00:00"
 }
