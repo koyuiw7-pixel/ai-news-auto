@@ -82,9 +82,9 @@
     }
   ],
   "todayActions": [
-    "Point Clubで商品を交換した覚えがある人は、cs-security@m3.com（カスタマーサポート）に連絡して確認する",
-    "m3.comや配送を名乗るメール・SMSは、記載のURLを開かず、パスワードも入力しない",
-    "見知らぬ番号からの電話には、氏名・住所を話す前に相手の所属を確かめる"
+    "Point Clubで商品を交換した覚えがある人は、カスタマーサポートに対象か問い合わせる",
+    "不審なメールやSMSのリンク先でIDやパスワードを入力した人は、使い回している分も変更する",
+    "委託先以外の商品を交換したい人は、Point Clubで引き続き交換できる商品を確認する"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -120,7 +120,8 @@
       1
     ],
     "repaired": false,
-    "repairLater": true
+    "repairLater": true,
+    "laterTriedAt": "2026-12-07T08:50:59+00:00"
   },
   "qualityScore": 100,
   "late": true,
@@ -159,5 +160,124 @@
     "relevant": true,
     "at": "2026-12-07T08:41:06+00:00",
     "reused": true
-  }
+  },
+  "insight": [
+    {
+      "text": "対象の61,650名は、オーダー情報と会員情報のメールアドレスをもとに重複を除いて算出されています。調査が続いており、人数や情報の詳細は変わる可能性があります。",
+      "source": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf"
+    },
+    {
+      "text": "漏えいした「会員識別コード」はm3.comのログインIDとは別物です。ログインパスワード等は委託先に提供されていません。",
+      "source": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf"
+    },
+    {
+      "text": "2026年12月3日から委託先の取扱商品だけ掲載が停止されています。それ以外の商品交換は引き続き利用でき、再開時期は未定です。",
+      "source": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "エムスリー株式会社 カスタマーサポート",
+      "url": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf",
+      "source": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "Point Clubで商品を交換した覚えがある人は、カスタマーサポートに対象か問い合わせる",
+      "source": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf",
+      "steps": [
+        "Point Clubで商品を交換したか確認する",
+        "cs-security@m3.comへ問い合わせる"
+      ],
+      "url": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf"
+    },
+    {
+      "action": "不審なメールやSMSのリンク先でIDやパスワードを入力した人は、使い回している分も変更する",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "steps": [
+        "入力したIDやパスワードを確認する",
+        "同じものを使う全サービスで速やかに変更する"
+      ],
+      "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html"
+    },
+    {
+      "action": "委託先以外の商品を交換したい人は、Point Clubで引き続き交換できる商品を確認する",
+      "source": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf",
+      "steps": [
+        "Point Clubを開く",
+        "委託先の取扱商品以外を確認する"
+      ],
+      "url": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf"
+    }
+  ],
+  "cause": {
+    "text": "委託先の株式会社クレアンスメアードのシステムに第三者が不正アクセスし、委託先を通じて管理していたPoint Clubの個人情報の一部が漏えいしました。エムスリーのシステムへの不正アクセスは確認されていません。具体的な侵入原因は公表されていません。",
+    "status": "stated",
+    "source": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf"
+  },
+  "worries": [
+    {
+      "q": "クレジットカード番号まで漏れて、勝手に使われる心配は？",
+      "a": "発表では、クレジットカード番号等はエムスリーが保持しておらず、今回の漏えい対象ではありません。漏えいが確認された項目は、氏名、メールアドレス、住所、電話番号、オーダー番号、オーダー日時、会員識別コードです。",
+      "source": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf",
+      "action": "不審な連絡からカード情報を求められても入力せず、リンク先へ進まないでください。",
+      "actionSource": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "actionGeneral": true
+    },
+    {
+      "q": "m3.comのログインパスワードも漏れてしまったのでしょうか？",
+      "a": "発表では、m3.comのログインパスワード等は委託先に提供されておらず、漏えいの対象ではありません。また、会員識別コードはm3.comのログインIDとは異なります。",
+      "source": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf",
+      "action": "不審なメールやSMS内のURLからログインせず、公式サイトや公式アプリを利用してください。",
+      "actionSource": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "actionGeneral": true
+    },
+    {
+      "q": "m3.comのほかのサービスも、今回の漏えい対象なのでしょうか？",
+      "a": "発表では、漏えいの対象は委託先がPoint Clubに関して管理していた情報に限られます。エムスリーが提供するその他のサービスは、本件の対象ではないとされています。",
+      "source": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf",
+      "action": "Point Clubの商品交換を利用した覚えがある場合は、カスタマーサポートに対象か確認してください。"
+    },
+    {
+      "q": "不審なメールにパスワードを入力してしまったら、どうすればいい？",
+      "a": "警察庁は、フィッシングサイト等に普段利用しているIDやパスワードを入力した場合、そのIDやパスワードを利用している全てのサービスで速やかに変更するよう案内しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "入力したIDやパスワードを使う全てのサービスで、速やかに変更してください。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "今回の件でパスワードをすぐ変えるべき？",
+      "situation": "不審なサイトでIDやパスワードを入力していない",
+      "recommend": "今回の漏えいだけを理由に急ぐ必要はない",
+      "reason": "発表ではログインパスワード等は委託先に提供されておらず、漏えい対象ではありません。ただし、パスワードが他の理由で漏れていないことまで保証するものではありません。",
+      "source": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf"
+    },
+    {
+      "question": "今回の件でパスワードをすぐ変えるべき？",
+      "situation": "不審なサイトにIDやパスワードを入力した",
+      "recommend": "その情報を使う全サービスで速やかに変更する",
+      "reason": "フィッシングサイト等に普段使っているIDやパスワードを入力した場合、警察庁は、それらを利用している全てのサービスで速やかに変更するよう案内しています。変更しても、すでに起きた被害の解消にはなりません。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "general": true
+    },
+    {
+      "question": "ポイント交換を今も利用してよい？",
+      "situation": "委託先の取扱商品以外を交換したい",
+      "recommend": "引き続き利用できる",
+      "reason": "発表では、委託先の取扱商品の掲載は停止中ですが、それ以外の商品交換は引き続き利用できます。委託先商品の掲載再開時期は未定なので、その商品を待つ場合は再開まで利用できません。",
+      "source": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "漏えい対象の数え方と、交換できる商品の範囲",
+    "cause": "委託先のシステムで起きた不正アクセス",
+    "steps": "対象確認と、今日できる対応",
+    "desk": "対象かどうかはカスタマーサポートへ",
+    "worries": "カードやログイン情報まで漏れた？",
+    "guide": "パスワード変更やポイント交換をどうする？"
+  },
+  "depthAt": "2026-12-07T08:50:58+00:00"
 }
