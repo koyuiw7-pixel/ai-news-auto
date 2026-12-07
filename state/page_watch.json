@@ -1,6 +1,7 @@
 {
  "pages": {
   "chatgpt-pricing": {
+   "error": "HTTPError: HTTP Error 401: Unauthorized",
    "hash": "fd2f2b6804f93253",
    "lines": [
     "About",
@@ -427,6 +428,7 @@
    "since": "2026-12-06T16:21:44+00:00"
   },
   "chatgpt-release-notes": {
+   "error": "HTTPError: HTTP Error 401: Unauthorized",
    "last_date": "2026-12-04",
    "minor": [
     {
@@ -468,7 +470,7 @@
      "title": "Claude API: File checks for Inference hooks are in beta for Claude Enterprise organizations."
     }
    ],
-   "ok": "2026-12-07"
+   "ok": "2026-12-08"
   },
   "claude-apps-release-notes": {
    "last_date": "2026-12-04",
@@ -486,7 +488,7 @@
      "title": "Claude: Inference hooks can now check uploaded files"
     }
    ],
-   "ok": "2026-12-07"
+   "ok": "2026-12-08"
   },
   "claude-model-deprecations": {
    "hash": "790ef2f289a173f7",
@@ -625,7 +627,7 @@
     "| temperature, topp, topk | Removed in API version 2026-10-21 | Returns a 400 error. Earlier API versions return it when set to a non-default value on Claude 4.7 and later models and Claude Mythos Preview. | Omit and use prompting to guide model behavior. |",
     "For migration steps, see Migration guides."
    ],
-   "ok": "2026-12-07",
+   "ok": "2026-12-08",
    "since": "2026-11-25T00:57:31+00:00"
   },
   "claude-pricing": {
@@ -919,12 +921,12 @@
     "キャンセルしてもデータは削除されません。チャット、プロジェクト、ファイルはアカウントに残りますが、一部の機能はFree planでは利用できません。Pro、Max、Ultraは、期間終了後にFree planに移行します。詳しい手順については、Pro、Max、またはUltra planのキャンセル方法またはTeam planのキャンセルをご覧ください。",
     "はい、Claude EnterpriseとClaude APIの料金は、営業チームを通じて、ボリュームディスカウントやコミット済み支出に対する割引により、組織に合わせてカスタマイズできます。割引率は公開していないため、他の場所で目にする数値は当社の料金を反映していない場合があります。詳しくは営業にお問い合わせください。"
    ],
-   "ok": "2026-12-07",
+   "ok": "2026-12-08",
    "since": "2026-11-30T17:41:51+00:00"
   },
   "gemini-release-notes": {
    "last_date": "2026-11-19",
-   "ok": "2026-12-07"
+   "ok": "2026-12-08"
   },
   "gemini-subscriptions": {
    "hash": "091230bad26e1c78",
@@ -1211,7 +1213,7 @@
     "Veo 3.1 is available in more than 140 countries and territories — see full list of countries .",
     "Playground is available in the US and India. Learn more."
    ],
-   "ok": "2026-12-07",
+   "ok": "2026-12-08",
    "since": "2026-12-07T04:43:42+00:00"
   },
   "github-copilot-plans": {
@@ -1325,12 +1327,12 @@
     "To compare models supported across plans, features, and IDEs, see Supported AI models in GitHub Copilot.",
     "[^1]: Copilot Chat skills in IDEs is available in Visual Studio Code and Visual Studio."
    ],
-   "ok": "2026-12-07",
+   "ok": "2026-12-08",
    "since": "2026-11-02T04:41:50+00:00"
   },
   "m365-copilot-release-notes": {
    "last_date": "2026-12-01",
-   "ok": "2026-12-07"
+   "ok": "2026-12-08"
   }
  },
  "pending": [
