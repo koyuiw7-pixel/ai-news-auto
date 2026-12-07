@@ -76,9 +76,9 @@
     }
   ],
   "todayActions": [
-    "西武グループを装うメール・SMS・電話・郵便物が届いたら、リンクや添付を開かずに公式フォームへ連絡する",
-    "SEIBU PRINCE CLUBの登録内容とポイントの利用履歴に、身に覚えのない変更がないかを確認する",
-    "会員情報の問い合わせは support.id.seibugroup.jp のフォームから、アプリ・Webの件は別のフォームから送る"
+    "対象会員への個別のお知らせが登録メールアドレス等に届いているか確認する",
+    "西武グループを装う連絡が来たら、記載リンクを使わず公式フォームで連絡する",
+    "登録内容やポイントの利用履歴に、身に覚えのない変更がないか確かめる"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -144,5 +144,94 @@
     "relevant": true,
     "at": "2026-12-07T12:39:47+00:00",
     "reused": true
-  }
+  },
+  "insight": [
+    {
+      "text": "漏えい項目には、SEIBU PRINCE CLUBアプリ決済に紐づくカードの枚数も含まれます。クレジットカード番号そのものとは別の情報です。",
+      "source": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "対象会員への個別のお知らせが登録メールアドレス等に届いているか確認する",
+      "source": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf",
+      "steps": [
+        "登録のメールアドレス等を確認する",
+        "個別のお知らせを確認する"
+      ],
+      "url": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf"
+    },
+    {
+      "action": "西武グループを装う連絡が来たら、記載リンクを使わず公式フォームで連絡する",
+      "source": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf",
+      "steps": [
+        "SEIBU PRINCE CLUBの会員情報に関するお問合せフォームを開く",
+        "フォームから問い合わせる"
+      ]
+    },
+    {
+      "action": "登録内容やポイントの利用履歴に、身に覚えのない変更がないか確かめる",
+      "source": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf",
+      "steps": [
+        "ご登録の内容を確認する",
+        "ポイントのご利用履歴を確認する"
+      ]
+    }
+  ],
+  "cause": {
+    "text": "Seibu Prince Global Rewardsアプリで会員誌を表示する際に使う仕組みに、第三者が外部から不正にアクセスしました。2026年11月19日から12月1日にかけて会員情報を照会する仕組みへのアクセスが繰り返され、情報が照会されていました。",
+    "status": "stated",
+    "source": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf"
+  },
+  "worries": [
+    {
+      "q": "クレジットカード番号まで漏れたのでしょうか？",
+      "a": "漏えいした情報にクレジットカード番号は含まれていません。一方、登録がある場合は、SEIBU PRINCE CLUBアプリ決済に紐づくカードの枚数が漏えい項目に含まれます。",
+      "source": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf",
+      "action": "カード番号の入力や支払いを求める身に覚えのない連絡には応じず、SEIBU PRINCE CLUBの会員情報フォームへ連絡する。"
+    },
+    {
+      "q": "ログインパスワードも外部に漏れたのでしょうか？",
+      "a": "ログインパスワードは漏えいした情報に含まれていません。また、両社がメール・SMS・電話でパスワードやクレジットカード番号を尋ねることはないと発表しています。",
+      "source": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf",
+      "action": "メール・SMS・電話でパスワードやカード番号を求められても伝えず、公式のお問い合わせフォームから確認する。"
+    },
+    {
+      "q": "ポイント数が漏れたなら、勝手に使われていないか心配ですか？",
+      "a": "ポイント数（ホテル&レジャーポイントを含む）は、登録がある場合に漏えいした情報の項目に含まれます。ご利用履歴に身に覚えのない変更があった場合は、窓口へ連絡するよう案内されています。",
+      "source": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf",
+      "action": "ポイントのご利用履歴を確認し、身に覚えのない変更があればSEIBU PRINCE CLUBの会員情報フォームへ連絡する。"
+    },
+    {
+      "q": "リンク先にIDやパスワードを入力してしまったら？",
+      "a": "警察庁は、フィッシングサイトなどに普段使っているIDやパスワードを入力した場合、その情報を使っているすべてのサービスでパスワード等を速やかに変更するよう案内しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "入力したIDやパスワードを使っているすべてのサービスで、パスワード等を速やかに変更する。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "問い合わせ先はどちらを選べばいい？",
+      "situation": "SEIBU PRINCE CLUBの会員情報について",
+      "recommend": "会員情報の窓口を選ぶ",
+      "reason": "発表では、SEIBU PRINCE CLUBの会員情報に関する問い合わせ先として専用フォームが案内されています。",
+      "source": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf"
+    },
+    {
+      "question": "問い合わせ先はどちらを選べばいい？",
+      "situation": "Global Rewardsの会員情報・Web・アプリについて",
+      "recommend": "会員情報・Web・アプリの窓口を選ぶ",
+      "reason": "発表では、Seibu Prince Global Rewardsの会員情報・Web・アプリに関する問い合わせ先として別のフォームが案内されています。",
+      "source": "https://www.seibuholdings.co.jp/file/20261207_spcweb_jp.pdf"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "カード番号と紐づけ枚数は別の情報",
+    "cause": "会員情報が漏れた経緯",
+    "steps": "連絡と利用履歴を確認する",
+    "worries": "カードやパスワード、ポイントは？",
+    "guide": "内容に合う問い合わせ先の選び方"
+  },
+  "depthAt": "2026-12-07T12:49:15+00:00"
 }
