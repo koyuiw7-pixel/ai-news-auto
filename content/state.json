@@ -13853,6 +13853,20 @@
       "skipped": true,
       "url": "https://www.salesforce.com/jp/news/press-releases/2026/12/03/missionforce-foundry-launch/"
     },
+    "347c7751ab0af3e7": {
+      "at": "2026-12-07T08:40:40.211648+00:00",
+      "costUsd": 0.0047,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "m3-point-club-data-leak",
+      "url": "https://corporate.m3.com/assets.ctfassets.net/1pwj74siywcy/MP9AVF0r6RWUpIe8cFvL0/ef9f78459a8984429065ed4b186d072f/20261204_Public_J.pdf"
+    },
     "348193d90e16552e": {
       "at": "2026-11-28T03:44:45.866764+00:00",
       "axisPass": true,
@@ -29260,55 +29274,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-04T20:15:19.298170+00:00",
-      "attempt": 1,
-      "id": "5d2aeb82c8f37f1a",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 134.0,
-        "avg_sentence": 67.0,
-        "long_share": 0.591,
-        "max_paragraph": 279,
-        "paragraphs": 11,
-        "sentences": 22
-      },
-      "score": 100,
-      "source": "nli-research",
-      "title": "２０２７年はどんな年？ 金利・為替市場のテーマと展望",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 67.0字・60字超の文が 59% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-04T20:15:34.213512+00:00",
-      "attempt": 0,
-      "id": "5d2aeb82c8f37f1a",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 77.8,
-        "avg_sentence": 37.0,
-        "long_share": 0.0,
-        "max_paragraph": 136,
-        "paragraphs": 19,
-        "sentences": 40
-      },
-      "score": 100,
-      "source": "nli-research",
-      "title": "２０２７年はどんな年？ 金利・為替市場のテーマと展望",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-04T20:43:16.437332+00:00",
       "attempt": 1,
       "id": "477bd996ec5f2a84",
@@ -36725,6 +36690,57 @@
         "初めて出たところで言い換えていない略語（AKIBA）",
         "読みやすさ: 文が長い（1文の平均 52.3字・60字超の文が 31% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 93.0字・最長 274字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-07T08:40:03.830630+00:00",
+      "attempt": 1,
+      "id": "347c7751ab0af3e7",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「氏名・住所・電話番号・メールアドレスがそろって漏れているため」→ 元記事は漏えいが確認された項目を列挙していますが、対象者それぞれについて4項目すべてが漏れたとは明記していません。"
+      ],
+      "readability": {
+        "avg_paragraph": 103.3,
+        "avg_sentence": 45.4,
+        "long_share": 0.16,
+        "max_paragraph": 187,
+        "paragraphs": 11,
+        "sentences": 25
+      },
+      "score": 96,
+      "source": "fast",
+      "title": "当社の委託先(株式会社クレアンスメアード)への不正アクセスに伴う「m3.com」ポイント交換サービス「Point Club」における個人情報漏えいに関するお詫び",
+      "warnings": [
+        "見出しが47字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SMS）",
+        "読みやすさ: 文が長い（1文の平均 45.4字・60字超の文が 16% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-07T08:40:28.081879+00:00",
+      "attempt": 1,
+      "id": "347c7751ab0af3e7",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 100.5,
+        "avg_sentence": 44.2,
+        "long_share": 0.12,
+        "max_paragraph": 176,
+        "paragraphs": 11,
+        "sentences": 25
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "当社の委託先(株式会社クレアンスメアード)への不正アクセスに伴う「m3.com」ポイント交換サービス「Point Club」における個人情報漏えいに関するお詫び",
+      "warnings": [
+        "見出しが47字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SMS）"
       ]
     }
   ],
