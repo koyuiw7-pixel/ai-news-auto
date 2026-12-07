@@ -78,9 +78,9 @@
     }
   ],
   "todayActions": [
-    "競技に申し込んだ人は、ゴルフ場を名乗るメール・SMS・電話の記載番号に折り返さない",
-    "不審な連絡は、ザ・クラシックGC 0949.33-1111など最寄りの窓口に伝える",
-    "自分の申込先が西日本CC・佐賀クラシックGCなら、各窓口の番号で確認する"
+    "競技申込後に不審な連絡が来たら、申込先の倶楽部へ知らせる",
+    "不審なメールやSMSのリンクを使わず、公式サイトをブックマークから開く",
+    "不審なサイトに普段使うパスワードを入力したら、利用中の全サービスで変更する"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -122,7 +122,8 @@
       7
     ],
     "repaired": false,
-    "repairLater": true
+    "repairLater": true,
+    "laterTriedAt": "2026-12-07T07:52:49+00:00"
   },
   "qualityScore": 98,
   "sourcePublishedAt": "2026-12-06T03:49:20+00:00",
@@ -153,5 +154,89 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/classic-golf-club-entry-data-leak-figure-2c7bf700.jpg"
-  }
+  },
+  "insight": [
+    {
+      "text": "倶楽部は委託先の㈱アクティバリューズと連携し、個人情報保護委員会への報告・通知に向けた準備を進めています。",
+      "source": "https://cm-g.co.jp/the-classic/2026/12/06/%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%94%E5%A0%B1%E5%91%8A/"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "西日本CC",
+      "url": "https://cm-g.co.jp/the-classic/2026/12/06/%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%94%E5%A0%B1%E5%91%8A/",
+      "source": "https://cm-g.co.jp/the-classic/2026/12/06/%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%94%E5%A0%B1%E5%91%8A/",
+      "howTo": [
+        "ホーム",
+        "お知らせ"
+      ],
+      "phone": "0949-23-1121",
+      "note": "不審な連絡があった場合は、倶楽部までお知らせください。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "競技申込後に不審な連絡が来たら、申込先の倶楽部へ知らせる",
+      "source": "https://cm-g.co.jp/the-classic/2026/12/06/%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%94%E5%A0%B1%E5%91%8A/",
+      "steps": [
+        "申込先の倶楽部を確認する",
+        "西日本CC 0949-23-1121へ知らせる",
+        "ザ・クラシックGC 0949.33-1111へ知らせる",
+        "佐賀クラシックGC 0952-75-2001へ知らせる"
+      ],
+      "url": "https://cm-g.co.jp/the-classic/2026/12/06/%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%94%E5%A0%B1%E5%91%8A/"
+    },
+    {
+      "action": "不審なメールやSMSのリンクを使わず、公式サイトをブックマークから開く",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "steps": [
+        "メールやSMS内のリンクを安易にクリックしない",
+        "あらかじめ登録した公式サイトのブックマークから接続する"
+      ],
+      "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html"
+    },
+    {
+      "action": "不審なサイトに普段使うパスワードを入力したら、利用中の全サービスで変更する",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "steps": [
+        "そのID・パスワードを使っているサービスを確認する",
+        "該当する全サービスのパスワードを速やかに変更する"
+      ],
+      "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html"
+    }
+  ],
+  "cause": {
+    "text": "2026年12月5日（土）午前、委託先のtalkappi INQUIRY/ORDERに第三者の不正アクセスがありました。公式発表では、原因となったプログラムの不備を修正し、修正後の動作確認も完了したとしています。",
+    "status": "stated",
+    "source": "https://cm-g.co.jp/the-classic/2026/12/06/%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%94%E5%A0%B1%E5%91%8A/"
+  },
+  "worries": [
+    {
+      "q": "カード情報やパスワードまで漏れたのでしょうか？",
+      "a": "公式発表では、対象はフォームに入力した氏名・電話番号・住所・メールアドレス等で、クレジットカード情報及びパスワードは含まれていないとされています。",
+      "source": "https://cm-g.co.jp/the-classic/2026/12/06/%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%94%E5%A0%B1%E5%91%8A/",
+      "action": "不審な連絡があった場合は、記載された連絡先ではなく、申込先の倶楽部へ知らせてください。"
+    },
+    {
+      "q": "ゴルフ場を名乗る不審な電話が来たらどうすれば？",
+      "a": "現時点で、漏えいのおそれがある情報が悪用された事実は確認されていません。ただし、ゴルフ場や予約サイトを装った不審なメール、SMS、電話が届く可能性があるとして、倶楽部への連絡を求めています。",
+      "source": "https://cm-g.co.jp/the-classic/2026/12/06/%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%94%E5%A0%B1%E5%91%8A/",
+      "action": "申込先に合わせて西日本CC、ザ・クラシックGC、佐賀クラシックGCの窓口へ知らせてください。"
+    },
+    {
+      "q": "不審なサイトにパスワードを入力してしまったら？",
+      "a": "警察庁は、フィッシングサイトなどに普段使っているIDやパスワードを入力した場合、それらを利用しているすべてのサービスで、パスワード等を速やかに変更するよう案内しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "そのID・パスワードを使っている全サービスを確認し、それぞれのパスワードを速やかに変更してください。",
+      "general": true
+    }
+  ],
+  "depthHeadings": {
+    "insight": "個人情報保護委員会への報告準備も進行中",
+    "cause": "不正アクセスの原因として公表されたこと",
+    "steps": "不審な連絡は申込先の倶楽部へ",
+    "desk": "申込先ごとの問い合わせ先",
+    "worries": "カード情報や不審な連絡への不安"
+  },
+  "depthAt": "2026-12-07T07:52:49+00:00"
 }
