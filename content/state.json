@@ -10387,6 +10387,20 @@
       "slug": "shikoku-100oku-canvas-ai-2026",
       "url": "https://j-net21.smrj.go.jp/news/bt5puv00000144pk.html"
     },
+    "025484240ae97e66": {
+      "at": "2026-12-07T07:43:48.268591+00:00",
+      "costUsd": 0.0009,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 98,
+      "section": "public",
+      "slug": "classic-golf-club-entry-data-leak",
+      "url": "https://cm-g.co.jp/the-classic/2026/12/06/%E3%81%8A%E8%A9%AB%E3%81%B3%E3%81%A8%E3%81%94%E5%A0%B1%E5%91%8A/"
+    },
     "0267ea3b2a444e83": {
       "at": "2026-11-28T04:07:30.406860+00:00",
       "reason": "dedupe: 固有名詞＋見出しが類似（電気ガス料金支援 / 0.45）: 「電気・ガス料金支援」に係る電気料金の負担軽減措置の実施について",
@@ -29099,31 +29113,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-04T19:23:20.679939+00:00",
-      "attempt": 1,
-      "id": "ceeb426a1e949af8",
-      "kind": "broad",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 110.8,
-        "avg_sentence": 51.5,
-        "long_share": 0.357,
-        "max_paragraph": 250,
-        "paragraphs": 13,
-        "sentences": 28
-      },
-      "score": 99,
-      "source": "mlit-press",
-      "title": "地域価値共創 産官学プラットフォームの開設について～「地域とくらしのパートナー」施策パッケージ、３つ目の施策がいよいよスタート！～",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 51.5字・60字超の文が 36% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 110.8字・最長 250字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-04T19:23:38.999980+00:00",
       "attempt": 0,
       "id": "ceeb426a1e949af8",
@@ -36549,6 +36538,29 @@
         "見出しの書き方: 「〜とは？〜を解説」の決まり文句（「を解説」）。読む人が得る答え（対処法・期限・金額）を書く",
         "初めて出たところで言い換えていない略語（REPORT・NISA・GREEN）",
         "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-07T07:43:41.129488+00:00",
+      "attempt": 1,
+      "id": "025484240ae97e66",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 78.6,
+        "avg_sentence": 41.9,
+        "long_share": 0.133,
+        "max_paragraph": 106,
+        "paragraphs": 8,
+        "sentences": 15
+      },
+      "score": 98,
+      "source": "fast",
+      "title": "情報漏洩に関するお詫びとお知らせ - ザ・クラシックゴルフ倶楽部",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（ORDER・SMS・CC）"
       ]
     }
   ],
