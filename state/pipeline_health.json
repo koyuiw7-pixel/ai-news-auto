@@ -1,7 +1,7 @@
 {
-  "candidates": 4,
-  "consecutive_zero": 1,
-  "last_zero_at": "2026-12-07T00:36:25+00:00",
+  "candidates": 2,
+  "consecutive_zero": 2,
+  "last_zero_at": "2026-12-07T00:53:30+00:00",
   "llmo_access": {
     "failures": [
       "(c) /articles/minivan-voxy-sales-used-price: meta robots に max-snippet:-1 がありません: noindex,follow"
@@ -10,8 +10,14 @@
     "since": "2026-12-05T08:06:30+00:00",
     "status": "failed"
   },
-  "reason": "候補 4 件があったのに1件も試していない（見送りの内訳: 暮らしとお金の外 2件 / 海外の AI の発表は自動で記事にしない 1件 / prefilter 1件）",
+  "reason": "品質ゲート不合格: あなたの数字の門に足りない（自動で手直ししても残った）: c.窓口・手続きと公式の URL（窓口・手続き（どこで・どうやって）が無い）",
   "recovered_at": "2026-12-07T00:24:49+00:00",
-  "rescue_failed": 0,
-  "status": "rescue"
+  "rescue_failed": 1,
+  "status": "rescue",
+  "tried": [
+    "最初から Claude（有料の AI）の段で書いた",
+    "候補を 1 件試した（生成 1 回・上限 6 回）",
+    "短い原稿は元記事の事実だけで書き足し（Haiku）→ だめなら書き直し（Sonnet）",
+    "候補を広げた（同じ発信元 4 本・配信 3 本・一般の話題 5 本まで）"
+  ]
 }
