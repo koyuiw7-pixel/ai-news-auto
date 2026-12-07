@@ -5860,6 +5860,7 @@
     "d79dafb8bd64f352d97181c11a1a38ef7789a3a0": 2,
     "d79e53b377b7963b5acee6d204b070a2a3f6ff01": 2,
     "d7a3dc2ff5d96761fbe14826c7b4ef5db655f851": 2,
+    "d7a3e54c13a85a9abfb3cc569114050de2b768e1": 1,
     "d7af823bf3aeec7978c04c733b9aaa12fdb0ac7b": 2,
     "d7c18b3625c95a3c5dfe0588987f1779abad7ace": 2,
     "d7c29d8473e13381ed46cb352a3b77e54776105f": 2,
@@ -11549,6 +11550,12 @@
       "skipped": true,
       "url": "https://j-net21.smrj.go.jp/news/bt5puv00000133yo.html"
     },
+    "11bfc3ce566915fc": {
+      "at": "2026-12-07T18:11:56.567055+00:00",
+      "reason": "prefilter: 価値の薄いお知らせ（会議）",
+      "skipped": true,
+      "url": "https://www.gov-online.go.jp/press_conferences/chief_cabinet_secretary/202612/video-328154.html"
+    },
     "12062bf9071c0820": {
       "at": "2026-11-24T17:05:23.261980+00:00",
       "model": "openrouter:baidu/ernie-5.5-flash-preview:free",
@@ -12009,12 +12016,6 @@
       "skipped": true,
       "url": "https://apps.apple.com/us/app/wjhl-news-channel-11/id541058174"
     },
-    "185fbf34146a06ff": {
-      "at": "2026-11-23T17:52:25.667239+00:00",
-      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
-      "skipped": true,
-      "url": "https://www.maff.go.jp/j/press/nousan/chiiki/261120.html"
-    },
     "18617d487eac5605": {
       "at": "2026-11-27T02:18:30.532335+00:00",
       "reason": "major gave up x3: reject: 確かなことと、まだ分かっていないこと（調査中・現時点では公表されていない など）を分けて書く",
@@ -12241,17 +12242,6 @@
       "skipped": true,
       "url": "https://www.digital.go.jp/councils/ai_digital"
     },
-    "1d40353c4e1e591d": {
-      "at": "2026-11-23T17:59:35.834311+00:00",
-      "costUsd": 0.0119,
-      "intent": "neutral",
-      "mix": "life",
-      "model": "openai-api:gpt-6-luna",
-      "score": 100,
-      "section": "lifestyle",
-      "slug": "sanyo-shinkansen-winter-hikari",
-      "url": "https://www.westjr.co.jp/press/article/2026/11/19/page_31218.html"
-    },
     "1d64464080812375": {
       "at": "2026-11-29T09:29:34.764758+00:00",
       "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
@@ -12419,12 +12409,6 @@
       "reason": "dedupe: 見出しが類似（0.68）: クーポン関連ニュース｜dメニューニュース（NTTドコモ）",
       "skipped": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/ebe949fed3937cfbba019d2ad7ccf5adbb1288c9cea54cf43c979ec940f46ae8"
-    },
-    "1fa47c423ba12b2e": {
-      "at": "2026-11-23T18:07:12.883089+00:00",
-      "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
-      "skipped": true,
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/file-slicing-controls/"
     },
     "1fce25e5f1796c62": {
       "at": "2026-11-26T22:46:40.459670+00:00",
@@ -14612,6 +14596,12 @@
       "skipped": true,
       "url": "https://network.mobile.rakuten.co.jp/information/maintenance/4018/"
     },
+    "3d8f3fbc9b8e8af7": {
+      "at": "2026-12-07T18:11:56.563023+00:00",
+      "reason": "dedupe: 固有名詞＋見出しが類似（マイナンバーカード / 0.32）: mynumber-card-use-cases-summary-matome",
+      "skipped": true,
+      "url": "https://www.gov-online.go.jp/useful/202612/video-328129.html"
+    },
     "3dcc337daf84b4b9": {
       "at": "2026-11-30T06:17:13.697081+00:00",
       "reason": "dedupe: 見出しが類似（0.69）: 商品 チョコ好き必見！ザクッ、とろり、しっとり、ビターまで。 「ファミマがチョコ",
@@ -15626,6 +15616,12 @@
       "section": "lifestyle",
       "slug": "higa-seicha-turmeric-powder-recall",
       "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036239"
+    },
+    "4da49ecf1138a67e": {
+      "at": "2026-12-07T18:11:56.570593+00:00",
+      "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://www.gov-online.go.jp/press_conferences/chief_cabinet_secretary/202612/video-328142.html"
     },
     "4dcaa1e66e9a4b61": {
       "at": "2026-11-28T15:24:24.920824+00:00",
@@ -19336,12 +19332,6 @@
       "trendLane": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/396003389a4af0abd31727dcb8ed577c1dfc839edabb76c26397098a5f62b594"
     },
-    "7f47a49321825e02": {
-      "at": "2026-11-23T18:06:06.016824+00:00",
-      "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
-      "skipped": true,
-      "url": "https://claude.com/resources/articles/zero-data-retention-with-enterprise-frontier-safeguards"
-    },
     "7f573af69c6c0786": {
       "at": "2026-11-26T15:31:30.055581+00:00",
       "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
@@ -22186,6 +22176,12 @@
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120404"
+    },
+    "a9f0ebcc9b56c2d1": {
+      "at": "2026-12-07T18:11:56.577799+00:00",
+      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
+      "skipped": true,
+      "url": "https://www.gov-online.go.jp/article/202612/radio-3869.html"
     },
     "aa28a310ea2c532a46efdd0a52e0986789fabac6": {
       "at": "2026-12-03T01:23:04.297138+00:00",
@@ -25500,6 +25496,12 @@
       "slug": "forex-intervention-november-2026",
       "url": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261130.html"
     },
+    "d45f1f76ca7b8816": {
+      "at": "2026-12-07T18:11:56.581504+00:00",
+      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
+      "skipped": true,
+      "url": "https://www.gov-online.go.jp/article/202410/entry-6647.html"
+    },
     "d477ee79a8a9d96e": {
       "at": "2026-12-03T19:06:26.770566+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -26969,6 +26971,12 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://blog.ja.playstation.com/2026/12/04/20261204-pspawards-event-report-s/"
+    },
+    "e7d5a80cf7f9935e": {
+      "at": "2026-12-07T18:11:56.574114+00:00",
+      "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://www.gov-online.go.jp/press_conferences/chief_cabinet_secretary/202612/video-328125.html"
     },
     "e7f1b3d0020ebf4f": {
       "at": "2026-12-05T06:20:39.441855+00:00",
