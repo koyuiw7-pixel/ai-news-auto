@@ -75,9 +75,9 @@
     }
   ],
   "todayActions": [
-    "エレコムのニュースページ（app.elecom.co.jp/hello/news.html）で、12月7日付のお知らせの詳細を読む",
-    "ELECOM Healthcare Cloudを使っているか、アプリの利用状況を確認する",
-    "同じニュースページで、続報や追加の案内が出ていないか見る"
+    "ELECOM Healthcare Cloudを利用している人は、12月7日付のお知らせの詳細を確認する。",
+    "使っているアプリを見直し、ELECOM Healthcare Cloudの利用があるか確かめる。",
+    "エレコムのニュースページを再確認し、追加のお知らせが掲載されていないか見る。"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -156,5 +156,88 @@
     ],
     "ar": 2.048,
     "src": "https://ai-tech-express.jp/img/elecom-healthcare-cloud-data-exposure-8fafca7a.jpg"
-  }
+  },
+  "insight": [
+    {
+      "text": "「ELECOM Healthcare」は測定データを一元管理するアプリで、「ELECOM Healthcare Cloud」に対応しています。現在のアプリ名が旧名称でなくても、クラウド利用の有無を確認する手掛かりになります。",
+      "source": "https://app.elecom.co.jp/hello/news.html"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "ELECOM Healthcare Cloudにおけるお客様情報の漏えいのおそれに関するお詫びとお知",
+      "url": "https://www.elecom.co.jp/news/important/20261207-01/",
+      "source": "https://app.elecom.co.jp/hello/news.html",
+      "howTo": [
+        "ELECOM Healthcare ニュース",
+        "ニュース一覧",
+        "【重要】ELECOM Healthcare Cloudにおけ",
+        "こちら"
+      ]
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "ELECOM Healthcare Cloudを利用している人は、12月7日付のお知らせの詳細を確認する。",
+      "source": "https://app.elecom.co.jp/hello/news.html",
+      "steps": [
+        "ELECOM Healthcare ニュースを開く",
+        "12月7日付のお知らせを選ぶ",
+        "「こちら」から詳細を確認する"
+      ],
+      "url": "https://www.elecom.co.jp/news/important/20261207-01/"
+    },
+    {
+      "action": "使っているアプリを見直し、ELECOM Healthcare Cloudの利用があるか確かめる。",
+      "source": "https://app.elecom.co.jp/hello/news.html",
+      "steps": [
+        "ヘルスケア関連アプリを確認する",
+        "「ELECOM Healthcare」などの利用状況を見直す",
+        "Cloudを利用している場合はお知らせの詳細を確認する"
+      ],
+      "url": "https://app.elecom.co.jp/hello/news.html"
+    },
+    {
+      "action": "エレコムのニュースページを再確認し、追加のお知らせが掲載されていないか見る。",
+      "source": "https://app.elecom.co.jp/hello/news.html",
+      "steps": [
+        "ELECOM Healthcare ニュースを開く",
+        "ニュース一覧を確認する"
+      ],
+      "url": "https://app.elecom.co.jp/hello/news.html"
+    }
+  ],
+  "cause": {
+    "text": "「ELECOM Healthcare Cloud」で設定上、外部からお客様の一部情報を閲覧、取得、更新、追加または削除できる状態になっていたと発表されています。設定は修正され、同様の方法では操作できないことを確認したとしています。",
+    "status": "stated",
+    "source": "https://app.elecom.co.jp/hello/news.html"
+  },
+  "worries": [
+    {
+      "q": "私の情報が実際に見られた可能性はある？",
+      "a": "エレコムは、確認できるアクセスログの範囲では第三者による情報の閲覧または取得の可能性を完全には否定できないとしています。",
+      "source": "https://app.elecom.co.jp/hello/news.html",
+      "action": "12月7日付のお知らせの詳細を確認し、追加の案内が出ていないかニュースページも見てください。"
+    },
+    {
+      "q": "設定を直した後も、同じ方法で操作される？",
+      "a": "設定は修正済みで、現在は同様の方法で情報を閲覧、取得、更新、追加または削除できないことを確認したと発表されています。",
+      "source": "https://app.elecom.co.jp/hello/news.html",
+      "action": "エレコムのニュースページでお知らせの詳細を読み、設定修正についての説明を確認してください。"
+    },
+    {
+      "q": "第三者が大量にデータを取った形跡はある？",
+      "a": "確認できるアクセスログの範囲では、第三者が情報を無作為または網羅的に取得したことを示す痕跡は確認されていません。ただし、ログの確認期間は限られています。",
+      "source": "https://app.elecom.co.jp/hello/news.html",
+      "action": "ログの確認範囲と限界を含め、12月7日付のお知らせの詳細を確認してください。"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "新アプリもクラウドに対応",
+    "cause": "外部から操作できた設定状態",
+    "steps": "利用中のアプリと続報を確認",
+    "desk": "12月7日付のお知らせの詳細",
+    "worries": "情報を見られたり操作されたりした？"
+  },
+  "depthAt": "2026-12-07T10:28:41+00:00"
 }
