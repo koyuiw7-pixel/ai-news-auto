@@ -89,9 +89,9 @@
     }
   ],
   "todayActions": [
-    "購入したショーが中止になったら、施設のキャストに返金の詳しい対応を尋ねる",
-    "東京ディズニーリゾート・アプリで、希望するショーの運営状況と発券状況を確認する",
-    "購入前に、プレミアアクセスの指定時間が同行者の予定と重ならないか確認する"
+    "購入したプレミアアクセスの利用時間にショーが休止したら、公式FAQで対象を選んで対応を確認する。",
+    "希望するショーの実施日や発券状況を、東京ディズニーリゾート・アプリで確認する。",
+    "購入確定前に、選んだ施設と時間が予定に合うかを確認する。"
   ],
   "writer": "muse",
   "refreshMode": "editorial",
@@ -167,5 +167,126 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/disney-show-cancellation-refund-58d5fff3.jpg"
-  }
+  },
+  "insight": [
+    {
+      "text": "プレミアアクセスを買った後、次の購入ができるのは購入から60分後か、ショーの入場開始時刻のどちらか早い時刻を過ぎてからです。次に買える時間はアプリにも表示されます。",
+      "source": "https://www.tokyodisneyresort.jp/tdr/guide/app_service/disneypremieraccess.html"
+    },
+    {
+      "text": "アプリで利用者のグループを作成しておくと、メンバー分のパークチケットをまとめて認証できます。購入時に施設を利用する人のチケットを選ぶ手間を減らせます。",
+      "source": "https://www.tokyodisneyresort.jp/tdr/guide/app_service/disneypremieraccess.html"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "【ディズニー・プレミアアクセス】指定した利用時間にアトラクションやパレード／ショーが運営休止になった",
+      "url": "https://faq.tokyodisneyresort.jp/answer/67eaa65a2ec77ec2e9f48639/",
+      "source": "https://faq.tokyodisneyresort.jp/answer/67eaa65a2ec77ec2e9f48639/",
+      "howTo": [
+        "よくあるご質問",
+        "対象のディズニー・プレミアアクセスを選択してください"
+      ],
+      "note": "状況により案内が異なるため、対象のディズニー・プレミアアクセスを選択して確認します。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "購入したプレミアアクセスの利用時間にショーが休止したら、公式FAQで対象を選んで対応を確認する。",
+      "source": "https://faq.tokyodisneyresort.jp/answer/67eaa65a2ec77ec2e9f48639/",
+      "steps": [
+        "公式FAQを開く",
+        "対象のディズニー・プレミアアクセスを選択する",
+        "案内に沿って対応を確認する"
+      ],
+      "url": "https://faq.tokyodisneyresort.jp/answer/67eaa65a2ec77ec2e9f48639/"
+    },
+    {
+      "action": "希望するショーの実施日や発券状況を、東京ディズニーリゾート・アプリで確認する。",
+      "source": "https://www.tokyodisneyresort.jp/tdr/guide/app_service/disneypremieraccess.html",
+      "steps": [
+        "東京ディズニーリゾート・アプリを開く",
+        "希望するショーの運営状況と発券状況を確認する"
+      ],
+      "url": "https://www.tokyodisneyresort.jp/tdr/app.html"
+    },
+    {
+      "action": "購入確定前に、選んだ施設と時間が予定に合うかを確認する。",
+      "source": "https://www.tokyodisneyresort.jp/tdr/guide/app_service/disneypremieraccess.html",
+      "steps": [
+        "希望する施設・時間を指定する",
+        "取得内容を確認する",
+        "内容に間違いがないことを確認してから「確定」をタップする"
+      ],
+      "url": "https://www.tokyodisneyresort.jp/tdr/guide/app_service/disneypremieraccess.html"
+    }
+  ],
+  "cause": {
+    "text": "これは運営休止の原因ではなく、サービスの利用条件です。プレミアアクセスは、対象施設の体験時間や入場時刻を指定する有料サービスで、ショーの中止や内容変更などの場合ごとに返金の扱いが定められています。",
+    "status": "background",
+    "source": "https://www.tokyodisneyresort.jp/tdr/guide/app_service/disneypremieraccess.html"
+  },
+  "worries": [
+    {
+      "q": "ショーが中止になったら、鑑賞代金は返金される？",
+      "a": "ディズニー・プレミアアクセスでパレードやショーを鑑賞する場合、ショーが中止になったときは代金が返金されます。返金の詳しい対応は施設のキャストに尋ねられます。",
+      "source": "https://www.tokyodisneyresort.jp/tdr/guide/app_service/disneypremieraccess.html",
+      "action": "中止になったら、施設のキャストに返金の詳しい対応を尋ねるか、公式FAQで対象を選んで確認しましょう。",
+      "actionSource": "https://faq.tokyodisneyresort.jp/answer/67eaa65a2ec77ec2e9f48639/"
+    },
+    {
+      "q": "内容や時間が変わっただけでも返金される？",
+      "a": "天候や運営状況によるショーの内容変更、開演・終演時間や鑑賞方法の予告のない変更は、返金の対象外です。ただし、フロートが停止する演出が予定されたパレードには例外があります。",
+      "source": "https://www.tokyodisneyresort.jp/tdr/guide/app_service/disneypremieraccess.html",
+      "action": "変更があった場合は、購入したプレミアアクセスを公式FAQで選び、案内を確認しましょう。",
+      "actionSource": "https://faq.tokyodisneyresort.jp/answer/67eaa65a2ec77ec2e9f48639/"
+    },
+    {
+      "q": "指定時間にショーが休止したら、対応は一律なの？",
+      "a": "指定した利用時間にアトラクションやパレード／ショーが運営休止になった場合、状況により案内が異なります。公式FAQでは、対象のディズニー・プレミアアクセスを選択して案内を確認できます。",
+      "source": "https://faq.tokyodisneyresort.jp/answer/67eaa65a2ec77ec2e9f48639/",
+      "action": "公式FAQを開き、購入した対象のディズニー・プレミアアクセスを選んで案内を確認しましょう。"
+    },
+    {
+      "q": "3才以下の子どもにも購入が必要なの？",
+      "a": "3才以下の子どもは、同行者がディズニー・プレミアアクセスを購入していれば無料で利用できます。鑑賞時はチケットを持つ人のひざの上、または同じスペースで一緒に鑑賞します。",
+      "source": "https://www.tokyodisneyresort.jp/tdr/guide/app_service/disneypremieraccess.html",
+      "action": "3才以下の子どもの席や鑑賞位置を追加したい場合は、購入前に施設のキャストへ申告しましょう。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "購入確定を急いだほうがいい？",
+      "situation": "同行者との時間調整がまだ済んでいない",
+      "recommend": "予定を確認してから確定する",
+      "reason": "購入ステップでは「確定」をタップすると決済処理が進み、その後のキャンセルや変更はできません。確定前に取得内容を確認すれば、選択間違いや予定との重なりを避けやすくなります。",
+      "source": "https://www.tokyodisneyresort.jp/tdr/guide/app_service/disneypremieraccess.html"
+    },
+    {
+      "question": "パークチケットを取り消すか変更するか？",
+      "situation": "オンライン購入したチケットを使えなくなった",
+      "recommend": "有効期限内なら変更を確認する",
+      "reason": "お客様の都合によるパークチケットのキャンセルや払い戻しはできません。一方、オンラインで購入したチケットは有効期限内に限り変更できます。変更できる期間を過ぎていないか確認してください。",
+      "source": "https://faq.tokyodisneyresort.jp/answer/67eaa648f939746b309566c6/"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "次の購入可能時間はアプリで確認できる",
+    "cause": "中止と内容変更で扱いが分かれる理由",
+    "steps": "買う前と休止時にアプリ・FAQで確認",
+    "desk": "休止時の対応は対象を選んで確認",
+    "worries": "返金や子どもの利用、チケット変更は？",
+    "guide": "購入するか、チケットを変更するか"
+  },
+  "depthAt": "2026-12-08T18:36:44+00:00",
+  "updatedAt": "2026-12-08T18:36:44+00:00",
+  "updates": [
+    {
+      "at": "2026-12-08T18:36:44+00:00",
+      "kind": "facts",
+      "title": "公式の資料をもとに、「なるほどの要点」・「公式の窓口」・「今日やること」・「理由」・「よくある不安」・「判断の目安」を追記しました",
+      "sourceUrl": "https://www.tokyodisneyresort.jp/tdr/guide/app_service/disneypremieraccess.html",
+      "sourceName": "東京ディズニーリゾート（ディズニー・プレミアアクセス）"
+    }
+  ]
 }
