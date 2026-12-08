@@ -1,7 +1,7 @@
 {
  "pages": {
   "chatgpt-pricing": {
-   "hash": "fd2f2b6804f93253",
+   "hash": "d968ecad6b5e7d19",
    "lines": [
     "About",
     "Features",
@@ -69,7 +69,7 @@
     "See pricing for our individual, business, and enterprise plans.",
     "Individual",
     "Business & Enterprise",
-    "Intelligence for everyday tasks",
+    "Best for trying out ChatGPT",
     "/ month",
     "Get Free",
     "Unlimited text chats with GPT-6",
@@ -82,7 +82,7 @@
     "Limited ChatGPT Work access on desktop",
     "Have an existing plan? See billing help⁠",
     "Unlimited text chats subject to abuse guardrails. Learn more⁠",
-    "Expanded access",
+    "Best for longer conversations",
     "Get Go",
     "Everything in Free and:",
     "More messages with tools",
@@ -91,7 +91,7 @@
     "More voice chats",
     "Longer memory",
     "This plan may include ads. Learn more⁠",
-    "Do more with advanced intelligence",
+    "Best for advanced work and productivity",
     "Get Plus",
     "Everything in Go and:",
     "Advanced reasoning models with GPT-6.2",
@@ -105,7 +105,7 @@
     "Early access to new features",
     "Limits apply⁠.",
     "Dots include extended usage for a limited time.",
-    "Maximize your productivity",
+    "Best for research and coding",
     "From",
     "Get Pro",
     "Everything in Plus and:",
@@ -139,6 +139,11 @@
     "Plan: Plus, Feature: Access on web, iOS, Android, Yes",
     "Plan: Pro, Feature: Access on web, iOS, Android, Yes",
     "Models",
+    "GPT-6.2 Sol",
+    "Plan: Free, Feature: GPT-6.2 Sol, No",
+    "Plan: Go, Feature: GPT-6.2 Sol, No",
+    "Plan: Plus, Feature: GPT-6.2 Sol, Yes",
+    "Expanded Plan: Pro, Feature: GPT-6.2 Sol, Expanded",
     "GPT-6.1 Sol",
     "Plan: Free, Feature: GPT-6.1 Sol, No",
     "Plan: Go, Feature: GPT-6.1 Sol, No",
@@ -424,11 +429,7 @@
     "English United States"
    ],
    "ok": "2026-12-08",
-   "pending": {
-    "at": "2026-12-08T00:49:00+00:00",
-    "hash": "d968ecad6b5e7d19"
-   },
-   "since": "2026-12-06T16:21:44+00:00"
+   "since": "2026-12-08T01:49:24+00:00"
   },
   "chatgpt-release-notes": {
    "last_date": "2026-12-04",
@@ -475,7 +476,7 @@
    "ok": "2026-12-08"
   },
   "claude-apps-release-notes": {
-   "last_date": "2026-12-04",
+   "last_date": "2026-12-07",
    "minor": [
     {
      "date": "2026-11-17",
@@ -1421,6 +1422,34 @@
    "summary": "【Google AI プラン（Gemini）料金ページ（https://gemini.google/us/subscriptions/?hl=en）の変更点。前回の確認（2026-12-07T16:11:58+00:00）から 2026-12-07T16:51+00:00 までの差分】\n（下の「- 削除:」「- 追加:」の行は公式ページの表示の差分そのもの。記事には貼らず、何がどう変わったかを日本語の文か表で説明する）\n- 削除: $0 / month with a Google Account\n- 削除: Access to our AI creative studio to create cinematic scenes and stories, including limited access to Nano Banana Pro.\n- 削除: $4.99 / month\n- 削除: Get 2x higher usage access than Free\n- 削除: Get double the usage limits than Free and access to more features like video generation and Daily Brief.\n- 削除: $19.99 / month\n- 削除: Get 4x higher usage acce",
    "title": "Geminiの料金・プランのページが更新（料金・利用上限の記載が変更）",
    "url": "https://gemini.google/us/subscriptions/?hl=en#entry-2026-12-08-091230"
+  },
+  {
+   "content": "【Claude リリースノート（アプリ）の 2026-12-07 の項目】（https://support.claude.com/en/articles/12138966-release-notes）\n## Claude Tag now supports read-only GitHub access\nAdmins on Team and Enterprise plans can now let people in Slack ask Claude about a GitHub repository without letting Claude change it.\n管理者コントロールClaudeClaude Tag\n\n【項目のリンク先の公式ページ: Claude Tag now supports read-only GitHub access（https://claude.com/ja/changelog/claude-tag-read-only-github-access）】\nAdmins can now give Claude Tag read-only access to a GitHub repository. To set it up, choose Read-only for the repository in Organization settings > Claude Tag > Claude's access. People in a support or sales channel, for example, can ask Claude how the code works, but Claude can't push changes or open pull requests unless another grant allows it.\nAvailable on Team and Enterprise plans. See the docs for more details.\n2026年12月4日\n推論フックでアップロードされたファイルを確認できるようになりました\n推論フックのベータ版として提供されるファイルチェック機能により、組織のエンドポイントが claude.ai へのファイルアップロードを Claude が保存する前に拒否できます。\nベータ版セキュリティとコンプライアンスClaude\n2026年12月3日\nTerraform で Claude Platform を管理する\nAnthropic の Terraform プロバイダーがベータ版として利用可能になりました。Claude Platform のリソースをコードとして管理できます。\nベータ版Claude PlatformClaude Managed Agents\n2026年12月2日\n組織のモバイルアプリアクセスを制御\nTeam および Enterprise プランのオーナーは、Claude モバイルアプリから組織へのアクセスを制限またはブロックできます。\n一般提供中管理者コントロールClaude\n2026年12月2日\n機密ラベルによるファイルおよびメールのブロック機能が一般提供開始\n機密ラベルブロック機能が一般提供開始となりました。組織が Microsoft 365 コネクタまたは Claude for Word、Excel、PowerPoint、Outlook でブロックに設定した Microsoft Purview ラベルの付いたコンテンツは、ベストエフォートベースで Claude が読み取らないようになります。\n一般提供中プラグインセキュリティとコンプライアンス\n2026年12月2日\nClaude Science へのアクセスが Claude に統合\nClaude Science（ベータ版）へのアクセスが、ウェブおよび Claude デスクトップアプリの Claude 内でロールアウト中です。スタンドアロンの Claude Science アプリ経由でのアクセスは終了します。\nベータ版ClaudeClaude Science\n2026年12月1日\nClaude Design が Claude に統合されました\nClaude Design は現在 Claude 内でご利用いただけます。claude.ai/design のスタンドアロンサイトは12月14日に閉鎖されますので、それまでにプロジェクトを移行またはダウンロードしてください。\nArtifactsデザインClaude\n2026年12月1日\nAmazon Bedrock 向け Claude Managed Agents がベータ版として提供開始\nサポート対象リージョンの Amazon Bedrock カスタマーは、ベータ版として Claude Managed Agents を実行できるようになりました。\nベータ版Claude PlatformClaude Managed Agents\n2026年12月1日\nClaude が Apple Watch で利用可能に\n手首から Claude と会話できます。Apple Watch 向け Claude は全プランでご利用いただけます。\n一般提供中音声Claude\n\n【項目のリンク先の公式ページ: 変更ログ（https://claude.com/ja/changelog?feature=admin-controls）】\n2026年12月7日\nClaude Tag now supports read-only GitHub access\nAdmins on Team and Enterprise plans can now let people in Slack ask Claude about a GitHub repository without letting Claude change it.\n管理者コントロールClaudeClaude Tag\n2026年12月2日\n組織のモバイルアプリアクセスを制御\nTeam および Enterprise プランのオーナーは、Claude モバイルアプリから組織へのアクセスを制限またはブロックできます。\n一般提供中管理者コントロールClaude\n2026年12月2日\n機密ラベルによるファイルおよびメールのブロック機能が一般提供開始\n機密ラベルブロック機能が一般提供開始となりました。組織が Microsoft 365 コネクタまたは Claude for Word、Excel、PowerPoint、Outlook でブロックに設定した Microsoft Purview ラベルの付いたコンテンツは、ベストエフォートベースで Claude が読み取らないようになります。\n一般提供中プラグインセキュリティとコンプライアンス\n2026年12月1日\nClaude の自動接続が一般提供開始\n管理者が自動接続を有効にすると、一致するアカウントを持つメンバーは、サインイン画面なしで初回使用時にサポート対象アプリに接続されます。\n一般提供中プラグイン管理者コントロール\n2026年11月20日\nEnterprise Admin Console に Claude Code および Claude for Excel、PowerPoint、Word、Outlook が追加\nEnterprise Admin Console から Claude Desktop を管理している管理者は、同コンソールで Claude Code および Claude for Excel、PowerPoint、Word、Outlook を管理できるようになりました（ベータ版）。\nベータ版管理者コントロールClaude\n2026年11月20日\nTeam および Enterprise 向けコンピューター操作のベータ提供\nコンピューター操作が Team および Enterprise plan に向けてベータ版として順次提供されており、オーナーまたはプライマリオーナーが組織に対して有効にするまで無効のままです。\nベータ版ブラウザとコンピューターの使用管理者コントロール\n2026年11月18日\n秘密度ラベルによる Microsoft 365 ファイルおよびメールの Claude へのアクセスブロック\nEnterprise plan で段階的に展開中のパブリックベータとして、組織で Microsoft Purview の秘密度ラベルを選択できるようになりました。選択したラベルが付いた Microsoft 365 のファイルおよびメールのコンテンツは、ベストエフォートベースで Claude が読み取らないようになります。\nベータ版プラグインセキュリティとコンプライアンス\n2026年11月16日\n統合 Claude が Claude Enterprise のデフォルトに\nチャットと Claude Cowork を統合した統合 Claude が、対象となる既存の Claude Enterprise 組織でデフォルトで有効になりました。\n一般提供中管理者コントロールClaude\n2026年11月10日\nグループ別 Claude Code 設定\nEnterprise のオーナーは、全員に同一の設定を適用する代わりに、各メンバーグループに固有の Claude Code 設定を付与できるようになりました。\n一般提供中管理者コントロールClaude Code\n2026年11月10日\nサードパーティクラウドでユニファイド Claude がデフォルトで有効に\nチャットと Claude Cowork を統合したユニファイド Claude が、Amazon Bedrock、Google Cloud、Microsoft Foundry を通じた Claude Desktop の最新バージョンでデフォルトで有効になりました。\n一般提供中管理者コントロールClaude\n2026年11月5日\n管理者が Claude Desktop で外部の Claude アカウントをブロック可能に\nデバイス管理のプッシュなしで最もよく使われる Desktop 設定を行い、管理対象コンピューターで個人アカウントをブロックできます。ベータ版。\nベータ版管理者コントロールセキュリティとコンプライアンス\n2026年11月5日\nAPI で Claude のメンバーをサインアウトさせる\n新しい Admin API エンドポイントにより、メンバーを組織から削除することなく、セッションおよび信頼済みデバイスを終了できます。ベータ版。\nベータ版管理者コントロールセキュリティとコンプライアンス\n2026年11月5日\n一元管理がベータ版で利用可能になりました\nadmin.claude.com での一元管理により、親組織からシングルサインオン、SCIM、ドメイン、グループを管理できます。ベータ版。\nベータ版管理者コントロールClaude\n2026年11月5日\nセキュリティセンターが Claude Enterprise のベータ版として利用可能になりました\n組織設定の新しいページで、各コントロールの現在の値、推奨値（存在する場合）、および変更場所を確認できます。ベータ版。\nベータ版管理者コントロールセキュリティとコンプライアンス\n2026年11月3日\nプラグインが Claude ログイン時に自動接続\nベータ版として、管理者が設定したプラグインは、プラグインの MCP サーバーが Claude を信頼済み発行者として受け入れている場合、対象プランでメンバーが一致するメールアドレスで Claude にログインすると、サインインページや再認証なしに自動的に接続されます。\nベータ版プラグイン管理者コントロール\n2026年11月2日\nClaude Cowork が EDR センサーに対応\nベータ版として、管理者はユーザーのコンピューター上で Claude Cowork がコードを実行する仮想マシン内で EDR センサーを実行できるようになりました。\nベータ版管理者コントロールセキュリティとコンプライアンス\n2026年10月28日\nチームで月次予算を共有できるようになりました\nプール予算により、グループ全体で月次の共有予算が設定されるため、ヘビーユーザーが月初に個人の上限に達しにくくなります。\n一般提供中管理者コントロール使用量と請求\n2026年10月28日\nアプリ内アンケートでチームの Claude 活用状況を把握\nClaude Enterprise で一般提供を開始しました。メンバーには作業の自然な区切りに短いカードが表示され、管理者は質問内容と対象者を選択できます。\n一般提供中管理者コントロールClaude\n2026年10月23日\nUnified Claude が一般提供を開始\nチャットと Cowork を統合した単一エクスペリエンス、Unified Claude が、パブリックベータを経て Claude Enterprise 組織向けに一般提供を開始しました。\n一般提供中管理者コントロールClaude\n2026年10月23日\nEnterprise カスタムロールがクラウドセッションとリモートコントロールに対応\nオーナーはロールごとに Claude Code クラウドセッションとリモートコントロールへのアクセスを制御できます。\n一般提供中管理者コントロールClaude Code",
+   "detectedAt": "2026-12-08T01:49:24+00:00",
+   "entity": "anthropic",
+   "id": "947404efa31068e5",
+   "lang": "en",
+   "published_at": "2026-12-08T01:49:24.247953+00:00",
+   "published_guessed": true,
+   "source_name": "Claude リリースノート（アプリ）",
+   "source_slug": "watch-claude-apps-release-notes",
+   "summary": "【Claude リリースノート（アプリ）の 2026-12-07 の項目】（https://support.claude.com/en/articles/12138966-release-notes）\n## Claude Tag now supports read-only GitHub access\nAdmins on Team and Enterprise plans can now let people in Slack ask Claude about a GitHub repository without letting Claude change it.\n管理者コントロールClaudeClaude Tag\n\n【項目のリンク先の公式ページ: Claude Tag now supports read-only GitHub access（https://claude.com/ja/changelog/claude-tag-read-only-github-access）】\nAdmins can now give Claude Tag read-only access to a GitHub repository. To set it up, choose Read-only for the repository in Organization settings > Clau",
+   "title": "Claude: Claude Tag now supports read-only GitHub access",
+   "url": "https://support.claude.com/en/articles/12138966-release-notes#entry-2026-12-07"
+  },
+  {
+   "content": "【ChatGPT 料金ページ（https://openai.com/chatgpt/pricing/）の変更点。前回の確認（2026-12-06T16:21:44+00:00）から 2026-12-08T01:49+00:00 までの差分】\n（下の「- 削除:」「- 追加:」の行は公式ページの表示の差分そのもの。記事には貼らず、何がどう変わったかを日本語の文か表で説明する）\n- 追加: Plan: Free, Feature: GPT-6.2 Sol, No\n- 追加: Plan: Plus, Feature: GPT-6.2 Sol, Yes\n- 追加: Expanded Plan: Pro, Feature: GPT-6.2 Sol, Expanded\n\n【現在のページの内容】\nAbout\nFeatures\nDeep Research\nDots\nFinances\nHealth\nImages\nPlugins\nRemote\nSites\nSlack and Teams\nSlides\nSpace\nStudy Mode\nVoice\nLearn\nChatGPT for\nStudents\nUniversity Educators\nTeachers\nScience and Medicine\nParents\nVeterans\nInspiration\nFitness and Health\nMoney and Finances\nRecipes and Cooking\nTravel and Exploration\nWays to Use\nCanva in ChatGPT\nSpotify in ChatGPT\nChatGPT for PowerPoint\nChat with PDFs\nChat with Spreadsheets\nFor College Students\nCodex\nOverview\nPricing\nEnterprise\nImport to ChatGPT\nDeveloper Docs\nEvents\nBusiness\nContact Sales\nMerchants\nAI solutions for\nData Science & Analytics\nEngineering\nFinance\nProduct Management\nSales & Marketing\nFree\nPlus\nPro\nHigher Education\nK–12 Teachers\nDownload\nLog in\nSign up for free\nGet 2× usage and fast mode\nSign up for ChatGPT Business by Dec 7 and get 2x included usage and fast mode at no extra cost for all seats through Dec 31.\nGet started\nChatGPT\nSee pricing for our individual, business, and enterprise plans.\nIndividual\nBusiness & Enterprise\nBest for trying out ChatGPT\n/ month\nGet Free\nUnlimited text chats with GPT-6\nLimited messages with uploads\nLimited image creation\nLimited voice chats\nLimited deep research\nLimited memory and context\nLimited Codex access\nLimited ChatGPT Work access on desktop\nHave an existing plan? See billing help⁠\nUnlimited text chats subject to abuse guardrails. Learn more⁠\nBest for longer conversations\nGet Go\nEverything in Free and:\nMore messages with tools\nMore uploads\nMore image creation\nMore voice chats\nLonger memory\nThis plan may include ads. Learn more⁠\nBest for advanced work and productivity\nGet Plus\nEverything in Go and:\nAdvanced reasoning models with GPT-6.2\nDots, your proactive assistant\nExpanded messages and uploads\nMore complex and accurate image creation\nExpanded deep research\nExpanded memory and context\nProjects, scheduled tasks, and custom GPTs\nExpanded Codex usage\nEarly access to new features\nLimits apply⁠.\nDots include extended usage for a limited time.\nBest for research and coding\nFrom\nGet Pro\nEverything in Plus and:\nYour choice of 3 usage tiers\nPro reasoning powered by GPT-6 Astra\nLonger ChatGPT and Codex sessions.\nDots that can take on more\nUnlimited and faster image creation\nMaximum deep research\nMaximum memory and context\nExpanded projects, tasks, and custom GPTs\nResearch preview of new features\nUp to $500 in monthly API credits to build your own apps and agents.\nUnlimited subject to abuse guardrails. Learn more⁠\nTrusted by teams at\nCompare features across plans\nEssentials\nEveryday text chats\nUnlimitedPlan: Free, Feature: Everyday text chats, Unlimited\nUnlimitedPlan: Go, Feature: Everyday text chats, Unlimited\nUnlimitedPlan: Plus, Feature: Everyday text chats, Unlimited\nUnlimitedPlan: Pro, Feature: Everyday text chats, Unlimited\nChat history\nUnlimitedPlan: Free, Feature: Chat history, Unlimited\nUnlimitedPlan: Go, Feature: Chat history, Unlimited\nUnlimitedPlan: Plus, Feature: Chat history, Unlimited\nUnlimitedPlan: Pro, Feature: Chat history, Unlimited\nAccess on web, iOS, Android\nPlan: Free, Feature: Access on web, iOS, Android, Yes\nPlan: Go, Feature: Access on web, iOS, Android, Yes\nPlan: Plus, Feature: Access on web, iOS, Android, Yes\nPlan: Pro, Feature: Access on web, iOS, Android, Yes\nModels\nGPT-6.2 Sol\nPlan: Free, Feature: GPT-6.2 Sol, No\nPlan: Go, Feature: GPT-6.2 Sol, No\nPlan: Plus, Feature: GPT-6.2 Sol, Yes\nExpanded Plan: Pro, Feature: GPT-6.2 Sol, Expanded\nGPT-6.1 Sol\nPlan: Free, Feature: GPT-6.1 Sol, No\nPlan: Go, Feature: GPT-6.1 Sol, No\nPlan: Plus, Feature: GPT-6.1 Sol, Yes\nExpanded Plan: Pro, Feature: GPT-6.1 Sol, Expanded\nGPT-6 Astra\nPlan: Free, Feature: GPT-6 Astra, No\nPlan: Go, Feature: GPT-6 Astra, No\nPlan: Plus, Feature: GPT-6 Astra, Yes\nExpanded Plan: Pro, Feature: GPT-6 Astra, Expanded\nGPT-6 Sol\nPlan: Free, Feature: GPT-6 Sol, No\nPlan: Go, Feature: GPT-6 Sol, No\nPlan: Plus, Feature: GPT-6 Sol, Yes\nExpanded Plan: Pro, Feature: GPT-6 Sol, Expanded\nGPT-6 Luna\nPlan: Free, Feature: GPT-6 Luna, Yes\nPlan: Go, Feature: GPT-6 Luna, Yes\nPlan: Plus, Feature: GPT-6 Luna, Yes\nExpanded Plan: Pro, Feature: GPT-6 Luna, Expanded\nGPT-5.6 Sol\nPlan: Free, Feature: GPT-5.6 Sol, No\nPlan: Go, Feature: GPT-5.6 Sol, No\nPlan: Plus, Feature: GPT-5.6 Sol, Yes\nUnlimitedPlan: Pro, Feature: GPT-5.6 Sol, Unlimited\nGPT-5.6 Sol Pro\nPlan: Free, Feature: GPT-5.6 Sol Pro, No\nPlan: Go, Feature: GPT-5.6 Sol Pro, No\nPlan: Plus, Feature: GPT-5.6 Sol Pro, No\nPlan: Pro, Feature: GPT-5.6 Sol Pro, Yes\nGPT-5.6 Terra\nLimited access in Work and Codex on desktop Plan: Free, Feature: GPT-5.6 Terra, Limited access in Work and Codex on desktop\nLimited access in Work and Codex on desktop Plan: Go, Feature: GPT-5.6 Terra, Limited access in Work and Codex on desktop\nPlan: Plus, Feature: GPT-5.6 Terra, Yes\nUnlimitedPlan: Pro, Feature: GPT-5.6 Terra, Unlimited\nGPT-5.6 Luna\nPlan: Free, Feature: GPT-5.6 Luna, No\nPlan: Go, Feature: GPT-5.6 Luna, No\nPlan: Plus, Feature: GPT-5.6 Luna, Yes\nUnlimitedPlan: Pro, Feature: GPT-5.6 Luna, Unlimited\nGPT-5 Thinking Mini\nPlan: Free, Feature: GPT-5 Thinking Mini, Yes\nPlan: Go, Feature: GPT-5 Thinking Mini, Yes\nExpanded Plan: Plus, Feature: GPT-5 Thinking Mini, Expanded\nUnlimitedPlan: Pro, Feature: GPT-5 Thinking Mini, Unlimited\nLegacy models\nPlan: Free, Feature: Legacy models, No\nPlan: Go, Feature: Legacy models, No\nPlan: Plus, Feature: Legacy models, Yes\nPlan: Pro, Feature: Legacy models, Yes\nResponse times\nLimited on bandwidth & availability Plan: Free, Feature: Response times, Limited on bandwidth & availability\nLimited on bandwidth & availability Plan: Go, Feature: Response times, Limited on bandwidth & availability\nFast Plan: Plus, Feature: Response times, Fast\nUltrafast Plan: Pro, Feature: Response times, Ultrafast\nGPT Instant total context window\n27K Plan: Free, Feature: GPT Instant total context window, 27K\n54K Plan: Go, Feature: GPT Instant total context window, 54K\n54K Plan: Plus, Feature: GPT Instant total context window, 54K\n128K Plan: Pro, Feature: GPT Instant total context window, 128K\nGPT Instant input maximum\n~12 pages of text Plan: Free, Feature: GPT Instant input maximum, ~12 pages of text\n~40 pages of text Plan: Go, Feature: GPT Instant input maximum, ~40 pages of text\n~40 pages of text Plan: Plus, Feature: GPT Instant input maximum, ~40 pages of text\n~250 pages of text Plan: Pro, Feature: GPT Instant input maximum, ~250 pages of text\nGPT Reasoning total context window\nVaries Plan: Free, Feature: GPT Reasoning total context window, Varies\n256K Plan: Go, Feature: GPT Reasoning total context window, 256K\n256K Plan: Plus, Feature: GPT Reasoning total context window, 256K\n400K Plan: Pro, Feature: GPT Reasoning total context window, 400K\nGPT Reasoning input maximum\nVaries Plan: Free, Feature: GPT Reasoning input maximum, Varies\n~320 pages of text Plan: Go, Feature: GPT Reasoning input maximum, ~320 pages of text\n~320 pages of text Plan: Plus, Feature: GPT Reasoning input maximum, ~320 pages of text\n~680 pages of text Plan: Pro, Feature: GPT Reasoning input maximum, ~680 pages of text\nRegular quality & speed updates as models improve\nPlan: Free, Feature: Regular quality & speed updates as models improve, Yes\nPlan: Go, Feature: Regular quality & speed updates as models improve, Yes\nPlan: Plus, Feature: Regular quality & speed updates as models improve, Yes\nPlan: Pro, Feature: Regular quality & speed updates as models improve, Yes\nLimited Plan: Free, Feature: Codex, Limited\nLimited Plan: Go, Feature: Codex, Limited\nPlan: Plus, Feature: Codex, Yes\nExpanded Plan: Pro, Feature: Codex, Expanded\nPlan: Free, Feature: Dots, No\nPlan: Go, Feature: Dots, No\nPlan: Plus, Feature: Dots, Yes\nPlan: Pro, Feature: Dots, Yes\nPlan: Free, Feature: Plugins, Yes\nPlan: Go, Feature: Plugins, Yes\nPlan: Plus, Feature: Plugins, Yes\nPlan: Pro, Feature: Plugins, Yes\nChatGPT Space\nPlan: Free, Feature: ChatGPT Space, No\nPlan: Go, Feature: ChatGPT Space, No\nPlan: Plus, Feature: ChatGPT Space, No\nPlan: Pro, Feature: ChatGPT Space, Yes\nPlan: Free, Feature: Health, Yes\nPlan: Go, Feature: Health,",
+   "detectedAt": "2026-12-08T01:49:24+00:00",
+   "entity": "openai",
+   "id": "98a717cff1c7e5be",
+   "lang": "en",
+   "published_at": "2026-12-08T01:49:24.247953+00:00",
+   "published_guessed": true,
+   "source_name": "ChatGPT 料金ページ",
+   "source_slug": "watch-chatgpt-pricing",
+   "summary": "【ChatGPT 料金ページ（https://openai.com/chatgpt/pricing/）の変更点。前回の確認（2026-12-06T16:21:44+00:00）から 2026-12-08T01:49+00:00 までの差分】\n（下の「- 削除:」「- 追加:」の行は公式ページの表示の差分そのもの。記事には貼らず、何がどう変わったかを日本語の文か表で説明する）\n- 追加: Plan: Free, Feature: GPT-6.2 Sol, No\n- 追加: Plan: Plus, Feature: GPT-6.2 Sol, Yes\n- 追加: Expanded Plan: Pro, Feature: GPT-6.2 Sol, Expanded\n\n【現在のページの内容】\nAbout\nFeatures\nDeep Research\nDots\nFinances\nHealth\nImages\nPlugins\nRemote\nSites\nSlack and Teams\nSlides\nSpace\nStudy Mode\nVoice\nLearn\nChatGPT for\nStudents\nUniversity Educators\nTeachers\nScience and Medicine\nParents\nVeterans\nInspiration\nFitness and Health\nMone",
+   "title": "ChatGPTの料金・プランのページが更新（プランの記載が変更）",
+   "url": "https://openai.com/chatgpt/pricing/#entry-2026-12-08-d968ec"
   }
  ]
 }
