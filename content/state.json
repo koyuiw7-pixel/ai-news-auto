@@ -12157,13 +12157,6 @@
       "skipped": true,
       "url": "https://news.xbox.com/ja-jp/2026/12/02/nioh-3-xbox-series-debut/"
     },
-    "1ac3f0b853ec72cd8c23bc14badff1dd4bdc7f82": {
-      "at": "2026-11-24T11:56:42.413856+00:00",
-      "model": "openai-api:gpt-6.1-terra",
-      "reason": "私人である社員個人の行為と懲戒解雇が中心の話題のため、記事化の対象外です。",
-      "skipped": true,
-      "url": "https://news.yahoo.co.jp/pickup/6603823"
-    },
     "1acced75487b5ba9": {
       "at": "2026-12-03T19:06:26.760269+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -12277,6 +12270,13 @@
       "reason": "dedupe: 同じ出典URL",
       "skipped": true,
       "url": "https://www.iij.ad.jp/news/pressrelease/2026/1130.html"
+    },
+    "1d191d2d7156c73b": {
+      "at": "2026-12-08T12:10:46.164895+00:00",
+      "model": "openai-api:gpt-6.1-terra",
+      "reason": "followup quality: 「問い合わせ窓口は当初の平日に加え、土日も9時から17時まで受け付けます」→土日も受け付けることは元記事にありますが、平日の受付に新たに加わったという経緯は元記事から確認できません。",
+      "skipped": true,
+      "url": "https://www.fukoku-life.co.jp/about/news/upload/20261208.pdf"
     },
     "1d3b6a833e43a1eb": {
       "at": "2026-11-24T12:58:47.493898+00:00",
@@ -14450,12 +14450,6 @@
       "reason": "quality: リードの「日本でTemuを利用している消費者や出店者は、現在の取引に変更はなく」→元記事は日本での取引条件や影響に触れておらず、変更がないと断定できません。; 本文の「2026年11月17日」→元記事に暫定的判断の日付としてこの日付は記載されていません。; 本文の「中国のPDD Holdings（Temuを運営する中国企業）」→Temuの運営会社や企業の国籍は元記事で確認できませ",
       "skipped": true,
       "url": "https://www.nli-research.co.jp/topics_detail1/id=87422?site=nli"
-    },
-    "3ab1e19588dacf7235e8924bd2afb3c0fb869a40": {
-      "at": "2026-11-24T11:29:18.685992+00:00",
-      "reason": "trend: 公式の発表で記事にした（gta-vi-preload-playstation）",
-      "skipped": true,
-      "url": "https://blog.ja.playstation.com/2026/11/24/20261124-gtavi-launch-highlights-o/"
     },
     "3abd54dcc5160dfd": {
       "at": "2026-11-29T22:59:43.153264+00:00",
@@ -24529,20 +24523,6 @@
       "slug": "foreign-reserves-nov-2026",
       "url": "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/data/0811.html"
     },
-    "caedb25ac4484054": {
-      "at": "2026-11-24T11:29:18.685806+00:00",
-      "costUsd": 0.0043,
-      "intent": "neutral",
-      "kind": "trend",
-      "mix": "",
-      "model": "gemini-3.1-flash-lite",
-      "score": 100,
-      "section": "public",
-      "slug": "gta-vi-preload-playstation",
-      "trendKeyword": "グランド・セフト・オート",
-      "trendLane": true,
-      "url": "https://blog.ja.playstation.com/author/tim-turi/"
-    },
     "cafdabf3306bcd1b": {
       "at": "2026-12-01T22:17:14.423083+00:00",
       "costUsd": 0.0082,
@@ -28801,38 +28781,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-05T15:44:19.675675+00:00",
-      "attempt": 1,
-      "id": "937313e173b21a63",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "「実物のカードを持ち歩かなくても手続きできるサービスが増えています」→元記事は各サービスの利用方法を説明していますが、実物カードを持ち歩かずに済むとする一般化は裏付けられていません。",
-        "「アプリのバーコードを…スキャンするだけで手続きが完了するため、店員による確認を待つ必要がありません」→スキャンによる年齢確認は元記事にありますが、店員の確認を待たずに済むという運用上の説明はありません。",
-        "「iPhoneなどのスマートフォンにカードを登録」→メルカリは2026年10月時点でiPhoneのみ対応と元記事に注記があり、他のスマートフォンでも利用できるかのような表現は不正確です。",
-        "「期限が切れると…受診時の認証が使えなくなる」→確認済みの文脈では、電子証明書の期限後も一定期間はマイナ保険証として使えるため、受診時に使えなくなるとの断定は矛盾します。",
-        "「従来の運転免許証などの画像アップロードによる確認と比べ、偽造リスクを抑えながら短時間で認証が終わる」→元記事に比較や所要時間、偽造リスク低減の説明はありません。",
-        "「電子証明書の有効期限が近づいていないかカード券面で調べる」→券面で確認できるとの案内は元記事・確認済みの文脈にありません。"
-      ],
-      "readability": {
-        "avg_paragraph": 99.2,
-        "avg_sentence": 55.6,
-        "long_share": 0.48,
-        "max_paragraph": 168,
-        "paragraphs": 14,
-        "sentences": 25
-      },
-      "score": 55,
-      "source": "digital-agency",
-      "title": "マイナンバーカードによる本人確認で利用できる様々なサービスをマイナちゃんが紹介する「マイナチャレンジ」動画を公開しました",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（IC）",
-        "読みやすさ: 文が長い（1文の平均 55.6字・60字超の文が 48% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-05T16:03:37.460025+00:00",
@@ -36300,6 +36248,20 @@
       "warnings": [
         "初めて出たところで言い換えていない略語（BASE・BRICK）"
       ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-08T12:10:46.164787+00:00",
+      "attempt": 1,
+      "id": "1d191d2d7156c73b",
+      "kind": "update",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [
+        "「問い合わせ窓口は当初の平日に加え、土日も9時から17時まで受け付けます」→土日も受け付けることは元記事にありますが、平日の受付に新たに加わったという経緯は元記事から確認できません。"
+      ],
+      "score": 94,
+      "source": "fast",
+      "title": "富国生命保険相互会社"
     }
   ],
   "short_text_retry": {},
