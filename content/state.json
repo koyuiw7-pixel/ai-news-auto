@@ -11996,17 +11996,6 @@
       "skipped": true,
       "url": "https://jr-central.co.jp/news/release/nws000001_00667.html"
     },
-    "1797980fa3e7a238": {
-      "at": "2026-11-24T16:47:13.532001+00:00",
-      "costUsd": 0.0225,
-      "intent": "neutral",
-      "mix": "life",
-      "model": "gemini-3.1-flash-lite",
-      "score": 92,
-      "section": "public",
-      "slug": "pharmacist-license-online-application-1797980f",
-      "url": "https://www.mhlw.go.jp/bunya/iyakuhin/yakuzaishi/menkyo.html"
-    },
     "17c5f25b3ee5ade3": {
       "at": "2026-12-05T05:32:34.254281+00:00",
       "costUsd": 0.0112,
@@ -13486,13 +13475,6 @@
       "skipped": true,
       "url": "https://j-net21.smrj.go.jp/news/bt5puv00000131cl.html"
     },
-    "2e4aa2423b5c79cc": {
-      "at": "2026-11-24T16:35:31.851657+00:00",
-      "model": "cloudflare:@cf/openai/gpt-oss-120b",
-      "reason": "国債市場特別参加者会合の開催日程のみで、読者の日常や取引に直接影響する新制度やサービスではないため",
-      "skipped": true,
-      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/press_release/261124.html"
-    },
     "2e52d0f507ac16eb": {
       "at": "2026-12-03T16:25:09.208222+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
@@ -13542,12 +13524,6 @@
       "reason": "prefilter: 価値の薄いお知らせ（を掲載しました）",
       "skipped": true,
       "url": "https://case-studies.ipa.go.jp/jirei-data/case_studies/247"
-    },
-    "2f3df458435f98510549ae18d2af17f851530b7d": {
-      "at": "2026-11-24T16:41:51.990106+00:00",
-      "reason": "trend: 重複: 同じ言葉の記事がある（mhlw-pharmaceuticals-consultation-guidance）",
-      "skipped": true,
-      "url": "https://news.yahoo.co.jp/articles/2332c984c2fce32f32a68d4b68e9db2bb0a15acb"
     },
     "2f3e7f78006a8f08648397a0ed9643f6d7de5419": {
       "at": "2026-11-24T19:25:11.092727+00:00",
@@ -18190,12 +18166,6 @@
       "skipped": true,
       "url": "http://www.mlit.go.jp/report/press/mizukokudo13_hh_000777.html"
     },
-    "7090dcb84ea236f1": {
-      "at": "2026-11-24T16:35:32.576943+00:00",
-      "reason": "prefilter: 価値の薄いお知らせ（入札）",
-      "skipped": true,
-      "url": "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo13_hh_000001_00371.html"
-    },
     "7099a923020be364": {
       "at": "2026-12-05T15:23:02.001065+00:00",
       "costUsd": 0.01,
@@ -18419,12 +18389,6 @@
       "reason": "quality: 元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「12月1日に発売 価格は1万5,180円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える",
       "skipped": true,
       "url": "http://www.ntt-west.co.jp/news/2611/261127a.html"
-    },
-    "73e7a852514b8e2d": {
-      "at": "2026-11-24T16:35:32.587469+00:00",
-      "reason": "prefilter: 価値の薄いお知らせ（開催について）",
-      "skipped": true,
-      "url": "https://www.fsc.go.jp/senmon/sonota/annai/wg_gijutsukikaku_annai_40.html"
     },
     "73f0ea7c7186b9c9": {
       "at": "2026-12-07T01:09:48.883258+00:00",
@@ -23500,12 +23464,6 @@
       "skipped": true,
       "url": "https://www.jaxa.jp/press/2026/12/20261203-1_j.html"
     },
-    "bfeda07a406da971": {
-      "at": "2026-11-24T16:35:32.607160+00:00",
-      "reason": "prefilter: 価値の薄いお知らせ（開催について）",
-      "skipped": true,
-      "url": "https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai5_senmon_52.html"
-    },
     "bffd0b96f9f68925": {
       "at": "2026-12-02T21:28:21.529427+00:00",
       "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
@@ -24698,6 +24656,12 @@
       "skipped": true,
       "url": "https://blogs.nvidia.com/blog/grid-data-centers/"
     },
+    "cf0f43770c628174": {
+      "at": "2026-12-08T17:03:29.123401+00:00",
+      "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/"
+    },
     "cf1b74ae80df8fb6": {
       "at": "2026-12-03T09:50:28.515018+00:00",
       "costUsd": 0.0088,
@@ -25163,12 +25127,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://www.softbank.jp/sbnews/entry/20261204_02"
-    },
-    "d508dce6630e01b7": {
-      "at": "2026-11-24T16:35:32.597373+00:00",
-      "reason": "prefilter: 価値の薄いお知らせ（会議）",
-      "skipped": true,
-      "url": "http://www.mlit.go.jp/report/press/tetsudo09_hh_000267.html"
     },
     "d57f1e3157f34e70": {
       "at": "2026-11-28T15:24:43.922156+00:00",
@@ -25687,12 +25645,6 @@
       "skipped": true,
       "url": "https://www.cao.go.jp/consumer/iinkai/2026/503/kaisai/index.html"
     },
-    "dbd372c1787068d0": {
-      "at": "2026-11-24T17:02:51.506246+00:00",
-      "reason": "prefilter: 価値の薄いお知らせ（表敬）",
-      "skipped": true,
-      "url": "https://www.kantei.go.jp/jp/105/actions/202611/24hyoukei2.html"
-    },
     "dbf85c02780d5357": {
       "at": "2026-11-30T01:08:53.053143+00:00",
       "model": "gemini-3.5-flash",
@@ -25938,12 +25890,6 @@
       "section": "business",
       "slug": "mobility-supplier-business-pitch",
       "url": "https://j-net21.smrj.go.jp/news/bt5puv00000145ly.html"
-    },
-    "df691e38b50faabd": {
-      "at": "2026-11-24T16:41:22.076401+00:00",
-      "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
-      "skipped": true,
-      "url": "https://gemini.google/us/subscriptions/?hl=en#entry-2026-11-25-404216"
     },
     "df7978377c0c98a4": {
       "at": "2026-12-03T17:09:09.912443+00:00",
@@ -26328,17 +26274,6 @@
       "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
       "skipped": true,
       "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-t.html"
-    },
-    "e40d3a772e2dfa78": {
-      "at": "2026-11-24T16:33:19.673387+00:00",
-      "costUsd": 0.0152,
-      "intent": "neutral",
-      "mix": "life",
-      "model": "cloudflare:@cf/openai/gpt-oss-120b",
-      "score": 100,
-      "section": "public",
-      "slug": "shortwave-fm-relay-license-application",
-      "url": "https://www.soumu.go.jp/menu_news/s-news/01ryutsu09_02000403.html"
     },
     "e4651fb89083fdf2": {
       "at": "2026-12-05T06:22:13.115463+00:00",
@@ -27872,12 +27807,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://blogs.microsoft.com/on-the-issues/2026/12/02/ai-for-schools-what-families-and-schools-can-expect-from-microsoft/"
-    },
-    "fab3c371a99c36f515059df83978f17619497fdd": {
-      "at": "2026-11-24T17:02:41.022786+00:00",
-      "reason": "trend: 扱わない話題: 選挙・政党（関連報道1/2本に「共産党」）",
-      "skipped": true,
-      "url": "https://news.yahoo.co.jp/articles/0ced0d886fbf6c9ea0c763da274b2769a068a1e3"
     },
     "fafaf3fcddc7cbec": {
       "at": "2026-11-28T16:44:56.712900+00:00",
