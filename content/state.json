@@ -7107,9 +7107,7 @@
       "url": "https://www.stat.go.jp/data/joukyou/12.html"
     }
   },
-  "major_tries": {
-    "8cbbe91a82bc28a7": 1
-  },
+  "major_tries": {},
   "pi_reopened": {
     "127f4e0321367339": "2026-12-04T22:44:55.471053+00:00",
     "143802793b91ac8a": "2026-12-05T00:52:54.910451+00:00",
@@ -20251,6 +20249,20 @@
       "skipped": true,
       "url": "https://www.mext.go.jp/b_menu/houdou/mext_01707.html"
     },
+    "8cbbe91a82bc28a7": {
+      "at": "2026-12-08T06:39:37.182189+00:00",
+      "costUsd": 0.0045,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 98,
+      "section": "public",
+      "slug": "isb-fit-sdm-signage-data-leak",
+      "url": "https://www.isb.co.jp/newsroom/general-news/release20261207/"
+    },
     "8d130df0edf1b7d1": {
       "at": "2026-12-07T06:09:17.219419+00:00",
       "model": "gemini-3.5-flash-lite",
@@ -29032,58 +29044,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-05T15:24:43.470201+00:00",
-      "attempt": 0,
-      "id": "cff391eb6dbb10f0",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「件名は『取材希望』とします」→ 元記事で指定された件名は「【取材希望】」で、メール申込時の指定を正確に伝えていません。"
-      ],
-      "readability": {
-        "avg_paragraph": 132.4,
-        "avg_sentence": 46.0,
-        "long_share": 0.174,
-        "max_paragraph": 238,
-        "paragraphs": 8,
-        "sentences": 23
-      },
-      "score": 98,
-      "source": "mlit-press",
-      "title": "水道管更生工法の活用に向けた技術的課題について議論します～第2回「開削困難箇所における水道管路の更生工法の要求性能に関する検討会」の開催～",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 46.0字・60字超の文が 17% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 132.4字・最長 238字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-05T15:43:01.596656+00:00",
-      "attempt": 1,
-      "id": "1528326ca9e8c4f2",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "「事業者の法規制違反や認定取消しは通信不通のリスクになる」→ 元資料は欠格事由への該当を理由としており、法規制違反があったとは述べていません。また、通信不通の可能性もこの処分について確認された影響ではありません。"
-      ],
-      "readability": {
-        "avg_paragraph": 155.0,
-        "avg_sentence": 60.3,
-        "long_share": 0.5,
-        "max_paragraph": 273,
-        "paragraphs": 7,
-        "sentences": 18
-      },
-      "score": 92,
-      "source": "soumu",
-      "title": "合同会社アシストライズに対する電気通信番号使用計画の認定の取消し",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 60.3字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 155.0字・最長 273字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-05T15:43:15.343606+00:00",
       "attempt": 1,
       "id": "1528326ca9e8c4f2",
@@ -36521,6 +36481,59 @@
       "title": "Agentic Commerceの社会実装に向けた協業を開始",
       "warnings": [
         "初めて出たところで言い換えていない略語（NE・UFJ・EC）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-08T06:39:07.391452+00:00",
+      "attempt": 1,
+      "id": "8cbbe91a82bc28a7",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「契約している企業や個人は」→元記事は契約者に関する情報が対象とするだけで、契約者に個人が含まれるとは明記していません。",
+        "「窓口で対象かどうかを聞くと、状況を早く把握できるとみられます」→問い合わせで対象かどうか確認できることや、早く把握できることは元記事に示されていません。",
+        "「今日やること：個別連絡が届いていない契約者は…対象かどうか問い合わせる」→問い合わせ先は掲載されていますが、対象確認を受け付けるとは元記事に書かれていません。",
+        "「データを人質にするランサムウェア」→元記事が明らかにしているのはランサムウェア攻撃とファイルの暗号化であり、データを人質にしたことや身代金要求の有無は記載されていません。"
+      ],
+      "readability": {
+        "avg_paragraph": 82.9,
+        "avg_sentence": 39.8,
+        "long_share": 0.08,
+        "max_paragraph": 158,
+        "paragraphs": 12,
+        "sentences": 25
+      },
+      "score": 84,
+      "source": "fast",
+      "title": "アイ・エス・ビーの情報流出に関するお知らせ",
+      "warnings": [
+        "見出しが57字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SDM）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-08T06:39:25.878645+00:00",
+      "attempt": 1,
+      "id": "8cbbe91a82bc28a7",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 82.8,
+        "avg_sentence": 39.7,
+        "long_share": 0.08,
+        "max_paragraph": 156,
+        "paragraphs": 12,
+        "sentences": 25
+      },
+      "score": 98,
+      "source": "fast",
+      "title": "アイ・エス・ビーの情報流出に関するお知らせ",
+      "warnings": [
+        "見出しが57字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SDM）"
       ]
     }
   ],
