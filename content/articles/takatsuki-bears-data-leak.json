@@ -70,9 +70,8 @@
     }
   ],
   "todayActions": [
-    "ベアーズに予約した覚えがある人は、お問い合わせ窓口（03-5640-0211、10時から17時）で状況を確認する",
-    "高槻市やベアーズを名乗る心当たりのないメールは、URLや添付ファイルを開かず、情報も入力しない",
-    "不審な電話を受けたら、市の子ども保健課（072-648-3272）に連絡して真偽を確かめる"
+    "ベアーズに予約した覚えがある人は、窓口に電話して対象か確認する。",
+    "高槻市やベアーズを名乗る不審な電話は、子ども保健課に確認する。"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -132,5 +131,104 @@
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/takatsuki-bears-data-leak-figure-22c2b8d4.jpg"
   },
-  "discoverCandidate": true
+  "discoverCandidate": true,
+  "officialDesk": [
+    {
+      "name": "株式会社ベアーズ お客様お問い合わせ窓口",
+      "url": "https://www.city.takatsuki.osaka.jp/site/waiwai/191329.html",
+      "source": "https://www.city.takatsuki.osaka.jp/site/waiwai/191329.html",
+      "howTo": [
+        "高槻市ホームページ",
+        "産前・産後の相談・支援",
+        "高槻市産前産後育児サポート事業の委託事業者への不正アクセスに"
+      ],
+      "phone": "03-5640-0211",
+      "hours": "10時から17時",
+      "note": "休日専用相談特別回線は03-6778-1317です。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "ベアーズに予約した覚えがある人は、窓口に電話して対象か確認する。",
+      "source": "https://www.city.takatsuki.osaka.jp/site/waiwai/191329.html",
+      "steps": [
+        "市の発表ページを開く",
+        "本件問い合わせ先で電話番号と受付時間を確認する",
+        "10時から17時に03-5640-0211へ電話する"
+      ],
+      "url": "https://www.city.takatsuki.osaka.jp/site/waiwai/191329.html"
+    },
+    {
+      "action": "高槻市やベアーズを名乗る不審な電話は、子ども保健課に確認する。",
+      "source": "https://www.city.takatsuki.osaka.jp/site/waiwai/191329.html",
+      "steps": [
+        "市の発表ページを開く",
+        "ページ下部の子ども保健課代表の番号を確認する",
+        "072-648-3272へ電話して真偽を確かめる"
+      ],
+      "url": "https://www.city.takatsuki.osaka.jp/site/waiwai/191329.html"
+    }
+  ],
+  "cause": {
+    "text": "株式会社ベアーズが運用する基幹システムに第三者による不正アクセスがあり、予約利用者の個人情報が不正に取得されました。市の発表では原因究明と再発防止措置が進められており、原因自体はまだ示されていません。",
+    "status": "investigating",
+    "source": "https://www.city.takatsuki.osaka.jp/site/waiwai/191329.html"
+  },
+  "worries": [
+    {
+      "q": "クレジットカードや口座の情報も漏れたのでしょうか？",
+      "a": "市が漏えいした情報として挙げているのは、氏名、住所、電話番号、メールアドレス、生年月日の5項目です。市は、クレジットカード情報や口座番号をメールで入力するよう求めることはないと注意喚起しています。",
+      "source": "https://www.city.takatsuki.osaka.jp/site/waiwai/191329.html",
+      "action": "カード番号や口座番号の入力を求める不審なメールには応じず、市の発表にある子ども保健課代表へ確認してください。"
+    },
+    {
+      "q": "メールの送信元に市やベアーズと表示されていれば本物ですか？",
+      "a": "警察庁によると、メールの送信元名称や送信元メールアドレスは変更が容易で、それだけを見て真偽を判断することは困難です。スマートフォンでは表示項目が少ない場合もあり、さらに判断しにくくなります。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "メール内のリンクは使わず、市の公式ページを開いて連絡先を確認し、必要なら掲載された番号へ電話してください。",
+      "actionSource": "https://www.city.takatsuki.osaka.jp/site/waiwai/191329.html",
+      "general": true
+    },
+    {
+      "q": "メールのリンクでIDやパスワードを入力してしまったら？",
+      "a": "警察庁は、フィッシングサイトなどに普段使っているIDやパスワードを入力した場合、そのIDやパスワードを使っているすべてのサービスで、パスワードなどを速やかに変更するよう案内しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "入力してしまったIDやパスワードを使うすべてのサービスで、パスワードを速やかに変更してください。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "どこに確認の電話をすればいい？",
+      "situation": "ベアーズに予約した覚えがある",
+      "recommend": "ベアーズ窓口に確認する",
+      "reason": "市の発表では、株式会社ベアーズに予約された利用者の個人情報が不正に取得されたとされています。ベアーズのお客様お問い合わせ窓口で、自分が対象かどうかを確認できます。",
+      "source": "https://www.city.takatsuki.osaka.jp/site/waiwai/191329.html"
+    },
+    {
+      "question": "どこに確認の電話をすればいい？",
+      "situation": "予約の心当たりがなく不審な連絡が来た",
+      "recommend": "子ども保健課に真偽を確かめる",
+      "reason": "市は高槻市や株式会社ベアーズをかたる不審な電話やメールに注意を呼びかけています。心当たりのない連絡については、市の子ども保健課代表に電話で確認できます。",
+      "source": "https://www.city.takatsuki.osaka.jp/site/waiwai/191329.html"
+    }
+  ],
+  "depthHeadings": {
+    "cause": "不正アクセスの原因は調査中",
+    "steps": "予約した覚えがある人は窓口へ",
+    "desk": "ベアーズと市の問い合わせ先",
+    "worries": "カード情報や不審な連絡が心配",
+    "guide": "予約の心当たりで問い合わせ先を選ぶ"
+  },
+  "depthAt": "2026-12-08T04:49:03+00:00",
+  "updatedAt": "2026-12-08T04:49:03+00:00",
+  "updates": [
+    {
+      "at": "2026-12-08T04:49:03+00:00",
+      "kind": "facts",
+      "title": "公式の資料をもとに、「公式の窓口」・「今日やること」・「理由」・「よくある不安」・「判断の目安」を追記しました",
+      "sourceUrl": "https://www.city.takatsuki.osaka.jp/site/waiwai/191329.html",
+      "sourceName": "ベアーズ"
+    }
+  ]
 }

@@ -66,7 +66,7 @@
   "videoTitle": "エンゲル係数は29.7％、食費は月9万6,613円　10月の家計調査で見る「払う額は増えたのに買える量は減った」家計",
   "publishedAt": "2026-12-08T03:53:39.717423+00:00",
   "generatedAt": "2026-12-08T03:55:42.402966+00:00",
-  "thumbnail": "",
+  "thumbnail": "https://ai-tech-express.jp/img/household-food-spending-october-2026-figure-736bc94f.jpg",
   "model": "openai-api:gpt-6.1-terra",
   "affiliates": [],
   "newsType": "research",
@@ -77,8 +77,8 @@
     }
   ],
   "todayActions": [
-    "10月の家計簿で食料に使った金額を確認し、二人以上の世帯の平均と比べる。",
-    "総務省統計局の家計調査の月次結果で、食料や光熱・水道の統計表を確認する。"
+    "10月の食費を、月次結果の食料欄と同じ期間で照らし合わせる",
+    "食費の割合を知りたい人は、2025年平均のエンゲル係数と算定範囲を確認する"
   ],
   "writer": "muse",
   "refreshMode": "editorial",
@@ -116,5 +116,143 @@
   "qualityScore": 100,
   "detectedAt": "2026-12-08T03:56:20+00:00",
   "layout": "noir",
-  "summaryLine": "2026年10月の家計調査では、二人以上の世帯の食料支出が平均**9万6,613円**でした。"
+  "summaryLine": "2026年10月の家計調査では、二人以上の世帯の食料支出が平均**9万6,613円**でした。",
+  "insight": [
+    {
+      "text": "家計調査の平均には、その項目の支出がない世帯も含まれます。食料費の平均は、食料を買った世帯だけの平均ではないため、家計簿と比べるときはその点も踏まえて見ます。",
+      "source": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_gaikyo2025.pdf"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "家計調査報告 ―月・四半期・年―",
+      "url": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/index.html",
+      "source": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/index.html",
+      "howTo": [
+        "家計調査報告 ―月・四半期・年―",
+        "月次結果",
+        "月次結果（概要及び統計表）"
+      ]
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "10月の食費を、月次結果の食料欄と同じ期間で照らし合わせる",
+      "source": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/index.html",
+      "steps": [
+        "家計調査報告の月次結果を開く",
+        "「月次結果（概要及び統計表）」を選ぶ",
+        "2026年10月の食料96,613円と家計簿を比べる"
+      ],
+      "url": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_mr.pdf"
+    },
+    {
+      "action": "食費の割合を知りたい人は、2025年平均のエンゲル係数と算定範囲を確認する",
+      "source": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/index.html",
+      "steps": [
+        "家計調査の月次結果ページを開く",
+        "「家計調査報告（家計収支編）2025年（令和7年）平均結果の概要」を選ぶ",
+        "食料費とエンゲル係数の注記を確認する"
+      ],
+      "url": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_gaikyo2025.pdf"
+    }
+  ],
+  "cause": {
+    "text": "実質値は、物価変動を除くために消費者物価指数（持家の帰属家賃を除く総合）で実質化しています。支払額の名目増減と実質増減の違いは、物価変動を含めるか除くかによるものです。",
+    "status": "background",
+    "source": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_mr.pdf"
+  },
+  "worries": [
+    {
+      "q": "食費の平均は、実際に食料を買った世帯だけの数字？",
+      "a": "家計調査の数字は、特に断りがない限り、その項目の支出がない世帯も含む1世帯当たり平均です。食料を買った世帯だけに限った平均ではありません。",
+      "source": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_gaikyo2025.pdf",
+      "action": "家計簿と比べるときは、平均を目標額と決めつけず、家族人数や食費の分類も見ながら参考にする。"
+    },
+    {
+      "q": "支払額が増えているのに、実質では減るのはなぜ？",
+      "a": "名目の増減は物価変動を含む実際の支払額の変化で、実質値は消費者物価指数で物価変動を除いた値です。食料は2026年10月、名目で2.4％増、実質で0.3％減でした。",
+      "source": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_mr.pdf",
+      "action": "家計簿の支払額と統計を照らすときは、名目と実質を分けて確認する。"
+    },
+    {
+      "q": "2025年平均の食費と2026年10月の額はそのまま比べていい？",
+      "a": "2025年の食料支出は二人以上の世帯の月平均で、2026年10月の数字は10月単月の支出です。年平均と単月では対象期間が異なります。",
+      "source": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_gaikyo2025.pdf",
+      "action": "家計簿と比べるときは、2026年10月分なら月次結果の10月分を参照する。",
+      "actionSource": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/index.html"
+    },
+    {
+      "q": "エンゲル係数は、食料支出の総額を消費支出で割るの？",
+      "a": "2025年平均のエンゲル係数は、消費支出に占める食料費の割合です。係数に使う食料費は、他の世帯への贈答品やサービスの支出を含まないため、食料支出の総額を消費支出で割った数字とは一致しません。",
+      "source": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_gaikyo2025.pdf",
+      "action": "係数を家計簿で見比べるときは、年平均結果の食料費の注記も確認する。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "10月の食費を平均と比べていい？",
+      "situation": "自宅の10月分を比べたい",
+      "recommend": "同じ月の数字を参考にする",
+      "reason": "月次結果の食料額は、二人以上の世帯の1世帯当たり平均です。項目の支出がない世帯も含むため、家計の目標額としてではなく、家族人数や費目の範囲を踏まえて参考にします。",
+      "source": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_mr.pdf"
+    },
+    {
+      "question": "食費の負担はエンゲル係数で見る？",
+      "situation": "食料費が消費支出に占める割合を知りたい",
+      "recommend": "割合を見るときの指標として使う",
+      "reason": "2025年のエンゲル係数は、消費支出に占める食料費の割合です。食料費は他の世帯への贈答品やサービスの支出を含まないため、食料支出の総額を消費支出で割った数字とは一致しません。",
+      "source": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_gaikyo2025.pdf"
+    },
+    {
+      "question": "2025年平均と10月の食費を比べていい？",
+      "situation": "年平均の金額と単月の家計を比べたい",
+      "recommend": "期間をそろえて比べる",
+      "reason": "2025年の食料支出は月平均額、2026年10月の食料支出は単月の金額です。対象期間が異なるため、同じ月の家計簿と月次結果を比べるか、年平均同士で見ると期間の違いを避けられます。",
+      "source": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_gaikyo2025.pdf"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "平均には支出ゼロの世帯も含まれる",
+    "cause": "名目と実質で数字が違う理由",
+    "steps": "10月と年平均を分けて確認",
+    "desk": "月次結果と統計表を確認する",
+    "worries": "平均額やエンゲル係数の見方",
+    "guide": "何と比べるか迷ったとき"
+  },
+  "depthAt": "2026-12-08T04:48:42+00:00",
+  "updatedAt": "2026-12-08T04:48:42+00:00",
+  "updates": [
+    {
+      "at": "2026-12-08T04:48:42+00:00",
+      "kind": "facts",
+      "title": "公式の資料をもとに、「なるほどの要点」・「公式の窓口」・「今日やること」・「理由」・「よくある不安」・「判断の目安」を追記しました",
+      "sourceUrl": "https://www.stat.go.jp/data/kakei/sokuhou/tsuki/pdf/fies_mr.pdf",
+      "sourceName": "総務省統計局（家計調査報告 2026年10月分）"
+    }
+  ],
+  "imageCredit": {
+    "kind": "figure",
+    "imageKind": "cover",
+    "number": "月9万6,613円",
+    "label": "食費",
+    "provider": "サイソクニュース",
+    "width": 1200,
+    "height": 630,
+    "aiCapped": true,
+    "at": "2026-12-08T04:49:42+00:00"
+  },
+  "imageFocus": {
+    "x": 0.531,
+    "y": 0.426,
+    "box": [
+      0.069,
+      0.048,
+      0.994,
+      0.804
+    ],
+    "ar": 1.9048,
+    "src": "https://ai-tech-express.jp/img/household-food-spending-october-2026-figure-736bc94f.jpg"
+  },
+  "discoverCandidate": true
 }
