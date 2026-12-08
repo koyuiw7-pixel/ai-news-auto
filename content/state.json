@@ -14566,6 +14566,13 @@
       "skipped": true,
       "url": "https://claude.com/resources/articles/claude-projects-beta-on-team-and-enterprise"
     },
+    "3d45409f554493c7": {
+      "at": "2026-12-08T02:00:06.317040+00:00",
+      "model": "openai-api:gpt-6.1-terra",
+      "reason": "cap: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://www.sbintuitions.co.jp/blog/entry/sarashina-editor"
+    },
     "3d4a1f5ce88b9888": {
       "at": "2026-12-07T16:31:59.596998+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -15944,14 +15951,6 @@
       "reason": "prefilter: サイトの主題外（エンタメのビジネス・テックの話題ではない。料金・決算・販売本数・AI・規約などがない）",
       "skipped": true,
       "url": "https://www.nintendo.com/jp/topics/article/50c12352-5a94-4241-b91b-968a01aab5b2"
-    },
-    "5357e473f519276e": {
-      "at": "2026-11-24T01:54:18.347621+00:00",
-      "kind": "update",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 100,
-      "updated": "pocket-marche-karte-leak",
-      "url": "https://www.suntory-kenko.com/information/273/"
     },
     "538d73ca52941c08": {
       "at": "2026-12-07T14:25:39.945667+00:00",
@@ -28910,58 +28909,6 @@
   },
   "quality_log": [
     {
-      "accepted": false,
-      "at": "2026-12-05T03:22:53.150410+00:00",
-      "attempt": 1,
-      "id": "a6771e5052b3174a",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「2四半期までの歳入累計は34万6,775億円」、「は27.6%、歳出累計は67万3,194億円」、「2四半期までの歳入累計は251万4,579億円」、「,579億円、歳出累計は236万5,273億円」）。元記事か束の数字に直すか、その文を削る。簡単な"
-      ],
-      "readability": {
-        "avg_paragraph": 192.0,
-        "avg_sentence": 76.8,
-        "long_share": 0.733,
-        "max_paragraph": 277,
-        "paragraphs": 6,
-        "sentences": 15
-      },
-      "score": null,
-      "source": "mof",
-      "title": "令和8年度第2・四半期予算使用の状況の概要",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 76.8字・60字超の文が 73% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-05T03:23:29.930680+00:00",
-      "attempt": 1,
-      "id": "a6771e5052b3174a",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 192.0,
-        "avg_sentence": 76.8,
-        "long_share": 0.733,
-        "max_paragraph": 277,
-        "paragraphs": 6,
-        "sentences": 15
-      },
-      "score": 100,
-      "source": "mof",
-      "title": "令和8年度第2・四半期予算使用の状況の概要",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 76.8字・60字超の文が 73% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
       "accepted": true,
       "at": "2026-12-05T03:23:45.896872+00:00",
       "attempt": 0,
@@ -36424,6 +36371,58 @@
       "title": "富士伊豆農協「みくりやそば」（ネット販売JAタウン、ファーマーズ御殿場、JAふじ伊豆 そば処で販売）のリコール（返金／回収）",
       "warnings": [
         "初めて出たところで言い換えていない略語（JA）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-08T01:59:44.355066+00:00",
+      "attempt": 1,
+      "id": "3d45409f554493c7",
+      "kind": "ai",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [
+        "「次の段落へ移った時点で、それまでの段落をチェックします」→元記事は、書き終えて次の段落に移ったときに「その段落」がチェックされると説明しており、書いた段落全体をチェックするようにも読める表現です。",
+        "「公式ヘルプの手順を確認してください」→リンク先はSB Intuitionsのテックブログで、元記事は公式ヘルプとは呼んでいません。",
+        "「社外秘や他人の個人情報は入力できません」→元記事は入力しないよう注意を促しており、技術的に入力できないとは説明していません。"
+      ],
+      "readability": {
+        "avg_paragraph": 74.8,
+        "avg_sentence": 35.0,
+        "long_share": 0.0,
+        "max_paragraph": 102,
+        "paragraphs": 22,
+        "sentences": 47
+      },
+      "score": 91,
+      "source": "sbintuitions-blog",
+      "title": "文章の矛盾を AI が指摘する執筆支援ツール Sarashina Editor を試験公開しました",
+      "warnings": [
+        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SB）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-08T02:00:06.292201+00:00",
+      "attempt": 1,
+      "id": "3d45409f554493c7",
+      "kind": "ai",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 75.1,
+        "avg_sentence": 35.1,
+        "long_share": 0.0,
+        "max_paragraph": 102,
+        "paragraphs": 22,
+        "sentences": 47
+      },
+      "score": 100,
+      "source": "sbintuitions-blog",
+      "title": "文章の矛盾を AI が指摘する執筆支援ツール Sarashina Editor を試験公開しました",
+      "warnings": [
+        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SB）"
       ]
     }
   ],
