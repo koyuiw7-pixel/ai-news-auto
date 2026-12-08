@@ -13227,8 +13227,8 @@
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/d055c3998f13e70ea26810e935dbb4bb44aa7edaeb42eea0ff5abbc2b9aa75f7"
     },
     "2ac26339420d003d": {
-      "at": "2026-12-08T04:41:22.534165+00:00",
-      "model": "gemini-3.5-flash-lite",
+      "at": "2026-12-08T05:24:27.180505+00:00",
+      "model": "openai-api:gpt-6.1-terra",
       "reason": "cap: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://www.nttdata.com/global/ja/news/release/2026/120800"
@@ -25171,17 +25171,6 @@
       "skipped": true,
       "url": "https://www.tokyu-fudosan-hd.co.jp/news/companies/pdf/bba52996d28ccac52ebb698bc3ccda453330a313.pdf"
     },
-    "d0468824090cdaa74d4ff035852881cc8b1f2301": {
-      "at": "2026-11-24T05:19:45.166881+00:00",
-      "kind": "trend",
-      "model": "gemini-3.5-flash-lite",
-      "pressReport": true,
-      "score": 96,
-      "slug": "chef-trends-tokyo-kirishima",
-      "trendKeyword": "シェフ",
-      "trendLane": true,
-      "url": "https://www.nikkei.com/article/DGXZQOUD090ZM0Z01C26A1000000/"
-    },
     "d04e5b16e08976d0": {
       "at": "2026-12-02T04:30:23.537809+00:00",
       "costUsd": 0.01,
@@ -29073,56 +29062,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-05T15:24:13.629736+00:00",
-      "attempt": 1,
-      "id": "cff391eb6dbb10f0",
-      "kind": "broad",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [
-        "タイトル「水道管を掘らずに更新する工法」→ 元記事は「道路を大きく掘り返すことなく」としており、まったく掘らないと読める表現はやや強すぎます。"
-      ],
-      "readability": {
-        "avg_paragraph": 132.4,
-        "avg_sentence": 46.0,
-        "long_share": 0.174,
-        "max_paragraph": 238,
-        "paragraphs": 8,
-        "sentences": 23
-      },
-      "score": 96,
-      "source": "mlit-press",
-      "title": "水道管更生工法の活用に向けた技術的課題について議論します～第2回「開削困難箇所における水道管路の更生工法の要求性能に関する検討会」の開催～",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 46.0字・60字超の文が 17% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 132.4字・最長 238字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-05T15:24:25.795643+00:00",
-      "attempt": 1,
-      "id": "cff391eb6dbb10f0",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 132.4,
-        "avg_sentence": 46.0,
-        "long_share": 0.174,
-        "max_paragraph": 238,
-        "paragraphs": 8,
-        "sentences": 23
-      },
-      "score": 98,
-      "source": "mlit-press",
-      "title": "水道管更生工法の活用に向けた技術的課題について議論します～第2回「開削困難箇所における水道管路の更生工法の要求性能に関する検討会」の開催～",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 46.0字・60字超の文が 17% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 132.4字・最長 238字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-05T15:24:43.470201+00:00",
@@ -36567,6 +36506,53 @@
       "warnings": [
         "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（SMS）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-08T05:24:09.248541+00:00",
+      "attempt": 1,
+      "id": "2ac26339420d003d",
+      "kind": "ai",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 73.0,
+        "avg_sentence": 41.3,
+        "long_share": 0.217,
+        "max_paragraph": 111,
+        "paragraphs": 13,
+        "sentences": 23
+      },
+      "score": 100,
+      "source": "nttdata-news",
+      "title": "Agentic Commerceの社会実装に向けた協業を開始",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（NE・UFJ・EC）",
+        "読みやすさ: 文が長い（1文の平均 41.3字・60字超の文が 22% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-08T05:24:27.170126+00:00",
+      "attempt": 0,
+      "id": "2ac26339420d003d",
+      "kind": "ai",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 72.8,
+        "avg_sentence": 39.4,
+        "long_share": 0.125,
+        "max_paragraph": 102,
+        "paragraphs": 13,
+        "sentences": 24
+      },
+      "score": 100,
+      "source": "nttdata-news",
+      "title": "Agentic Commerceの社会実装に向けた協業を開始",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（NE・UFJ・EC）"
       ]
     }
   ],
