@@ -73,9 +73,9 @@
     }
   ],
   "todayActions": [
-    "同社を名乗るメールやSMS、電話が来たら、リンクや添付を開かずに削除する",
-    "パスワードやカード番号を聞く連絡は、同社が尋ねることはないと発表しているため偽物と判断する",
-    "不安な点は、公式サイトのカスタマーサービスデスクの問い合わせフォームに連絡する"
+    "不審なメールやSMS、電話が届いたら、リンクや添付を開かず削除する",
+    "フィッシングサイトにIDやパスワードを入力した人は、使い回しているサービスも変更する",
+    "同社への問い合わせが必要な人は、公式のお問い合わせフォームを開く"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -117,6 +117,89 @@
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/united-arrows-unauthorized-access-figure-cafd349d.jpg"
   },
+  "officialDesk": [
+    {
+      "name": "カスタマーサービスデスク お問い合わせフォーム",
+      "url": "https://www.united-arrows.co.jp/contact/customer-service/note/",
+      "source": "https://www.united-arrows.co.jp/news/16752/"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "不審なメールやSMS、電話が届いたら、リンクや添付を開かず削除する",
+      "source": "https://www.united-arrows.co.jp/news/16752/",
+      "steps": [
+        "リンクへのアクセスや添付ファイルの開封をしない",
+        "メールやSMS、電話を削除する"
+      ],
+      "url": "https://www.united-arrows.co.jp/news/16752/"
+    },
+    {
+      "action": "フィッシングサイトにIDやパスワードを入力した人は、使い回しているサービスも変更する",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "steps": [
+        "入力したID・パスワードを使うサービスを確認する",
+        "該当する全てのサービスでパスワードを速やかに変更する"
+      ],
+      "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html"
+    },
+    {
+      "action": "同社への問い合わせが必要な人は、公式のお問い合わせフォームを開く",
+      "source": "https://www.united-arrows.co.jp/news/16752/",
+      "steps": [
+        "「カスタマーサービスデスク お問い合わせフォーム」を開く"
+      ],
+      "url": "https://www.united-arrows.co.jp/contact/customer-service/note/"
+    }
+  ],
+  "cause": {
+    "text": "当該業務システムを管理する外部企業から、2026年12月5日から６日にかけて不正アクセスの可能性について報告を受け、同社は外部からの不正アクセスを確認しました。その後、不正な通信の遮断や接続元の制限などを行ったとしています。",
+    "status": "stated",
+    "source": "https://www.united-arrows.co.jp/news/16752/"
+  },
+  "worries": [
+    {
+      "q": "私のクレジットカード情報は、漏れてしまったの？",
+      "a": "発表では、オンラインストアへの直接的な不正アクセスではなく、決済に必要な利用可能な状態のクレジットカード情報の漏えいは確認されていません。一方、顧客情報が外部へ漏れた可能性は調査中です。",
+      "source": "https://www.united-arrows.co.jp/news/16752/",
+      "action": "同社を名乗る連絡でカード番号を求められても答えず、リンクや添付を開かずに削除する。"
+    },
+    {
+      "q": "オンラインストアやアプリは、今も使える状態なの？",
+      "a": "同社は、オンラインストアやアプリを停止せず、営業を継続していると発表しています。",
+      "source": "https://www.united-arrows.co.jp/news/16752/",
+      "action": "今後の調査結果や対象者への案内は、同社の公式サイトで確認する。"
+    },
+    {
+      "q": "対象になったら、どのように知らせてもらえるの？",
+      "a": "同社は、調査で確認でき次第、対象となったお客様に個別に報告するか、公式サイトで報告するとしています。",
+      "source": "https://www.united-arrows.co.jp/news/16752/",
+      "action": "対象者への案内を確認したい人は、同社の公式サイトのお知らせを確認する。"
+    },
+    {
+      "q": "メールや電話でカード番号を聞かれたら、答えていいの？",
+      "a": "同社は、メール・SMS・電話などでパスワードやクレジットカード番号を尋ねることはないとしています。尋ねられた場合は、同社からの連絡として情報を伝えないでください。",
+      "source": "https://www.united-arrows.co.jp/news/16752/",
+      "action": "パスワードやカード番号を求める連絡には答えず、リンクや添付を開かずに削除する。"
+    }
+  ],
+  "depthHeadings": {
+    "cause": "業務システムへの不正アクセスで分かっていること",
+    "steps": "不審な連絡と問い合わせへの対応",
+    "desk": "問い合わせフォームはこちら",
+    "worries": "カードや連絡先への不安を確認"
+  },
+  "depthAt": "2026-12-08T11:25:20+00:00",
+  "updatedAt": "2026-12-08T11:25:20+00:00",
+  "updates": [
+    {
+      "at": "2026-12-08T11:25:20+00:00",
+      "kind": "facts",
+      "title": "公式の資料をもとに、「公式の窓口」・「今日やること」・「理由」・「よくある不安」を追記しました",
+      "sourceUrl": "https://www.united-arrows.co.jp/news/16752/",
+      "sourceName": "ユナイテッドアローズ"
+    }
+  ],
   "imageCredit": {
     "kind": "figure",
     "imageKind": "cover",
@@ -127,5 +210,14 @@
     "height": 630,
     "aiCapped": true,
     "at": "2026-12-08T05:09:42+00:00"
+  },
+  "coverImage": "https://ai-tech-express.jp/img/united-arrows-unauthorized-access-cover-d70d19a9.jpg",
+  "coverCredit": {
+    "kind": "ai",
+    "model": "flux-2-klein-4b",
+    "prompt": "A close‑up of a person's hands rapidly typing on a laptop keyboard, with a USB security token lying beside the mouse, suggesting an unauthorized system intrusion.",
+    "provider": "Cloudflare Workers AI",
+    "relevant": true,
+    "at": "2026-12-08T11:27:08+00:00"
   }
 }
