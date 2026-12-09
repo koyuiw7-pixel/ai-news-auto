@@ -1,0 +1,252 @@
+{
+  "slug": "mynumber-card-business-use-guide",
+  "sourceType": "web",
+  "sourceUrl": "https://www.digital.go.jp/policies/mynumber/private-business",
+  "sourceName": "デジタル庁",
+  "title": "民間企業向けマイナンバーカード活用資料を更新　本人確認から情報連携まで",
+  "seoTitle": "マイナンバーカード民間活用資料の更新内容と導入方法",
+  "threadsPost": "マイナンバーカードの導入を検討する事業者の方へ。\n\nデジタル庁が民間向けの活用基礎資料を12月9日に更新しました。\n本人確認や所得情報の連携など、導入例とサービスをまとめています。\n\n本人確認の手続きで、オンラインと対面のどちらを重視しますか？",
+  "threadsHook": "callout",
+  "threadsQuestions": [
+    {
+      "pattern": "ab",
+      "question": "本人確認の手続きで、オンラインと対面のどちらを重視しますか？"
+    },
+    {
+      "pattern": "tradeoff",
+      "question": "手続きの手間を減らすためなら、行政情報との連携に同意しますか？"
+    },
+    {
+      "pattern": "plain",
+      "question": "サービスの本人確認で、普段どの方法を使っていますか？"
+    }
+  ],
+  "threadsStyle": 3,
+  "writingVoice": "explainer",
+  "lede": "マイナンバーカードを自社サービスに取り入れたい事業者向けに、デジタル庁が活用の基礎資料を2026年12月9日に更新しました。資料ページでは、オンライン・対面の本人確認に加え、利用者の同意を得た戸籍・所得情報の連携など、4つの活用場面と導入サービスを整理しています。個人のカード保有者向けの申請案内ではありません。導入を検討する企業は、用途に合うサービスと実装情報を確認できます。",
+  "description": "デジタル庁が2026年12月9日、民間事業者向けのマイナンバーカード活用資料を更新。オンライン・対面の本人確認、マイナポータルAPIによる情報連携、住所など4情報の更新方法と導入先を紹介します。",
+  "keywords": [
+    "マイナンバーカード 民間活用",
+    "マイナンバーカード 本人確認 企業",
+    "デジタル庁 基礎資料",
+    "公的個人認証サービス JPKI",
+    "デジタル認証サービス 導入",
+    "マイナポータルAPI 民間事業者",
+    "マイナンバーカード 対面確認アプリ",
+    "カード代替電磁的記録 属性証明機能",
+    "マイナンバーカード 導入事例",
+    "マイナンバー 個人番号 利用制限"
+  ],
+  "tags": [
+    "マイナンバー",
+    "行政手続き",
+    "本人確認",
+    "デジタル庁"
+  ],
+  "highlights": [
+    "デジタル庁が民間事業者向け基礎資料を12月9日に更新し、カード活用の検討材料を整理しました。",
+    "活用例はオンライン・対面の本人確認、戸籍や所得情報の連携、氏名・住所など4情報の更新です。",
+    "マイナポータルAPIは利用者の同意が前提で、証明書類の取得や提出の負担を軽くできます。"
+  ],
+  "timetable": [],
+  "verdict": null,
+  "workMoney": {
+    "relevance": "medium",
+    "points": [
+      "本人確認が必要な金融・携帯・不動産などの事業者は、オンラインと対面の方式を活用例から絞れます。",
+      "融資審査などで戸籍・所得情報を扱う事業者は、利用者の同意を前提にマイナポータルAPIの導入情報を確認できます。"
+    ]
+  },
+  "body": "対象は、マイナンバーカードを自社サービスに取り入れたい民間事業者です。この情報更新で、個人のカード保有者に新たな申請手続きが生じるわけではありません。\n\nデジタル庁の「民間事業者向けマイナンバーカード活用情報」は、事業者が活用場面や導入サービスを探すための案内ページです。デジタル庁は2026年12月9日、「マイナンバーカードの普及・利活用を進めるために（基本情報）」など2つの基礎資料を更新しました。\n\n## 本人確認や情報連携など4つの活用場面\n\n活用場面は、オンラインでの本人確認、店舗や窓口での本人確認、行政情報の連携、顧客情報の更新です。オンライン・対面の本人確認では、氏名や住所などの情報も取得できます。\n\nオンラインでは、金融機関との取引や、携帯電話・不動産の契約が例に挙がっています。シェアサイクルの利用申込や、年齢制限のあるサービスでの確認にも使えます。\n\n店舗や窓口では、金融取引や携帯電話の契約が例です。古物買取時の本人確認や、飲食店・レジャー施設での年齢確認にも使えます。実物のカードとスマートフォンのマイナンバーカードが案内されています。\n\n事業者が使えるサービスは、用途によって異なります。\n\n- オンラインの本人確認は、デジタル認証サービスや公的個人認証サービス（JPKI）などを使います。JPKIは、カードの電子証明書を使ってオンラインで本人確認をする仕組みです。\n- 店舗での確認には、マイナンバーカード対面確認アプリなどがあります。\n- スマートフォンにある氏名などの情報を確認する場合は、カード代替電磁的記録の属性証明機能を利用できます。\n\n## マイナポータルAPIは利用者の同意が前提\n\nマイナポータルAPI（行政情報をサービスにつなぐ仕組み）を使うと、利用者の同意を得て、戸籍・所得・税・診療・薬剤・健診などの情報を事業者のサービスに連携できます。\n\nデジタル庁は、ローン審査での所得情報の活用を例に挙げています。マッチングアプリで独身であることを証明するために、戸籍情報を活用する例もあります。利用者が証明書類を取得して提出する負担を減らせるほか、行政データを使ったサービスを提供できます。\n\n顧客の氏名、性別、住所、生年月日を最新の状態に保つ仕組みもあります。引っ越しや氏名変更に伴う情報更新に使えます。この情報提供サービスは、公的個人認証サービスを活用する事業者が利用できます。\n\n## 個人番号の利用とカードの本人確認は別\n\nマイナンバーカードを本人確認に使うことと、12桁の個人番号を民間サービスで使うことは別です。個人番号を利用できる事務は法律で限られています。事業者では主に、源泉徴収票や社会保険の手続き書類に記載して提出する場合などが対象です（個人情報保護委員会、12月9日確認）。\n\nそのため、本人確認や住所情報の取得を検討する際は、個人番号をサービスで使う設計と混同しないことが大切です。個人番号の取り扱いが必要な事務については、個人情報保護委員会の事業者向けガイドラインも確認できます。\n\n## 導入事例と開発者向け情報はデジタル庁のページで確認\n\nデジタル庁の案内ページには、金融・保険、情報通信、不動産・物品賃貸、小売などの導入事例があります。開発者向けには、行政機関等・民間事業者向け実装ガイドラインや、マイナポータルAPIの一覧も案内されています。\n\n導入方法はサービスごとに異なります。自社で実装する場合は、開発者向け情報を確認できます。プラットフォーム事業者の仕組みを使う場合は、デジタル庁が案内する提供事業者の情報を確認できます。\n\nFAQで解決しない場合は、デジタル庁の民間事業者向け問い合わせ先にメールで相談できます。宛先は mynumber_team@digital.go.jp です。\n\n## サイソクの見方：導入目的から方式を絞る\n\n本人確認が目的の事業者は、オンラインと対面のどちらで確認するかを先に決めます。すると、デジタル認証サービスや対面確認アプリなどの候補を絞りやすくなります。\n\n戸籍・所得情報をサービスに連携する場合は、利用者の同意を前提とするマイナポータルAPIの情報を確認します。個人番号の利用とは分けて設計するのが妥当です。氏名や住所の更新漏れを減らしたい事業者は、JPKIの最新利用者情報提供サービスを導入候補として確認できます。",
+  "easy": "## ひとことで言うと\n\nデジタル庁が、民間事業者向けのマイナンバーカード活用資料を2026年12月9日に更新しました。本人確認や情報連携など、事業での使い方と導入方法を確認できます。\n\n## 企業が検討できる4つの使い方\n\nオンラインや店舗での本人確認のほか、利用者の同意を得て戸籍・所得などの情報をサービスに連携できます。氏名や住所に変更があったとき、情報を新しい状態に保つ仕組みも紹介されています。\n\n## 個人番号の利用とは分けて考える\n\nマイナンバーカードを本人確認に使うことと、カード裏面の個人番号をサービスで使うことは別です。個人番号を使える事務は法律で限られています。",
+  "channel": "デジタル庁",
+  "channelId": "",
+  "channelSlug": "digital-agency",
+  "genre": "社会・行政",
+  "genreSlug": "public",
+  "disclaimer": "本記事は官公庁などの公式発表の文章をもとにAIが要約・解説して自動生成したものです。制度の詳細・最新の内容は必ず発表元の一次情報をご確認ください。個別の判断は専門家・窓口にご相談ください。",
+  "videoId": "",
+  "videoUrl": "",
+  "videoTitle": "民間事業者向けのマイナンバーカード活用を検討するための基礎資料を更新しました",
+  "publishedAt": "2026-12-09T06:00:00+00:00",
+  "generatedAt": "2026-12-09T07:09:56.404618+00:00",
+  "thumbnail": "https://ai-tech-express.jp/img/mynumber-card-business-use-guide-05ddbd7d.jpg",
+  "model": "openai-api:gpt-6-luna",
+  "affiliates": [],
+  "newsType": "policy",
+  "todayActions": [
+    "自社の用途を4つの活用シーンに当てはめ、対応する導入サービスを確認する。",
+    "JPKIの認定要件と導入方式をFAQで確認し、自社導入と委託を比較する。",
+    "戸籍・所得などの情報連携を検討する場合、API一覧で実装情報を確認する。"
+  ],
+  "qualityBar": {
+    "score": 8,
+    "missing": [],
+    "notes": {},
+    "checkedAt": "2026-12-09T07:10:16+00:00",
+    "before": [],
+    "repaired": false
+  },
+  "qualityScore": 98,
+  "factSources": [
+    {
+      "label": "調べた公式情報",
+      "name": "個人情報保護委員会",
+      "url": "https://www.ppc.go.jp/legal/policy/my_number_guideline_jigyosha/",
+      "checkedAt": "2026-12-09"
+    }
+  ],
+  "sourcePublishedAt": "2026-12-09T06:00:00+00:00",
+  "detectedAt": "2026-12-09T07:03:48+00:00",
+  "searchTitle": "マイナンバーカード活用情報　4つの活用場面と導入サービス",
+  "layout": "noir",
+  "summaryLine": "デジタル庁が民間事業者向け基礎資料を12月9日に更新し、カード活用の検討材料を整理しました。",
+  "insight": [
+    {
+      "text": "JPKIは、主務大臣認定を自社で取得しなくても、署名等確認業務をプラットフォーム事業者に委託すれば利用できます。導入方式を比べる際の選択肢になります。",
+      "source": "https://www.digital.go.jp/policies/mynumber/private-business/faq"
+    },
+    {
+      "text": "FAQに示す失効情報提供手数料は署名用が1件20円、利用者証明用が1件2円ですが、現在は無料化措置中です。システムの構築・運用費用は別に挙げられています。",
+      "source": "https://www.digital.go.jp/policies/mynumber/private-business/faq"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "デジタル庁 民間事業者向けお問い合わせ",
+      "url": "https://www.digital.go.jp/policies/mynumber/private-business",
+      "source": "https://www.digital.go.jp/policies/mynumber/private-business",
+      "howTo": [
+        "民間事業者向けマイナンバーカード活用情報",
+        "6. よくある質問（FAQ）・お問い合わせ"
+      ],
+      "note": "ページ記載のメールアドレスは迷惑メール防止のため「_atmark_」と表示されているので、送信時は「@」に直してください。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "自社の用途を4つの活用シーンに当てはめ、対応する導入サービスを確認する。",
+      "source": "https://www.digital.go.jp/policies/mynumber/private-business",
+      "steps": [
+        "「民間事業者向けマイナンバーカード活用情報」を開く",
+        "「活用シーンから探す」を確認する",
+        "自社の用途に合うサービス名と導入方法を見る"
+      ],
+      "url": "https://www.digital.go.jp/policies/mynumber/private-business"
+    },
+    {
+      "action": "JPKIの認定要件と導入方式をFAQで確認し、自社導入と委託を比較する。",
+      "source": "https://www.digital.go.jp/policies/mynumber/private-business/faq",
+      "steps": [
+        "「よくある質問（FAQ）」を開く",
+        "Q2-5「公的個人認証サービスを利用する場合、どのような手続きが必要ですか。」を確認する",
+        "Q2-10「主務大臣認定の取得が必要ですか。」を確認する"
+      ],
+      "url": "https://www.digital.go.jp/policies/mynumber/private-business/faq"
+    },
+    {
+      "action": "戸籍・所得などの情報連携を検討する場合、API一覧で実装情報を確認する。",
+      "source": "https://www.digital.go.jp/policies/mynumber/private-business",
+      "steps": [
+        "「マイナポータルAPI一覧」を開く",
+        "利用したいAPIの仕様を確認する"
+      ],
+      "url": "https://developers.digital.go.jp/documents/mynaportal-api/specification/"
+    }
+  ],
+  "cause": {
+    "text": "デジタル庁は、マイナンバーカードの普及・利活用を進めるための基礎資料として、事業者が活用を検討するための資料を更新しました。",
+    "status": "background",
+    "source": "https://www.digital.go.jp/policies/mynumber/private-business"
+  },
+  "worries": [
+    {
+      "q": "JPKIを使えば、顧客のマイナンバーも取得できる？",
+      "a": "マイナンバーは、社会保障制度、税制、災害対策などの法令または条例で定められた行政手続以外では利用できません。必要な場合を除き、民間事業者が顧客などに提供を求めたり、収集・保管したりすることもできません。",
+      "source": "https://www.digital.go.jp/policies/mynumber/private-business/faq",
+      "action": "設計に個人番号を含める前に、個人情報保護委員会の事業者向けガイドラインで利用制限を確認する。",
+      "actionSource": "https://www.ppc.go.jp/legal/policy/my_number_guideline_jigyosha/"
+    },
+    {
+      "q": "JPKIの利用には主務大臣認定が必要？",
+      "a": "FAQでは、主務大臣認定を得なくても、プラットフォーム事業者に署名等確認業務を委託することで利用できると案内しています。サービス導入方式の詳細はJPKIのページで確認できます。",
+      "source": "https://www.digital.go.jp/policies/mynumber/private-business/faq",
+      "action": "FAQのQ2-10を読み、JPKIのページで自社に合う導入方式を確認する。"
+    },
+    {
+      "q": "JPKIの利用料やシステム費用はどれくらい？",
+      "a": "FAQに記載された失効情報提供手数料は署名用電子証明書が1件20円、利用者証明用電子証明書が1件2円ですが、現在は無料化措置中です。事業者側のシステム構築・運用費用も主な費用として挙げられています。",
+      "source": "https://www.digital.go.jp/policies/mynumber/private-business/faq",
+      "action": "FAQのQ2-11で利用料の無料化措置を確認し、システム構築・運用費用は分けて見積もる。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "JPKIは自社で認定を取る必要がある？",
+      "situation": "自社の認定取得を避けたい",
+      "recommend": "委託方式も比較する",
+      "reason": "主務大臣認定を得なくても、プラットフォーム事業者に署名等確認業務を委託して利用できます。認定取得の要否だけでなく、導入方式を確認できます。",
+      "source": "https://www.digital.go.jp/policies/mynumber/private-business/faq"
+    },
+    {
+      "question": "JPKIの費用はどう見積もればいい？",
+      "situation": "利用料とシステム費用を確認したい",
+      "recommend": "両方を分けて確認する",
+      "reason": "FAQでは失効情報提供手数料を署名用1件20円、利用者証明用1件2円と記載し、現在は無料化措置中としています。一方、事業者側のシステム構築・運用費用も主な費用として挙げています。",
+      "source": "https://www.digital.go.jp/policies/mynumber/private-business/faq"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "JPKIは認定取得以外の導入方法もある",
+    "cause": "活用検討用の資料が更新された背景",
+    "steps": "用途から導入サービスを絞る",
+    "desk": "FAQでも解決しないときの問い合わせ先",
+    "worries": "番号の取得や認定、費用はどうなる？",
+    "guide": "自社導入と委託を選ぶときの確認点"
+  },
+  "depthAt": "2026-12-09T07:10:56+00:00",
+  "bodyImages": [
+    {
+      "src": "https://ai-tech-express.jp/img/mynumber-card-business-use-guide-fig1-a516651b.jpg",
+      "width": 1200,
+      "height": 578,
+      "kind": "hero",
+      "credit": "デジタル庁",
+      "sourceUrl": "https://www.digital.go.jp/policies/mynumber/private-business",
+      "original": "https://www.digital.go.jp/assets/contents/styles/body_x2/public/node/basic_page/field_ref_images/94271cd1-4b2f-400a-abb6-94e346487d44/e3c7a3d8/private-business_FV.png"
+    },
+    {
+      "src": "https://ai-tech-express.jp/img/mynumber-card-business-use-guide-fig2-c7f3f9ba.jpg",
+      "width": 1190,
+      "height": 761,
+      "kind": "hero",
+      "credit": "デジタル庁",
+      "sourceUrl": "https://www.digital.go.jp/policies/mynumber/private-business",
+      "original": "https://www.digital.go.jp/assets/contents/styles/body/public/node/basic_page/field_ref_images/94271cd1-4b2f-400a-abb6-94e346487d44/fec5e50c/private-business_tomonokai_banner.png"
+    }
+  ],
+  "imageCredit": {
+    "kind": "official",
+    "org": "デジタル庁",
+    "provider": "デジタル庁",
+    "sourceUrl": "https://www.digital.go.jp/policies/mynumber/private-business",
+    "original": "https://www.youtube.com/watch?v=zin7NL6QlM0",
+    "width": 1200,
+    "height": 675,
+    "at": "2026-12-09T07:11:11+00:00",
+    "imageKind": "youtube"
+  },
+  "heroOk": true,
+  "imageFocus": {
+    "x": 0.526,
+    "y": 0.486,
+    "box": [
+      0.053,
+      0.0,
+      1.0,
+      0.972
+    ],
+    "ar": 1.7778,
+    "src": "https://ai-tech-express.jp/img/mynumber-card-business-use-guide-05ddbd7d.jpg"
+  }
+}
