@@ -2767,7 +2767,7 @@
     "5f28d56ccc4e1a481c00edd3391a2411a7e46485": 2,
     "5f299b0bd4adffb178353987e7e38634d2bb6a47": 2,
     "5f3e2c4b40141ee423d1ebb5c190022402e3b85d": 2,
-    "5f59b7c5977c74bf50a7cbc08097c4764c54833b": 1,
+    "5f59b7c5977c74bf50a7cbc08097c4764c54833b": 2,
     "5f75738ec80cc17b68f9b68b8e20c6c5f4c43308": 2,
     "5f75ce768b1c6ebf48361edc2c14757c46a19e10": 2,
     "5f8fc345e59f4f24b5ca93f5ba305ccbefa60553": 2,
@@ -7388,14 +7388,6 @@
       "tries": 1,
       "url": "https://www.nitorihd.co.jp/news/items/bb8b377471ed3c1b121e2f52bbdc28f9.pdf"
     },
-    "20db46fc0b32841c": {
-      "first": "2026-12-09T15:30:59.258250+00:00",
-      "next": "2026-12-09T18:30:59.258250+00:00",
-      "reason": "サイソクが自分で試したように読める書き方がある（「サイソクの見方：実機で」）。サイソクは試していない。元記事の書き手が試した結果なら「〇〇（媒体名）の記者が試したところ」と誰が試したかを書く",
-      "title": "日本の半導体業界、NVIDIA のテクノロジで AI デファインド ファブの実現へ前進",
-      "tries": 1,
-      "url": "https://blogs.nvidia.co.jp/blog/semicon-japan-2026/"
-    },
     "273a581e3ec9f252": {
       "first": "2026-12-09T16:48:31.369768+00:00",
       "next": "2026-12-09T19:48:31.369768+00:00",
@@ -7535,6 +7527,7 @@
     "2e474f8cfe15e4ba": "2026-12-08T22:13:01.262733+00:00",
     "317d9d7015af4163": "2026-12-07T16:50:56.492758+00:00",
     "319b6d7402f81f3f": "2026-12-07T11:42:48.995708+00:00",
+    "332bf96aa533fe5e": "2026-12-09T18:31:07.713347+00:00",
     "401c68e6609b657a": "2026-12-08T22:31:15.768219+00:00",
     "55c50c40f36ca0e6": "2026-12-07T06:51:11.337847+00:00",
     "5b60fa38fa013d5f": "2026-12-07T08:30:51.950728+00:00",
@@ -12298,17 +12291,6 @@
       "slug": "myojo-wakashachiya-curry-udon",
       "url": "https://www.nissin.com/jp/news/14011/"
     },
-    "1557b854b36f9672": {
-      "at": "2026-11-25T18:18:26.875004+00:00",
-      "costUsd": 0.0136,
-      "intent": "neutral",
-      "mix": "other",
-      "model": "gemini-3.1-flash-lite",
-      "score": 100,
-      "section": "business",
-      "slug": "winter-school-route-safety-mlit",
-      "url": "http://www.mlit.go.jp/report/press/road01_hh_002172.html"
-    },
     "156bfe66e4bee0e3": {
       "at": "2026-11-28T21:35:38.615991+00:00",
       "reason": "dedupe: 見出しが類似（0.50）: 小芝風花関連ニュース｜dメニューニュース（NTTドコモ）",
@@ -13060,6 +13042,14 @@
       "skipped": true,
       "url": "https://www.docomo-fg.com/info/news_release/20261130_001.html"
     },
+    "20db46fc0b32841c": {
+      "at": "2026-12-09T18:36:42.286120+00:00",
+      "costUsd": 0.056,
+      "model": "openai-api:gpt-6.1-terra",
+      "reason": "quality: 「提供状況=demo」→ 元記事は各取り組みの開発・検討やシミュレーション結果を伝えていますが、記事全体の提供状況を「demo」とする記述はなく、提供段階の創作です。",
+      "skipped": true,
+      "url": "https://blogs.nvidia.co.jp/blog/semicon-japan-2026/"
+    },
     "212832abc5d339a3": {
       "at": "2026-12-08T04:40:00.232261+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -13728,6 +13718,12 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/"
+    },
+    "29a9e7fac6861289": {
+      "at": "2026-12-09T18:31:58.962596+00:00",
+      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
+      "skipped": true,
+      "url": "https://www.maff.go.jp/j/press/nousan/sizai/261209.html"
     },
     "29bb47562c240a65": {
       "at": "2026-12-06T23:15:54.104711+00:00",
@@ -14563,7 +14559,7 @@
       "url": "http://www.mlit.go.jp/report/press/sogo09_hh_000448.html"
     },
     "332bf96aa533fe5e": {
-      "at": "2026-12-09T18:17:11.985274+00:00",
+      "at": "2026-12-09T18:36:42.861384+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
       "skipped": true,
       "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328240.html"
@@ -15754,6 +15750,12 @@
       "section": "public",
       "slug": "mhlw-covid19-status-20261127",
       "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html"
+    },
+    "43c1d64630ad00f7": {
+      "at": "2026-12-09T18:34:39.451077+00:00",
+      "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://developers.googleblog.com/whats-new-in-tensorflow-222/"
     },
     "43f739c297c43967": {
       "at": "2026-11-29T15:45:27.868999+00:00",
@@ -18035,12 +18037,6 @@
       "skipped": true,
       "url": "https://openai.com/chatgpt/pricing/#entry-2026-12-04-195cea"
     },
-    "60c21ab7e3151e00": {
-      "at": "2026-11-25T18:32:41.363180+00:00",
-      "reason": "prefilter: 不動産の話題ではない",
-      "skipped": true,
-      "url": "https://lifull.com/news/51266/"
-    },
     "60e8d80f76ce81f6": {
       "at": "2026-12-02T15:42:22.535914+00:00",
       "reason": "prefilter: お知らせ・統計の転載（statistics）",
@@ -18924,17 +18920,6 @@
       "section": "lifestyle",
       "slug": "utsumi-suisan-raw-oyster-recall",
       "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036212"
-    },
-    "6cc48614e49d3e01": {
-      "at": "2026-11-25T18:34:31.744573+00:00",
-      "costUsd": 0.0055,
-      "intent": "neutral",
-      "mix": "other",
-      "model": "gemini-3.1-flash-lite",
-      "score": 98,
-      "section": "real-estate",
-      "slug": "real-estate-info-library-update",
-      "url": "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo17_hh_000001_00092.html"
     },
     "6ce110d5a1432a5a": {
       "at": "2026-12-03T16:30:50.267438+00:00",
@@ -24468,6 +24453,17 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://www.riken.jp/press/2026/20261201_1/index.html"
+    },
+    "b998f43080fc302c": {
+      "at": "2026-12-09T18:34:38.941164+00:00",
+      "costUsd": 0.0102,
+      "intent": "query",
+      "mix": "other",
+      "model": "gemini-3.5-flash",
+      "score": 97,
+      "section": "lifestyle",
+      "slug": "nissin-cup-noodle-dominos-chili-tomato",
+      "url": "https://www.nissin.com/jp/news/14015/"
     },
     "b9b38f6ccf58de01": {
       "at": "2026-12-05T21:20:04.287648+00:00",
@@ -30429,115 +30425,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-08T18:11:39.070022+00:00",
-      "attempt": 1,
-      "id": "4aec3a5c86436eef",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "「12月14日以降に直販で申し込む新規の注文が対象」→ 元記事はプランの開始日と対象者を示すだけで、新規注文に限る条件や既存契約への適用可否は記載していません。",
-        "「農家や農業法人は作物の収穫時期によって収支の変動が大きく」→ 元記事は農家の収入変動が激しいと述べていますが、収穫時期が原因だとはしていません。",
-        "「従来の支払い方法を検討するとよい」→ 従来の支払い方法の手続きが簡便だといった比較は、元記事から確認できません。",
-        "「割賦払いプランの申し込みは、普及部門窓口にて受託します」→ 元記事にあるのは問い合わせ先であり、同窓口が申し込みを受け付けるとは明記されていません。"
-      ],
-      "readability": {
-        "avg_paragraph": 63.3,
-        "avg_sentence": 45.2,
-        "long_share": 0.286,
-        "max_paragraph": 112,
-        "paragraphs": 15,
-        "sentences": 21
-      },
-      "score": 74,
-      "source": "ntt-news",
-      "title": "農業用ドローン「AC102」「BB102」で、金利・分割手数料ゼロの3回払い「割賦払いプラン」を開始",
-      "warnings": [
-        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（AC・BB）",
-        "読みやすさ: 文が長い（1文の平均 45.2字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-08T18:12:19.324406+00:00",
-      "attempt": 1,
-      "id": "4aec3a5c86436eef",
-      "kind": "broad",
-      "model": "strike:本文 3 文",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 56.2,
-        "avg_sentence": 41.2,
-        "long_share": 0.2,
-        "max_paragraph": 112,
-        "paragraphs": 11,
-        "sentences": 15
-      },
-      "score": 99,
-      "source": "ntt-news",
-      "title": "農業用ドローン「AC102」「BB102」で、金利・分割手数料ゼロの3回払い「割賦払いプラン」を開始",
-      "warnings": [
-        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（AC・BB）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-08T18:13:47.433896+00:00",
-      "attempt": 1,
-      "id": "9d5a30778f9fd682",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "「全国で築40年を超える高経年マンションが急増」「修繕積立金の不足や合意形成の難しさから再生が進まないケースが目立ちます」→ 元資料・確認済み情報にこの築年数の基準や全国的な状況の裏付けがありません。",
-        "「ZEH相当の断熱改修を行う大阪府の案件」→ 資料で確認できるのはZEH相当の断熱改修を含む提案内容で、工事を実施すると確定したような表現は不正確です。",
-        "「第3期メンバーが決まりました」→ 発表は令和8年度の「第3回」採択であり、「第3期」とすると事業の期間・期分けがあったように読めます。"
-      ],
-      "readability": {
-        "avg_paragraph": 73.9,
-        "avg_sentence": 60.5,
-        "long_share": 0.5,
-        "max_paragraph": 128,
-        "paragraphs": 18,
-        "sentences": 22
-      },
-      "score": 79,
-      "source": "mlit-housing",
-      "title": "「マンションストック長寿命化等モデル事業」の令和８年度第３回採択プロジェクトを決定しました！～老朽化マンションの長寿命化等に向けた先導的な取組を行う事業を採択～",
-      "warnings": [
-        "かんたん版に決まった型の見出し（「自分に関係ある？」）。中身の言葉にするか見出しを消す",
-        "読みやすさ: 文が長い（1文の平均 60.5字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-08T18:16:31.212672+00:00",
-      "attempt": 1,
-      "id": "fe3203af316c6759",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "「1回あたりの利用額は増えており」→資料の47,201円はネットショッピングを利用した世帯当たりの支出額で、1回当たりの金額ではありません。",
-        "「物価高が続く中で」→元資料・確認済みの文脈に物価高の状況は示されていません。",
-        "「必要なものへ絞り込んでいる様子」→支出額や利用割合の変化から、消費者が必要品に絞ったとまでは確認できません。",
-        "「日用品などのまとめ買いや定期的利用は継続している」→利用世帯当たりの支出増から、購入品目や買い方の継続は判断できません。",
-        "「高額になりやすい家電」「季節の変わり目に購入される衣類」→商品特性や購入時期に関する説明は資料にありません。",
-        "「個人の特別な手続きなどは不要」→調査結果の公表資料に、個人の手続きの要否は記載されていません。"
-      ],
-      "readability": {
-        "avg_paragraph": 75.2,
-        "avg_sentence": 44.2,
-        "long_share": 0.176,
-        "max_paragraph": 124,
-        "paragraphs": 10,
-        "sentences": 17
-      },
-      "score": 68,
-      "source": "stat",
-      "title": "家計消費状況調査結果 支出関連項目：2026年（令和8年）10月分"
-    },
     {
       "accepted": false,
       "at": "2026-12-08T18:21:21.058479+00:00",
@@ -38030,6 +37917,110 @@
         "work_money（「仕事・お金にどう活かせる？」欄）が無い",
         "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
       ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-09T18:33:40.748780+00:00",
+      "attempt": 1,
+      "id": "b998f43080fc302c",
+      "kind": "broad",
+      "model": "gemini-3.5-flash",
+      "problems": [
+        "「抽選で9,000名に」→ 元記事はフタ裏の「あたり!」で当選するキャンペーンと説明しており、抽選方式とは明記していません。"
+      ],
+      "readability": {
+        "avg_paragraph": 86.6,
+        "avg_sentence": 56.1,
+        "long_share": 0.471,
+        "max_paragraph": 140,
+        "paragraphs": 11,
+        "sentences": 17
+      },
+      "score": 94,
+      "source": "nissin",
+      "title": "清食品 「カップヌードル ドミノ・ピザ チリトマト」(12月14日発売)",
+      "warnings": [
+        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（OFF）",
+        "同じ数字が多い（「1,000円」が5回）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-09T18:34:03.428733+00:00",
+      "attempt": 1,
+      "id": "b998f43080fc302c",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 86.4,
+        "avg_sentence": 55.9,
+        "long_share": 0.471,
+        "max_paragraph": 140,
+        "paragraphs": 11,
+        "sentences": 17
+      },
+      "score": 97,
+      "source": "nissin",
+      "title": "清食品 「カップヌードル ドミノ・ピザ チリトマト」(12月14日発売)",
+      "warnings": [
+        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（OFF）",
+        "同じ数字が多い（「1,000円」が5回）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-09T18:34:26.956873+00:00",
+      "attempt": 0,
+      "id": "b998f43080fc302c",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「近くのスーパーやコンビニで『…』を探してみる」→全国発売との記載はありますが、販売店の種類までは元記事で確認できません。; 「ドミノ・デラックスの味を再現」「味わいを再現した」→元記事は「味わいを表現」としており、完全に再現したと受け取れる表現はやや強めです。"
+      ],
+      "readability": {
+        "avg_paragraph": 86.4,
+        "avg_sentence": 55.9,
+        "long_share": 0.471,
+        "max_paragraph": 140,
+        "paragraphs": 11,
+        "sentences": 17
+      },
+      "score": 97,
+      "source": "nissin",
+      "title": "清食品 「カップヌードル ドミノ・ピザ チリトマト」(12月14日発売)",
+      "warnings": [
+        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（OFF）",
+        "同じ数字が多い（「1,000円」が5回）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-09T18:35:55.740996+00:00",
+      "attempt": 1,
+      "id": "20db46fc0b32841c",
+      "kind": "ai",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [
+        "「提供状況=demo」→ 元記事は各取り組みの開発・検討やシミュレーション結果を伝えていますが、記事全体の提供状況を「demo」とする記述はなく、提供段階の創作です。"
+      ],
+      "readability": {
+        "avg_paragraph": 85.9,
+        "avg_sentence": 44.1,
+        "long_share": 0.135,
+        "max_paragraph": 141,
+        "paragraphs": 19,
+        "sentences": 37
+      },
+      "score": 88,
+      "source": "nvidia-japan-blog",
+      "title": "日本の半導体業界、NVIDIA のテクノロジで AI デファインド ファブの実現へ前進",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（DREAM・ACS）"
+      ]
     }
   ],
   "short_text_retry": {},
@@ -38042,6 +38033,7 @@
       "04c699abf5af4c67": "2026-12-08T18:05:42.687841+00:00",
       "244ab0f21d623d03": "2026-12-08T18:05:42.687841+00:00",
       "2d5c812283ea6460": "2026-12-08T18:05:42.687841+00:00",
+      "43c1d64630ad00f7": "2026-12-09T18:31:22.616225+00:00",
       "467aee4fdececb11": "2026-11-19T17:31:20.044301+00:00",
       "48bb608ae80e8f91": "2026-12-02T18:51:16.877753+00:00",
       "4b42b27e406bfb0b": "2026-11-19T18:21:15.018232+00:00",
@@ -38051,7 +38043,6 @@
       "8cc844d220a2cfcb": "2026-11-20T20:21:11.312032+00:00",
       "912bb3a5c1c5182a": "2026-11-24T22:18:14.718167+00:00",
       "9a7f3d8973512b4e": "2026-12-03T21:25:11.499791+00:00",
-      "a0ad6f8b6a6e1b65": "2026-11-17T20:11:33.830840+00:00",
       "b68f8150c5fbb370": "2026-12-03T16:21:12.644552+00:00",
       "bab0b280033b9072": "2026-11-20T20:41:14.587509+00:00",
       "bee7e85c6e587f83": "2026-12-07T17:11:23.538841+00:00",
