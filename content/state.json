@@ -20292,6 +20292,20 @@
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120320"
     },
+    "87cc76022ce013b1": {
+      "at": "2026-12-09T05:03:00.160703+00:00",
+      "costUsd": 0.0045,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 97,
+      "section": "public",
+      "slug": "okinawa-general-bureau-m365-leak",
+      "url": "https://www.ogb.go.jp/-/media/Files/OGB/Soumu/sintyaku/R81127.pdf"
+    },
     "87d792071f62867e": {
       "at": "2026-12-07T10:13:07.055852+00:00",
       "axisPass": true,
@@ -29729,51 +29743,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-07T06:47:12.877559+00:00",
-      "attempt": 0,
-      "id": "0038aa0833c93555",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 117.4,
-        "avg_sentence": 39.1,
-        "long_share": 0.037,
-        "max_paragraph": 167,
-        "paragraphs": 9,
-        "sentences": 27
-      },
-      "score": 100,
-      "source": "nomura-re",
-      "title": "横浜国立大学、量子中継技術の研究拠点を横浜ビジネスパークに開設（横浜国立大学、野村不動産）"
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-07T07:26:22.634845+00:00",
-      "attempt": 1,
-      "id": "4828f9417f473914",
-      "kind": "broad",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 154.8,
-        "avg_sentence": 50.2,
-        "long_share": 0.243,
-        "max_paragraph": 207,
-        "paragraphs": 12,
-        "sentences": 37
-      },
-      "score": 97,
-      "source": "nli-research",
-      "title": "今年の源泉徴収票の確認ポイント――高市総理が言及した「３万円から６万円の所得税負担の軽減」とは？",
-      "warnings": [
-        "同じ数字が多い（「3万円」が5回）",
-        "同じ数字のくり返し（「6万円」が8回）。本文では2〜3回までにする",
-        "読みやすさ: 文が長い（1文の平均 50.2字・60字超の文が 24% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-07T07:26:46.389244+00:00",
       "attempt": 0,
       "id": "4828f9417f473914",
@@ -37308,6 +37277,56 @@
       "title": "韓国の若者はなぜ株式投資に乗り出すのか－遠のくマイホーム、雇用の不安、レバレッジ取引の落とし穴－",
       "warnings": [
         "初めて出たところで言い換えていない略語（KB・KOSPI・SK）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-09T05:02:36.021007+00:00",
+      "attempt": 1,
+      "id": "87cc76022ce013b1",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「15アカウントの68,091件のメールの個人情報が漏れたおそれ」→元記事は68,091件のメールに個人情報が含まれていたとし、外部に漏れたおそれがあるのはメールの一部としているため、68,091件すべてが漏えい対象だったかのような表現は不正確です。",
+        "「職員とやり取りしていない人には何も変わりません」→元記事に根拠がなく、対象外の人に何も影響がないと断定できません。",
+        "「今回の公表が知らせの代わりです」→元記事は、個別通知が難しい人にも漏えいの可能性を把握してもらうため公表すると説明しており、正式な通知の代替とまでは述べていません。"
+      ],
+      "readability": {
+        "avg_paragraph": 66.3,
+        "avg_sentence": 35.9,
+        "long_share": 0.0,
+        "max_paragraph": 179,
+        "paragraphs": 13,
+        "sentences": 24
+      },
+      "score": 72,
+      "source": "fast",
+      "title": "沖 縄 総 合 事 務局",
+      "warnings": [
+        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-09T05:02:54.669150+00:00",
+      "attempt": 1,
+      "id": "87cc76022ce013b1",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 65.9,
+        "avg_sentence": 37.3,
+        "long_share": 0.0,
+        "max_paragraph": 188,
+        "paragraphs": 13,
+        "sentences": 23
+      },
+      "score": 97,
+      "source": "fast",
+      "title": "沖 縄 総 合 事 務局",
+      "warnings": [
+        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す"
       ]
     }
   ],
