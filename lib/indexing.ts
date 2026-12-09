@@ -10,6 +10,8 @@ import pruned from "../content/noindex_pruned.json";
 import listGuard from "../content/list_pages_protected.json";
 // 読者の手がかりが無い薄い記事の一覧（2026-12-03 オーナー承認「OK、全部今すぐやって」。正本は content/noindex_thin.json。作り直しは scripts/thin_noindex.py）
 import thin from "../content/noindex_thin.json";
+// 検索に出す手がかりが無い記事の一覧（2026-12-09 オーナー「全部任せる」。正本は content/noindex_not_allowed.json。scripts/indexnow.py も同じファイルを読む）
+import notAllowed from "../content/noindex_not_allowed.json";
 // 検索に実際に表示されていたので、本文が短くても short にしない記事（2026-11-22・台帳 A72 の例外。scripts/indexnow.py も同じファイルを読む）
 import shortExempt from "../content/noindex_short_exempt.json";
 
@@ -162,6 +164,8 @@ export function isZeroVisit(slug: string | undefined | null): boolean {
 /** 読まれていない記事（content/noindex_pruned.json）。公開したまま・広告も出す。検索・サイトマップからだけ外す */
 const PRUNED = new Set<string>(pruned.slugs);
 
+const NOT_ALLOWED = new Set<string>(notAllowed.slugs);
+
 export function isPruned(slug: string | undefined | null): boolean {
   return Boolean(slug) && PRUNED.has(slug as string);
 }
@@ -258,6 +262,8 @@ export function noindexReason(article: ArticleSummary): string | null {
   // 2026-11-25 AdSense の点検: 報道を出典にした記事（press）・動画だけから作った記事（video-only）は検索に出さない（記事は消さない）
   if (isPressSourced(article)) return "press";
   if (isVideoOnly(article)) return "video-only";
+  // 2026-12-09 オーナー「全部任せる」: 検索に出す手がかりが無い記事（content/noindex_not_allowed.json）。記事は消さない
+  if (article.slug && NOT_ALLOWED.has(article.slug)) return "not-allowed";
   // 2026-11-13 オーナー「とにかく数字」: 公開した記事は検索に出す。題名の語（lifeLink）・主題（isFocus）では外さない
   // （紅白の出場歌手一覧・年賀状の引受日の記事が、題名に軸の語が無いだけで検索から外れていた）。
   // 軸から外れた話題は公開前の門（scripts/indexnow.py の publish_block_reason）で止める

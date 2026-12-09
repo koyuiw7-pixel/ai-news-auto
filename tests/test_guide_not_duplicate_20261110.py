@@ -125,7 +125,8 @@ class RealDataTest(unittest.TestCase):
                 continue  # 取り下げた記事は見ない
             self.assertFalse(by[slug].get("duplicateOf"), slug)
             self.assertNotIn(slug, dups, slug)
-            self.assertIsNone(indexnow.noindex_reason(by[slug], dups), slug)
+            # 2026-12-09 オーナー「全部任せる」: 検索に出す手がかりが無い記事の一覧（not-allowed）は重複とは別の理由なので許す
+            self.assertIn(indexnow.noindex_reason(by[slug], dups), (None, "not-allowed"), slug)
 
     def test_plan_does_not_mark_them_again(self):
         rows = [d for _, d in story.load_all() if story.eligible(d)]

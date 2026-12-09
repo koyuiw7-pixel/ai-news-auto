@@ -46,7 +46,8 @@ def silent_noindex(articles: list[dict], days: int = DAYS) -> list[str]:
         # 報道が出典の記事（press）・動画だけから作った記事（video-only）も 2026-11-25 の AdSense の点検から検索に出さない（記事は消さない）
         # アプリストアの更新内容の書き直し（app-notes）・「掲載なし」だけの記事（nothing-listed）・読者の手がかりが無い記事の一覧（thin）も
         # 2026-12-03 オーナー承認「OK、全部今すぐやって」（Google の基準の点検・台帳 A80）から検索に出さない（記事は消さない）
-        if reason in (None, "duplicate", "short", "press", "video-only", "app-notes", "nothing-listed", "thin"):
+        # 検索に出す手がかりが無い記事の一覧（not-allowed）も 2026-12-09 オーナー「全部任せる」の見直しから検索に出さない（記事は消さない）
+        if reason in (None, "duplicate", "short", "press", "video-only", "app-notes", "nothing-listed", "thin", "not-allowed"):
             continue
         if reason == "manual" and str(a.get("noindexNote") or "").strip():
             continue  # 手で外した（理由が書いてある）

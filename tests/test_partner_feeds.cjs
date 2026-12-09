@@ -93,7 +93,8 @@ test("実際の記事で作ったフィード: 暮らしとお金の記事だけ
   const gunosy = await gunosyRes.text();
   for (const [name, xml] of [["smartnews", smartnews], ["partner", partner], ["gunosy", gunosy]]) {
     const items = itemsOf(xml);
-    assert.ok(items.length >= 5, `${name}: 5本以上（${items.length}本）`);
+    // 2026-12-09: ふだんの自動ニュースを止め、検索に出す記事を絞ったので、直近の記事は少ない（0でなければよい）
+    assert.ok(items.length >= 1, `${name}: 1本以上（${items.length}本）`);
     assert.ok(!FORBIDDEN.test(xml), `${name}: 広告・紹介リンク・PR・スクリプトなし`);
     for (const item of items) {
       const slug = item.link.replace(/^.*\/articles\//, "") || /saisoku-([^<]+)<\/guid>/.exec(item.raw)?.[1];

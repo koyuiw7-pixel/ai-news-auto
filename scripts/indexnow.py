@@ -68,6 +68,18 @@ def _pruned_slugs() -> frozenset[str]:
 
 
 PRUNED = _pruned_slugs()
+# 2026-12-09 オーナー「全部任せる」: 検索に出す手がかりが無い記事の一覧（content/noindex_not_allowed.json。lib/indexing.ts も同じファイルを読む）
+NOT_ALLOWED_FILE = ROOT / "content" / "noindex_not_allowed.json"
+
+
+def _not_allowed_slugs() -> frozenset[str]:
+    try:
+        return frozenset(json.loads(NOT_ALLOWED_FILE.read_text("utf-8")).get("slugs") or [])
+    except (OSError, ValueError):
+        return frozenset()
+
+
+NOT_ALLOWED = _not_allowed_slugs()
 # 検索に実際に表示されていたので、本文が短くても short の noindex にしない記事（2026-11-22・台帳 A72 の例外。lib/indexing.ts も同じファイルを読む）
 SHORT_EXEMPT_FILE = ROOT / "content" / "noindex_short_exempt.json"
 
@@ -691,6 +703,9 @@ def noindex_reason(article: dict, dups: set[str] | frozenset = frozenset()) -> s
         return "press"
     if video_only(article):
         return "video-only"
+    # 2026-12-09 オーナー「全部任せる」: 検索に出す手がかりが無い記事（content/noindex_not_allowed.json）。記事は消さない
+    if article.get("slug") in NOT_ALLOWED:
+        return "not-allowed"
     # 2026-11-13 オーナー「とにかく数字」: 公開した記事は検索に出す。題名の語（life_link）・主題（is_focus）では外さない（本文の長さは上の short だけ）
     # （紅白の出場歌手一覧・年賀状の引受日の記事が、題名に軸の語が無いだけで検索から外れていた）。
     # 軸から外れた話題は公開前の門（publish_block_reason の off-focus）で止める。公開した後に検索からだけ外すことはしない
@@ -704,6 +719,7 @@ NOINDEX_LABELS = {
     "duplicate": "同じ出来事・同じ切り口の記事の重複（代表の記事を検索に出す）",
     "zero-visit": "14日間訪問0の一覧",
     "pruned": "読まれていない記事の一覧（2026-11-28 オーナー承認。content/noindex_pruned.json）",
+    "not-allowed": "検索に出す手がかりが無い記事の一覧（2026-12-09 オーナー「全部任せる」。content/noindex_not_allowed.json）",
     "app-notes": "アプリストアのアプリのページの更新内容の書き直し（2026-12-03 オーナー承認）",
     "nothing-listed": "題名が「掲載なし」の、まだ何も載っていないことを伝えるだけの記事（2026-12-03 オーナー承認）",
     "thin": "公式の出典・具体的な日付・窓口がどれも無い記事などの一覧（2026-12-03 オーナー承認。content/noindex_thin.json）",

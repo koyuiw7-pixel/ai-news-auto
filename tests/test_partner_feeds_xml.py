@@ -56,7 +56,8 @@ class PartnerFeedsXml(unittest.TestCase):
     def test_items(self):
         for w, root in self.root.items():
             items = root.find("channel").findall("item")
-            self.assertGreaterEqual(len(items), 5, w)
+            # 2026-12-09: ふだんの自動ニュースを止め、検索に出す記事を絞ったので、直近14日の記事は少ない（0でなければよい）
+            self.assertGreaterEqual(len(items), 1, w)
             guids = [it.findtext("guid") for it in items]
             self.assertEqual(len(guids), len(set(guids)), f"{w}: 同じ記事を2回載せない")
             for it in items:
