@@ -12410,17 +12410,6 @@
       "trendLane": true,
       "url": "https://www.jfa.jp/news/00037101/"
     },
-    "175fb8bb701ba384": {
-      "at": "2026-11-25T13:03:39.266557+00:00",
-      "costUsd": 0.0434,
-      "intent": "query",
-      "mix": "other",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 100,
-      "section": "business",
-      "slug": "construction-materials-supply-november-survey",
-      "url": "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo14_hh_000001_00388.html"
-    },
     "178289bfbb5b3f11": {
       "at": "2026-11-27T20:42:33.088478+00:00",
       "reason": "short text 215",
@@ -14111,12 +14100,6 @@
       "reason": "quality: 「サイソクの見方」の章が無い・足りない（自動で足しても事実確認で残らなかった）: 「## サイソクの見方：…」の章が無い（公式の発表の言い換えだけになっている）。本文の事実を根拠に、なぜ今か・誰にどのくらい影響するか・読者の判断の目安（〜ならA、〜ならB）を2〜4文で書く",
       "skipped": true,
       "url": "https://www.tsr-net.co.jp/news/tsr/detail/1203306_1521.html"
-    },
-    "2fe8d5897428b2a3": {
-      "at": "2026-11-25T13:02:07.799614+00:00",
-      "reason": "prefilter: お知らせ・統計の転載（statistics）",
-      "skipped": true,
-      "url": "http://www.boj.or.jp/statistics/pi/cspi_release/sppi2610.pdf"
     },
     "30104cce5dee7c96": {
       "at": "2026-11-25T23:22:13.076733+00:00",
@@ -24621,14 +24604,6 @@
       "skipped": true,
       "url": "https://www.jpx.co.jp/corporate/news/news-releases/0060/20261130-01.html"
     },
-    "c0dca950b172d7ab": {
-      "at": "2026-11-25T13:02:07.789131+00:00",
-      "costUsd": 0.0339,
-      "model": "openai-api:gpt-6.1-terra",
-      "reason": "民間企業による不動産投資家の意識調査であり、対象とする公的な不動産統計や住宅ローン金利の改定などには当たりません。",
-      "skipped": true,
-      "url": "https://lifull.com/news/51332/"
-    },
     "c0f630b48bee62bc": {
       "at": "2026-11-26T10:13:21.119010+00:00",
       "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
@@ -25518,6 +25493,20 @@
       "section": "public",
       "slug": "tokyo-esports-festa-2027-fun-fan",
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026113013"
+    },
+    "cbd7f88b053790be": {
+      "at": "2026-12-09T13:03:57.704111+00:00",
+      "costUsd": 0.0119,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "josys-unauthorized-access-api-key",
+      "url": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204"
     },
     "cbdc121f480ab749": {
       "at": "2026-12-08T20:03:48.546099+00:00",
@@ -29834,75 +29823,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-08T00:54:17.582498+00:00",
-      "attempt": 1,
-      "id": "bd617886412bc919",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 169.0,
-        "avg_sentence": 47.5,
-        "long_share": 0.125,
-        "max_paragraph": 226,
-        "paragraphs": 9,
-        "sentences": 32
-      },
-      "score": 100,
-      "source": "mhlw",
-      "title": "毎月勤労統計調査ー2026（令和8）年10月分結果速報",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 47.5字・60字超の文が 12% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 169.0字・最長 226字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-08T00:54:32.268682+00:00",
-      "attempt": 0,
-      "id": "bd617886412bc919",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 71.6,
-        "avg_sentence": 34.0,
-        "long_share": 0.025,
-        "max_paragraph": 112,
-        "paragraphs": 19,
-        "sentences": 40
-      },
-      "score": 100,
-      "source": "mhlw",
-      "title": "毎月勤労統計調査ー2026（令和8）年10月分結果速報"
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-08T00:55:18.400686+00:00",
-      "attempt": 1,
-      "id": "f749e9736ecdd9a3",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 182.4,
-        "avg_sentence": 53.2,
-        "long_share": 0.292,
-        "max_paragraph": 261,
-        "paragraphs": 7,
-        "sentences": 24
-      },
-      "score": 100,
-      "source": "soumu",
-      "title": "家計調査報告（二人以上の世帯）2026年（令和8年）10月分",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "読みやすさ: 文が長い（1文の平均 53.2字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 182.4字・最長 261字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-08T00:55:29.118226+00:00",
@@ -37442,6 +37362,81 @@
       "warnings": [
         "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
         "要点の1つ目がリードの文の写し。一番のニュースを、リードとは違う言い方で書く"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-09T13:02:41.197806+00:00",
+      "attempt": 1,
+      "id": "cbd7f88b053790be",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「連絡が無い企業や、OAuth方式などで連携している企業は、現時点で影響を受けていない」→ OAuth方式の連携は影響なしと発表されていますが、連絡がない企業も影響を受けていないとは発表されておらず、影響範囲は調査中です。"
+      ],
+      "readability": {
+        "avg_paragraph": 112.3,
+        "avg_sentence": 46.2,
+        "long_share": 0.176,
+        "max_paragraph": 241,
+        "paragraphs": 7,
+        "sentences": 17
+      },
+      "score": 91,
+      "source": "fast",
+      "title": "当社サービスへの不正アクセスに関するご報告 | ジョーシス - アイデンティティセキュリティ基盤",
+      "warnings": [
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "読みやすさ: 文が長い（1文の平均 46.2字・60字超の文が 18% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 112.3字・最長 241字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-09T13:03:31.378829+00:00",
+      "attempt": 1,
+      "id": "cbd7f88b053790be",
+      "kind": "broad",
+      "model": "strike:本文 1 文",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 104.7,
+        "avg_sentence": 45.8,
+        "long_share": 0.125,
+        "max_paragraph": 238,
+        "paragraphs": 7,
+        "sentences": 16
+      },
+      "score": 99,
+      "source": "fast",
+      "title": "当社サービスへの不正アクセスに関するご報告 | ジョーシス - アイデンティティセキュリティ基盤",
+      "warnings": [
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "読みやすさ: 文が長い（1文の平均 45.8字・60字超の文が 12% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 104.7字・最長 238字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-09T13:03:52.234143+00:00",
+      "attempt": 0,
+      "id": "cbd7f88b053790be",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 74.7,
+        "avg_sentence": 32.5,
+        "long_share": 0.0,
+        "max_paragraph": 122,
+        "paragraphs": 10,
+        "sentences": 23
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "当社サービスへの不正アクセスに関するご報告 | ジョーシス - アイデンティティセキュリティ基盤",
+      "warnings": [
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す"
       ]
     }
   ],
