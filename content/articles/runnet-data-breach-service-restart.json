@@ -67,9 +67,9 @@
     }
   ],
   "todayActions": [
-    "停止中に締め切りや入金期限を迎えた大会は、各大会のRUNNETページで案内を確認する。",
-    "漏えい対象か心配な場合は、RUNNETの会員向け問い合わせフォームを利用する。",
-    "RUNNETを装う不審なメールは、URLや添付ファイルを開かず、認証コードも入力しない。"
+    "停止中にエントリーや入金ができなかった人は、RUNNETの案内を確認する。",
+    "漏えい対象か心配な会員は、RUNNETの会員向け問い合わせフォームから問い合わせる。",
+    "RUNNETを装う心当たりのない連絡では、URLや添付ファイルを開かず情報を入力しない。"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -131,5 +131,105 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/runnet-data-breach-service-restart-figure-09243745.jpg"
-  }
+  },
+  "insight": [
+    {
+      "text": "漏えい情報の組み合わせは会員ごとに異なります。2026年11月29日正午時点で、クレジットカード情報の漏えいはなく、会員基盤データベースへの侵入の痕跡も確認されていません。",
+      "source": "https://runnet.jp/project/notice/pdf/1129_21_rev1.pdf"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "RUNNETユーザーの皆様はこちら",
+      "url": "https://chat-support.one.runnet.jp/",
+      "source": "https://runnet.jp/form12/pub/runnet/info261201",
+      "howTo": [
+        "RUNNETへの不正アクセスによる個人情報漏えいに関するお詫",
+        "RUNNETユーザーの皆様はこちら"
+      ]
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "停止中にエントリーや入金ができなかった人は、RUNNETの案内を確認する。",
+      "source": "https://runnet.jp/form12/pub/runnet/info261201",
+      "steps": [
+        "サービス再開状況のお知らせを開く",
+        "「サービス停止期間中にエントリー・入金ができなかった皆さまへ」を確認する"
+      ],
+      "url": "https://runnet.jp/form12/pub/runnet/info261201"
+    },
+    {
+      "action": "漏えい対象か心配な会員は、RUNNETの会員向け問い合わせフォームから問い合わせる。",
+      "source": "https://runnet.jp/form12/pub/runnet/info261201",
+      "steps": [
+        "サービス再開状況のお知らせを開く",
+        "「RUNNETユーザーの皆様はこちら」から問い合わせる"
+      ],
+      "url": "https://chat-support.one.runnet.jp/"
+    },
+    {
+      "action": "RUNNETを装う心当たりのない連絡では、URLや添付ファイルを開かず情報を入力しない。",
+      "source": "https://runnet.jp/project/notice/pdf/1129_21_rev1.pdf",
+      "steps": [
+        "メールやSMS内のURLにアクセスしない",
+        "添付ファイルを開かない",
+        "パスワードや認証コードを入力しない"
+      ],
+      "url": "https://runnet.jp/project/notice/pdf/1129_21_rev1.pdf"
+    }
+  ],
+  "cause": {
+    "text": "RUNNETの「コミュニティ（ダイアリー・友達機能）」が外部から不正アクセスを受け、関連データベースなどから個人情報が取得された痕跡が確認されました。不正アクセスの原因と影響範囲は、外部の専門家などと調査中です。",
+    "status": "investigating",
+    "source": "https://runnet.jp/project/notice/pdf/1129_21_rev1.pdf"
+  },
+  "worries": [
+    {
+      "q": "クレジットカード情報やパスワードも漏れたのでしょうか？",
+      "a": "2026年11月29日正午時点で、クレジットカード情報の漏えいはないと発表されています。また、パスワードなどを管理する会員基盤データベースへの侵入の痕跡も確認されていません。",
+      "source": "https://runnet.jp/project/notice/pdf/1129_21_rev1.pdf",
+      "action": "発表の時点を含めて内容を確認し、心配が残る場合はRUNNET会員向けフォームから問い合わせてください。",
+      "actionSource": "https://runnet.jp/form12/pub/runnet/info261201"
+    },
+    {
+      "q": "コミュニティ機能を使っていなくても対象になりますか？",
+      "a": "主にコミュニティ機能を使った会員のほか、利用者とのやりとりに記載があった人や、不正ログインされた人も含まれます。対象となる会員の正確な範囲は調査中です。",
+      "source": "https://runnet.jp/project/notice/pdf/1129_21_rev1.pdf",
+      "action": "自分が対象か心配な場合は、RUNNETの会員向け問い合わせフォームから問い合わせてください。",
+      "actionSource": "https://runnet.jp/form12/pub/runnet/info261201"
+    },
+    {
+      "q": "不正ログインやサービスの不正利用は確認されていますか？",
+      "a": "2026年11月29日正午時点で、不正ログインが確認されたアカウントはログアウトとパスワードの無効化が行われています。同時点で、エントリー・注文・RUNPO利用などの不正利用は確認されていません。",
+      "source": "https://runnet.jp/project/notice/pdf/1129_21_rev1.pdf",
+      "action": "不正利用が心配な会員は、RUNNETの会員向け問い合わせフォームで確認してください。",
+      "actionSource": "https://runnet.jp/form12/pub/runnet/info261201"
+    },
+    {
+      "q": "不審なメールにパスワードを入力してしまったらどうすればいい？",
+      "a": "警察庁は、フィッシングサイトなどに普段使っているIDやパスワードを入力した場合、その情報を使っているすべてのサービスで、パスワードなどを速やかに変更するよう案内しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "入力したIDやパスワードを使っているすべてのサービスで、パスワードなどを速やかに変更してください。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "個別連絡を待つか、先に問い合わせる？",
+      "situation": "漏えい対象か心配な会員",
+      "recommend": "不安があればフォームで問い合わせる",
+      "reason": "対象となる会員の正確な範囲は調査中で、調査結果を踏まえて対象者に個別連絡する予定です。会員向け問い合わせフォームも案内されています。",
+      "source": "https://runnet.jp/project/notice/pdf/1129_21_rev1.pdf"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "カード情報と会員基盤について分かっていること",
+    "cause": "不正アクセスの原因は調査中",
+    "steps": "期限の確認と問い合わせを分けて進める",
+    "desk": "対象が心配なら会員向けフォームへ",
+    "worries": "漏えい対象やアカウントへの影響は？",
+    "guide": "個別連絡を待つか問い合わせるか"
+  },
+  "depthAt": "2026-12-09T23:29:37+00:00"
 }
