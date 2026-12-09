@@ -56,13 +56,13 @@
   "videoTitle": "家の基礎は大丈夫？　麻生コンクリート工業のJIS不適合の生コン、相談先は2つ",
   "publishedAt": "2026-12-09T21:53:52.884539+00:00",
   "generatedAt": "2026-12-09T21:54:36.158536+00:00",
-  "thumbnail": "",
+  "thumbnail": "https://ai-tech-express.jp/img/aso-concrete-housing-consultation-figure-e40aaa0c.jpg",
   "model": "openai-api:gpt-6.1-terra",
   "affiliates": [],
   "newsType": "policy",
   "todayActions": [
-    "住宅の生コンが気になる場合は、麻生コンクリート工業の相談窓口092-621-5352に電話する。",
-    "住まいの相談は、住まいるダイヤル03-3556-5147で受け付けています。"
+    "自宅への生コンの出荷元や使用部位が気になる人は、会社の相談窓口に電話する。",
+    "住宅について消費者相談をしたい人は、住まいるダイヤルに電話する。"
   ],
   "writer": "muse",
   "refreshMode": "editorial",
@@ -104,5 +104,115 @@
   "detectedAt": "2026-12-09T21:54:55+00:00",
   "searchTitle": "麻生コンクリート工業の生コン　住宅の相談窓口は2つ",
   "layout": "noir",
-  "summaryLine": "麻生コンクリート工業の生コン問題で、住宅が気になる人の相談先は会社と住まいるダイヤルの2つです。"
+  "summaryLine": "麻生コンクリート工業の生コン問題で、住宅が気になる人の相談先は会社と住まいるダイヤルの2つです。",
+  "insight": [
+    {
+      "text": "国土交通省の指示は、疑いのあるコンクリートだけでなく「その他のコンクリート」も対象です。建築基準法への適合性を確認し、適合しない疑いがあれば出荷した事実の有無などを調べて報告するよう求めています。",
+      "source": "https://www.qsr.mlit.go.jp/content/000003529.pdf"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "麻生コンクリート工業株式会社",
+      "url": "https://www.qsr.mlit.go.jp/content/000003529.pdf",
+      "source": "https://www.qsr.mlit.go.jp/content/000003529.pdf",
+      "phone": "092-621-5352",
+      "hours": "9:00~16:00(土、日、祝休日を除く)",
+      "note": "12月1日付で窓口担当者変更。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "自宅への生コンの出荷元や使用部位が気になる人は、会社の相談窓口に電話する。",
+      "source": "https://www.qsr.mlit.go.jp/content/000003529.pdf",
+      "steps": [
+        "受付時間を確認する",
+        "092-621-5352に電話して相談する"
+      ],
+      "url": "https://www.qsr.mlit.go.jp/content/000003529.pdf"
+    },
+    {
+      "action": "住宅について消費者相談をしたい人は、住まいるダイヤルに電話する。",
+      "source": "https://www.qsr.mlit.go.jp/content/000003529.pdf",
+      "steps": [
+        "受付時間を確認する",
+        "03-3556-5147に電話して相談する"
+      ],
+      "url": "https://www.qsr.mlit.go.jp/content/000003529.pdf"
+    }
+  ],
+  "cause": {
+    "text": "麻生コンクリート工業は長期間、出荷先に提出した配合計画書と異なる種類のセメントや配合で生コンを製造・出荷していました。九州地方整備局の発表では、これを隠すために記録を改ざんしていた事実も確認されています。",
+    "status": "stated",
+    "source": "https://www.qsr.mlit.go.jp/content/000003529.pdf"
+  },
+  "worries": [
+    {
+      "q": "うちの基礎に、問題の生コンが使われたか確認できる？",
+      "a": "九州地方整備局は、疑いのあるコンクリートが使われた建築物について、出荷先や使用部位を調査して報告するよう同社に指示しています。福岡県内の建築物等で使用された可能性が報告されています。",
+      "source": "https://www.qsr.mlit.go.jp/content/000003529.pdf",
+      "action": "麻生コンクリート工業の相談窓口（092-621-5352）に、出荷先や使用部位について相談する。"
+    },
+    {
+      "q": "空港工事で強度が確認されたなら、住宅も大丈夫？",
+      "a": "福岡空港の対象工事では、施工時の強度試験で所定の強度が確認されています。ただし発表されたのは同空港の工事についてで、使用先や部位の調査は続いています。",
+      "source": "https://www.qsr.mlit.go.jp/content/000003733.pdf",
+      "action": "空港工事の試験結果だけで自宅を判断せず、会社の相談窓口に自宅について問い合わせる。",
+      "actionSource": "https://www.qsr.mlit.go.jp/content/000003529.pdf"
+    },
+    {
+      "q": "問題の生コンが使われていたら、すぐ是正工事になるの？",
+      "a": "建築基準法の規制対象となる部位に使われたことが確認された場合、同社による必要な是正などが迅速かつ円滑に行われるよう、国は関係する特定行政庁と連携するとしています。",
+      "source": "https://www.qsr.mlit.go.jp/content/000003529.pdf",
+      "action": "自宅の使用部位が気になる場合は、同社の相談窓口に問い合わせて確認する。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "自宅について、まずどこに相談する？",
+      "situation": "出荷元や使用部位を知りたい",
+      "recommend": "会社の相談窓口に問い合わせる",
+      "reason": "国土交通省は同社に、疑いのあるコンクリートの出荷先や使用部位の調査・報告を指示しています。同社には問い合わせ・相談窓口の設置も求めています。",
+      "source": "https://www.qsr.mlit.go.jp/content/000003529.pdf"
+    },
+    {
+      "question": "自宅について、まずどこに相談する？",
+      "situation": "住宅の消費者相談をしたい",
+      "recommend": "住まいるダイヤルに相談する",
+      "reason": "九州地方整備局の発表では、公益財団法人 住宅リフォーム・紛争処理支援センターに消費者相談窓口として住まいるダイヤルを設置しています。",
+      "source": "https://www.qsr.mlit.go.jp/content/000003529.pdf"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "疑いのある製品以外も調査対象",
+    "cause": "計画と違う製造と記録改ざん",
+    "steps": "住宅の使用先を相談するには",
+    "desk": "生コンについて相談できる窓口",
+    "worries": "自宅の安全性や空港の試験が気になる人へ",
+    "guide": "会社と住まいるダイヤル、どちらに聞く？"
+  },
+  "depthAt": "2026-12-09T22:13:31+00:00",
+  "imageCredit": {
+    "kind": "figure",
+    "imageKind": "cover",
+    "number": "",
+    "label": "家の基礎は大丈夫？",
+    "provider": "サイソクニュース",
+    "width": 1200,
+    "height": 630,
+    "aiCapped": true,
+    "at": "2026-12-09T22:15:06+00:00"
+  },
+  "imageFocus": {
+    "x": 0.486,
+    "y": 0.527,
+    "box": [
+      0.025,
+      0.06,
+      0.947,
+      0.994
+    ],
+    "ar": 1.9048,
+    "src": "https://ai-tech-express.jp/img/aso-concrete-housing-consultation-figure-e40aaa0c.jpg"
+  }
 }
