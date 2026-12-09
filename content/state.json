@@ -2449,6 +2449,7 @@
     "5376fc76ca3b0077656b1854f6c5048425c5644c": 2,
     "537ae5ef4faa8e2b81c3feeac34b1e530ec3276c": 2,
     "5387c0b89c997592e06625cec51ea89e18572967": 2,
+    "538a10fc1c6e992df2b0881a68aad1b77e3a7c9f": 1,
     "538e672ed1912d62002f9433aea873c7a090e164": 2,
     "538e8a2bcdf746bb3bf73338058391606ea742f3": 2,
     "539ce0f6e86cd495728f5c6ff493f6f05d53df4e": 2,
@@ -5116,7 +5117,7 @@
     "af7d291c59277064b716036cde59917f82e77861": 2,
     "af7de1c8e1b2388650ebb55a195bd92edea102c9": 2,
     "af81d10697745d0554f46ae90e369920a5286fbf": 2,
-    "af85d664d58e57a97a57e4fdc00df518ed620fa2": 1,
+    "af85d664d58e57a97a57e4fdc00df518ed620fa2": 2,
     "af8d4908005295507d8e552a90783a7a535b7f25": 2,
     "afa76f72c76afcfb0b9476ee3a38bf7a7f025543": 2,
     "afad95bc368a4ee3e418a1f1137cbbb1a3380962": 2,
@@ -5677,6 +5678,7 @@
     "c5466604a1f677b1b0a05b854ae77267dd95a69f": 2,
     "c54bbd7a98e555f744d999dcc5fc52b43444ca91": 2,
     "c54bbd96db587ea78700da57fbccbbd20a7b225d": 2,
+    "c556c74be12e32e66ab51d8c34dd1f13b81804cc": 1,
     "c55e3a91d40ce6ff6aeb9c7c62a31942175187ed": 2,
     "c560bc76d42dd3c709665ce91f68d240c4ad0058": 2,
     "c5642c1a2ff8567206351eea1ef90ded8794089e": 2,
@@ -7398,14 +7400,6 @@
       "title": "えひめ消費者ネットと株式会社ファンファレとの間の差止請求に関する協議が調ったことについて",
       "tries": 1,
       "url": "https://www.caa.go.jp/notice/entry/048381/"
-    },
-    "1823c8f692396f17": {
-      "first": "2026-12-09T16:50:17.228581+00:00",
-      "next": "2026-12-09T19:50:17.228581+00:00",
-      "reason": "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「円 | **クーポンで各132円」、「となり、1点ずつ買うより392円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える",
-      "title": "【島忠】12月9日（水）より開催！物価高に負けない全力価格応援企画「爆安挑戦セール」第12弾 食品・日用品など過去最多45アイテムを特別価格で提供",
-      "tries": 1,
-      "url": "https://www.nitorihd.co.jp/news/items/bb8b377471ed3c1b121e2f52bbdc28f9.pdf"
     },
     "273a581e3ec9f252": {
       "first": "2026-12-09T16:48:31.369768+00:00",
@@ -12226,12 +12220,6 @@
       "skipped": true,
       "url": "https://vercel.com/changelog/claude-issued-enterprise-managed-auth-for-vercel-mcp"
     },
-    "1466c16fabac9a526b2b1ae8aab50a6fd66bea3b": {
-      "at": "2026-11-25T19:52:05.829708+00:00",
-      "reason": "trend: 重複: 同じ言葉の記事がある（a-bathing-ape-leather-down-jacket-postponed）",
-      "skipped": true,
-      "url": "https://news.yahoo.co.jp/articles/4476f366659f5634a1d2dac4ab7f506902ebd4d6"
-    },
     "14a893b6959cab85ddfa0746ba8adee4b4aa6c7c": {
       "at": "2026-11-27T23:29:05.244762+00:00",
       "reason": "trend: 重複: 同じ言葉の記事がある（nhk-nodojiman-1129-guest）",
@@ -12507,6 +12495,14 @@
       "section": "business",
       "slug": "mlit-yearend-transport-safety-inspection-2026",
       "url": "http://www.mlit.go.jp/report/press/jidosha02_hh_000782.html"
+    },
+    "1823c8f692396f17": {
+      "at": "2026-12-09T20:08:46.757050+00:00",
+      "costUsd": 0.0089,
+      "model": "gemini-3.1-flash-lite",
+      "reason": "quality: 「サイソクの見方」の章が無い・足りない（自動で足しても事実確認で残らなかった）: 「## サイソクの見方：…」の章が無い（公式の発表の言い換えだけになっている）。本文の事実を根拠に、なぜ今か・誰にどのくらい影響するか・読者の判断の目安（〜ならA、〜ならB）を2〜4文で書く",
+      "skipped": true,
+      "url": "https://www.nitorihd.co.jp/news/items/bb8b377471ed3c1b121e2f52bbdc28f9.pdf"
     },
     "1827c9f3ef0c069e": {
       "at": "2026-12-08T04:45:29.037779+00:00",
@@ -13577,6 +13573,14 @@
       "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
       "skipped": true,
       "url": "https://www.tsr-net.co.jp/data/detail/1203560_1527.html"
+    },
+    "273a581e3ec9f252": {
+      "at": "2026-12-09T20:06:51.994331+00:00",
+      "costUsd": 0.018,
+      "model": "gemini-3.7-flash",
+      "reason": "公開前の門: サイトの軸（暮らしとお金の「自分ごと」ニュース）から外れた話題（お金にも暮らしにもつながらないゴシップ・物語やキャラクターだけ・海外の試合結果だけ）は公開しません",
+      "skipped": true,
+      "url": "https://www.mhlw.go.jp/stf/newpage_77896.html"
     },
     "2744ad625a061ddc": {
       "at": "2026-12-05T02:32:45.964195+00:00",
@@ -19952,12 +19956,6 @@
       "skipped": true,
       "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent/"
     },
-    "7a92c9d70852da25be4fbcef3b6a16a846e0279d": {
-      "at": "2026-11-25T19:51:50.799457+00:00",
-      "reason": "trend: 重複: 固有名詞が一致（トヨタ・ライズ）: rocky-raize-rex-recall",
-      "skipped": true,
-      "url": "https://kuruma-news.jp/post/1141013"
-    },
     "7a999a612291a8c9": {
       "at": "2026-11-30T16:24:42.791027+00:00",
       "costUsd": 0.0105,
@@ -21262,6 +21260,12 @@
       "section": "public",
       "slug": "isb-fit-sdm-signage-data-leak",
       "url": "https://www.isb.co.jp/newsroom/general-news/release20261207/"
+    },
+    "8cedb41a5b0650ba": {
+      "at": "2026-12-09T20:08:47.501889+00:00",
+      "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://www.microsoft.com/en-us/education/blog/2026/12/empowering-active-learning-and-creative-thinking-this-computer-science-education-week/"
     },
     "8d130df0edf1b7d1": {
       "at": "2026-12-07T06:09:17.219419+00:00",
@@ -24991,6 +24995,12 @@
       "section": "business",
       "slug": "shokibo-jizokuka-kyodo-3rd-saitaku",
       "url": "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/261127001.html"
+    },
+    "bee06d947abc2d84": {
+      "at": "2026-12-09T20:01:40.057838+00:00",
+      "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://openai.com/chatgpt/pricing/#entry-2026-12-10-757da3"
     },
     "bee7e85c6e587f83": {
       "at": "2026-12-07T17:11:57.694249+00:00",
@@ -30494,137 +30504,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-08T20:07:34.168226+00:00",
-      "attempt": 1,
-      "id": "1e173e147f1afb0a",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「0億円に達し、計画目標を114億円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 98.5,
-        "avg_sentence": 62.2,
-        "long_share": 0.526,
-        "max_paragraph": 228,
-        "paragraphs": 12,
-        "sentences": 19
-      },
-      "score": null,
-      "source": "mof",
-      "title": "財政投融資分科会（令和8年12月8日開催）資料一覧",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（CJ）",
-        "読みやすさ: 文が長い（1文の平均 62.2字・60字超の文が 53% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 98.5字・最長 228字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-08T20:09:33.504933+00:00",
-      "attempt": 1,
-      "id": "c29276c5064d69b9",
-      "kind": "broad",
-      "model": "gemini-3.6-flash",
-      "problems": [
-        "タイトル「金利上昇で年間500件超えの公算も」→年間500件台となる可能性は示されていますが、金利上昇がその見込みの理由だとは元記事に書かれていません。",
-        "「倒産増加の背景には、資金調達コストの上昇があります」→元記事は金利上昇による今後の資金繰りへの影響を懸念していますが、11月の倒産増加の背景だとは述べていません。",
-        "「これにより、手元の資金繰りが圧迫される企業が増えています」→資金繰りへの影響は今後の懸念として記されており、すでに圧迫される企業が増えているとの事実は示されていません。",
-        "「小・零細企業にとって信用金庫は主要な資金調達先」→元記事は信用金庫を主要な調達先とする企業が多いと述べており、広く一般化しています。",
-        "かんたん版の「小規模な会社の倒産が増加傾向」「お金のやりくりが苦しくなる会社が増えているため」→11月は増加した一方、1〜11月累計は前年同期と同水準であり、後者の増加も元記事では確認できません。"
-      ],
-      "readability": {
-        "avg_paragraph": 138.4,
-        "avg_sentence": 62.3,
-        "long_share": 0.45,
-        "max_paragraph": 293,
-        "paragraphs": 9,
-        "sentences": 20
-      },
-      "score": 68,
-      "source": "tsr",
-      "title": "11月の「負債1,000万円未満」倒産 43件 3年連続で年500件超えの可能性も",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "同じ数字が多い（「1,000万円」が5回）",
-        "本文の最初の段落（読者個人への影響）に企業向けの手続き（「取引先」）。企業向けは最後の章に分ける"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-08T20:11:45.962400+00:00",
-      "attempt": 1,
-      "id": "538a3b2fac1fa26f",
-      "kind": "broad",
-      "model": "gemini-3.6-flash",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「ことがある人を合わせると73.8%」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 77.8,
-        "avg_sentence": 56.2,
-        "long_share": 0.5,
-        "max_paragraph": 160,
-        "paragraphs": 13,
-        "sentences": 18
-      },
-      "score": null,
-      "source": "env-press",
-      "title": "「生物多様性に関する世論調査」の結果について（確報）",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 56.2字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-08T20:12:41.604019+00:00",
-      "attempt": 1,
-      "id": "538a3b2fac1fa26f",
-      "kind": "broad",
-      "model": "strike:本文 1 文",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 69.2,
-        "avg_sentence": 56.2,
-        "long_share": 0.5,
-        "max_paragraph": 160,
-        "paragraphs": 13,
-        "sentences": 16
-      },
-      "score": 100,
-      "source": "env-press",
-      "title": "「生物多様性に関する世論調査」の結果について（確報）",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 56.2字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-08T20:13:08.689056+00:00",
-      "attempt": 0,
-      "id": "538a3b2fac1fa26f",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「人を合わせると、認知率は73.8%」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 69.2,
-        "avg_sentence": 56.2,
-        "long_share": 0.5,
-        "max_paragraph": 160,
-        "paragraphs": 13,
-        "sentences": 16
-      },
-      "score": 100,
-      "source": "env-press",
-      "title": "「生物多様性に関する世論調査」の結果について（確報）",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 56.2字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-08T20:14:08.321309+00:00",
@@ -38046,6 +37925,120 @@
       "score": 100,
       "source": "morinaga-milk",
       "title": "4個パックヨーグルト容器の資源循環に向けた回収実証実験を12月1日（火）よりヤオコー東大和店にて開始"
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-09T20:05:13.923899+00:00",
+      "attempt": 1,
+      "id": "273a581e3ec9f252",
+      "kind": "broad",
+      "model": "gemini-3.7-flash",
+      "problems": [
+        "要点の「DNA鑑定の申請受付が継続中」→確認資料は申請に基づく鑑定の実施を示していますが、現在も申請を受け付けているとは確認できません。",
+        "「遺骨引渡式は、戦没者の尊厳ある帰還と追悼を目的」→元記事が説明する式の目的は遺骨収集団から厚生労働省への引渡しで、「尊厳ある帰還と追悼」は明記されていません。",
+        "「式典には関係団体の代表者、関係国会議員、遺族、戦友などが参列し」→元記事は式典一般について参列者を説明しており、今回の式典に同じ人々が参列するとは明示していません。"
+      ],
+      "readability": {
+        "avg_paragraph": 69.2,
+        "avg_sentence": 51.9,
+        "long_share": 0.3,
+        "max_paragraph": 163,
+        "paragraphs": 15,
+        "sentences": 20
+      },
+      "score": 85,
+      "source": "mhlw",
+      "title": "ソロモン諸島戦没者遺骨引渡式の開催（令和８年12月）",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 51.9字・60字超の文が 30% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-09T20:06:28.878963+00:00",
+      "attempt": 1,
+      "id": "273a581e3ec9f252",
+      "kind": "broad",
+      "model": "strike:今日やること",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 67.6,
+        "avg_sentence": 52.6,
+        "long_share": 0.333,
+        "max_paragraph": 163,
+        "paragraphs": 14,
+        "sentences": 18
+      },
+      "score": 98,
+      "source": "mhlw",
+      "title": "ソロモン諸島戦没者遺骨引渡式の開催（令和８年12月）",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 52.6字・60字超の文が 33% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-09T20:06:51.993930+00:00",
+      "attempt": 0,
+      "id": "273a581e3ec9f252",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 61.8,
+        "avg_sentence": 36.6,
+        "long_share": 0.074,
+        "max_paragraph": 119,
+        "paragraphs": 16,
+        "sentences": 27
+      },
+      "score": 98,
+      "source": "mhlw",
+      "title": "ソロモン諸島戦没者遺骨引渡式の開催（令和８年12月）"
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-09T20:08:23.065582+00:00",
+      "attempt": 1,
+      "id": "1823c8f692396f17",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [
+        "本文「在庫がなくなり次第終了となるため」→元記事で在庫終了が明記されているのは青森県産米など個別商品で、セール全体が在庫切れで終了するとは確認できません。",
+        "リード「店頭価格から約35%オフ」→元記事の比較対象はプリムラジュリアンの2026年10月10日〜12月5日の島忠販売価格であり、現在の店頭価格との比較ではありません。",
+        "サイソクの見方「洗剤などの日用品はまとめ買いによる割引やポイント還元が適用される」→割引やポイントの対象は特定商品・条件に限られ、日用品全般に適用されるような書き方は広すぎます。"
+      ],
+      "readability": {
+        "avg_paragraph": 87.5,
+        "avg_sentence": 40.4,
+        "long_share": 0.077,
+        "max_paragraph": 166,
+        "paragraphs": 6,
+        "sentences": 13
+      },
+      "score": 82,
+      "source": "nitori",
+      "title": "【島忠】12月9日（水）より開催！物価高に負けない全力価格応援企画「爆安挑戦セール」第12弾 食品・日用品など過去最多45アイテムを特別価格で提供"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-09T20:08:46.756765+00:00",
+      "attempt": 1,
+      "id": "1823c8f692396f17",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 83.3,
+        "avg_sentence": 35.7,
+        "long_share": 0.071,
+        "max_paragraph": 141,
+        "paragraphs": 6,
+        "sentences": 14
+      },
+      "score": 98,
+      "source": "nitori",
+      "title": "【島忠】12月9日（水）より開催！物価高に負けない全力価格応援企画「爆安挑戦セール」第12弾 食品・日用品など過去最多45アイテムを特別価格で提供"
     }
   ],
   "short_text_retry": {},
