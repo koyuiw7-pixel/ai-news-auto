@@ -78,9 +78,9 @@
     }
   ],
   "todayActions": [
-    "Josysの管理者は、ジョーシスからの個別連絡（12月4日以降）が届いていないか確認する",
-    "連絡を受けたら、Josysに連携していた外部サービスのアクセスキーを無効にして再発行する",
-    "各外部サービスのアクセスログで、11月30日以降の不審な操作がないか見る"
+    "Josysの管理者は、ジョーシスから対象企業向けの個別連絡が届いているか確認する。",
+    "個別連絡を受けた企業は、連携していた外部サービスのアクセスキーを更新する。",
+    "個別連絡を受けた企業は、各外部サービスのアクセスログを確認する。"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -148,5 +148,91 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/josys-unauthorized-access-api-key-figure-1d3bcdc3.jpg"
-  }
+  },
+  "officialDesk": [
+    {
+      "name": "ジョーシスカスタマーサポート",
+      "url": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+      "source": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+      "note": "本件に関する問い合わせ先は jpsupport@josys.com です。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "Josysの管理者は、ジョーシスから対象企業向けの個別連絡が届いているか確認する。",
+      "source": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+      "steps": [
+        "ジョーシスからの個別連絡を確認する",
+        "対象企業向けの案内か確かめる"
+      ],
+      "url": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204"
+    },
+    {
+      "action": "個別連絡を受けた企業は、連携していた外部サービスのアクセスキーを更新する。",
+      "source": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+      "steps": [
+        "対象企業向けの案内を確認する",
+        "外部サービスのアクセスキーを無効化する",
+        "アクセスキーを再発行する"
+      ],
+      "url": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204"
+    },
+    {
+      "action": "個別連絡を受けた企業は、各外部サービスのアクセスログを確認する。",
+      "source": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+      "steps": [
+        "各外部サービスのアクセスログを開く",
+        "不審な操作がないか確認する"
+      ],
+      "url": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204"
+    }
+  ],
+  "cause": {
+    "text": "第三者による不正アクセスが発生し、同様の手法によるアクセスは遮断されています。影響範囲は調査中で、再発防止に向けて外部の専門家と調査を続けていると発表されています。",
+    "status": "investigating",
+    "source": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204"
+  },
+  "worries": [
+    {
+      "q": "管理しているSaaSやAIアプリの個人IDも漏れた？",
+      "a": "ジョーシスは、管理しているSaaS・AIアプリケーション上の従業員（個人）ID・パスワードの窃取はないと発表しています。",
+      "source": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+      "action": "個別連絡を受けた企業は、外部サービスのアクセスキーとアクセスログを確認する。"
+    },
+    {
+      "q": "Google WorkspaceやMicrosoft 365の連携も影響する？",
+      "a": "Google Workspace、Microsoft 365などのOAuth方式での連携と、Josys App Script、AI Integrationを用いた連携は、現時点で本件の影響を受けていないとされています。",
+      "source": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+      "action": "社内の連携方法を確認し、対象企業として個別連絡を受けた場合は案内を確認する。"
+    },
+    {
+      "q": "アクセスキーが実際に不正利用されたと分かっている？",
+      "a": "外部アプリケーション連携用のアクセスキーは窃取された可能性があると発表されています。影響範囲は調査中で、各外部サービスのアクセスログを確認するよう対象企業に求めています。",
+      "source": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+      "action": "対象企業として個別連絡を受けたら、各外部サービスのアクセスログで不審な操作を確認する。"
+    },
+    {
+      "q": "不正アクセスの後もJosysを通常どおり使える？",
+      "a": "同様の手法による不正アクセスは遮断されており、サービスは通常どおり利用できるとジョーシスは発表しています。",
+      "source": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204",
+      "action": "対象企業として個別連絡を受けた場合は、通常利用に加えてキーの無効化・再発行とログ確認を行う。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "アクセスキーを無効化・再発行すべき？",
+      "situation": "ジョーシスから対象企業として個別連絡を受けた",
+      "recommend": "連携先のキーを無効化し、再発行する",
+      "reason": "対象企業には、連携していた外部サービスのアクセスキーの無効化と再発行が求められています。あわせて、過去の不審な操作の有無は各外部サービスのアクセスログで確認する必要があります。",
+      "source": "https://www.josys.com/jp/news/notice-unauthorized-access-20261204"
+    }
+  ],
+  "depthHeadings": {
+    "cause": "不正アクセスの調査と公表状況",
+    "steps": "対象連絡後にキー更新とログ確認",
+    "desk": "本件の問い合わせ先",
+    "worries": "キーや個人IDへの影響が心配",
+    "guide": "対象連絡を受けた後の対応"
+  },
+  "depthAt": "2026-12-09T13:18:33+00:00"
 }
