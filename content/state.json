@@ -13088,6 +13088,21 @@
       "slug": "japan-trade-statistics-november-early",
       "url": "https://www.mof.go.jp/outside_link/20261126113809.html"
     },
+    "216730f90fa30325": {
+      "at": "2026-12-09T23:13:44.890125+00:00",
+      "axisPass": true,
+      "costUsd": 0.0474,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "openai-api:gpt-6.1-terra",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "runnet-data-breach-service-restart",
+      "url": "https://runnet.jp/project/notice/pdf/1129_21_rev1.pdf"
+    },
     "21683adb804da7c3": {
       "at": "2026-12-03T06:10:14.250307+00:00",
       "costUsd": 0.049,
@@ -30543,34 +30558,6 @@
   },
   "quality_log": [
     {
-      "accepted": false,
-      "at": "2026-12-08T20:55:43.469214+00:00",
-      "attempt": 1,
-      "id": "bf26c83f519a0e19",
-      "kind": "broad",
-      "model": "gemini-3.1-flash-lite",
-      "problems": [
-        "「地震の発生頻度が高い月となりました」→ 元記事には比較の基準や過去との比較がなく、11月の地震頻度が高かったとは確認できません。",
-        "「火山活動が落ち着いたため」→ 雌阿寒岳の活動は低下傾向とされていますが、活動が落ち着いたと断定するのは元記事の説明より強い表現です。"
-      ],
-      "readability": {
-        "avg_paragraph": 157.2,
-        "avg_sentence": 54.4,
-        "long_share": 0.346,
-        "max_paragraph": 242,
-        "paragraphs": 9,
-        "sentences": 26
-      },
-      "score": 92,
-      "source": "jma-press",
-      "title": "令和８年11月の地震活動及び火山活動について",
-      "warnings": [
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 54.4字・60字超の文が 35% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 157.2字・最長 242字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
       "accepted": true,
       "at": "2026-12-08T20:56:01.676548+00:00",
       "attempt": 1,
@@ -38071,6 +38058,30 @@
       "title": "時間を指定し、スマホで注文 出来たてのファストフードを店舗で受け取り 「ローソンモバイルオーダー」の実証開始",
       "warnings": [
         "初めて出たところで言い換えていない略語（BOX）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-09T23:13:40.472339+00:00",
+      "attempt": 1,
+      "id": "216730f90fa30325",
+      "kind": "broad",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 63.9,
+        "avg_sentence": 38.7,
+        "long_share": 0.061,
+        "max_paragraph": 113,
+        "paragraphs": 20,
+        "sentences": 33
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "RUNNETへの不正アクセスによる個人情報漏えいに関するお詫びとお知らせ(第一報)",
+      "warnings": [
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（RUNNET・SMS・RUNPO）"
       ]
     }
   ],
