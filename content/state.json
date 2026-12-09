@@ -1762,6 +1762,7 @@
     "3b4a6c2c869a12f3f24d3684edbacb6e90e3a2d4": 2,
     "3b53240c56ede9ade3ba4629e1a19b1f4cd3ae09": 2,
     "3b586b9deecf059c393d4c3d8ef9850eca35becf": 2,
+    "3b62d61bc31086c4fef176f7eba7a3c81bbcfd53": 1,
     "3b6d37c3b43d7a5ec472a74f9f469ec662b854bc": 2,
     "3b74a3c79daec86fa1f224b34b0a40013c917941": 2,
     "3b76f085d1e1d867b21b20612bdbef4427ba1721": 1,
@@ -5011,6 +5012,7 @@
     "ab7a869fa1b85cd3fdb3d462f783d4f88fcc7566": 2,
     "ab7d857e7d3bb2ba8e8df62bd5a42dc0eb6ee403": 2,
     "ab834e1833bc32b5cab8cbd14dc343bea413f7fd": 2,
+    "ab97b60e3295d15e28ea646588e15847fa55892f": 1,
     "abbe61b4915037f6271529d1c4db18f65f62fcc0": 2,
     "abc979906ba76eaacdb8ac9a7a5f184d7316f210": 2,
     "abd13dd979a52cc69d9c69e401e99d92def27d39": 2,
@@ -7420,14 +7422,6 @@
       "tries": 1,
       "url": "https://www.mext.go.jp/a_menu/kenko/hoken/1370005.htm"
     },
-    "3ccd46cac7f245c6": {
-      "first": "2026-12-09T16:18:51.290807+00:00",
-      "next": "2026-12-09T19:18:51.290807+00:00",
-      "reason": "題名で料金・価格を約束しているのに、本文に金額（円・ドル・無料など）が無い。元記事の金額を書くか、題名から料金の話を外す",
-      "title": "汚水処理について施設の最適化と広域連携の推進に向け検討を行います～関係４省による、持続可能な汚水処理に向けた取組のさらなる推進～",
-      "tries": 1,
-      "url": "http://www.mlit.go.jp/report/press/mizukokudo13_hh_000776.html"
-    },
     "40540b57ab6d6eca": {
       "first": "2026-12-09T18:54:26.757941+00:00",
       "next": "2026-12-09T21:54:26.757941+00:00",
@@ -7548,14 +7542,6 @@
       "tries": 1,
       "url": "https://www.lawson.co.jp/company/news/detail/1535334_2504.html"
     },
-    "fc0e858ceca4f776": {
-      "first": "2026-12-09T16:21:40.453727+00:00",
-      "next": "2026-12-09T19:21:40.453727+00:00",
-      "reason": "「サイソクの見方」の章が無い・足りない（自動で足しても事実確認で残らなかった）: 「サイソクの見方」の章が1文しかない（2〜4文にする）",
-      "title": "一部気象台における風向風速計の方位ずれについて",
-      "tries": 1,
-      "url": "https://www.jma.go.jp/jma/press/2612/09a/20261209_wind.html"
-    },
     "fd7fa682ab4c0f84": {
       "first": "2026-12-07T09:23:58.121401+00:00",
       "next": "2026-12-07T12:23:58.121401+00:00",
@@ -7583,7 +7569,9 @@
     "6ed1bc504c7c505c": "2026-12-08T01:48:47.632190+00:00",
     "772609366c607158": "2026-12-07T04:27:00.136612+00:00",
     "79f3056397d88cc9": "2026-12-08T01:48:47.632190+00:00",
+    "7d191edf9138eefd": "2026-12-09T19:20:58.923581+00:00",
     "7ed6a805204d466d": "2026-12-08T22:13:01.262733+00:00",
+    "809fd9b748e7cec8": "2026-12-09T19:20:58.923581+00:00",
     "910c4770dd355e78": "2026-12-08T22:13:01.262733+00:00",
     "9965f9acbf7bde5a": "2026-12-08T22:13:01.262733+00:00",
     "999bd9cedb09aafb": "2026-12-08T21:21:12.505110+00:00",
@@ -7595,6 +7583,7 @@
     "cd175098cd534947": "2026-12-07T03:46:51.653771+00:00",
     "d45f1f76ca7b8816": "2026-12-07T18:41:02.933163+00:00",
     "da51720edd92735f": "2026-12-08T22:13:01.262733+00:00",
+    "e1ec41816f94b777": "2026-12-09T19:20:58.923581+00:00",
     "e55596d934fce155": "2026-12-08T22:13:01.262733+00:00",
     "e938d7e25d14600f": "2026-12-08T22:31:15.768219+00:00",
     "fbe4bcbb82af9ef7": "2026-12-08T22:13:01.262733+00:00"
@@ -15321,6 +15310,14 @@
       "trendLane": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/6004ee60a8538d1580c681d3885f09baa2d45e70546b0c7d13f95336aae43c75"
     },
+    "3ccd46cac7f245c6": {
+      "at": "2026-12-09T19:24:24.875003+00:00",
+      "costUsd": 0.0487,
+      "model": "openai-api:gpt-6.1-terra",
+      "reason": "quality: 「サイソクの見方」の章が無い・足りない（自動で足しても事実確認で残らなかった）: 「サイソクの見方」の章に読者の判断の目安が無い（「〜ならA、〜ならB」の形で、確かめる・申し込む・待つ・見送るを書く）",
+      "skipped": true,
+      "url": "http://www.mlit.go.jp/report/press/mizukokudo13_hh_000776.html"
+    },
     "3cd974f7b1e48a65": {
       "at": "2026-11-25T23:56:39.889766+00:00",
       "costUsd": 0.0013,
@@ -16680,6 +16677,12 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://www.together.ai/blog/step-5-api"
+    },
+    "4fd2cc89ad01d2aa": {
+      "at": "2026-12-09T19:27:14.243312+00:00",
+      "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx"
     },
     "4ff92383a2db3e27": {
       "at": "2026-12-04T07:04:17.212488+00:00",
@@ -19948,6 +19951,14 @@
       "skipped": true,
       "url": "https://www.mext.go.jp/b_menu/daijin/detail/mext_00757.html"
     },
+    "7a047857a3c1dc77": {
+      "at": "2026-12-09T19:24:36.032451+00:00",
+      "costUsd": 0.0348,
+      "model": "openai-api:gpt-6.1-terra",
+      "reason": "食物網に関する既存研究の解説が中心で、新たな調査結果や働く人・家計に直結する経済情報は扱っていません。",
+      "skipped": true,
+      "url": "https://www.nli-research.co.jp/topics_detail1/id=87533?site=nli"
+    },
     "7a06834cd28ce19f": {
       "at": "2026-12-02T16:59:07.281649+00:00",
       "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
@@ -20136,7 +20147,7 @@
       "url": "https://www.meiji.co.jp/corporate/pressrelease/2026/11_12/index.html?link=rss"
     },
     "7d191edf9138eefd": {
-      "at": "2026-12-09T19:03:51.044884+00:00",
+      "at": "2026-12-09T19:27:14.215896+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
       "skipped": true,
       "url": "https://www.suntory.co.jp/news/article/2026/sp0123.html?rss=0000000029"
@@ -20405,7 +20416,7 @@
       "url": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/"
     },
     "809fd9b748e7cec8": {
-      "at": "2026-12-09T19:03:51.046709+00:00",
+      "at": "2026-12-09T19:27:14.219357+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
       "skipped": true,
       "url": "https://www.suntory.co.jp/news/article/2026/sp0124.html?rss=0000000029"
@@ -28045,7 +28056,7 @@
       "url": "https://openai.com/business/customer-stories/smart-biz-it-dots"
     },
     "e1ec41816f94b777": {
-      "at": "2026-12-09T19:05:52.021395+00:00",
+      "at": "2026-12-09T19:27:14.222723+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
       "skipped": true,
       "url": "https://jr-central.co.jp/news/release/nws000001_00674.html"
@@ -29534,6 +29545,12 @@
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120412"
     },
+    "f734711d6f0f256e": {
+      "at": "2026-12-09T19:27:14.251282+00:00",
+      "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://www.zoom.com/en/blog/ai-note-taking-use-cases/"
+    },
     "f73845313c3a102f": {
       "at": "2026-11-30T03:04:20.023504+00:00",
       "costUsd": 0.0129,
@@ -30056,6 +30073,14 @@
       "slug": "plus-aumellow-shampoo-recall",
       "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036243"
     },
+    "fc0e858ceca4f776": {
+      "at": "2026-12-09T19:27:13.684687+00:00",
+      "costUsd": 0.0187,
+      "model": "openai-api:gpt-6-luna",
+      "reason": "quality: 記事の基準に足りない（自動で手直ししても残った）: 5.読者がすること（何を・どこで・期限）（することは書いてあるが、どこで（窓口・ページ）・いつまでが無い）",
+      "skipped": true,
+      "url": "https://www.jma.go.jp/jma/press/2612/09a/20261209_wind.html"
+    },
     "fc311cbd05ae60b5": {
       "at": "2026-12-08T04:43:15.305477+00:00",
       "costUsd": 0.0166,
@@ -30504,143 +30529,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-08T19:48:26.948485+00:00",
-      "attempt": 1,
-      "id": "5b39c967ddf3ccc2",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 111.9,
-        "avg_sentence": 62.7,
-        "long_share": 0.6,
-        "max_paragraph": 215,
-        "paragraphs": 14,
-        "sentences": 25
-      },
-      "score": 100,
-      "source": "tokyo-metro",
-      "title": "〈冬の住まいに関する意識調査を実施〉持ち家に住む都民の約半数が「暖房であたためるだけでは限界」と回答 7割超が冬の電気代に負担感 暖房だけに頼らない、冬の住まい",
-      "warnings": [
-        "見出しが54字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（WHO）",
-        "読みやすさ: 文が長い（1文の平均 62.7字・60字超の文が 60% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-08T19:49:05.086535+00:00",
-      "attempt": 0,
-      "id": "5b39c967ddf3ccc2",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「多くの都民が冬の寒さや電気代に負担を感じている」→調査対象は都内の戸建て・分譲集合住宅に住む20～70代の男女1,200人であり、都民全体の実態と読める表現は広げすぎです。; 「費用の壁によって断熱リフォームに踏み出せていません」→費用を理由に挙げたのは、断熱"
-      ],
-      "readability": {
-        "avg_paragraph": 111.9,
-        "avg_sentence": 62.7,
-        "long_share": 0.6,
-        "max_paragraph": 215,
-        "paragraphs": 14,
-        "sentences": 25
-      },
-      "score": 100,
-      "source": "tokyo-metro",
-      "title": "〈冬の住まいに関する意識調査を実施〉持ち家に住む都民の約半数が「暖房であたためるだけでは限界」と回答 7割超が冬の電気代に負担感 暖房だけに頼らない、冬の住まい",
-      "warnings": [
-        "見出しが54字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（WHO）",
-        "読みやすさ: 文が長い（1文の平均 62.7字・60字超の文が 60% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-08T19:49:51.544313+00:00",
-      "attempt": 1,
-      "id": "1ca1d7dbebb400e3",
-      "kind": "ai",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "題名で料金・価格を約束しているのに、本文に金額（円・ドル・無料など）が無い。元記事の金額を書くか、題名から料金の話を外す"
-      ],
-      "readability": {
-        "avg_paragraph": 244.9,
-        "avg_sentence": 90.2,
-        "long_share": 0.947,
-        "max_paragraph": 351,
-        "paragraphs": 7,
-        "sentences": 19
-      },
-      "score": null,
-      "source": "aws-japan-blog",
-      "title": "AWS 上の Smartsheet MCP で AI エージェントにワークフローのコンテキストを提供する",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（MCP・IDE・REST）",
-        "読みやすさ: 文が長い（1文の平均 90.2字・60字超の文が 95% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 244.9字・最長 351字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-08T19:51:15.531560+00:00",
-      "attempt": 1,
-      "id": "41dc9bd4f1f8d260",
-      "kind": "ai",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "題名で使い方・手順を約束しているのに、本文に手順（番号つきの手順や「使い方」の章）が無い。手順を書くか、題名から外す"
-      ],
-      "readability": {
-        "avg_paragraph": 106.0,
-        "avg_sentence": 61.8,
-        "long_share": 0.375,
-        "max_paragraph": 222,
-        "paragraphs": 14,
-        "sentences": 24
-      },
-      "score": null,
-      "source": "google-cloud-blog-ja",
-      "title": "Ray-Kubernetes のオブザーバビリティ: Ray on GKE の包括的なログ、イベント、TPU トレース",
-      "warnings": [
-        "見出しが53字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（GKE・XID・TPU）",
-        "読みやすさ: 文が長い（1文の平均 61.8字・60字超の文が 38% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-08T19:52:42.002192+00:00",
-      "attempt": 1,
-      "id": "2d6ae32470601999",
-      "kind": "ai",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「価格=プランによる」→ 元記事はこの機能の価格やプラン別の提供条件を示しておらず、価格情報を補っています。",
-        "「クエリのたびに元のデータソースへ直接権限を確認」→ リアルタイム確認は対応するデータソースに限られ、全データソースで実施されるように読める説明は範囲を広げています。",
-        "「同期のタイムラグによって…問題を解消できます」→ Amazon S3では権限変更が次回同期で反映されるため、同期のタイムラグが解消されるとは限りません。",
-        "「その変更がすぐにAIの回答に反映」→ 対応データソースに限る条件がなく、S3では次回同期まで反映されないという元記事の訳注と矛盾します。",
-        "「判定: 提供状況=available」→ 対応するデータソースに限られる条件を示さず、機能全般が利用可能であるかのように断定しています。"
-      ],
-      "readability": {
-        "avg_paragraph": 180.3,
-        "avg_sentence": 90.2,
-        "long_share": 0.833,
-        "max_paragraph": 280,
-        "paragraphs": 9,
-        "sentences": 18
-      },
-      "score": 68,
-      "source": "aws-japan-blog",
-      "title": "AWS Quick と Amazon Bedrock で RAG のアクセス制御を再考する",
-      "warnings": [
-        "見出しが47字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（RAG・ACL・LLM）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-08T19:54:05.796511+00:00",
@@ -38080,6 +37968,125 @@
         "読みやすさ: 文が長い（1文の平均 64.3字・60字超の文が 48% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 246.7字・最長 352字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
       ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-09T19:24:09.186674+00:00",
+      "attempt": 1,
+      "id": "3ccd46cac7f245c6",
+      "kind": "broad",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 138.2,
+        "avg_sentence": 48.8,
+        "long_share": 0.265,
+        "max_paragraph": 262,
+        "paragraphs": 12,
+        "sentences": 34
+      },
+      "score": 97,
+      "source": "mlit-press",
+      "title": "汚水処理について施設の最適化と広域連携の推進に向け検討を行います～関係４省による、持続可能な汚水処理に向けた取組のさらなる推進～",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（TKP）",
+        "読みやすさ: 文が長い（1文の平均 48.8字・60字超の文が 26% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 138.2字・最長 262字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-09T19:24:24.874619+00:00",
+      "attempt": 0,
+      "id": "3ccd46cac7f245c6",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 98.8,
+        "avg_sentence": 38.2,
+        "long_share": 0.045,
+        "max_paragraph": 148,
+        "paragraphs": 17,
+        "sentences": 44
+      },
+      "score": 98,
+      "source": "mlit-press",
+      "title": "汚水処理について施設の最適化と広域連携の推進に向け検討を行います～関係４省による、持続可能な汚水処理に向けた取組のさらなる推進～",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（TKP）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-09T19:26:31.196348+00:00",
+      "attempt": 1,
+      "id": "fc0e858ceca4f776",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [
+        "タイトル「気象庁5地点の過去データは修正済み」→ 元記事が修正完了を示しているのは誤りがあった期間の観測値であり、5地点の過去データ全般が修正済みと読める表現は範囲を広げています。",
+        "かんたん版「宇都宮：2026年10月20日20時～」→ 元記事の開始時刻は20時10分で、10分のずれがあります。"
+      ],
+      "readability": {
+        "avg_paragraph": 150.4,
+        "avg_sentence": 45.1,
+        "long_share": 0.133,
+        "max_paragraph": 238,
+        "paragraphs": 9,
+        "sentences": 30
+      },
+      "score": 84,
+      "source": "jma-press",
+      "title": "一部気象台における風向風速計の方位ずれについて",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 45.1字・60字超の文が 13% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 150.4字・最長 238字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-09T19:26:51.814067+00:00",
+      "attempt": 1,
+      "id": "fc0e858ceca4f776",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 150.4,
+        "avg_sentence": 45.1,
+        "long_share": 0.133,
+        "max_paragraph": 238,
+        "paragraphs": 9,
+        "sentences": 30
+      },
+      "score": 100,
+      "source": "jma-press",
+      "title": "一部気象台における風向風速計の方位ずれについて",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 45.1字・60字超の文が 13% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 150.4字・最長 238字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-09T19:27:13.681532+00:00",
+      "attempt": 0,
+      "id": "fc0e858ceca4f776",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 63.6,
+        "avg_sentence": 33.3,
+        "long_share": 0.0,
+        "max_paragraph": 89,
+        "paragraphs": 22,
+        "sentences": 42
+      },
+      "score": 100,
+      "source": "jma-press",
+      "title": "一部気象台における風向風速計の方位ずれについて"
     }
   ],
   "short_text_retry": {},
