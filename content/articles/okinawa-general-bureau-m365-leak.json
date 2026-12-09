@@ -79,9 +79,9 @@
     }
   ],
   "todayActions": [
-    "令和6年6月〜令和8年7月に沖縄総合事務局の職員とメールをしたか、履歴を確かめる",
-    "私的なアドレスや住所を伝えた覚えがあれば、不審な電話・メールの送り主を確かめてから対応する",
-    "不安なときは情報システム管理課（098-866-0050）に問い合わせる"
+    "対象期間に職員とメールした覚えがあり、対象か不安なら窓口に確認する",
+    "漏えいをうたうメールやSMSが来ても、本文のリンクからログインしない",
+    "不審なメールやSMSを届きにくくする設定を携帯電話会社の機能で確認する"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -142,5 +142,103 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/okinawa-general-bureau-m365-leak-figure-bc2f61fb.jpg"
-  }
+  },
+  "officialDesk": [
+    {
+      "name": "内閣府 沖縄総合事務局総務部情報システム管理課",
+      "url": "https://www.ogb.go.jp/-/media/Files/OGB/Soumu/sintyaku/R81127.pdf",
+      "source": "https://www.ogb.go.jp/-/media/Files/OGB/Soumu/sintyaku/R81127.pdf",
+      "phone": "098-866-0050"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "対象期間に職員とメールした覚えがあり、対象か不安なら窓口に確認する",
+      "source": "https://www.ogb.go.jp/-/media/Files/OGB/Soumu/sintyaku/R81127.pdf",
+      "steps": [
+        "令和6年6月から令和8年7月までのメールを確認する",
+        "不安な点を情報システム管理課に問い合わせる"
+      ],
+      "url": "https://www.ogb.go.jp/-/media/Files/OGB/Soumu/sintyaku/R81127.pdf"
+    },
+    {
+      "action": "漏えいをうたうメールやSMSが来ても、本文のリンクからログインしない",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "steps": [
+        "メールやSMS内のリンクを安易にクリックしない",
+        "公式サイトや公式アプリから確認する"
+      ],
+      "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html"
+    },
+    {
+      "action": "不審なメールやSMSを届きにくくする設定を携帯電話会社の機能で確認する",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "steps": [
+        "携帯電話会社などが提供する迷惑メッセージブロック機能を確認する",
+        "利用できる設定を活用する"
+      ],
+      "url": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html"
+    }
+  ],
+  "cause": {
+    "text": "沖縄総合事務局がクラウド上で利用するM365の認証情報が第三者に不正利用され、メールボックスに不正アクセスされたことが原因と発表されています。",
+    "status": "stated",
+    "source": "https://www.ogb.go.jp/-/media/Files/OGB/Soumu/sintyaku/R81127.pdf"
+  },
+  "worries": [
+    {
+      "q": "クレジットカード情報まで漏れたのでしょうか？",
+      "a": "沖縄総合事務局は、漏えいしたおそれのある個人情報にクレジットカード情報等は含まれていないと発表しています。",
+      "source": "https://www.ogb.go.jp/-/media/Files/OGB/Soumu/sintyaku/R81127.pdf",
+      "action": "今回の公表内容を確認し、今回の件を装ってカード情報を求める連絡には応じないでください。",
+      "actionSource": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "actionGeneral": true
+    },
+    {
+      "q": "漏えいによる具体的な被害はもう出ているのでしょうか？",
+      "a": "公表時点で、本件に伴う具体的な被害等は確認されていないとしています。",
+      "source": "https://www.ogb.go.jp/-/media/Files/OGB/Soumu/sintyaku/R81127.pdf",
+      "action": "不審な電話やメールを受けたら、内容を確認する前にリンクを開いたり情報を入力したりしないでください。",
+      "actionSource": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "actionGeneral": true
+    },
+    {
+      "q": "自分の私用メールアドレスや住所も含まれていますか？",
+      "a": "勤務先以外のメールアドレスは193件、住所は31件が含まれていました。個人ごとの該当状況は公表資料からは分からず、連絡先を確認できる人には本人通知を順次行うとしています。",
+      "source": "https://www.ogb.go.jp/-/media/Files/OGB/Soumu/sintyaku/R81127.pdf",
+      "action": "対象期間に職員とメールした覚えがあり不安なら、情報システム管理課に問い合わせてください。"
+    },
+    {
+      "q": "今回の件を名乗るメールが本物か見分けられますか？",
+      "a": "警察庁は、メールの送信元名称や送信元メールアドレスは偽装が容易で、それだけで真偽を判断するのは困難と説明しています。官公庁を名乗るメールの手口も確認されています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "メールやSMSのリンクを開かず、公式サイトや公式アプリから確認してください。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "通知が来るまで待つか、問い合わせるか？",
+      "situation": "対象期間にメールした覚えがあり、対象か不安",
+      "recommend": "不安があれば窓口に確認する",
+      "reason": "連絡先を確認できる人には本人通知を順次行うとしています。一方、連絡先を確認できず個別通知が難しい人もいるため、通知がないことだけで対象外とは判断できません。",
+      "source": "https://www.ogb.go.jp/-/media/Files/OGB/Soumu/sintyaku/R81127.pdf"
+    },
+    {
+      "question": "不審なメールのリンクを開くべき？",
+      "situation": "漏えいや不正アクセスをうたう連絡が届いた",
+      "recommend": "リンクを開かず公式サイトから確認する",
+      "reason": "警察庁は、メールやSMS内のリンクは偽装されることがあり、見た目で真偽を判断するのは困難と説明しています。公式サイトや公式アプリから確認する方法が示されています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "general": true
+    }
+  ],
+  "depthHeadings": {
+    "cause": "M365の認証情報が不正利用された",
+    "steps": "対象確認と不審な連絡への備え",
+    "desk": "対象か不安なら情報システム管理課へ",
+    "worries": "カード情報や被害は大丈夫？",
+    "guide": "通知を待つか、問い合わせるか"
+  },
+  "depthAt": "2026-12-09T05:19:33+00:00"
 }

@@ -7389,7 +7389,9 @@
       "url": "https://www.maff.go.jp/j/press/syouan/douei/261207.html"
     }
   },
-  "major_tries": {},
+  "major_tries": {
+    "9947a9156dcda336": 1
+  },
   "pi_reopened": {
     "008cffab8f0b2955": "2026-12-08T21:21:12.505110+00:00",
     "13ad60ec3d704231": "2026-12-08T22:13:01.262733+00:00",
@@ -22261,20 +22263,6 @@
       "skipped": true,
       "url": "https://www.cfa.go.jp/councils/hoshokin-yuseishujutsu/2b888b82"
     },
-    "a1f8ddbd4e36c659": {
-      "at": "2026-11-25T05:03:10.252338+00:00",
-      "costUsd": 0.0066,
-      "intent": "breaking",
-      "kind": "trend",
-      "mix": "",
-      "model": "gemini-3.5-flash-lite",
-      "score": 97,
-      "section": "tech-gadget",
-      "slug": "docomo-home-5g-hr03-release",
-      "trendKeyword": "home 5g",
-      "trendLane": true,
-      "url": "https://www.docomo.ne.jp/info/news_release/2026/11/25_00.html"
-    },
     "a1fc37d73207c589": {
       "at": "2026-12-04T21:17:42.296404+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -24563,12 +24551,6 @@
       "skipped": true,
       "url": "https://www.nintendo.com/jp/topics/article/06e0adde-4d46-498d-b155-ff5b0f97a869"
     },
-    "c1bbfcfe25eac10a3b30d9b514e8c7594de52cdf": {
-      "at": "2026-11-25T05:03:10.252520+00:00",
-      "reason": "trend: 公式の発表で記事にした（docomo-home-5g-hr03-release）",
-      "skipped": true,
-      "url": "https://news.yahoo.co.jp/articles/2dd61da2940b040aa16f13beeaa8e2fa81abcd76"
-    },
     "c1eaac01d09c939a2f765c191de9a88521c781d3": {
       "at": "2026-11-27T00:10:14.072807+00:00",
       "reason": "trend: 重複: 同じ言葉の記事がある（keisei-fare-increase-application-mlit）",
@@ -25087,6 +25069,21 @@
       "reason": "trend: 公式の発表で記事にした（daisen-ushizawa-water-facility-issue）",
       "skipped": true,
       "url": "https://news.yahoo.co.jp/pickup/6604227"
+    },
+    "c81078c72a43b878": {
+      "at": "2026-12-09T05:18:41.597221+00:00",
+      "axisPass": true,
+      "costUsd": 0.0082,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 98,
+      "section": "lifestyle",
+      "slug": "kobebussan-aigamo-pastrami-recall",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036259"
     },
     "c82a96138b8860f5": {
       "at": "2026-11-30T09:17:18.570732+00:00",
@@ -29741,77 +29738,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-07T07:26:46.389244+00:00",
-      "attempt": 0,
-      "id": "4828f9417f473914",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 81.0,
-        "avg_sentence": 39.7,
-        "long_share": 0.041,
-        "max_paragraph": 115,
-        "paragraphs": 24,
-        "sentences": 49
-      },
-      "score": 96,
-      "source": "nli-research",
-      "title": "今年の源泉徴収票の確認ポイント――高市総理が言及した「３万円から６万円の所得税負担の軽減」とは？",
-      "warnings": [
-        "同じ数字が多い（「3万円」が5回）",
-        "同じ数字のくり返し（「6万円」が8回）。本文では2〜3回までにする"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-07T07:27:57.739883+00:00",
-      "attempt": 1,
-      "id": "1856285fa9f585ab",
-      "kind": "broad",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 76.8,
-        "avg_sentence": 43.0,
-        "long_share": 0.16,
-        "max_paragraph": 133,
-        "paragraphs": 14,
-        "sentences": 25
-      },
-      "score": 100,
-      "source": "tsr",
-      "title": "2027年“未”年設立の法人 27万8,318社 上場企業は333社、100年超の老舗は372社"
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-07T07:41:33.917258+00:00",
-      "attempt": 1,
-      "id": "e390fed85df7658a",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "サイソクが自分で試したように読める書き方がある（「筆者」）。サイソクは試していない。元記事の書き手が試した結果なら「〇〇（媒体名）の記者が試したところ」と誰が試したかを書く"
-      ],
-      "readability": {
-        "avg_paragraph": 148.5,
-        "avg_sentence": 52.7,
-        "long_share": 0.323,
-        "max_paragraph": 244,
-        "paragraphs": 11,
-        "sentences": 31
-      },
-      "score": null,
-      "source": "nli-research",
-      "title": "基礎研ＲＥＰＯＲＴ（冊子版）12月号[vol.357]",
-      "warnings": [
-        "見出しの書き方: 「〜とは？〜を解説」の決まり文句（「を解説」）。読む人が得る答え（対処法・期限・金額）を書く",
-        "初めて出たところで言い換えていない略語（REPORT・NISA・GREEN）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-07T07:43:41.129488+00:00",
@@ -37327,6 +37253,81 @@
       "title": "沖 縄 総 合 事 務局",
       "warnings": [
         "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-09T05:16:24.341421+00:00",
+      "attempt": 1,
+      "id": "9947a9156dcda336",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "元記事・確認済みの資料に無い画面の手順・メニュー名・ボタン名がある（「ホームページの検索画面」）。資料にある道順だけを書くか、「公式ヘルプの手順を確認してください」と書く"
+      ],
+      "readability": {
+        "avg_paragraph": 74.5,
+        "avg_sentence": 40.6,
+        "long_share": 0.091,
+        "max_paragraph": 111,
+        "paragraphs": 18,
+        "sentences": 33
+      },
+      "score": null,
+      "source": "mlit-press",
+      "title": "リコールの届出について（キャタピラー 924K 他）",
+      "warnings": [
+        "見出しが47字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（CAT・GLKNP・GCKNP）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-09T05:17:53.410968+00:00",
+      "attempt": 1,
+      "id": "c81078c72a43b878",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「沖縄県 | 西日本と同じ区分」→ 元記事は沖縄県に対応する賞味期限を明記しておらず、西日本と同じとする条件を追加しています。",
+        "「合鴨肉を味付けして加熱した冷凍の加工食品」→ 味付けや加熱について元記事に記載がなく、製品の説明を補っています。"
+      ],
+      "readability": {
+        "avg_paragraph": 66.5,
+        "avg_sentence": 33.2,
+        "long_share": 0.077,
+        "max_paragraph": 114,
+        "paragraphs": 13,
+        "sentences": 26
+      },
+      "score": 78,
+      "source": "caa-recall",
+      "title": "神戸物産「合鴨パストラミ」のリコール（返金／回収）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（EC・JAN）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-09T05:18:33.655253+00:00",
+      "attempt": 1,
+      "id": "c81078c72a43b878",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 66.8,
+        "avg_sentence": 33.4,
+        "long_share": 0.077,
+        "max_paragraph": 114,
+        "paragraphs": 13,
+        "sentences": 26
+      },
+      "score": 98,
+      "source": "caa-recall",
+      "title": "神戸物産「合鴨パストラミ」のリコール（返金／回収）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（EC・JAN）"
       ]
     }
   ],
