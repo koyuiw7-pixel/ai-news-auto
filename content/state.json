@@ -13677,6 +13677,21 @@
       "skipped": true,
       "url": "https://cloud.google.com/blog/ja/products/maps-platform/gmp-roadshow-2026-q4/"
     },
+    "2386f4ca12c358fc": {
+      "at": "2026-12-10T08:05:29.387557+00:00",
+      "axisPass": true,
+      "costUsd": 0.002,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 96,
+      "section": "public",
+      "slug": "zozo-karte-second-report-1524",
+      "url": "https://corp.zozo.com/information/20261209-08200122/"
+    },
     "23b3b27c4c557011": {
       "at": "2026-12-06T07:47:17.484718+00:00",
       "reason": "dedupe: 見出しが類似（0.71）: M＆A関連ニュース｜dメニューニュース（NTTドコモ）",
@@ -17478,6 +17493,21 @@
       "reason": "quality: 「サイソクの見方」の章が無い・足りない（自動で足しても事実確認で残らなかった）: 「サイソクの見方」の章に読者の判断の目安が無い（「〜ならA、〜ならB」の形で、確かめる・申し込む・待つ・見送るを書く）",
       "skipped": true,
       "url": "https://www.caa.go.jp/notice/entry/048395/"
+    },
+    "540ca08ac248c414": {
+      "at": "2026-12-10T08:07:08.754045+00:00",
+      "axisPass": true,
+      "costUsd": 0.009,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 89,
+      "section": "public",
+      "slug": "afb-unauthorized-access-data-leak",
+      "url": "https://www.for-it.co.jp/pressroom/news/20261210/"
     },
     "54257e88cbc0c8a4": {
       "at": "2026-12-06T17:23:19.522728+00:00",
@@ -31426,86 +31456,6 @@
   "quality_log": [
     {
       "accepted": false,
-      "at": "2026-12-09T04:44:46.440327+00:00",
-      "attempt": 1,
-      "id": "e2a73818e58a8969",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「TeamCity 2024.03以降のバージョンでは、利用可能なセキュリティパッチを自動でダウンロードし、管理者に通知する機能」→ 通知は通知設定が有効な場合であり、無条件に管理者へ通知されるように読めます。",
-        "「公式ヘルプの手順を確認してください（JPCERT/CCの案内）」→ リンク先はJPCERT/CCのWeekly Reportで、元記事では開発者が提供する情報を参照するよう案内しており、公式ヘルプの手順が載っているとは確認できません。"
-      ],
-      "readability": {
-        "avg_paragraph": 125.0,
-        "avg_sentence": 72.9,
-        "long_share": 0.833,
-        "max_paragraph": 183,
-        "paragraphs": 7,
-        "sentences": 12
-      },
-      "score": 92,
-      "source": "jpcert",
-      "title": "Weekly Report: JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性",
-      "warnings": [
-        "見出しが51字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（JPCERT・CC）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-09T04:45:01.405922+00:00",
-      "attempt": 1,
-      "id": "e2a73818e58a8969",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 127.4,
-        "avg_sentence": 74.3,
-        "long_share": 0.833,
-        "max_paragraph": 192,
-        "paragraphs": 7,
-        "sentences": 12
-      },
-      "score": 98,
-      "source": "jpcert",
-      "title": "Weekly Report: JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性",
-      "warnings": [
-        "見出しが51字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（JPCERT・CC）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-09T04:45:21.954808+00:00",
-      "attempt": 0,
-      "id": "e2a73818e58a8969",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「TeamCity 2024.03以降のバージョンでは、利用可能なセキュリティパッチを自動でダウンロードします」→自動ダウンロードは設定で選択する機能であり、全環境で自動実行されるように読める点が不正確です。"
-      ],
-      "readability": {
-        "avg_paragraph": 127.4,
-        "avg_sentence": 74.3,
-        "long_share": 0.833,
-        "max_paragraph": 192,
-        "paragraphs": 7,
-        "sentences": 12
-      },
-      "score": 98,
-      "source": "jpcert",
-      "title": "Weekly Report: JetBrains TeamCity（オンプレミス版）に認証回避の脆弱性",
-      "warnings": [
-        "見出しが51字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（JPCERT・CC）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": false,
       "at": "2026-12-09T04:58:54.291427+00:00",
       "attempt": 1,
       "id": "74e793b507231607",
@@ -38987,6 +38937,83 @@
         "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
         "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
         "本文が見出しで始まっている（最初の段落は見出しなしで、だれに関係するか・関係しない人はどうかを書く）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-10T08:05:19.365503+00:00",
+      "attempt": 1,
+      "id": "2386f4ca12c358fc",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 88.1,
+        "avg_sentence": 38.6,
+        "long_share": 0.062,
+        "max_paragraph": 185,
+        "paragraphs": 14,
+        "sentences": 32
+      },
+      "score": 96,
+      "source": "fast",
+      "title": "当社利用の外部サービス「KARTE」への不正アクセスについて（第二報） - 株式会社ZOZO",
+      "warnings": [
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（WEAR・KARTE・SMS）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-10T08:06:11.380956+00:00",
+      "attempt": 1,
+      "id": "540ca08ac248c414",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「afbを使っていない人には何も変わりません」→元記事はサービス非利用者への影響に触れておらず、影響がないと断定する根拠がありません。",
+        "「本人確認に使われやすい情報の組み合わせ」→氏名や住所などが漏洩の可能性のある情報に含まれることは確認できますが、それらが本人確認に使われやすいという説明は元記事にありません。"
+      ],
+      "readability": {
+        "avg_paragraph": 101.2,
+        "avg_sentence": 42.5,
+        "long_share": 0.226,
+        "max_paragraph": 201,
+        "paragraphs": 13,
+        "sentences": 31
+      },
+      "score": 93,
+      "source": "fast",
+      "title": "不正アクセスによる個人情報等の漏洩に関するお詫びとご報告",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 42.5字・60字超の文が 23% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-10T08:07:00.171106+00:00",
+      "attempt": 1,
+      "id": "540ca08ac248c414",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [
+        "「afbは、広告を出す企業と、広告を載せる個人や事業者をつなぎます」→元記事はafbをアフィリエイトサービスと説明するのみで、サービスの仕組みや利用者の範囲までは示していません。",
+        "「クライアントの担当者は、登録情報の変更やログインの履歴に不審な点がないか確かめる」→元記事は身に覚えのないログインや登録情報の変更があれば連絡するよう案内していますが、ログイン履歴を確認できることは示していません。",
+        "「パスワードより先に使い回しを洗い出す」→フォーイットはafbのパスワードを速やかに変更するよう求めており、変更より先に使い回しを調べるという優先順位は発表にありません。"
+      ],
+      "readability": {
+        "avg_paragraph": 94.5,
+        "avg_sentence": 42.3,
+        "long_share": 0.241,
+        "max_paragraph": 201,
+        "paragraphs": 13,
+        "sentences": 29
+      },
+      "score": 89,
+      "source": "fast",
+      "title": "不正アクセスによる個人情報等の漏洩に関するお詫びとご報告",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 42.3字・60字超の文が 24% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
