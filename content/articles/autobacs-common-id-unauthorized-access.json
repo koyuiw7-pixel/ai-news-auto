@@ -82,9 +82,9 @@
     }
   ],
   "todayActions": [
-    "パスワード再設定のメールやSMSに心当たりがなければ、URLを開かず削除する",
-    "不安なときは、お客様特設窓口0120-992-207（平日9:00〜17:30、12月28日まで土日祝も受付）に電話する",
-    "オートバックスを名乗ってパスワードやカード番号を尋ねる電話・メールは、応じずに切る"
+    "心当たりのないパスワード再設定メールやSMSは、開かず返信せず削除する",
+    "オートバックスを名乗る連絡で、パスワードやカード番号を尋ねられても伝えない",
+    "不安が残る場合は、お客様特設窓口に受付時間内に電話する"
   ],
   "relatedSlugs": [
     "autobacs-autostyle-data-leak"
@@ -161,5 +161,77 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/autobacs-common-id-unauthorized-access-figure-ab03106b.jpg"
-  }
+  },
+  "officialDesk": [
+    {
+      "name": "オートバックス お客様特設窓口",
+      "url": "https://www.autobacs.co.jp/ja/information/info-20261210.html",
+      "source": "https://www.autobacs.co.jp/ja/information/info-20261210.html",
+      "phone": "0120-992-207",
+      "hours": "平日 9:00～17:30（土曜・日曜・祝日・休業日も2026年12月28日までは上記時間）",
+      "note": "電話がつながりにくい場合や、メールでの回答に日数がかかる場合があります。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "心当たりのないパスワード再設定メールやSMSは、開かず返信せず削除する",
+      "source": "https://www.autobacs.co.jp/ja/information/info-20261210.html",
+      "steps": [
+        "再設定の通知メールやSMSを確認する",
+        "心当たりがなければ本文中のURLにアクセスしない",
+        "返信せずに通知を削除する"
+      ],
+      "url": "https://www.autobacs.co.jp/ja/information/info-20261210.html"
+    },
+    {
+      "action": "オートバックスを名乗る連絡で、パスワードやカード番号を尋ねられても伝えない",
+      "source": "https://www.autobacs.co.jp/ja/information/info-20261210.html",
+      "steps": [
+        "メール・SMS・電話での問い合わせ内容を確認する",
+        "パスワードやクレジットカード番号を尋ねられても答えない"
+      ],
+      "url": "https://www.autobacs.co.jp/ja/information/info-20261210.html"
+    },
+    {
+      "action": "不安が残る場合は、お客様特設窓口に受付時間内に電話する",
+      "source": "https://www.autobacs.co.jp/ja/information/info-20261210.html",
+      "steps": [
+        "電話番号0120-992-207に電話する",
+        "平日9:00～17:30に問い合わせる"
+      ],
+      "url": "https://www.autobacs.co.jp/ja/information/info-20261210.html"
+    }
+  ],
+  "cause": {
+    "text": "2026年11月29日、共通オートバックスIDログインサイトのパスワード再設定機能に、第三者による不正な連続アクセスが確認されました。第三者が機能を悪用し、再設定方法を「電話番号（SMS）」にしていた一部会員の登録電話番号を閲覧した可能性があります。",
+    "status": "stated",
+    "source": "https://www.autobacs.co.jp/ja/information/info-20261210.html"
+  },
+  "worries": [
+    {
+      "q": "パスワードを勝手に変えられたり、ログインされたりした？",
+      "a": "発表時点で、パスワードの不正変更やアカウントへの不正ログインは確認されていないとしています。",
+      "source": "https://www.autobacs.co.jp/ja/information/info-20261210.html",
+      "action": "不正ログインが心配な場合は、お客様特設窓口に電話して案内を確認してください。"
+    },
+    {
+      "q": "電話番号以外の個人情報やカード情報も見られた？",
+      "a": "閲覧された可能性がある情報は登録電話番号です。氏名、住所、メールアドレス、クレジットカード情報、パスワードなど、その他の情報が閲覧・流出した事実はないと発表されています。",
+      "source": "https://www.autobacs.co.jp/ja/information/info-20261210.html",
+      "action": "気になる情報がある場合は、お客様特設窓口に電話して案内を確認してください。"
+    },
+    {
+      "q": "この件に便乗した不審な連絡が来ることはある？",
+      "a": "本件に便乗した不審なメール、SMS、電話が行われる可能性があるとしています。オートバックスはメールや電話でパスワードやクレジットカード番号等を尋ねないと説明しています。",
+      "source": "https://www.autobacs.co.jp/ja/information/info-20261210.html",
+      "action": "不審な連絡には応じず、再設定の通知に心当たりがなければURLを開かず削除してください。"
+    }
+  ],
+  "depthHeadings": {
+    "cause": "不正アクセスは再設定機能への連続アクセスから",
+    "steps": "知らない通知と不審な連絡への対応",
+    "desk": "不安なときの問い合わせ先",
+    "worries": "電話番号やアカウントは大丈夫？"
+  },
+  "depthAt": "2026-12-10T06:45:04+00:00"
 }
