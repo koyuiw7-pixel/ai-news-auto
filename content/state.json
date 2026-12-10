@@ -3489,7 +3489,7 @@
     "7693df62cde8217e48badc4d9be6c3416330c9e8": 2,
     "769e12b5ad146bbf57130a4f708ada67578a62d3": 2,
     "76a1868b72bb288d733a3865963dc04da687b899": 2,
-    "76b670eba237180ecc6cbefb9ac5029e94a41743": 1,
+    "76b670eba237180ecc6cbefb9ac5029e94a41743": 2,
     "76bb78fdf9bb5af30b9cd4fc05122464ed667bd8": 2,
     "76bbf5894d02100e2d4538623b1cdb6d6ad21568": 2,
     "76d93ebdcae082700239f894ee1842e13178b6c8": 2,
@@ -5711,6 +5711,7 @@
     "c40df32811c0191e8225ecba1d425b135d0c20ee": 2,
     "c40e2faea6089dfe63d0ea7873cdc570dd87337d": 3,
     "c412c595189d79d791f15e838f803a228fbecd63": 2,
+    "c414e15040cdd294d2364b6ce9c21ca3fc46157b": 1,
     "c417d1aa3f11d3c1229e3ff05ae188a2cc02c5d2": 2,
     "c422d91c60b65fde04871a1877c270397e521573": 2,
     "c4297bbb62794ecd7a0e2d4c8756d1633a760760": 2,
@@ -7607,6 +7608,7 @@
     "171d4446f5453eb9": "2026-12-08T21:21:12.505110+00:00",
     "1cdb8b0ab8873c9f": "2026-12-08T22:13:01.262733+00:00",
     "24bab9de60deb523": "2026-12-07T03:46:51.653771+00:00",
+    "27535e6d1d1baf41": "2026-12-10T01:43:23.094950+00:00",
     "29a9e7fac6861289": "2026-12-09T18:50:57.593001+00:00",
     "2e474f8cfe15e4ba": "2026-12-08T22:13:01.262733+00:00",
     "317d9d7015af4163": "2026-12-07T16:50:56.492758+00:00",
@@ -13721,7 +13723,7 @@
       "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261127-1.html"
     },
     "27535e6d1d1baf41": {
-      "at": "2026-12-10T01:32:20.610226+00:00",
+      "at": "2026-12-10T01:45:38.571350+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
       "skipped": true,
       "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261201-1.html"
@@ -16147,6 +16149,12 @@
       "reason": "quality: タイトル「燃費32km走るスズキの純ガソリン車と…注目モデルの全貌」→元記事の一覧にはレジーナの見出しがありますが、本文ではレジーナや燃費の説明がなく、「全貌」という約束に答えていません。",
       "skipped": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/6cb404f67121c3dbca963cc836db2d3a98d98073ae7a7bb62e3e5b514836af64"
+    },
+    "46f4641ddf9b55fc": {
+      "at": "2026-12-10T01:45:38.654558+00:00",
+      "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://vercel.com/changelog/use-your-ai-gateway-credits-in-factory"
     },
     "4713afdfc196706d": {
       "at": "2026-12-05T00:43:58.899510+00:00",
@@ -25346,6 +25354,13 @@
       "skipped": true,
       "url": "https://www.fsa.go.jp/singi/singi_kinyu/hokenseido_wg/gijiroku/20261030.html"
     },
+    "c1572fd2e02892ab": {
+      "at": "2026-12-10T01:45:29.917437+00:00",
+      "model": "openai-api:gpt-6-luna",
+      "reason": "cap: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://support.microsoft.com/en-us/servicing/os/windows-11/2026/12/kb5135566-windows-11-24h2-25h2-26h2-security-update"
+    },
     "c17d95384c409533": {
       "at": "2026-11-30T18:06:42.198801+00:00",
       "reason": "dedupe: 固有名詞が一致（apple・リプレイ）: apple-music-replay-all-time",
@@ -30750,54 +30765,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-08T21:12:38.823322+00:00",
-      "attempt": 1,
-      "id": "1fd068e145557a32",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 169.1,
-        "avg_sentence": 54.1,
-        "long_share": 0.24,
-        "max_paragraph": 304,
-        "paragraphs": 8,
-        "sentences": 25
-      },
-      "score": 99,
-      "source": "nli-research",
-      "title": "投資部門別売買動向（26年11月）～信託銀行の大幅な買い越しと個人の売り越し～",
-      "warnings": [
-        "見出しが47字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 54.1字・60字超の文が 24% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 169.1字・最長 304字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-08T21:12:56.409597+00:00",
-      "attempt": 0,
-      "id": "1fd068e145557a32",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 103.4,
-        "avg_sentence": 36.3,
-        "long_share": 0.054,
-        "max_paragraph": 160,
-        "paragraphs": 13,
-        "sentences": 37
-      },
-      "score": 100,
-      "source": "nli-research",
-      "title": "投資部門別売買動向（26年11月）～信託銀行の大幅な買い越しと個人の売り越し～",
-      "warnings": [
-        "見出しが47字（目安40字以内）。一覧・カードでは前半だけを出す"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-08T21:13:18.958554+00:00",
@@ -38253,6 +38220,56 @@
       "warnings": [
         "初めて出たところで言い換えていない略語（UNFCCC・COP）",
         "読みやすさ: 文が長い（1文の平均 59.9字・60字超の文が 42% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-10T01:45:05.455076+00:00",
+      "attempt": 1,
+      "id": "c1572fd2e02892ab",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 105.3,
+        "avg_sentence": 50.3,
+        "long_share": 0.273,
+        "max_paragraph": 178,
+        "paragraphs": 21,
+        "sentences": 44
+      },
+      "score": 91,
+      "source": "radar-official",
+      "title": "windows",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（KB・VBS・SQL）",
+        "読みやすさ: 文が長い（1文の平均 50.3字・60字超の文が 27% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-10T01:45:29.896181+00:00",
+      "attempt": 0,
+      "id": "c1572fd2e02892ab",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「公式ヘルプの手順を確認してください（Microsoft公式サポートの26H1更新履歴）」→リンク先はWindows 11 26H1の更新履歴で、Windows Updateの確認手順を示すページではありません。; 「Windows 11は、インターネット接続時"
+      ],
+      "readability": {
+        "avg_paragraph": 105.3,
+        "avg_sentence": 50.3,
+        "long_share": 0.273,
+        "max_paragraph": 178,
+        "paragraphs": 21,
+        "sentences": 44
+      },
+      "score": 91,
+      "source": "radar-official",
+      "title": "windows",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（KB・VBS・SQL）",
+        "読みやすさ: 文が長い（1文の平均 50.3字・60字超の文が 27% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
