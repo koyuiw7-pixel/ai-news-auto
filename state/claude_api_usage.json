@@ -28720,6 +28720,31 @@
           "out": 349,
           "usd": 0.042671
         },
+        "gh-48509757915-1": {
+          "by": {
+            "check|gpt-6-luna": {
+              "n": 3,
+              "usd": 0.004198
+            },
+            "core|gpt-6.1-terra": {
+              "n": 2,
+              "usd": 0.092396
+            },
+            "helper|gpt-6-luna": {
+              "n": 5,
+              "usd": 0.009086
+            }
+          },
+          "cached": 0,
+          "calls": {
+            "check": 3,
+            "core": 2,
+            "helper": 5
+          },
+          "in": 132491,
+          "out": 18550,
+          "usd": 0.10568
+        },
         "gh-48509171084-1": {
           "by": {
             "check|gpt-6-luna": {
@@ -60567,6 +60592,25 @@
         "req": {
           "helper": 1
         }
+      },
+      "gh-48509757915-1": {
+        "by": {
+          "helper|1": {
+            "n": 1,
+            "usd": 0.001129
+          }
+        },
+        "cache_read": 0,
+        "cache_write": 0,
+        "calls": {
+          "helper": 1
+        },
+        "in": 10357,
+        "out": 186,
+        "req": {
+          "helper": 1
+        },
+        "usd": 0.001129
       }
     }
   }
