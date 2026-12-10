@@ -1105,7 +1105,7 @@
     "22ac95235b901ba08da5e82b866b945421929edc": 2,
     "22bffe36ce5253868f9201849b35970194c0aed7": 2,
     "22eb80cde084a4f33772f62a50a8b504241514c6": 2,
-    "22f71c9b3ee401b5eec64d32b04d1e7577d6079e": 1,
+    "22f71c9b3ee401b5eec64d32b04d1e7577d6079e": 2,
     "22fb792cbd212178ac0d99a69f5aa8e1660c2aff": 2,
     "2303274d651bdeb40b6e16f695542e0a4e941de4": 2,
     "2303bfb42b01190818714cc8f549d193b9c6f621": 2,
@@ -5020,7 +5020,7 @@
     "a7c6b042eb51be8ffeffb393eebae98afcff6f41": 2,
     "a7ed39f10503e4113724e64b79ff091add468681": 2,
     "a7ee1a6a6bda0ec1a17dd282f73c66703017fe89": 2,
-    "a7f23c15342c424e7a008e106f2ff1b1c5c114ff": 1,
+    "a7f23c15342c424e7a008e106f2ff1b1c5c114ff": 2,
     "a7ff6eaef158f483db8f851f40eb0ed59bc687a8": 2,
     "a80e07603c333c68eb4a2998c67c0f7f077932df": 2,
     "a813218bb7674eb356207e3a1755ffd0d04751a6": 2,
@@ -7610,6 +7610,14 @@
       "tries": 1,
       "url": "https://www.mhlw.go.jp/stf/newpage_77952.html"
     },
+    "428cecac0fc90513": {
+      "first": "2026-12-10T07:58:57.856309+00:00",
+      "next": "2026-12-10T10:58:57.856309+00:00",
+      "reason": "「グループ全体の体制や新しい役員の詳細が明らか」→ 元記事の確認できる範囲は主要グループ会社の役員人事のお知らせという題名までで、グループ全体の体制が明らかになったとは確認できません。; 「顔ぶれや具体的な異動の内容については…確認できます」→ 提示された元記事には役員一覧や異動内容がなく、具体的な内容が掲載されていることを確認できません。; 「具体的な事業方針や個別の経営目標については、今回のリ",
+      "title": "サントリービバレッジ＆フード株式会社 主要グループ会社 役員人事のお知らせ",
+      "tries": 1,
+      "url": "https://www.suntory.co.jp/softdrink/news/pr/article/2026/SBF1752.html?rss=0000000029"
+    },
     "6ac9fed077206562": {
       "first": "2026-12-10T01:30:49.416151+00:00",
       "next": "2026-12-10T04:30:49.416151+00:00",
@@ -7715,9 +7723,7 @@
       "url": "https://www.maff.go.jp/j/press/syouan/douei/261207.html"
     }
   },
-  "major_tries": {
-    "1007f52f34dfc00b": 1
-  },
+  "major_tries": {},
   "pi_reopened": {
     "008cffab8f0b2955": "2026-12-08T21:21:12.505110+00:00",
     "08479a0194d913a5": "2026-12-10T02:15:06.583446+00:00",
@@ -7732,7 +7738,9 @@
     "317d9d7015af4163": "2026-12-07T16:50:56.492758+00:00",
     "319b6d7402f81f3f": "2026-12-07T11:42:48.995708+00:00",
     "332bf96aa533fe5e": "2026-12-09T18:31:07.713347+00:00",
+    "3a08f559ed364eec": "2026-12-10T07:56:51.437442+00:00",
     "401c68e6609b657a": "2026-12-08T22:31:15.768219+00:00",
+    "4d1f918143b4436a": "2026-12-10T07:56:51.437442+00:00",
     "55c50c40f36ca0e6": "2026-12-07T06:51:11.337847+00:00",
     "5b60fa38fa013d5f": "2026-12-07T08:30:51.950728+00:00",
     "6ed1bc504c7c505c": "2026-12-08T01:48:47.632190+00:00",
@@ -12260,6 +12268,21 @@
       "skipped": true,
       "url": "https://blog.playstation.com/2026/12/03/playstation-partner-awards-2026-japan-asia-winners-announced/"
     },
+    "1007f52f34dfc00b": {
+      "at": "2026-12-10T07:58:07.649152+00:00",
+      "breaking": true,
+      "costUsd": 0.0424,
+      "intent": "neutral",
+      "major": true,
+      "mix": "alert",
+      "model": "openai-api:gpt-6.1-terra",
+      "publicInterest": "missile",
+      "safetyLane": true,
+      "score": 99,
+      "section": "public",
+      "slug": "north-korea-missile-directive-december",
+      "url": "https://www.kantei.go.jp/jp/105/discourse/20261210shiji.html"
+    },
     "100b5c42c55e79ef": {
       "at": "2026-12-05T20:03:40.348466+00:00",
       "costUsd": 0.0107,
@@ -15495,12 +15518,6 @@
       "skipped": true,
       "url": "https://www.digital.go.jp/resources/govdashboard/prefecture_local_government_system_joint_prefecture"
     },
-    "3a08f559ed364eec": {
-      "at": "2026-12-10T07:46:50.595660+00:00",
-      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
-      "skipped": true,
-      "url": "https://www.fsa.go.jp/news/r8/ginkou/20261210.html"
-    },
     "3a355421c9fb8a54": {
       "at": "2026-11-29T16:04:36.031436+00:00",
       "costUsd": 0.01,
@@ -16959,12 +16976,6 @@
       "reason": "trend: 公式の発表で記事にした（vissel-kobe-26-27-replica-uniform）",
       "skipped": true,
       "url": "https://www.vissel-kobe.co.jp/match/game/?gid=20261128&type=view2&scid=we_sns_261128"
-    },
-    "4d1f918143b4436a": {
-      "at": "2026-12-10T07:46:50.606314+00:00",
-      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
-      "skipped": true,
-      "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-04.html"
     },
     "4d33021bf9b3639f": {
       "at": "2026-11-27T17:05:32.388223+00:00",
@@ -21889,6 +21900,12 @@
       "slug": "isb-fit-sdm-signage-data-leak",
       "url": "https://www.isb.co.jp/newsroom/general-news/release20261207/"
     },
+    "8cc572ac4796004c": {
+      "at": "2026-12-10T07:59:53.054826+00:00",
+      "reason": "dedupe: 見出しが類似（0.55）: 企業情報｜サントリーホールディングス",
+      "skipped": true,
+      "url": "https://www.suntory.co.jp/news/"
+    },
     "8cedb41a5b0650ba": {
       "at": "2026-12-09T20:08:47.501889+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -26156,20 +26173,6 @@
       "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
       "skipped": true,
       "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs?utm_source=rss"
-    },
-    "c4929247990e608d": {
-      "at": "2026-11-26T07:50:24.804529+00:00",
-      "costUsd": 0.0074,
-      "intent": "breaking",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "breach",
-      "safetyLane": true,
-      "score": 100,
-      "section": "public",
-      "slug": "afc-online-shop-data-leak",
-      "url": "https://464981.com/shop/pages/important-notice-20261126"
     },
     "c4f362a32f54da32": {
       "at": "2026-11-27T19:03:01.072083+00:00",
@@ -30642,6 +30645,14 @@
       "skipped": true,
       "url": "https://developer.nvidia.com/blog/reduce-decision-model-latency-for-agent-security-with-nvidia-groq-3-lpx/"
     },
+    "f8ed8be17d8b7e46": {
+      "at": "2026-12-10T07:59:47.307478+00:00",
+      "costUsd": 0.0037,
+      "model": "gemini-3.5-flash-lite",
+      "reason": "quality: タイトルの「12月10日付の主な内容」および「同日付で体制の更新」→ 元記事は12月10日付のリリース掲載を示すだけで、人事の発令日・体制変更日とは確認できません。; FAQの「2026年12月10日に」→ 元記事に年の記載はなく、2026年という年を特定できません。; リードの「主要グループ会社のサントリービバレッジ＆フードにおける役員人事」→ 元記事の見出しは「サントリービバ",
+      "skipped": true,
+      "url": "https://www.suntory.co.jp/company/"
+    },
     "f8f7194f73b32da1": {
       "at": "2026-11-29T16:22:03.328754+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（会議）",
@@ -31413,78 +31424,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-09T04:30:15.934421+00:00",
-      "attempt": 1,
-      "id": "d698492a9f79d5e2",
-      "kind": "broad",
-      "model": "strike:よくある質問",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 108.1,
-        "avg_sentence": 50.9,
-        "long_share": 0.176,
-        "max_paragraph": 205,
-        "paragraphs": 8,
-        "sentences": 17
-      },
-      "score": 100,
-      "source": "tdb",
-      "title": "資金繰り 「ゾンビ企業の現状分析」－2026年12月最新版 ゾンビ企業、3年連続の減少 推計約19.5万社 ～財務の改善と退出企業の増加で減少 今後は金利上昇と",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（BIS・ICR）",
-        "読みやすさ: 文が長い（1文の平均 50.9字・60字超の文が 18% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-09T04:30:31.930462+00:00",
-      "attempt": 0,
-      "id": "d698492a9f79d5e2",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 70.0,
-        "avg_sentence": 39.6,
-        "long_share": 0.043,
-        "max_paragraph": 130,
-        "paragraphs": 13,
-        "sentences": 23
-      },
-      "score": 100,
-      "source": "tdb",
-      "title": "資金繰り 「ゾンビ企業の現状分析」－2026年12月最新版 ゾンビ企業、3年連続の減少 推計約19.5万社 ～財務の改善と退出企業の増加で減少 今後は金利上昇と",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（BIS・ICR）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-09T04:44:05.316251+00:00",
-      "attempt": 1,
-      "id": "6ce8894006e43f83",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 61.2,
-        "avg_sentence": 36.7,
-        "long_share": 0.1,
-        "max_paragraph": 98,
-        "paragraphs": 6,
-        "sentences": 10
-      },
-      "score": 100,
-      "source": "city-yokohama",
-      "title": "【記者発表】令和8年12月期の期末・勤勉手当について",
-      "warnings": [
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "faq の質問が疑問文になっていない（「横浜市職員の12月期の期末・勤勉手当の支」）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-09T04:44:46.440327+00:00",
@@ -38968,6 +38907,86 @@
       "warnings": [
         "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（CO・RF）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-10T07:58:07.624904+00:00",
+      "attempt": 1,
+      "id": "1007f52f34dfc00b",
+      "kind": "broad",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 59.4,
+        "avg_sentence": 34.7,
+        "long_share": 0.0,
+        "max_paragraph": 77,
+        "paragraphs": 7,
+        "sentences": 12
+      },
+      "score": 99,
+      "source": "kantei",
+      "title": "高市総理は北朝鮮からの弾道ミサイルの可能性があるものの発射に関する指示を行いました"
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-10T07:58:57.856215+00:00",
+      "attempt": 1,
+      "id": "428cecac0fc90513",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [
+        "「グループ全体の体制や新しい役員の詳細が明らか」→ 元記事の確認できる範囲は主要グループ会社の役員人事のお知らせという題名までで、グループ全体の体制が明らかになったとは確認できません。",
+        "「顔ぶれや具体的な異動の内容については…確認できます」→ 提示された元記事には役員一覧や異動内容がなく、具体的な内容が掲載されていることを確認できません。",
+        "「具体的な事業方針や個別の経営目標については、今回のリリース内では詳細に言及されていません」→ 元記事の本文が提示されていないため、リリース内で言及がないとは確認できません。",
+        "記事は人事の対象会社や発表日、掲載番号を示すにとどまり、役員の氏名・役職・異動内容など、読者が人事の概要を把握する具体的な情報がありません。"
+      ],
+      "readability": {
+        "avg_paragraph": 130.3,
+        "avg_sentence": 78.2,
+        "long_share": 0.6,
+        "max_paragraph": 162,
+        "paragraphs": 3,
+        "sentences": 5
+      },
+      "score": 58,
+      "source": "suntory",
+      "title": "サントリービバレッジ＆フード株式会社 主要グループ会社 役員人事のお知らせ",
+      "warnings": [
+        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
+        "初めて出たところで言い換えていない略語（SBF）",
+        "中身のない章「確認したい人事の範囲で見ると」（答えになっていない）。章ごと消し、大事な未定事項は「## まだ分からないこと」に1行で書く"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-10T07:59:47.307391+00:00",
+      "attempt": 1,
+      "id": "f8ed8be17d8b7e46",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [
+        "タイトルの「12月10日付の主な内容」および「同日付で体制の更新」→ 元記事は12月10日付のリリース掲載を示すだけで、人事の発令日・体制変更日とは確認できません。",
+        "FAQの「2026年12月10日に」→ 元記事に年の記載はなく、2026年という年を特定できません。",
+        "リードの「主要グループ会社のサントリービバレッジ＆フードにおける役員人事」→ 元記事の見出しは「サントリービバレッジ＆フード株式会社 主要グループ会社 役員人事のお知らせ」で、同社自身の役員人事とする表現は対象を取り違えるおそれがあります。",
+        "「12月10日付の主な内容」とする一方、本文では人事の氏名・役職などを示しておらず、見出しがうたう人事内容は読者に伝わりません。元記事に詳細がないことを断っている点は適切ですが、記事の有用性は限定的です。"
+      ],
+      "readability": {
+        "avg_paragraph": 164.5,
+        "avg_sentence": 61.7,
+        "long_share": 0.438,
+        "max_paragraph": 205,
+        "paragraphs": 6,
+        "sentences": 16
+      },
+      "score": 61,
+      "source": "radar-official",
+      "title": "企業情報｜サントリーホールディングス",
+      "warnings": [
+        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
+        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "本文が見出しで始まっている（最初の段落は見出しなしで、だれに関係するか・関係しない人はどうかを書く）"
       ]
     }
   ],
