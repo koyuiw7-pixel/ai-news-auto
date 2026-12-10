@@ -81,9 +81,9 @@
     }
   ],
   "todayActions": [
-    "afbのパスワードを変更し、同じパスワードを使う他のサービスも変更する",
-    "成果の入金口座は、ネットバンキングの明細で身に覚えのない出金がないか確認する",
-    "afbを名乗る不審なメールや電話のURLは開かず、FAQページ（for-it.co.jp/incident-faq/）で確認する"
+    "afbのパスワードをFAQの案内に沿って速やかに変更する",
+    "afbと同一または類似のパスワードを使うサービスも変更する",
+    "身に覚えのないログインや登録情報の変更があれば専用フォームに連絡する"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -144,5 +144,110 @@
     "original": "https://www.for-it.co.jp/wp-content/uploads/2025/07/for-it_logo.jpg",
     "at": "2026-12-10T08:07:46+00:00",
     "reused": true
-  }
+  },
+  "officialDesk": [
+    {
+      "name": "ご利用者の皆様へのご案内およびよくあるご質問（FAQ）",
+      "url": "https://www.for-it.co.jp/incident-faq/",
+      "source": "https://www.for-it.co.jp/pressroom/news/20261210/",
+      "howTo": [
+        "お知らせ",
+        "不正アクセスによる個人情報等の漏洩に関するお詫びとご報告",
+        "FAQページ"
+      ]
+    },
+    {
+      "name": "個人情報漏洩に関する専用お問い合わせ窓口",
+      "url": "https://forms.gle/zVx8fPp6ErsBmpQaA",
+      "source": "https://www.for-it.co.jp/pressroom/news/20261210/",
+      "howTo": [
+        "お知らせ",
+        "不正アクセスによる個人情報等の漏洩に関するお詫びとご報告",
+        "お問い合わせフォーム"
+      ],
+      "hours": "フォームでのお問い合わせは24時間受け付けています。",
+      "note": "お問い合わせの前に案内・FAQページを確認してください。回答までに時間がかかる場合があります。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "afbのパスワードをFAQの案内に沿って速やかに変更する",
+      "source": "https://www.for-it.co.jp/pressroom/news/20261210/",
+      "steps": [
+        "発表ページを開く",
+        "「FAQページ」を開く",
+        "「パスワードの変更方法」を確認する"
+      ],
+      "url": "https://www.for-it.co.jp/incident-faq/"
+    },
+    {
+      "action": "afbと同一または類似のパスワードを使うサービスも変更する",
+      "source": "https://www.for-it.co.jp/pressroom/news/20261210/",
+      "steps": [
+        "同一または類似のパスワードを使うサービスを確認する",
+        "各サービスでパスワードを速やかに変更する"
+      ]
+    },
+    {
+      "action": "身に覚えのないログインや登録情報の変更があれば専用フォームに連絡する",
+      "source": "https://www.for-it.co.jp/pressroom/news/20261210/",
+      "steps": [
+        "発表ページを開く",
+        "「お問い合わせフォーム」を開く",
+        "身に覚えのないログインや登録情報の変更を連絡する"
+      ],
+      "url": "https://forms.gle/zVx8fPp6ErsBmpQaA"
+    }
+  ],
+  "cause": {
+    "text": "2026年12月5日から6日にかけて、第三者がafbシステムの脆弱性を悪用し、データベースに不正アクセスしたことを確認したと発表されています。データのダウンロードの形跡があり、漏洩した情報の詳細や影響範囲は調査中です。",
+    "status": "stated",
+    "source": "https://www.for-it.co.jp/pressroom/news/20261210/"
+  },
+  "worries": [
+    {
+      "q": "成果の入金口座の暗証番号やネットバンキングのパスワードも漏れた？",
+      "a": "フォーイットは、パートナーの銀行口座情報には銀行名、支店名、口座番号、口座名義が含まれる一方、銀行口座の暗証番号やインターネットバンキングのパスワードは含まれていないとしています。",
+      "source": "https://www.for-it.co.jp/pressroom/news/20261210/",
+      "action": "afbのパスワードをFAQの手順で変更し、不審な連絡に記載されたURLへのアクセスや個人情報の提供はしないでください。"
+    },
+    {
+      "q": "afbを名乗るメールやSMSが本物か、送信元だけで見分けられる？",
+      "a": "警察庁は、メールの送信元名称やメールアドレスは変更が容易で、実在の企業になりすませるため、それだけで真偽を判断することは困難と案内しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "メールやSMS内のリンクは開かず、公式サイトをブックマークするなどして正しいサイトに接続してください。",
+      "general": true
+    },
+    {
+      "q": "不審なリンクにログインIDやパスワードを入力してしまったら？",
+      "a": "警察庁は、フィッシングサイトなどに普段使っているIDやパスワードを入力した場合、その情報を利用している全てのサービスでパスワードを速やかに変更するよう案内しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "入力したIDやパスワードを使っている全サービスで、パスワードを速やかに変更してください。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "専用フォームに連絡したほうがいい？",
+      "situation": "身に覚えのないログインや登録情報変更がある",
+      "recommend": "専用フォームへ速やかに連絡する",
+      "reason": "フォーイットは、身に覚えのないログインや登録情報の変更が確認された場合、専用お問い合わせフォームへの連絡を求めています。回答までに時間がかかる場合があります。",
+      "source": "https://www.for-it.co.jp/pressroom/news/20261210/"
+    },
+    {
+      "question": "専用フォームに連絡したほうがいい？",
+      "situation": "不審なログインや登録情報変更を確認していない",
+      "recommend": "まずFAQでパスワード変更方法を確認する",
+      "reason": "発表では利用者にafbのパスワード変更を求め、変更方法をFAQに案内しています。身に覚えのないログインや登録情報変更があれば、専用フォームへの連絡が必要です。",
+      "source": "https://www.for-it.co.jp/pressroom/news/20261210/"
+    }
+  ],
+  "depthHeadings": {
+    "cause": "脆弱性を悪用した不正アクセスと、調査の状況",
+    "steps": "パスワード変更と、不審なログイン時の連絡先",
+    "desk": "FAQと専用フォームの使い分け",
+    "worries": "口座情報や不審な連絡への心配",
+    "guide": "専用フォームに連絡するか迷ったら"
+  },
+  "depthAt": "2026-12-10T08:23:59+00:00"
 }

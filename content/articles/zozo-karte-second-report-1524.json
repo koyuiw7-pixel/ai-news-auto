@@ -83,9 +83,9 @@
     }
   ],
   "todayActions": [
-    "受信ボックスと迷惑メールフォルダで、12月9日に「mag@zozo.jp」から届いたメールを探す",
-    "ZOZOを装うメールやSMSのリンクは開かず、添付ファイルも開かずに削除する",
-    "対象か不安なら、ZOZOTOWNは https://zozo.jp/_help/help_faq_info.html から問い合わせる"
+    "登録メールで12月9日の「mag@zozo.jp」からの連絡を確認する",
+    "ZOZOTOWNの対象か不安なら公式窓口に問い合わせる",
+    "不審なメールやSMSはリンクや添付を開かず削除する"
   ],
   "relatedSlugs": [
     "zozo-data-leak-second-report",
@@ -165,5 +165,96 @@
     "original": "https://corp.zozo.com/assets/images/sns-zozo.png",
     "at": "2026-12-10T08:08:10+00:00",
     "reused": true
-  }
+  },
+  "officialDesk": [
+    {
+      "name": "ZOZOTOWNをご利用のお客様",
+      "url": "https://zozo.jp/_help/help_faq_info.html",
+      "source": "https://corp.zozo.com/information/20261209-08200122/"
+    },
+    {
+      "name": "WEAR by ZOZOをご利用のお客様",
+      "url": "https://wear.jp/contact/",
+      "source": "https://corp.zozo.com/information/20261209-08200122/"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "登録メールで12月9日の「mag@zozo.jp」からの連絡を確認する",
+      "source": "https://corp.zozo.com/information/20261209-08200122/",
+      "steps": [
+        "登録したメールアドレスの受信箱を開く",
+        "12月9日に届いた「mag@zozo.jp」のメールを探す",
+        "見当たらない場合は迷惑メールフォルダも確認する"
+      ]
+    },
+    {
+      "action": "ZOZOTOWNの対象か不安なら公式窓口に問い合わせる",
+      "source": "https://corp.zozo.com/information/20261209-08200122/",
+      "steps": [
+        "ZOZOTOWNをご利用のお客様の窓口を開く",
+        "対象かどうかを問い合わせる"
+      ],
+      "url": "https://zozo.jp/_help/help_faq_info.html"
+    },
+    {
+      "action": "不審なメールやSMSはリンクや添付を開かず削除する",
+      "source": "https://corp.zozo.com/information/20261209-08200122/",
+      "steps": [
+        "本文中のリンクにアクセスしない",
+        "添付ファイルを開封しない",
+        "不審な連絡を削除する"
+      ]
+    }
+  ],
+  "cause": {
+    "text": "プレイド社によると、2026年11月13日未明にKARTEで第三者による不正アクセスが起き、データベースなどからデータが外部に取得されました。同社は同日に検知し、全サービスを順次停止して攻撃元からの通信を遮断しました。",
+    "status": "stated",
+    "source": "https://corp.zozo.com/information/20261209-08200122/"
+  },
+  "worries": [
+    {
+      "q": "新たに追加された人は、メールアドレスも漏れた？",
+      "a": "新たに対象となった約6.3万人の情報は会員IDのみです。年齢、性別、郵便番号、ログイン名、メールアドレス、電話番号は含まれていないとZOZOは説明しています。",
+      "source": "https://corp.zozo.com/information/20261209-08200122/",
+      "action": "12月9日の登録メール宛ての連絡を確認し、対象か不安ならZOZOTOWNの窓口に問い合わせてください。"
+    },
+    {
+      "q": "クレジットカード情報やパスワードも漏れた？",
+      "a": "ZOZOによると、クレジットカード情報とサービス利用時のパスワードはKARTE上で管理しておらず、今回の漏えい対象には含まれていません。",
+      "source": "https://corp.zozo.com/information/20261209-08200122/",
+      "action": "カード情報やパスワードを尋ねるメールなどには応じず、不審な連絡はリンクや添付を開かず削除してください。"
+    },
+    {
+      "q": "退会済みでも今回の対象になることはある？",
+      "a": "あります。ZOZOは、過去にKARTEへ連携・登録していた情報も漏えい情報に含まれるため、その後に退会したお客様の情報も対象に含まれると説明しています。",
+      "source": "https://corp.zozo.com/information/20261209-08200122/",
+      "action": "退会済みでも、対象か不安な場合はZOZOTOWNの公式窓口に問い合わせてください。"
+    },
+    {
+      "q": "「mag@zozo.jp」からのメールなら本物と判断できる？",
+      "a": "警察庁は、メールの送信元名称や送信元メールアドレスは偽装が容易で、それだけで真偽を判断することは困難と説明しています。ZOZOは、メールでパスワードやクレジットカード情報を尋ねることはないとしています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "メール内のリンクは開かず、真偽や対象かどうかを確認したい場合はZOZOTOWNの公式窓口を利用してください。",
+      "actionSource": "https://corp.zozo.com/information/20261209-08200122/",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "対象か分からないとき、窓口に問い合わせる？",
+      "situation": "メールを確認しても対象か判断できない",
+      "recommend": "公式窓口に問い合わせる",
+      "reason": "ZOZOは、自分が対象かどうか不安な場合は窓口に問い合わせるよう案内しています。対象か確認できますが、メールの差出人表示だけで真偽を確定できるとは限りません。",
+      "source": "https://corp.zozo.com/information/20261209-08200122/"
+    }
+  ],
+  "depthHeadings": {
+    "cause": "KARTEで確認された不正アクセス",
+    "steps": "連絡の確認と問い合わせを進める",
+    "desk": "サービス別の問い合わせ先",
+    "worries": "漏れた項目や不審な連絡が心配",
+    "guide": "対象か分からないときの確認方法"
+  },
+  "depthAt": "2026-12-10T08:24:19+00:00"
 }
