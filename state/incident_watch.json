@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T11:19:26+00:00",
+  "updated": "2026-12-10T11:22:34+00:00",
   "items": {
     "breach:adeka傘下": {
       "key": "breach:adeka傘下",
@@ -823,7 +823,8 @@
       "kind": "breach",
       "name": "Cygames",
       "aliases": [
-        "ウマ娘"
+        "ウマ娘",
+        "グラブル"
       ],
       "scale": 0,
       "scaleText": "",
@@ -835,14 +836,21 @@
           "title": "Cygames、サイバー攻撃でゲーム利用データの情報漏洩を確認 「ウマ娘」「グラブル」など5タイトルのサーバーをAWSへ移行",
           "publishedAt": "2026-12-10T06:43:24+00:00",
           "official": false
+        },
+        {
+          "source": "INTERNET Watch",
+          "url": "https://internet.watch.impress.co.jp/docs/news/2163761.html",
+          "title": "Cygames、不正アクセスを受けメンテ中の「ウマ娘」「グラブル」など5タイトルを早期復旧のためAWSに移行 一部データの漏えいも確認",
+          "publishedAt": "2026-12-10T07:14:22+00:00",
+          "official": false
         }
       ],
       "detectedAt": "2026-12-10T06:50:37+00:00",
       "discoveredAt": "2026-12-10T06:43:24+00:00",
-      "status": "skipped",
-      "reason": "規模が分からず、伝えた発信元も1つだけ",
+      "status": "press",
+      "reason": "公式のお知らせが見つからない（報道の決まりで作れるか話題のレーンに回す）",
       "needScale": false,
-      "tries": 0,
+      "tries": 1,
       "dispatches": 0
     },
     "breach:daiken": {
@@ -29280,6 +29288,31 @@
       "discoveredAt": "",
       "status": "skipped",
       "reason": "全国で知られた名前ではない（消費者庁の一覧の小さな回収）",
+      "needScale": false,
+      "tries": 0,
+      "dispatches": 0
+    },
+    "recall:オタフク": {
+      "key": "recall:オタフク",
+      "kind": "recall",
+      "name": "オタフク",
+      "aliases": [],
+      "scale": 1670000,
+      "scaleText": "167万個",
+      "title": "オタフク 天かす167万個自主回収",
+      "discovery": [
+        {
+          "source": "Yahoo!ニュース トピックス 経済",
+          "url": "https://news.yahoo.co.jp/pickup/6605751?source=rss",
+          "title": "オタフク 天かす167万個自主回収",
+          "publishedAt": "2026-12-10T10:33:30+00:00",
+          "official": false
+        }
+      ],
+      "detectedAt": "2026-12-10T11:22:34+00:00",
+      "discoveredAt": "2026-12-10T10:33:30+00:00",
+      "status": "skipped",
+      "reason": "規模が分からず、伝えた発信元も1つだけ",
       "needScale": false,
       "tries": 0,
       "dispatches": 0
