@@ -19257,6 +19257,20 @@
       "skipped": true,
       "url": "https://www.mof.go.jp/about_mof/recruit/mof/20261201151457.html"
     },
+    "6a164d8323cd0325": {
+      "at": "2026-12-10T07:30:21.219284+00:00",
+      "costUsd": 0.0061,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "wowow-karte-data-leak-second-report",
+      "url": "https://news.wowow.co.jp/5867.html"
+    },
     "6a4719b977ec589b": {
       "at": "2026-12-02T04:43:20.457075+00:00",
       "costUsd": 0.0388,
@@ -31346,77 +31360,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-09T03:54:59.717849+00:00",
-      "attempt": 1,
-      "id": "5429f0eb1bf290e2",
-      "kind": "broad",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 67.1,
-        "avg_sentence": 34.8,
-        "long_share": 0.0,
-        "max_paragraph": 92,
-        "paragraphs": 14,
-        "sentences": 27
-      },
-      "score": 100,
-      "source": "nli-research",
-      "title": "中国の物価関連統計（26年11月）～食品・原油安を背景に、CPI・PPIとも前月比で下落",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（CPI・PPI）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-09T03:55:46.030024+00:00",
-      "attempt": 1,
-      "id": "5188600262dea8d0",
-      "kind": "broad",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「「300万円×4分の3=225万円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 65.7,
-        "avg_sentence": 29.8,
-        "long_share": 0.0,
-        "max_paragraph": 99,
-        "paragraphs": 15,
-        "sentences": 33
-      },
-      "score": null,
-      "source": "jnet21",
-      "title": "中小企業と県内大学・公設試が連携する開発に最大500万円を支援",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（NPO・FAX）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-09T03:56:01.044397+00:00",
-      "attempt": 1,
-      "id": "5188600262dea8d0",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 61.4,
-        "avg_sentence": 29.6,
-        "long_share": 0.0,
-        "max_paragraph": 89,
-        "paragraphs": 13,
-        "sentences": 27
-      },
-      "score": 100,
-      "source": "jnet21",
-      "title": "中小企業と県内大学・公設試が連携する開発に最大500万円を支援",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（NPO・FAX）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-09T04:10:40.378590+00:00",
       "attempt": 1,
       "id": "daf50f9a16492881",
@@ -38905,6 +38848,79 @@
         "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（POS・IP）",
         "読みやすさ: 文が長い（1文の平均 44.0字・60字超の文が 25% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-10T07:29:38.852255+00:00",
+      "attempt": 1,
+      "id": "6a164d8323cd0325",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「WOWOWから個別の案内が届いていないか、メールや通知を見返す」→ 個別案内を順次送ることは元記事にありますが、メールや通知で送るとは明記されていません。"
+      ],
+      "readability": {
+        "avg_paragraph": 97.4,
+        "avg_sentence": 46.4,
+        "long_share": 0.19,
+        "max_paragraph": 165,
+        "paragraphs": 10,
+        "sentences": 21
+      },
+      "score": 96,
+      "source": "fast",
+      "title": "業務委託先に対する不正アクセスに伴うお客さまの個人情報漏えいの可能性に関するお知らせとお詫び（第2報）｜WOWOW ニュース",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（WOWOW）",
+        "読みやすさ: 文が長い（1文の平均 46.4字・60字超の文が 19% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-10T07:30:00.294330+00:00",
+      "attempt": 1,
+      "id": "6a164d8323cd0325",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 97.4,
+        "avg_sentence": 46.4,
+        "long_share": 0.19,
+        "max_paragraph": 165,
+        "paragraphs": 10,
+        "sentences": 21
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "業務委託先に対する不正アクセスに伴うお客さまの個人情報漏えいの可能性に関するお知らせとお詫び（第2報）｜WOWOW ニュース",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（WOWOW）",
+        "読みやすさ: 文が長い（1文の平均 46.4字・60字超の文が 19% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-10T07:30:16.245307+00:00",
+      "attempt": 0,
+      "id": "6a164d8323cd0325",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 88.8,
+        "avg_sentence": 40.7,
+        "long_share": 0.083,
+        "max_paragraph": 158,
+        "paragraphs": 11,
+        "sentences": 24
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "業務委託先に対する不正アクセスに伴うお客さまの個人情報漏えいの可能性に関するお知らせとお詫び（第2報）｜WOWOW ニュース",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（WOWOW）"
       ]
     }
   ],
