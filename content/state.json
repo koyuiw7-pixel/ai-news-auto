@@ -617,6 +617,7 @@
     "1270ad7e13e27746eaead51cbec650e2caea0111": 2,
     "127ba34e353e612f6c8bf3ca00e216d76264a510": 2,
     "12824e22e9a50bde5852d33d4d6bf07643e82b2d": 2,
+    "128a700ad35f76d129677f1e2d189effa4b6a317": 1,
     "12945cdb9d02a60b84750cbd5acebd12b4356874": 2,
     "12986ae05bf97144c6eda4e70480e9986c1da1b2": 2,
     "12a435b7b60a8c99c839b76e3223f9b1e2d71961": 2,
@@ -3163,6 +3164,7 @@
     "6c8b9db6471a9ad2076ffb16b34df98a42a8885a": 2,
     "6c8ccf64aa2506f3b4e4e7bfd40d92c25844c294": 2,
     "6c95586cbc5c3e9c0cebe1a93e8a1c90b06af0bc": 2,
+    "6ca3134e7deb0c716d71b0ab27390e10985d3c9d": 1,
     "6ca4917d6cb6554c14d7c8430704bb4238354f98": 2,
     "6cab371adf34b382fcfffad1f8bb7e7a871eb833": 2,
     "6cb36a6138e29993dadd9ca144874bc294d14a50": 2,
@@ -5642,6 +5644,7 @@
     "c1379c24d73c97dc254d34fe97a79937b78760fa": 2,
     "c13bbe86281276749fc60b483f6ab5dab8bc8b1c": 2,
     "c13c5785620d96cd9388701e3e36046dc8da0d38": 2,
+    "c143595ec4d9782caaf64220f3aaee14caf52200": 1,
     "c14583403cbdc397a612b073e0f7626cdb010423": 2,
     "c1469ad621b2066e16a98f8d3995003e3034c156": 2,
     "c14bd74dd06f77e574e76e5cf5349b11b96fe94e": 2,
@@ -5711,7 +5714,7 @@
     "c40df32811c0191e8225ecba1d425b135d0c20ee": 2,
     "c40e2faea6089dfe63d0ea7873cdc570dd87337d": 3,
     "c412c595189d79d791f15e838f803a228fbecd63": 2,
-    "c414e15040cdd294d2364b6ce9c21ca3fc46157b": 1,
+    "c414e15040cdd294d2364b6ce9c21ca3fc46157b": 2,
     "c417d1aa3f11d3c1229e3ff05ae188a2cc02c5d2": 2,
     "c422d91c60b65fde04871a1877c270397e521573": 2,
     "c4297bbb62794ecd7a0e2d4c8756d1633a760760": 2,
@@ -11539,6 +11542,12 @@
       "skipped": true,
       "url": "https://www.caa.go.jp/notice/entry/048381/"
     },
+    "08479a0194d913a5": {
+      "at": "2026-12-10T01:59:55.115569+00:00",
+      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
+      "skipped": true,
+      "url": "https://www.mhlw.go.jp/web_magazine/"
+    },
     "085e8ace2e031dac": {
       "at": "2026-12-08T21:27:30.432304+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -15714,6 +15723,13 @@
       "section": "business",
       "slug": "individual-jgb-november-applications",
       "url": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm"
+    },
+    "406a9f9ed92513d5": {
+      "at": "2026-12-10T02:01:37.125166+00:00",
+      "model": "claude:sonnet",
+      "reason": "cap: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://cloud.google.com/blog/ja/products/storage-data-transfer/cost-effective-ai-context-extraction-from-unstructured-gcs-data/"
     },
     "4084fb842894d65e": {
       "at": "2026-12-05T06:20:39.460742+00:00",
@@ -30766,69 +30782,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-12-08T21:13:18.958554+00:00",
-      "attempt": 1,
-      "id": "6643da0f5d93fa8c",
-      "kind": "update",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [],
-      "score": 100,
-      "source": "mof",
-      "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月8日(火曜日))"
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-08T21:14:19.345207+00:00",
-      "attempt": 1,
-      "id": "94ca5c2cb77e107d",
-      "kind": "broad",
-      "model": "gemini-3.1-flash-lite",
-      "problems": [
-        "「先輩職員への質問などが可能」→元記事は先輩職員の話を聞けるとしていますが、質問できるとは記載していません（質問可能なのは法人別ブースの説明会です）。",
-        "「オンラインと対面の2回に分けて実施」→オンラインは3日間、対面は別日開催のため、「2回」とすると開催回数を誤解させる表現です。"
-      ],
-      "readability": {
-        "avg_paragraph": 83.9,
-        "avg_sentence": 37.8,
-        "long_share": 0.1,
-        "max_paragraph": 211,
-        "paragraphs": 9,
-        "sentences": 20
-      },
-      "score": 88,
-      "source": "tokyo-metro",
-      "title": "福祉の仕事 就職フォーラム",
-      "warnings": [
-        "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
-        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-08T21:15:48.614514+00:00",
-      "attempt": 1,
-      "id": "c1f23d9a3c81ac3d",
-      "kind": "broad",
-      "model": "gemini-3.1-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 76.0,
-        "avg_sentence": 43.4,
-        "long_share": 0.143,
-        "max_paragraph": 109,
-        "paragraphs": 8,
-        "sentences": 14
-      },
-      "score": 96,
-      "source": "digital-agency",
-      "title": "GDPの四半期別速報に関するダッシュボードを更新しました",
-      "warnings": [
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（GDP）"
-      ]
-    },
-    {
       "accepted": false,
       "at": "2026-12-08T21:23:38.586106+00:00",
       "attempt": 1,
@@ -38270,6 +38223,83 @@
       "warnings": [
         "初めて出たところで言い換えていない略語（KB・VBS・SQL）",
         "読みやすさ: 文が長い（1文の平均 50.3字・60字超の文が 27% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-10T02:01:01.712641+00:00",
+      "attempt": 1,
+      "id": "406a9f9ed92513d5",
+      "kind": "ai",
+      "model": "claude:sonnet",
+      "problems": [
+        "「公式ヘルプの手順を確認してください（Google Cloud 公式ブログ（日本））」→リンク先はGoogle Cloudの公式ドキュメントであり、公式ブログとする出典の表記が誤っています。"
+      ],
+      "readability": {
+        "avg_paragraph": 91.6,
+        "avg_sentence": 43.6,
+        "long_share": 0.238,
+        "max_paragraph": 160,
+        "paragraphs": 20,
+        "sentences": 42
+      },
+      "score": 97,
+      "source": "google-cloud-blog-ja",
+      "title": "オブジェクト エンリッチメントのご紹介: 非構造化データをエージェント対応のコンテキストに変換",
+      "warnings": [
+        "見出しが52字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（IAM・ETL・MCP）",
+        "同じ数字が多い（「700ドル」が7回）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-10T02:01:21.180324+00:00",
+      "attempt": 1,
+      "id": "406a9f9ed92513d5",
+      "kind": "ai",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 91.5,
+        "avg_sentence": 43.6,
+        "long_share": 0.238,
+        "max_paragraph": 160,
+        "paragraphs": 20,
+        "sentences": 42
+      },
+      "score": 97,
+      "source": "google-cloud-blog-ja",
+      "title": "オブジェクト エンリッチメントのご紹介: 非構造化データをエージェント対応のコンテキストに変換",
+      "warnings": [
+        "見出しが52字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（IAM・ETL・MCP）",
+        "同じ数字が多い（「700ドル」が7回）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-10T02:01:37.102328+00:00",
+      "attempt": 0,
+      "id": "406a9f9ed92513d5",
+      "kind": "ai",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 71.0,
+        "avg_sentence": 38.4,
+        "long_share": 0.167,
+        "max_paragraph": 125,
+        "paragraphs": 26,
+        "sentences": 48
+      },
+      "score": 100,
+      "source": "google-cloud-blog-ja",
+      "title": "オブジェクト エンリッチメントのご紹介: 非構造化データをエージェント対応のコンテキストに変換",
+      "warnings": [
+        "見出しが52字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（IAM・ETL・MCP）",
+        "同じ数字が多い（「700ドル」が7回）"
       ]
     }
   ],
