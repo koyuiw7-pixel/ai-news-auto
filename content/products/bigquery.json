@@ -6,66 +6,80 @@
   "companyName": "Google",
   "category": "半導体・インフラ",
   "overview": {
-    "text": "BigQueryは、Googleが提供するデータ分析基盤です。PythonコードからAI関数を呼び出せる「BigQuery DataFrames」のアクセサー機能などが発表されています。",
+    "text": "BigQueryは、Googleが提供するデータ分析基盤です。大量のデータを処理するApache SparkやAI関数などを利用できます。2026年11月や12月に、様々な新機能や連携が発表されています。",
     "sources": [
-      "bigquery-accessor-pandas-ai",
-      "sompo-japan-gemini-enterprise-adoption"
+      "managed-spark-4-runtime",
+      "sompo-japan-gemini-enterprise-adoption",
+      "bigquery-accessor-pandas-ai"
     ]
   },
   "facts": [
     {
       "label": "提供開始",
-      "value": "2026年11月",
+      "value": "2026年12月3日",
       "sources": [
-        "bigquery-accessor-pandas-ai",
-        "oracle-ai-database-agentic-update"
+        "managed-spark-4-runtime"
       ]
     },
     {
       "label": "向いている人",
-      "value": "データ分析者",
+      "value": "データ技術者やデータ分析者",
       "sources": [
+        "managed-spark-4-runtime",
         "bigquery-accessor-pandas-ai"
       ]
     }
   ],
   "capabilities": [
     {
-      "text": "pandasの表にアクセサーを付けるだけで、BigQueryのAI関数をPythonコードから呼び出せます。",
+      "text": "pandasの表に「.bigquery.ai」を付けるだけで、BigQueryのAI関数を手元のコードから呼び出せます。",
       "sources": [
         "bigquery-accessor-pandas-ai"
       ]
     },
     {
-      "text": "「ai.predict()」により、1回の関数呼び出しで回帰予測を実行できます。",
+      "text": "ai.predict()により、1回の関数呼び出しで回帰予測を実行できます。",
       "sources": [
         "bigquery-accessor-pandas-ai"
       ]
     },
     {
-      "text": "時系列予測の「forecast()」では、商品ごとに3日先までの予測などが可能です。",
+      "text": "時系列予測のai.forecast()では、モデル引数でTimesFM 3.0を選べます。",
       "sources": [
         "bigquery-accessor-pandas-ai"
       ]
     },
     {
-      "text": "Oracleとの双方向のIcebergテーブル連携により、Oracle側から書き込みもできるようになりました。",
+      "text": "Oracleのデータベースとの双方向のIcebergテーブル連携や、Oracle側からの書き込みができます。",
       "sources": [
         "oracle-ai-database-agentic-update"
       ]
     }
   ],
-  "pricing": [],
-  "japan": [],
-  "howto": [
+  "pricing": [
     {
-      "text": "JupyterにpandasとBigFramesをインストールして利用します。",
+      "text": "サーバーレスはジョブの実行ごとに課金され、クラスタは計算設備と稼働時間に対する料金に加え管理手数料がかかります。",
       "sources": [
-        "bigquery-accessor-pandas-ai"
+        "managed-spark-4-runtime"
       ]
     },
     {
-      "text": "利用にはGoogle Cloudのプロジェクトと、BigQuery ジョブユーザーなどの権限が必要です。",
+      "text": "Google Cloudの新規利用者には300ドル分の無料クレジットがあります。",
+      "sources": [
+        "managed-spark-4-runtime"
+      ]
+    }
+  ],
+  "japan": [],
+  "howto": [
+    {
+      "text": "Google Cloudコンソールの概要ページにあるサンプルや公開データセット、ガイド付きデモを利用できます。",
+      "sources": [
+        "managed-spark-4-runtime"
+      ]
+    },
+    {
+      "text": "JupyterにpandasとBigFramesをインストールします。",
       "sources": [
         "bigquery-accessor-pandas-ai"
       ]
@@ -74,29 +88,30 @@
   "differences": [],
   "faq": [
     {
-      "q": "どのような関数が使えますか？",
-      "a": "embed()やgenerate_text()などのSeries向け関数や、predict()やforecast()などのDataFrame向け関数が利用できます。",
+      "q": "無料で試せる？",
+      "a": "Google Cloudの新規利用者は300ドル分の無料クレジットを利用できます。",
       "sources": [
+        "managed-spark-4-runtime"
+      ]
+    },
+    {
+      "q": "誰に向いている？",
+      "a": "データ技術者やデータ分析者に向いています。",
+      "sources": [
+        "managed-spark-4-runtime",
         "bigquery-accessor-pandas-ai"
       ]
     },
     {
-      "q": "どのモデルが使えますか？",
-      "a": "回帰向けにはTabFM、時系列予測向けにはTimesFM 3.0などが選べます。",
+      "q": "課金はどうなる？",
+      "a": "サーバーレスはジョブの実行ごとに課金されます。クラスタは設備や稼働時間、管理手数料がかかります。",
       "sources": [
-        "bigquery-accessor-pandas-ai"
+        "managed-spark-4-runtime"
       ]
     },
     {
-      "q": "Oracleのデータと連携できますか？",
-      "a": "Oracle AI Database@Google Cloudとの間で、双方向のIcebergテーブル連携などが提供されています。",
-      "sources": [
-        "oracle-ai-database-agentic-update"
-      ]
-    },
-    {
-      "q": "利用前に必要な権限は何ですか？",
-      "a": "BigQuery ジョブユーザーとAgent Platform Userの2つの役割が必要です。",
+      "q": "AI関数は何種類使える？",
+      "a": "14種類のAI関数が用意されています。",
       "sources": [
         "bigquery-accessor-pandas-ai"
       ]
@@ -126,9 +141,9 @@
   "linkFrom": [
     "bigquery-accessor-pandas-ai"
   ],
-  "signature": "0db59128941eb4aa",
+  "signature": "54c78c0df675c46e",
   "primarySignature": "fc0e3af77a881f57",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-11-08T23:23:05+00:00",
-  "updatedAt": "2026-11-12T08:02:25+00:00"
+  "updatedAt": "2026-12-10T15:41:08+00:00"
 }

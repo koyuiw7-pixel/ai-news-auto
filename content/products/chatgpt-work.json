@@ -8,61 +8,52 @@
   "companyName": "OpenAI",
   "category": "アプリ・サービス",
   "overview": {
-    "text": "ChatGPT Workは、企業の業務プロセスを自律的に実行するAIアシスタント機能です。OpenAIが提供し、Enterpriseプラン向けの提供が発表されました。",
+    "text": "ChatGPT Workは、企業の業務プロセスを自律的に実行するAIアシスタントです。OpenAIによって開発され、Enterpriseプラン契約企業向けに順次提供が開始されました。",
     "sources": [
-      "chatgpt-work-complete-guide-features-matome",
       "openai-chatgpt-work-enterprise-rollout"
     ]
   },
   "facts": [
     {
       "label": "提供開始",
-      "value": "2026年7月24日",
-      "sources": [
-        "openai-chatgpt-work-enterprise-rollout"
-      ]
-    },
-    {
-      "label": "日本での提供",
-      "value": "利用できる",
-      "sources": [
-        "gilbert-tobin-chatgpt-work-case",
-        "openai-chatgpt-work-enterprise-rollout"
-      ]
-    },
-    {
-      "label": "使える場所",
-      "value": "Web、デスクトップ、モバイル",
+      "value": "2026-07-24より順次",
       "sources": [
         "openai-chatgpt-work-enterprise-rollout"
       ]
     },
     {
       "label": "向いている人",
-      "value": "法人組織のデータ担当やビジネス職",
+      "value": "企業でのデータ分析や業務自動化を担う担当者",
       "sources": [
+        "chatgpt-work-complete-guide-features-matome",
         "chatgpt-work-dashboard-generation",
-        "openai-chatgpt-work-enterprise-rollout"
+        "openai-chatgpt-work-data-agent-scale"
       ]
     }
   ],
   "capabilities": [
     {
-      "text": "自然言語の指示から数秒でインタラクティブなダッシュボードを自動生成できます。",
+      "text": "自然言語の指示から、数秒でインタラクティブなダッシュボードを自動生成できます。",
       "sources": [
         "chatgpt-work-dashboard-generation"
       ]
     },
     {
-      "text": "音声指示だけでPC上のメールや添付ファイルを探索して解析できます。",
+      "text": "音声やテキストの指示で、メールの検索や添付ファイルの解析、複数ファイルの比較ができます。",
       "sources": [
         "openai-chatgpt-work-voice-agent"
       ]
     },
     {
-      "text": "ダッシュボードのデータ更新を平日9:00などのスケジュールで自動設定できます。",
+      "text": "データエージェントを活用し、専門的なデータ分析からSlackへの共有までを一貫して自動化できます。",
       "sources": [
-        "chatgpt-work-dashboard-generation"
+        "chatgpt-work-data-agent-launch"
+      ]
+    },
+    {
+      "text": "デスクトップアプリやモバイルアプリなど、すべてのデバイス環境で同期して利用できます。",
+      "sources": [
+        "openai-chatgpt-work-enterprise-rollout"
       ]
     }
   ],
@@ -76,22 +67,22 @@
   ],
   "japan": [
     {
-      "text": "日本からも利用できます。",
+      "text": "日本語での指示や回答生成に完全対応しています。",
       "sources": [
-        "gilbert-tobin-chatgpt-work-case",
+        "openai-chatgpt-work-data-agent-scale",
         "openai-chatgpt-work-enterprise-rollout"
       ]
     }
   ],
   "howto": [
     {
-      "text": "Enterpriseプランを契約した組織のユーザーが利用対象となります。",
+      "text": "ChatGPT Enterpriseプランを契約している組織のアカウントで利用します。",
       "sources": [
         "openai-chatgpt-work-enterprise-rollout"
       ]
     },
     {
-      "text": "デスクトップアプリやモバイルアプリを最新バージョンにアップデートして使います。",
+      "text": "デスクトップアプリやモバイルアプリを最新版にアップデートしてアクセスします。",
       "sources": [
         "openai-chatgpt-work-enterprise-rollout"
       ]
@@ -99,45 +90,38 @@
   ],
   "differences": [
     {
-      "text": "従来のチャット型AIを超えて、PC操作やデータ分析などの業務プロセスを自律実行する機能が追加されています。",
+      "text": "従来の単なるチャット相談から、業務プロセスを自律的に実行するエージェント機能へと進化しています。",
       "sources": [
-        "chatgpt-work-complete-guide-features-matome",
-        "openai-chatgpt-work-voice-agent"
+        "chatgpt-work-complete-guide-features-matome"
       ]
     }
   ],
   "faq": [
     {
-      "q": "いつから使える？",
-      "a": "Enterpriseプラン向けに順次提供が開始されています。",
+      "q": "誰でも使えますか？",
+      "a": "ChatGPT Enterpriseなどの企業向けプランを契約しているユーザーが対象です。",
       "sources": [
+        "chatgpt-work-complete-guide-features-matome",
         "openai-chatgpt-work-enterprise-rollout"
       ]
     },
     {
-      "q": "どこから使える？",
-      "a": "Webブラウザ、デスクトップアプリ、モバイルアプリの全環境で利用可能です。",
+      "q": "無料プランでも使えますか？",
+      "a": "無料プランの利用者では勝手に設定が切り替わることはありません。",
       "sources": [
-        "openai-chatgpt-work-enterprise-rollout"
+        "chatgpt-work-complete-guide-features-matome"
       ]
     },
     {
-      "q": "ダッシュボードは作れる？",
-      "a": "自然言語の指示から数秒でインタラクティブなダッシュボードを自動生成できます。",
+      "q": "どのような自動化ができますか？",
+      "a": "データの分析、ダッシュボードの自動生成、Slackへの投稿などを自動化できます。",
       "sources": [
-        "chatgpt-work-dashboard-generation"
+        "chatgpt-work-data-agent-launch"
       ]
     },
     {
-      "q": "音声で操作できる？",
-      "a": "マイクに向かって音声で指示し、PC上のファイルやメールを探索させることができます。",
-      "sources": [
-        "openai-chatgpt-work-voice-agent"
-      ]
-    },
-    {
-      "q": "安全性は？",
-      "a": "企業向けプランのため、入力データがモデルの学習に利用されることはありません。",
+      "q": "セキュリティ面はどうなっていますか？",
+      "a": "入力されたデータがモデルの学習に利用されることはなく、管理者がポリシーを一元管理できます。",
       "sources": [
         "openai-chatgpt-work-enterprise-rollout"
       ]
@@ -147,7 +131,7 @@
     {
       "date": "2026-07-24",
       "slug": "openai-chatgpt-work-enterprise-rollout",
-      "event": "ChatGPT WorkをEnterpriseで順次提供開始"
+      "event": "ChatGPT Workの提供を開始"
     },
     {
       "date": "2026-08-24",
@@ -157,17 +141,17 @@
     {
       "date": "2026-09-18",
       "slug": "chatgpt-work-dashboard-generation",
-      "event": "ダッシュボード自動生成機能を公開"
+      "event": "ダッシュボード自動生成を実演"
     },
     {
       "date": "2026-09-18",
-      "slug": "chatgpt-work-tailor-dashboards-demo",
-      "event": "ダッシュボードの編集デモを公開"
+      "slug": "chatgpt-work-data-agent-launch",
+      "event": "データエージェントを追加"
     },
     {
-      "date": "2026-11-17",
+      "date": "2026-11-11",
       "slug": "chatgpt-work-complete-guide-features-matome",
-      "event": "全機能とGPT-6エコシステム統合まとめを公開"
+      "event": "全機能とGPT-6統合まとめを公開"
     }
   ],
   "related": [
@@ -207,9 +191,9 @@
     "openai-chatgpt-work-admin-api",
     "openai-chatgpt-work-enterprise-rollout"
   ],
-  "signature": "609e3920093acf28",
+  "signature": "24f353530c722742",
   "primarySignature": "b972cd1d04b675dd",
   "model": "gemini-3.5-flash-lite",
   "createdAt": "2026-10-27T10:34:50+00:00",
-  "updatedAt": "2026-11-17T00:04:05+00:00"
+  "updatedAt": "2026-12-10T15:40:40+00:00"
 }
