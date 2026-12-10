@@ -772,6 +772,7 @@
     "1731ace2ba6471e041e74dbbae2b484245868684": 2,
     "1738d739517d7c16097ff620059685d7349258c4": 2,
     "173c42c6d6285892bae70141084aa453c81a5bca": 2,
+    "174630950d211e5c8c274fc1d6d2127f691a7901": 1,
     "17478b9f7237ea296e79d7ca45573da27ecb7f31": 2,
     "174d279bdea664866114c17cba687bc13cb8fe1d": 2,
     "175d8572ba9e51163a05e573bb23c9dae9665676": 2,
@@ -1439,7 +1440,7 @@
     "2f8869897de10f52da807f2b675b411e4379cf4e": 2,
     "2f94c3432ae3d9dc5b579707169304ab037de65c": 2,
     "2f9b8b810bb72e8f52832cbc625d3c28804233d6": 2,
-    "2fb447d1ccb96e125602bb0f2008a8c499ce9e43": 1,
+    "2fb447d1ccb96e125602bb0f2008a8c499ce9e43": 2,
     "2fba7e16321b96e160a6c0bcba3300730cb9e78b": 2,
     "2fbe99d0955e1ee497c637430c5ed0f740e56712": 2,
     "2fbef145d0d23734be5ace20cc82e55dcdb5d703": 2,
@@ -1846,7 +1847,7 @@
     "3d156fe80274cc535b35723199a4e2a54f969362": 2,
     "3d24a69800ce26c31d6b58d12a16467ef9f42b57": 2,
     "3d30c4c69c571d193c2e0aec414470bcb55dba82": 2,
-    "3d362a95b58241f2ab4c14861bf37b7f9bd5d8cc": 1,
+    "3d362a95b58241f2ab4c14861bf37b7f9bd5d8cc": 2,
     "3d36b834d6a75162ed6d01b05868a8787db574a5": 2,
     "3d4e219ee268818e1172641b2264da5938be7cc4": 2,
     "3d4ec103ddb48d6574949147878ac9e6483c0676": 2,
@@ -5870,6 +5871,7 @@
     "c9580ad9a1a57de90c7c8830b213186fa09667e0": 2,
     "c9632300371356729701eccb80f23365d3ea30d8": 2,
     "c966ff8be4d17bf45974a755d261fa771cff9690": 2,
+    "c96a139832f3d9a1ad87a29831e776891bc45e0c": 1,
     "c970b2d876981fa8c929418902f8dee5a02c115b": 2,
     "c980f9cdd6f61bf76e7282fcfa57bfc71fe44a91": 2,
     "c98d86b3e6e343788c09ce6495a8c360ee7b7497": 2,
@@ -6822,6 +6824,7 @@
     "e9fcfa3531aab1e860ae72a143da5af54d7bfe34": 2,
     "ea0056c6e59c0fe789d3c634bf8a25d1ccecf6f0": 2,
     "ea05b2c46e11e3d2b0c158c199135f1b6e34098c": 2,
+    "ea0bd94ccdbb5e9b9a092e954d0ddbf0d7bd010c": 1,
     "ea16bb812520ab94ba06bb3e15d70b5bb46eb4bc": 2,
     "ea266bff4892f04a7ac340579267df6dbafb52de": 2,
     "ea33f98c7eb7a5aafea347ca92de716e978b3560": 2,
@@ -11656,6 +11659,14 @@
       "skipped": true,
       "url": "http://www.mlit.go.jp/report/press/sabo01_hh_000223.html"
     },
+    "0931b65240440998": {
+      "at": "2026-12-10T03:06:38.258995+00:00",
+      "costUsd": 0.0198,
+      "model": "openai-api:gpt-6.1-terra",
+      "reason": "和歌山県内の企業・団体を対象としたビジネスミッションと関連セミナーの参加者募集が主題のため。",
+      "skipped": true,
+      "url": "https://j-net21.smrj.go.jp/news/e4uma1000000b0ey.html"
+    },
     "0955be1558940594": {
       "at": "2026-11-30T18:04:21.604129+00:00",
       "costUsd": 0.0581,
@@ -11962,6 +11973,17 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://www.redhat.com/en/blog/hpe-morpheus-software-hvm-hypervisor-now-validated-rhel"
+    },
+    "0e1d4274834b2231": {
+      "at": "2026-12-10T03:07:41.395243+00:00",
+      "costUsd": 0.0069,
+      "intent": "neutral",
+      "mix": "other",
+      "model": "openai-api:gpt-6-luna",
+      "score": 98,
+      "section": "public",
+      "slug": "earthquake-volcano-research-2025",
+      "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu6/sonota/1411530_00008.htm"
     },
     "0e28fd2de1a629d2": {
       "at": "2026-12-03T19:06:27.013025+00:00",
@@ -13404,6 +13426,12 @@
       "reason": "prefilter: 価値の薄いお知らせ（会議）",
       "skipped": true,
       "url": "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/205/giji_list/mext_00011.html"
+    },
+    "22f875c9a6b45ade": {
+      "at": "2026-12-10T03:06:07.263244+00:00",
+      "reason": "prefilter: 価値の薄いお知らせ（セミナー）",
+      "skipped": true,
+      "url": "https://j-net21.smrj.go.jp/news/e4uma1000000b372.html"
     },
     "233b4ee0f073eede60647fd83a4dc16d9f3bed46": {
       "at": "2026-11-29T23:35:01.175757+00:00",
@@ -19684,12 +19712,6 @@
       "skipped": true,
       "url": "https://news.yahoo.co.jp/articles/c1526dce5077d5bdec66bc04df417bd0897a07c4"
     },
-    "73a7ec1875d67f63": {
-      "at": "2026-11-26T02:54:49.227546+00:00",
-      "reason": "dedupe: 見出しが類似（1.00）: microsoft update",
-      "skipped": true,
-      "url": "https://support.microsoft.com/en-gb/servicing/os/windows-11/2026/11/kb5132057-windows-11-25h2-26h2-update"
-    },
     "73aaf596be842006": {
       "at": "2026-12-04T15:14:18.379001+00:00",
       "costUsd": 0.0485,
@@ -24451,6 +24473,14 @@
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
       "skipped": true,
       "url": "https://www.gov-online.go.jp/imperial_family_channel/202611/video-327784.html"
+    },
+    "b5b6ae539c1aefdc": {
+      "at": "2026-12-10T03:06:23.063686+00:00",
+      "costUsd": 0.0289,
+      "model": "openai-api:gpt-6.1-terra",
+      "reason": "宮崎県内の食品関連事業者に向けた商談会の参加者募集が主題のため。",
+      "skipped": true,
+      "url": "https://j-net21.smrj.go.jp/news/e4uma1000000b33c.html"
     },
     "b5c46b3d3ee86fbd": {
       "at": "2026-11-27T05:04:47.530069+00:00",
@@ -29692,14 +29722,6 @@
       "skipped": true,
       "url": "https://www.atlassian.com/blog/development/integrating-ai-agents-into-everyday-workflows-with-forge-remote-agents"
     },
-    "f4b04880df5fc5ea": {
-      "at": "2026-11-26T02:54:49.159670+00:00",
-      "costUsd": 0.0089,
-      "model": "gemini-3.5-flash-lite",
-      "reason": "quality: 元記事・確認済みの資料に無い画面の手順・メニュー名・ボタン名がある（「「更新プログラムのチェック」を選」）。資料にある道順だけを書くか、「公式ヘルプの手順を確認してください」と書く",
-      "skipped": true,
-      "url": "https://support.microsoft.com/en-us/help/5132057"
-    },
     "f4bb15de2c0c87fa": {
       "at": "2026-12-10T02:48:39.776167+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -30908,33 +30930,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-08T21:44:21.725596+00:00",
-      "attempt": 0,
-      "id": "cb0aa769811f7256",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「名目GDPの前期比は0.3%増で、1次速報から変更はありませんでした」→元記事は現時点の0.3%増のみを示しており、1次速報から変更がなかったという比較は確認できません。"
-      ],
-      "readability": {
-        "avg_paragraph": 156.5,
-        "avg_sentence": 54.4,
-        "long_share": 0.348,
-        "max_paragraph": 246,
-        "paragraphs": 8,
-        "sentences": 23
-      },
-      "score": 91,
-      "source": "cao",
-      "title": "四半期別ＧＤＰ速報（2026年7-9月期・2次速報）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（GDP・CSV）",
-        "本文が見出しで始まっている（最初の段落は見出しなしで、だれに関係するか・関係しない人はどうかを書く）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-08T21:56:50.306160+00:00",
@@ -38429,6 +38424,26 @@
         "読みやすさ: 文が長い（1文の平均 73.6字・60字超の文が 65% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 147.2字・最長 304字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
       ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-10T03:07:41.359446+00:00",
+      "attempt": 1,
+      "id": "0e1d4274834b2231",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 86.3,
+        "avg_sentence": 38.0,
+        "long_share": 0.12,
+        "max_paragraph": 139,
+        "paragraphs": 11,
+        "sentences": 25
+      },
+      "score": 98,
+      "source": "mext",
+      "title": "「災害の軽減に貢献するための地震火山観測研究計画（第3次）」令和7年度年次報告（成果の概要）"
     }
   ],
   "short_text_retry": {
