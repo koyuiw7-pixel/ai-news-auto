@@ -137,5 +137,93 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/pfn-unauthorized-access-first-report-figure-9c2b4029.jpg"
-  }
+  },
+  "insight": [
+    {
+      "text": "お客様の問い合わせは「本件に関するお客様のお問い合わせ先」のメールで、報道機関用のフォームとは分けられています。",
+      "source": "https://www.preferred.jp/ja/news/pr20261211"
+    },
+    {
+      "text": "2サービスの停止は「緊急メンテナンス」のためと書かれ、再開の時期はこのお知らせに記載がありません。",
+      "source": "https://www.preferred.jp/ja/news/pr20261211"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "株式会社Preferred Networks インシデント対応本部",
+      "url": "https://www.preferred.jp/ja/news/pr20261211",
+      "source": "https://www.preferred.jp/ja/news/pr20261211",
+      "note": "個別の連絡が届いていない場合の問い合わせ先です。報道機関からの問い合わせは別のフォームになっています。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "個別の連絡が届いていないなら、インシデント対応本部にメールで問い合わせる",
+      "source": "https://www.preferred.jp/ja/news/pr20261211",
+      "steps": [
+        "「本件に関するお客様のお問い合わせ先」の欄を開く",
+        "宛先 security-inquiry@preferred.jp にメールする",
+        "利用しているサービス名と会社名を書いて関係の有無を聞く"
+      ],
+      "url": "https://www.preferred.jp/ja/news/pr20261211"
+    },
+    {
+      "action": "プリロカ・Preferred Computing Platformを使う業務は、停止中の前提で段取りする",
+      "source": "https://www.preferred.jp/ja/news/pr20261211",
+      "steps": [
+        "停止中の2サービスを社内で使っているか確認",
+        "停止理由は「緊急メンテナンス」と書かれている",
+        "再開の案内が来るまで代わりの作業を決めておく"
+      ]
+    }
+  ],
+  "worries": [
+    {
+      "q": "自分の情報も漏れているかはどうやって分かる？",
+      "a": "影響範囲と被害の詳細は調査中です。本件に関係するお客様や取引先には、順次、個別に状況の説明を行っているとされています。連絡が届かない場合は、問い合わせ先が示されています。",
+      "source": "https://www.preferred.jp/ja/news/pr20261211",
+      "action": "個別の連絡が届いたか確認し、届いていなければインシデント対応本部へメールで問い合わせる"
+    },
+    {
+      "q": "今止まっているサービスは、ほかにもある？",
+      "a": "緊急メンテナンスのため停止しているのは、プリロカ（AIローカライズプラットフォーム）とPreferred Computing Platformの2つだと、お知らせに書かれています。",
+      "source": "https://www.preferred.jp/ja/news/pr20261211",
+      "action": "利用中のサービスがこの2つに当たるかを確認し、当たれば代わりの作業手順を先に決める"
+    },
+    {
+      "q": "クレジットカードや銀行口座も危ないのか気になる",
+      "a": "身に覚えのない請求や送金に気づいたら、すぐにカード会社や金融機関に相談します。警察庁のページでも、被害に遭ったサービスを提供する会社への相談が案内されています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "利用明細と取引履歴を今日確認し、身に覚えのない請求があれば、すぐカード会社か銀行に連絡する",
+      "general": true
+    },
+    {
+      "q": "「情報が漏れた」メールが来たら、どうすればいい？",
+      "a": "「個人情報の漏えい」「不正アクセス検知」など、切迫感をあおるメールやSMSはフィッシングでよく使われる文面です。ログインを求められても、リンクからは入らないようにします。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "届いたメールやSMSのリンクは押さず、公式サイトをブックマークから開いて確かめる",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "プリロカを業務で使っている。停止中どう動く？",
+      "situation": "業務でプリロカを使っている企業",
+      "recommend": "再開の案内が来るまで、止まっている前提で進める",
+      "reason": "お知らせでは再開の時期が示されていないため、停止が続く前提で業務を組むのが無難です。乗り換えを決めるための情報は、このお知らせにはありません。",
+      "source": "https://www.preferred.jp/ja/news/pr20261211"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "お客様の問い合わせは、報道用フォームとは別のメール",
+    "steps": "連絡が来ていないときにすること",
+    "desk": "個別の連絡がない場合の問い合わせ先",
+    "worries": "自分の情報や、カード・口座は大丈夫？",
+    "guide": "停止が続くときの業務の決め方"
+  },
+  "todayActions": [
+    "個別の連絡が届いていないなら、インシデント対応本部にメールで問い合わせる",
+    "プリロカ・Preferred Computing Platformを使う業務は、停止中の前提で段取りする"
+  ],
+  "depthAt": "2026-12-11T11:30:19+00:00"
 }
