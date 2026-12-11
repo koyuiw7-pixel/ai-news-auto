@@ -31487,6 +31487,21 @@
       "skipped": true,
       "url": "https://cloud.google.com/blog/ja/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/"
     },
+    "f1e41f2d5f587181": {
+      "at": "2026-12-11T08:25:40.222964+00:00",
+      "axisPass": true,
+      "costUsd": 0.0077,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 78,
+      "section": "public",
+      "slug": "nishimatsuya-app-data-leak",
+      "url": "https://www.24028.jp/sys/wp-content/uploads/sites/5/20261211jouhouryusyutu.pdf"
+    },
     "f1ef932542f79dd68392f7f5988194a276b6b86a": {
       "at": "2026-11-30T16:06:18.220668+00:00",
       "reason": "trend: 公式の発表で記事にした（apple-new-red-collection-2026）",
@@ -33007,57 +33022,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-10T05:30:35.483798+00:00",
-      "attempt": 1,
-      "id": "502fac0ff02a12f4",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [
-        "リードの「部品の乾燥剤が吸湿で劣化」→資料では、吸湿防止が不十分なため温度・湿度変化でガス発生剤が劣化するとしており、劣化する部品の説明が異なります。",
-        "「公式ヘルプの手順を確認してください」（複数箇所）→リンク先は国土交通省の報道発表ページで、対象確認の具体的な手順を案内するヘルプではありません。"
-      ],
-      "readability": {
-        "avg_paragraph": 81.1,
-        "avg_sentence": 41.9,
-        "long_share": 0.172,
-        "max_paragraph": 154,
-        "paragraphs": 15,
-        "sentences": 29
-      },
-      "score": 84,
-      "source": "mlit-press",
-      "title": "リコールの届出について（マツダ RX-8 他）",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（RX・CX・GG）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-10T05:30:57.740002+00:00",
-      "attempt": 1,
-      "id": "502fac0ff02a12f4",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 81.4,
-        "avg_sentence": 42.1,
-        "long_share": 0.172,
-        "max_paragraph": 154,
-        "paragraphs": 15,
-        "sentences": 29
-      },
-      "score": 100,
-      "source": "mlit-press",
-      "title": "リコールの届出について（マツダ RX-8 他）",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（RX・CX・GG）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-10T05:31:35.107480+00:00",
@@ -40537,6 +40501,65 @@
       "title": "マンションは「立体長屋」か－リストラやサービス残業に見る言葉の力",
       "warnings": [
         "読みやすさ: 文が長い（1文の平均 46.0字・60字超の文が 7% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-11T08:25:08.753575+00:00",
+      "attempt": 1,
+      "id": "f1e41f2d5f587181",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「自分が対象かどうかはどう分かりますか？」の答え『確認したい場合は、お客様相談窓口のフリーダイヤルに問い合わせます』→ 元記事は窓口を問い合わせ先として示すのみで、窓口で対象かどうかを確認できるとは書かれていない。",
+        "「会員の状況に合わせた内容のメールが届くとみられる」→ 元記事に無い推測を、根拠を示さず見通しとして書いている。",
+        "「会員向けを装ったメールが届く可能性があります」→ 流出情報を根拠にした推測で、元記事には無い内容。",
+        "「登録メールアドレス宛ての不審なメール」→ 元記事は『メールアドレス』が流出したと書くのみで、『登録』の限定は補足されている。",
+        "「情報が流出した可能性があります」→ 元記事は流出を判明した事実として書いており、軽い表現の変更。",
+        "「クローバーは使えなくなりますか？」の答え→ 利用可否には直接答えておらず、保有数が流出情報に含まれるという事実の記述にとどまる。"
+      ],
+      "readability": {
+        "avg_paragraph": 81.4,
+        "avg_sentence": 34.9,
+        "long_share": 0.036,
+        "max_paragraph": 124,
+        "paragraphs": 12,
+        "sentences": 28
+      },
+      "score": 80,
+      "source": "fast",
+      "title": "西松屋アプリ」システムへの不正アクセスによる会員情報流出に関するお詫びとお知らせ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（NICT）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-11T08:25:37.483018+00:00",
+      "attempt": 1,
+      "id": "f1e41f2d5f587181",
+      "kind": "broad",
+      "model": "anthropic-api:claude-haiku-5-5",
+      "problems": [
+        "Q. 自分が対象かどうかはどう分かりますか？ A. 『お客様相談窓口に問い合わせます』→ 元記事は個別メールで連絡すると書くのみで、問い合わせで対象かどうかを確認できるとは書かれていない。確認手段を創作している。",
+        "Q. クローバーは使えなくなりますか？ → 元記事に無いのに、答えが『使えなくなる』かどうかに直接答えず、停止・再開未定の事実で代えている。読者の問いへの答えになっていない。",
+        "本文冒頭『西松屋の会員…の情報が流出しました』→ 元記事は『退会者を含む全会員の一部』と書いており、対象範囲の限定が抜けている（リードでは正しく書かれている）。",
+        "『総務省が公開したNICTの注意喚起によると、アプリの解析で得た情報を悪用し…』→ 元資料はAndroidアプリに関する攻撃手法と記しており、その限定が省かれている。今回の原因とは別と書かれている点は適切。",
+        "『「西松屋アプリ」は買い物やポイント管理に使う公式アプリです』→ 元記事に用途の記載はなく、ポイント管理は推測による補足。"
+      ],
+      "readability": {
+        "avg_paragraph": 81.3,
+        "avg_sentence": 33.1,
+        "long_share": 0.037,
+        "max_paragraph": 115,
+        "paragraphs": 11,
+        "sentences": 27
+      },
+      "score": 78,
+      "source": "fast",
+      "title": "西松屋アプリ」システムへの不正アクセスによる会員情報流出に関するお詫びとお知らせ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（NICT）"
       ]
     }
   ],
