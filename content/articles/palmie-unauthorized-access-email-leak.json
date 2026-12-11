@@ -83,9 +83,8 @@
     }
   ],
   "todayActions": [
-    "パルミー登録のメールに、会社からの個別の案内が届いていないか数日確認する",
-    "パルミーを名乗るメールのURLや添付ファイルは開かず、公式お知らせページ（palmie.jp）で確かめる",
-    "パルミーと同じパスワードを他サービスで使っているなら、別のものに変更する"
+    "パルミー公式サイトのお知らせ一覧で、不正アクセスのお知らせを開いて確かめる",
+    "パルミーと同じパスワードを他サービスで使っていないか確かめ、あれば変える"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -147,5 +146,109 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/palmie-unauthorized-access-email-leak-figure-f91714ca.jpg"
-  }
+  },
+  "officialDesk": [
+    {
+      "name": "お絵かき講座パルミー お問い合わせフォーム",
+      "url": "https://tayori.com/f/contact202612/",
+      "source": "https://www.palmie.jp/subscription_informations/586",
+      "howTo": [
+        "お知らせ一覧",
+        "不正アクセスによる個人情報漏えいのおそれについてのお詫びとお",
+        "こちらのフォーム"
+      ],
+      "note": "電話番号や受付時間は、まだ発表されていません。"
+    },
+    {
+      "name": "個人情報保護法相談ダイヤル",
+      "url": "https://www.ppc.go.jp/personalinfo/pipldial?ref=gnavi",
+      "source": "https://www.ppc.go.jp/FAQ-search_page/",
+      "howTo": [
+        "ホーム",
+        "個人情報保護法等",
+        "個人情報保護法相談ダイヤル"
+      ],
+      "phone": "03-6457-9849"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "パルミー公式サイトのお知らせ一覧で、不正アクセスのお知らせを開いて確かめる",
+      "source": "https://www.palmie.jp/subscription_informations/586",
+      "steps": [
+        "パルミー公式サイトのトップを開く",
+        "「お知らせ一覧」を開く",
+        "「不正アクセスによる個人情報漏えいのおそれについてのお詫びとお知らせ」を開く"
+      ],
+      "url": "https://www.palmie.jp/subscription_informations"
+    },
+    {
+      "action": "パルミーと同じパスワードを他サービスで使っていないか確かめ、あれば変える",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "steps": [
+        "パスワードを使い回しているサービスを思い出す",
+        "そのサービスのパスワードを別のものに変更する"
+      ]
+    }
+  ],
+  "cause": {
+    "text": "このお知らせでは、不正アクセスの手口や原因は書かれていません。確認できたのは、2026年12月3日20:16～20:30の不正アクセスと、通信の遮断、認証情報の無効化・変更などの対応です。",
+    "status": "investigating",
+    "source": "https://www.palmie.jp/subscription_informations/586"
+  },
+  "worries": [
+    {
+      "q": "自分のメールアドレスは閲覧されたのか、知りたい",
+      "a": "暗号化されていないメールアドレスが閲覧されたおそれのあるお客様には、個別にメールで案内するとされています。メール送信の完了には数日かかる予定です。",
+      "source": "https://www.palmie.jp/subscription_informations/586",
+      "action": "パルミーに登録していたメールアドレスで、個別の案内メールが届いていないか数日間確認する"
+    },
+    {
+      "q": "クレジットカードや口座の情報も見られた？",
+      "a": "閲覧のおそれがあるのは、メールアドレスとハッシュ化されたパスワードなどです。ほかの個人情報が閲覧されたおそれはないとしています。",
+      "source": "https://www.palmie.jp/subscription_informations/586",
+      "action": "クレジットカードの支払い明細を見て、身に覚えのない支払いがないか確かめておく",
+      "actionSource": "https://www.npa.go.jp/bureau/safetylife/sos47/case/",
+      "actionGeneral": true
+    },
+    {
+      "q": "パルミーを名乗るメールが届いたら、どうする？",
+      "a": "当社やサービスを装った不審なメールやフィッシングメールが送信される可能性があるとしています。身に覚えのないメールは、本文のURLを開かず、添付ファイルも開かないよう求めています。",
+      "source": "https://www.palmie.jp/subscription_informations/586",
+      "action": "パルミーを名乗るメールは、URLや添付ファイルを開かず、公式お知らせで内容を確かめる"
+    },
+    {
+      "q": "同じパスワードを他でも使っていたら危ない？",
+      "a": "ハッシュ化されたパスワードは、元に戻せない形式に変換されたものだと書かれています。閲覧のおそれがあるのは最大155,471件です。",
+      "source": "https://www.palmie.jp/subscription_informations/586",
+      "action": "パルミーと同じパスワードを他サービスで使っていないか探し、それぞれ別のパスワードに変える",
+      "actionSource": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "actionGeneral": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "同じパスワードを他でも使っていたら？",
+      "situation": "パルミーと同じパスワードを他サービスでも使っている",
+      "recommend": "急がなくてよいが、別のものに変えると安心",
+      "reason": "ハッシュ化されたパスワードは元に戻せない形式とされ、閲覧のおそれは最大155,471件です。ほかのサービスでも同じなら、そちらも乗っ取られるおそれがあると警察庁の注意ページにあります。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "general": true
+    },
+    {
+      "question": "案内メールが届かなかったら、何もしなくていい？",
+      "situation": "パルミーから個別メールが届いていない",
+      "recommend": "急いで対応する必要は示されていない",
+      "reason": "暗号化されたメールアドレスやハッシュ化されたパスワードのみが対象の人には個別の連絡はなく、このお知らせが案内の代わりとされています。その場合も、パルミーを名乗る不審なメールへの注意は必要とされています。",
+      "source": "https://www.palmie.jp/subscription_informations/586"
+    }
+  ],
+  "depthHeadings": {
+    "cause": "原因は、まだ発表されていないこと",
+    "steps": "今日やること、まずはこの2つ",
+    "desk": "問い合わせ先と、相談できる窓口",
+    "worries": "メールは届く？カードや口座は大丈夫？",
+    "guide": "同じパスワードを使っているか、迷ったときの決め方"
+  },
+  "depthAt": "2026-12-11T04:36:33+00:00"
 }
