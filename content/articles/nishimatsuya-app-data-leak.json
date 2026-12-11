@@ -78,9 +78,8 @@
     }
   ],
   "todayActions": [
-    "西松屋を名乗るメールのリンクや添付ファイルは開かず、パスワードやカード情報を求める内容は無視する",
-    "会社からの個別メールを待ち、内容に不安があれば0120-7-24028（お客様相談窓口）に問い合わせる",
-    "西松屋公式オンラインストアは12月10日に通常再開済み。アプリは停止中なので、再開の案内を公式サイトで確かめる"
+    "西松屋を名乗るメールのリンクや添付ファイルは開かず、カードやパスワードを求める内容は無視する",
+    "会社からの個別メールを待ち、不安があればお客様相談窓口に電話する"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -146,5 +145,90 @@
     "relevant": true,
     "at": "2026-12-11T08:26:26+00:00",
     "reused": true
-  }
+  },
+  "insight": [
+    {
+      "text": "オンラインストアは12月9日に一部、12月10日に通常のサービスを再開しています。アプリは再開時期が未定のままです。",
+      "source": "https://www.24028.jp/sys/wp-content/uploads/sites/5/20261211jouhouryusyutu.pdf"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "西松屋を名乗るメールのリンクや添付ファイルは開かず、カードやパスワードを求める内容は無視する",
+      "source": "https://www.24028.jp/sys/wp-content/uploads/sites/5/20261211jouhouryusyutu.pdf",
+      "steps": [
+        "身に覚えのないリンクや添付ファイルは開かない",
+        "パスワードやカード情報を求める連絡は無視する",
+        "会社はパスワードやカード情報を尋ねないとされている"
+      ]
+    },
+    {
+      "action": "会社からの個別メールを待ち、不安があればお客様相談窓口に電話する",
+      "source": "https://www.24028.jp/sys/wp-content/uploads/sites/5/20261211jouhouryusyutu.pdf",
+      "steps": [
+        "会員へ順次、個別にメールで連絡する予定",
+        "不安があればフリーダイヤルに電話する",
+        "お問い合わせフォームからも連絡できる"
+      ]
+    }
+  ],
+  "cause": {
+    "text": "第三者による不正アクセスが、アプリシステムに対して行われたことが判明しています。発生原因は現在も調査中で、発表されていません。",
+    "status": "investigating",
+    "source": "https://www.24028.jp/sys/wp-content/uploads/sites/5/20261211jouhouryusyutu.pdf"
+  },
+  "worries": [
+    {
+      "q": "ログイン用のパスワードは流出してしまった？",
+      "a": "西松屋は、アプリと公式オンラインストアにログインするためのパスワードが外部へ流出していないことを確認しているとしています。",
+      "source": "https://www.24028.jp/sys/wp-content/uploads/sites/5/20261211jouhouryusyutu.pdf",
+      "action": "パスワードを他のサービスと同じものを使っていないか確認し、使い回しがあれば変える",
+      "actionSource": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "actionGeneral": true
+    },
+    {
+      "q": "クレジットカードの情報は流出していない？",
+      "a": "西松屋は、クレジットカード情報は会社のアプリシステムに保有していないとしています。また、カード情報をお伺いすることはないと案内しています。",
+      "source": "https://www.24028.jp/sys/wp-content/uploads/sites/5/20261211jouhouryusyutu.pdf",
+      "action": "カード会社の利用明細を見て、身に覚えのない支払いがないか確かめる習慣をつける",
+      "actionSource": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "actionGeneral": true
+    },
+    {
+      "q": "西松屋を名乗るメールが来たら、どうすればいい？",
+      "a": "西松屋は、会社からパスワードやクレジットカード情報を尋ねることはないとしています。そうした内容のメールは、西松屋を名乗っていても疑ってほしいとしています。",
+      "source": "https://www.24028.jp/sys/wp-content/uploads/sites/5/20261211jouhouryusyutu.pdf",
+      "action": "メールのリンクや添付ファイルは開かず、会社の連絡かどうかはお客様相談窓口に問い合わせて確かめる"
+    },
+    {
+      "q": "子どもの生年月や出産予定月も流出しているの？",
+      "a": "流出した最大の情報には、出産予定月、お子様（最大5人）の性別・生年月が含まれるとしています。氏名や住所は保有していないとも案内しています。",
+      "source": "https://www.24028.jp/sys/wp-content/uploads/sites/5/20261211jouhouryusyutu.pdf",
+      "action": "子どもの生年月を使った連絡でも、リンクを開く前に公式の問い合わせ窓口で確かめる"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "西松屋オンラインストアは今、使ってもいい？",
+      "situation": "オンラインストアで買い物をしたい",
+      "recommend": "通常のサービスは再開済み。使うかは公式サイトで確かめて",
+      "reason": "12月10日に通常のサービスを再開したと発表されています。ただ、不正アクセスの原因と影響範囲はまだ調査中です。",
+      "source": "https://www.24028.jp/sys/wp-content/uploads/sites/5/20261211jouhouryusyutu.pdf"
+    },
+    {
+      "question": "西松屋アプリは、いつ使えるようになる？",
+      "situation": "アプリをよく使っている",
+      "recommend": "再開時期は未定。急がず、公式の案内を待つ",
+      "reason": "アプリの再開時期は未定とされています。新たに公表すべき事項は、当社ウェブサイト等で知らせるとしています。",
+      "source": "https://www.24028.jp/sys/wp-content/uploads/sites/5/20261211jouhouryusyutu.pdf"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "オンラインストアは再開済み、アプリは未定のまま",
+    "cause": "なぜ漏れたのか、いま分かっていること",
+    "steps": "今日やるなら、まずメールとリンクに注意",
+    "worries": "パスワードやカード、子どもの情報は大丈夫？",
+    "guide": "アプリとストア、どう使うか迷ったとき"
+  },
+  "depthAt": "2026-12-11T08:42:44+00:00"
 }
