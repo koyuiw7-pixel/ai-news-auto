@@ -16658,6 +16658,20 @@
       "slug": "ecomic-market-manipulation-fsa-fine",
       "url": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html"
     },
+    "3e20bb11a8a6dcc8": {
+      "at": "2026-12-11T11:15:48.987701+00:00",
+      "breaking": true,
+      "costUsd": 0.1184,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "anthropic-api:claude-sonnet-5-5",
+      "safetyLane": true,
+      "score": 93,
+      "section": "ai",
+      "slug": "pfn-unauthorized-access-first-report",
+      "url": "https://www.preferred.jp/ja/news/pr20261211"
+    },
     "3e24b35fe9ab107252c234041aa47e10435f7e6e": {
       "at": "2026-12-01T05:17:30.118039+00:00",
       "reason": "trend: 公式の発表で記事にした（nakada-ka-m1-2026-news）",
@@ -33396,85 +33410,6 @@
   "quality_log": [
     {
       "accepted": false,
-      "at": "2026-12-10T07:09:38.581521+00:00",
-      "attempt": 1,
-      "id": "ac026d313949e164",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「相対的な経済成長の鈍化などが背景」→元記事は円安に触れていますが、成長鈍化を一人当たりGDPがG7最下位となった背景として挙げていません。",
-        "「これまでの国際貿易や生産体制において」→BRICs通貨の割安が双方に好都合な面があったとは述べていますが、それが国際貿易や生産体制においてだったという説明はありません。",
-        "「全体のパイやシェアの縮小」→元記事が示すのは日本の世界GDPシェアの低下であり、経済全体のパイが縮小しているとは述べていません。"
-      ],
-      "readability": {
-        "avg_paragraph": 120.9,
-        "avg_sentence": 60.4,
-        "long_share": 0.389,
-        "max_paragraph": 363,
-        "paragraphs": 9,
-        "sentences": 18
-      },
-      "score": 82,
-      "source": "nli-research",
-      "title": "図表でみる世界のGDP（2026年更新版）－日本が置かれている現状と世界のトレンド",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（GDP）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-10T07:10:23.556645+00:00",
-      "attempt": 1,
-      "id": "ac026d313949e164",
-      "kind": "broad",
-      "model": "strike:よくある質問",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 116.7,
-        "avg_sentence": 61.8,
-        "long_share": 0.412,
-        "max_paragraph": 363,
-        "paragraphs": 9,
-        "sentences": 17
-      },
-      "score": 100,
-      "source": "nli-research",
-      "title": "図表でみる世界のGDP（2026年更新版）－日本が置かれている現状と世界のトレンド",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（GDP）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-10T07:10:36.078119+00:00",
-      "attempt": 0,
-      "id": "ac026d313949e164",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 59.3,
-        "avg_sentence": 39.6,
-        "long_share": 0.037,
-        "max_paragraph": 97,
-        "paragraphs": 18,
-        "sentences": 27
-      },
-      "score": 100,
-      "source": "nli-research",
-      "title": "図表でみる世界のGDP（2026年更新版）－日本が置かれている現状と世界のトレンド",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（GDP）"
-      ]
-    },
-    {
-      "accepted": false,
       "at": "2026-12-10T07:11:16.051227+00:00",
       "attempt": 1,
       "id": "3def97096f7af5e5",
@@ -40862,6 +40797,83 @@
         "初めて出たところで言い換えていない略語（CDP・EARTH・FOOD）",
         "読みやすさ: 文が長い（1文の平均 55.0字・60字超の文が 32% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 137.5字・最長 257字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-11T11:15:09.785398+00:00",
+      "attempt": 1,
+      "id": "3e20bb11a8a6dcc8",
+      "kind": "ai",
+      "model": "anthropic-api:claude-sonnet-5-5",
+      "problems": [
+        "「今回の対象は、…プリロカ…とPreferred Computing Platformを使う顧客や取引先です」→ 元記事は「本件に関係するお客様および取引先」としか書いておらず、影響対象をこの2サービスの利用者に限定する記述はない。対象範囲を取り違えている。",
+        "「2つのサービスの再開時期はまだ決まっていません」→ 元記事に再開時期の記載はなく、「決まっていない」とまで言える根拠はない。「発表されていません」にとどめるべき。",
+        "「仕事・お金にどう活かせる？」「今日やること」の代替手段の確認やメール問い合わせは一般的な助言として許容できるが、元記事は『停止中の代替手段』には触れていないため、代替手段の存在を前提にした書き方は言い過ぎ。",
+        "「Preferred Networks（PFN）は、AI・深層学習の技術を手がける日本の企業です」→ 一般的な企業説明で、大きな問題はない。",
+        "「停止中の2サービスを使う企業は、代替の準備を先に」という見出しは編集部の見方として許容範囲内だが、元記事の事実を超える影響の前提を含む。"
+      ],
+      "readability": {
+        "avg_paragraph": 98.4,
+        "avg_sentence": 55.4,
+        "long_share": 0.375,
+        "max_paragraph": 140,
+        "paragraphs": 9,
+        "sentences": 16
+      },
+      "score": 62,
+      "source": "pfn-news",
+      "title": "当社システムへの不正アクセスに関するお知らせ（第１報）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（PFN・ISO・IEC）",
+        "読みやすさ: 文が長い（1文の平均 55.4字・60字超の文が 38% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-11T11:15:29.133905+00:00",
+      "attempt": 1,
+      "id": "3e20bb11a8a6dcc8",
+      "kind": "ai",
+      "model": "anthropic-api:claude-haiku-5-5",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 89.1,
+        "avg_sentence": 50.1,
+        "long_share": 0.312,
+        "max_paragraph": 118,
+        "paragraphs": 9,
+        "sentences": 16
+      },
+      "score": 92,
+      "source": "pfn-news",
+      "title": "当社システムへの不正アクセスに関するお知らせ（第１報）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（PFN・ISO・IEC）",
+        "読みやすさ: 文が長い（1文の平均 50.1字・60字超の文が 31% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-11T11:15:48.958157+00:00",
+      "attempt": 0,
+      "id": "3e20bb11a8a6dcc8",
+      "kind": "ai",
+      "model": "anthropic-api:claude-haiku-5-5",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 92.0,
+        "avg_sentence": 41.4,
+        "long_share": 0.1,
+        "max_paragraph": 126,
+        "paragraphs": 9,
+        "sentences": 20
+      },
+      "score": 93,
+      "source": "pfn-news",
+      "title": "当社システムへの不正アクセスに関するお知らせ（第１報）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（PFN・ISO・IEC）"
       ]
     }
   ],
