@@ -78,9 +78,8 @@
     }
   ],
   "todayActions": [
-    "メルカリを装うメール・電話・SMSのURLは開かず、応じない",
-    "メルカリから案内が届いているか、メールなどの受信を確認する",
-    "メルカリが電話やメールでパスワードや認証番号を尋ねることはないと覚えておく"
+    "11月20日以降に届いたメールなどで、メルカリからの個別の案内があるかを探す",
+    "電話やSMSで、メルカリを名乗ってパスワードや認証番号を聞かれたら応じない"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -151,5 +150,94 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/mercari-notion-ai-leak-confirmed-count-figure-afe75542.jpg"
-  }
+  },
+  "insight": [
+    {
+      "text": "連絡先を把握している対象者への個別の案内は、2026年11月20日の「本日より」始まり、12月10日までに完了しました。",
+      "source": "https://about.mercari.com/press/news/articles/20261120_incidentreport/"
+    },
+    {
+      "text": "Notion社の「一部のNotionワークスペースに影響が及ぶ可能性のあるFireworks AIのインシデントに関する通知」が、メルカリ発表の関連情報に挙げられています。",
+      "source": "https://about.mercari.com/press/news/articles/20261211_incidentreport/"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "メルカリ プレスリリース（対象件数の確定・個別案内の完了）",
+      "url": "https://about.mercari.com/press/news/articles/20261211_incidentreport/",
+      "source": "https://about.mercari.com/press/news/articles/20261211_incidentreport/",
+      "note": "対象件数の確定と個別案内の完了を伝える、2026年12月11日付の発表ページです。"
+    },
+    {
+      "name": "Notion社 インシデント通知（一部のNotionワークスペースに関する案内）",
+      "url": "https://www.notion.com/ja/help/security-incident-involving-a-third-party-ai-vendor",
+      "source": "https://about.mercari.com/press/news/articles/20261211_incidentreport/",
+      "note": "Notion社が出した通知で、メルカリの発表では関連情報として挙げられています。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "11月20日以降に届いたメールなどで、メルカリからの個別の案内があるかを探す",
+      "source": "https://about.mercari.com/press/news/articles/20261120_incidentreport/",
+      "steps": [
+        "11月20日以降に届いたメールを探す",
+        "メルカリからの個別案内があれば、その内容に従う",
+        "案内がなければ、記載されたURLは開かない"
+      ]
+    },
+    {
+      "action": "電話やSMSで、メルカリを名乗ってパスワードや認証番号を聞かれたら応じない",
+      "source": "https://about.mercari.com/press/news/articles/20261211_incidentreport/",
+      "steps": [
+        "パスワードや認証番号は答えない",
+        "不審な電話・メール・SMSには応じない",
+        "記載されたURLは開かない"
+      ]
+    }
+  ],
+  "cause": {
+    "text": "原因は、Notion社がNotion AIの処理の一部を委託していたFireworks社の環境が、第三者による不正アクセスを受けたことです。Notion AIの利用状況を分析する処理のため、Fireworks社へ送られた記録が同社の環境に保存されていました。",
+    "status": "stated",
+    "source": "https://about.mercari.com/press/news/articles/20261120_incidentreport/"
+  },
+  "worries": [
+    {
+      "q": "クレジットカードの番号は流出した？",
+      "a": "マイナンバーやクレジットカード番号が含まれていることは確認されておりません。11月20日の公表時点から変わりありません。",
+      "source": "https://about.mercari.com/press/news/articles/20261211_incidentreport/",
+      "action": "利用明細に身に覚えのない支払いがないか確認し、あれば被害に遭ったサービスの会社に相談する",
+      "actionSource": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "actionGeneral": true
+    },
+    {
+      "q": "ログインパスワードも流出した？",
+      "a": "お客さまのログインパスワードが含まれていることは確認されておりません。この点は11月20日の公表時点から変わりありません。",
+      "source": "https://about.mercari.com/press/news/articles/20261211_incidentreport/",
+      "action": "IDとパスワードは使い回さず、サイトごとに違うものを登録する。覚えにくいならパスワード管理アプリも使う",
+      "actionSource": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "actionGeneral": true
+    },
+    {
+      "q": "この件に便乗した詐欺の連絡が来る？",
+      "a": "本件に便乗し、当社グループや金融機関等を装った連絡が届くおそれがあります。不審なメール、電話、SMSには応じず、記載されたURLは開かないでください。",
+      "source": "https://about.mercari.com/press/news/articles/20261211_incidentreport/",
+      "action": "不審なメール・電話・SMSには応じず、記載されたURLは開かない。パスワードや認証番号は電話で聞かれても答えない"
+    },
+    {
+      "q": "アカウントを乗っ取られていない？",
+      "a": "本件に起因するお客さまのアカウントへの不正ログインや、サービスのご利用への影響は確認されておりません（11月20日公表）。",
+      "source": "https://about.mercari.com/press/news/articles/20261120_incidentreport/",
+      "action": "使い回しているIDとパスワードがあれば、そのIDを使うすべてのサービスで速やかに変更する",
+      "actionSource": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "actionGeneral": true
+    }
+  ],
+  "depthHeadings": {
+    "insight": "個別の案内は11月20日から始まっていた",
+    "cause": "なぜ漏れたのか、いま分かっていること",
+    "steps": "届いた案内を探し、怪しい連絡には応じない",
+    "desk": "公式発表は、このページで確かめられる",
+    "worries": "カードやパスワードは大丈夫？"
+  },
+  "depthAt": "2026-12-11T07:01:25+00:00"
 }
