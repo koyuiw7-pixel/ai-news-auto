@@ -24770,12 +24770,6 @@
       "skipped": true,
       "url": "https://id-info.jihs.go.jp/risk-assessment/ebola-virus-disease/20261207/index.html"
     },
-    "a4bf509030b5c7cc1450498e3928eddcddc5816a": {
-      "at": "2026-11-27T06:41:40.492654+00:00",
-      "reason": "trend: 重複: 固有名詞＋見出しが類似（jaxa / 0.38）: jaxa-unauthorized-access-data-leak",
-      "skipped": true,
-      "url": "https://news.yahoo.co.jp/pickup/6604153"
-    },
     "a4f4a4b0b86b2b85": {
       "at": "2026-12-04T20:47:44.238790+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -29289,6 +29283,20 @@
       "skipped": true,
       "url": "https://www.nitorihd.co.jp/news/items/720bbff7fe4231de2cea83d30c6d40e9.pdf"
     },
+    "d915a78f7cb0ca82": {
+      "at": "2026-12-11T06:45:00.233583+00:00",
+      "costUsd": 0.011,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 90,
+      "section": "public",
+      "slug": "mercari-notion-ai-leak-confirmed-count",
+      "url": "https://about.mercari.com/press/news/articles/20261211_incidentreport/"
+    },
     "d92c557b423fcf42": {
       "at": "2026-12-01T06:20:21.326426+00:00",
       "costUsd": 0.0403,
@@ -32002,12 +32010,6 @@
       "skipped": true,
       "url": "https://topics.smt.docomo.ne.jp/article/fullcount/sports/fullcount-2051968"
     },
-    "f9392698421705a9": {
-      "at": "2026-11-27T06:41:39.797542+00:00",
-      "reason": "public-interest: 資料が短い 660字",
-      "skipped": true,
-      "url": "https://www.caa.go.jp/notice/entry/048309/"
-    },
     "f93d19b358713c47": {
       "at": "2026-12-05T00:41:33.492483+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
@@ -32797,81 +32799,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-10T02:18:13.270331+00:00",
-      "attempt": 0,
-      "id": "f9905dbc766e343f",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「総務省の案内ページで内容を確認できます」→ 元記事が示すのは資料を掲載する予定であり、すでにページで確認できるとは確認できません。掲載時期も明記されていません。"
-      ],
-      "readability": {
-        "avg_paragraph": 157.4,
-        "avg_sentence": 59.0,
-        "long_share": 0.375,
-        "max_paragraph": 336,
-        "paragraphs": 9,
-        "sentences": 24
-      },
-      "score": 100,
-      "source": "soumu",
-      "title": "「今後目指すべき地方財政の姿と令和9年度の地方財政への対応等についての意見」の提出",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 59.0字・60字超の文が 38% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 157.4字・最長 336字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-10T02:19:36.273976+00:00",
-      "attempt": 1,
-      "id": "6966313b13afff52",
-      "kind": "ai",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [
-        "「判定: 提供状況=demo」→ 元記事は提供状況を「demo」としておらず、個別機能の稼働状況も一律には示していません。",
-        "「2026年11月時点で、正社員約10人で年約4TWh」→ 元記事は約10人・年約4TWhとしていますが、この人数に「2026年11月時点」と明記していません。"
-      ],
-      "readability": {
-        "avg_paragraph": 84.6,
-        "avg_sentence": 41.1,
-        "long_share": 0.114,
-        "max_paragraph": 156,
-        "paragraphs": 17,
-        "sentences": 35
-      },
-      "score": 88,
-      "source": "salesforce-jp",
-      "title": "まち未来製作所、AgentforceとData 360で再エネアグリゲーション「e.CYCLE」の業務を再設計 AIエージェントが低コストを持続可能にする事業基",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（CYCLE・BID）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-10T02:20:29.617586+00:00",
-      "attempt": 1,
-      "id": "6966313b13afff52",
-      "kind": "ai",
-      "model": "strike:判定カード",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 82.7,
-        "avg_sentence": 41.4,
-        "long_share": 0.118,
-        "max_paragraph": 156,
-        "paragraphs": 17,
-        "sentences": 34
-      },
-      "score": 100,
-      "source": "salesforce-jp",
-      "title": "まち未来製作所、AgentforceとData 360で再エネアグリゲーション「e.CYCLE」の業務を再設計 AIエージェントが低コストを持続可能にする事業基",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（CYCLE・BID）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-10T02:34:13.710827+00:00",
@@ -40336,6 +40263,81 @@
       "warnings": [
         "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（POP・JAN）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-11T06:43:51.212430+00:00",
+      "attempt": 1,
+      "id": "d915a78f7cb0ca82",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「の内訳のとおり | **40名」、「に関する情報等 | **140名」、「、61名分と75名分の計136名」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計"
+      ],
+      "readability": {
+        "avg_paragraph": 81.8,
+        "avg_sentence": 40.9,
+        "long_share": 0.167,
+        "max_paragraph": 184,
+        "paragraphs": 15,
+        "sentences": 30
+      },
+      "score": null,
+      "source": "mercari-press",
+      "title": "【対象件数の確定、個別案内の完了のご報告】当社グループが利用するクラウドサービスの委託先への不正アクセスによる情報流出の可能性について",
+      "warnings": [
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SMS）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-11T06:44:24.650568+00:00",
+      "attempt": 1,
+      "id": "d915a78f7cb0ca82",
+      "kind": "broad",
+      "model": "anthropic-api:claude-haiku-5-5",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 80.3,
+        "avg_sentence": 43.0,
+        "long_share": 0.214,
+        "max_paragraph": 184,
+        "paragraphs": 15,
+        "sentences": 28
+      },
+      "score": 93,
+      "source": "mercari-press",
+      "title": "【対象件数の確定、個別案内の完了のご報告】当社グループが利用するクラウドサービスの委託先への不正アクセスによる情報流出の可能性について",
+      "warnings": [
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SMS）",
+        "読みやすさ: 文が長い（1文の平均 43.0字・60字超の文が 21% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-11T06:44:52.977150+00:00",
+      "attempt": 0,
+      "id": "d915a78f7cb0ca82",
+      "kind": "broad",
+      "model": "anthropic-api:claude-haiku-5-5",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 81.2,
+        "avg_sentence": 39.3,
+        "long_share": 0.129,
+        "max_paragraph": 193,
+        "paragraphs": 15,
+        "sentences": 31
+      },
+      "score": 90,
+      "source": "mercari-press",
+      "title": "【対象件数の確定、個別案内の完了のご報告】当社グループが利用するクラウドサービスの委託先への不正アクセスによる情報流出の可能性について",
+      "warnings": [
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SMS）"
       ]
     }
   ],
