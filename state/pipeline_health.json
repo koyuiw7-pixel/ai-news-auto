@@ -1,13 +1,19 @@
 {
-  "candidates": 6,
-  "consecutive_zero": 1,
-  "last_zero_at": "2026-12-11T03:46:09+00:00",
+  "candidates": 4,
+  "consecutive_zero": 2,
+  "last_zero_at": "2026-12-11T03:49:37+00:00",
   "llmo_access": {
     "recovered_at": "2026-12-10T14:38:47+00:00",
     "status": "ok"
   },
-  "reason": "品質ゲート不合格: 判定欄の「価格=追加料金なし」→ 確認済みの文脈では、RG/Serverlessは別途のクエリ料金なしだが、RA3クラスターからは Redshift Spectrum の料金が請求されるため、追加料金なしと言い切るのは誤り; 仕事・お金の欄「障害対応にかかる復旧工数を大幅に圧縮できます」→ 元記事に工数削減の程度に関す",
+  "reason": "候補 4 件があったのに1件も試していない（見送りの内訳: 海外の AI の発表は自動で記事にしない 4件）",
   "recovered_at": "2026-12-11T02:43:55+00:00",
-  "rescue_failed": 0,
-  "status": "rescue"
+  "rescue_failed": 1,
+  "status": "rescue",
+  "tried": [
+    "最初から Claude（有料の AI）の段で書いた",
+    "候補を 0 件試した（生成 0 回・上限 6 回）",
+    "短い原稿は元記事の事実だけで書き足し（Haiku）→ だめなら書き直し（Sonnet）",
+    "候補を広げた（同じ発信元 4 本・配信 3 本・一般の話題 5 本まで）"
+  ]
 }
