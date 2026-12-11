@@ -1,26 +1,10 @@
 {
- "checkedAt": "2026-12-11T13:45:15+09:00",
+ "checkedAt": "2026-12-12T00:27:18+09:00",
  "ok": false,
  "alerts": [
   {
    "kind": "tests_failed",
    "message": "main のテスト（All tests） の最新の回が失敗しています（12/10 23:18 開始・failure）: https://github.com/koyuiw7-pixel/ai-news-auto/actions/runs/48566231326"
-  },
-  {
-   "kind": "sns_missed_threads",
-   "message": "threads の枠 12:15 を30分以上過ぎても投稿がありません"
-  },
-  {
-   "kind": "sns_missed_bluesky",
-   "message": "bluesky の枠 12:15 を30分以上過ぎても投稿がありません"
-  },
-  {
-   "kind": "sns_missed_x",
-   "message": "x の枠 12:30 を30分以上過ぎても投稿がありません"
-  },
-  {
-   "kind": "sns_missed_facebook",
-   "message": "facebook の枠 11:30・12:30 を30分以上過ぎても投稿がありません"
   }
  ],
  "log": [
@@ -1860,6 +1844,15 @@
     "bluesky の枠 12:15 を30分以上過ぎても投稿がありません",
     "x の枠 12:30 を30分以上過ぎても投稿がありません",
     "facebook の枠 11:30・12:30 を30分以上過ぎても投稿がありません"
+   ]
+  },
+  {
+   "at": "2026-12-12T00:27:18+09:00",
+   "kinds": [
+    "tests_failed"
+   ],
+   "messages": [
+    "main のテスト（All tests） の最新の回が失敗しています（12/10 23:18 開始・failure）: https://github.com/koyuiw7-pixel/ai-news-auto/actions/runs/48566231326"
    ]
   }
  ]
