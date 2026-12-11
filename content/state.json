@@ -2992,6 +2992,7 @@
     "5db24b847296072a7677bd4d6e8e0c8939ee89b5": 2,
     "5db6530cd3bffb67c49ce96bbc2add58a21f6c44": 2,
     "5db7797012e29dca61ff72085e6d447641159936": 2,
+    "5dcc89ae82d0a1a7a6874e11111266a81585704b": 1,
     "5dd4f95edf5ab2f977cba55964766919725c48d7": 2,
     "5dd81c2ca4fe13b2563f81e30f1ceb76a3c1e6e7": 2,
     "5deb904fca64d312524287642a0545f2f7592cca": 2,
@@ -8212,6 +8213,7 @@
     "3a08f559ed364eec": "2026-12-10T07:56:51.437442+00:00",
     "401c68e6609b657a": "2026-12-08T22:31:15.768219+00:00",
     "4d1f918143b4436a": "2026-12-10T07:56:51.437442+00:00",
+    "5b8b783730afbbfa": "2026-12-11T18:41:03.096303+00:00",
     "5cec1e1f053b0881": "2026-12-10T16:11:13.726759+00:00",
     "6ddebceac1f19850": "2026-12-10T16:11:13.726759+00:00",
     "6ed1bc504c7c505c": "2026-12-08T01:48:47.632190+00:00",
@@ -8230,7 +8232,6 @@
     "999bd9cedb09aafb": "2026-12-08T21:21:12.505110+00:00",
     "9ec034af26d6f82b": "2026-12-11T02:20:53.322715+00:00",
     "a1efc3e0e2c7f31a": "2026-12-10T19:10:57.990897+00:00",
-    "a9f0ebcc9b56c2d1": "2026-12-07T18:41:02.933163+00:00",
     "abcbf2e32e93bc6e": "2026-12-11T16:01:02.933567+00:00",
     "ac9f5b76c048dcdd": "2026-12-11T11:09:03.046163+00:00",
     "b57211f9bd22c1ca": "2026-12-11T02:20:53.322715+00:00",
@@ -8239,8 +8240,8 @@
     "bc89fab492cfb167": "2026-12-11T16:20:55.992487+00:00",
     "c5f5154dc0edb010": "2026-12-10T16:11:13.726759+00:00",
     "cc93944017e31166": "2026-12-09T18:11:08.751208+00:00",
-    "d45f1f76ca7b8816": "2026-12-07T18:41:02.933163+00:00",
     "da51720edd92735f": "2026-12-08T22:13:01.262733+00:00",
+    "df7c0d746a8f579c": "2026-12-11T18:41:03.096303+00:00",
     "e1ec41816f94b777": "2026-12-09T19:20:58.923581+00:00",
     "e55596d934fce155": "2026-12-08T22:13:01.262733+00:00",
     "e938d7e25d14600f": "2026-12-08T22:31:15.768219+00:00",
@@ -16117,12 +16118,6 @@
       "slug": "digital-agency-bank-account-numbering-exceptions",
       "url": "https://www.digital.go.jp/policies/numbering-on-accounts/designate"
     },
-    "362339c6d9f46ec1": {
-      "at": "2026-11-27T18:41:38.584902+00:00",
-      "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
-      "skipped": true,
-      "url": "https://openai.com/chatgpt/pricing/#entry-2026-11-28-6c9e55"
-    },
     "3623807b980cb873": {
       "at": "2026-11-30T08:09:35.219078+00:00",
       "reason": "major gave up x3: 本文が短い（267字）",
@@ -19282,7 +19277,7 @@
       "url": "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/052/siryo/mext_00006.html"
     },
     "5b8b783730afbbfa": {
-      "at": "2026-12-11T18:28:48.354276+00:00",
+      "at": "2026-12-11T18:41:52.533541+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
       "skipped": true,
       "url": "https://www.gov-online.go.jp/press_conferences/minister_of_state/202612/video-328313.html"
@@ -21716,6 +21711,12 @@
       "section": "public",
       "slug": "fsa-support-deposit-trust-survey",
       "url": "https://www.fsa.go.jp/news/r8/ginkou/20261204/20261204.html"
+    },
+    "786cc413259c8f74": {
+      "at": "2026-12-11T18:41:52.681894+00:00",
+      "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/"
     },
     "7890f444ae4877c9": {
       "at": "2026-12-08T05:08:13.041583+00:00",
@@ -26465,12 +26466,6 @@
       "skipped": true,
       "url": "https://www.lycorp.co.jp/ja/news/release/021041/"
     },
-    "b46494343e545cb3": {
-      "at": "2026-11-27T18:41:38.599351+00:00",
-      "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
-      "skipped": true,
-      "url": "https://gemini.google/us/subscriptions/?hl=en#entry-2026-11-28-0dc4aa"
-    },
     "b47f02d957c271ff": {
       "at": "2026-12-02T01:56:46.334174+00:00",
       "axisPass": true,
@@ -30659,7 +30654,7 @@
       "url": "https://mistral.ai/news/voxtral-transcribe-3-tech-deep-dive/"
     },
     "df7c0d746a8f579c": {
-      "at": "2026-12-11T18:28:48.349912+00:00",
+      "at": "2026-12-11T18:41:52.530525+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
       "skipped": true,
       "url": "https://www.gov-online.go.jp/press_conferences/minister_of_state/202612/video-328301.html"
