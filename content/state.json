@@ -2992,7 +2992,7 @@
     "5db24b847296072a7677bd4d6e8e0c8939ee89b5": 2,
     "5db6530cd3bffb67c49ce96bbc2add58a21f6c44": 2,
     "5db7797012e29dca61ff72085e6d447641159936": 2,
-    "5dcc89ae82d0a1a7a6874e11111266a81585704b": 1,
+    "5dcc89ae82d0a1a7a6874e11111266a81585704b": 2,
     "5dd4f95edf5ab2f977cba55964766919725c48d7": 2,
     "5dd81c2ca4fe13b2563f81e30f1ceb76a3c1e6e7": 2,
     "5deb904fca64d312524287642a0545f2f7592cca": 2,
@@ -8143,14 +8143,6 @@
       "title": "東京電力ホールディングス株式会社 柏崎刈羽原子力発電所6、7号機における原子力施設事態即応センターに係る原子炉設置変更許可申請の補正書の提出について",
       "tries": 1,
       "url": "https://www.tepco.co.jp/press/release/2026/1673783_21588.html"
-    },
-    "93658a7e43f813dd": {
-      "first": "2026-12-11T15:44:44.967356+00:00",
-      "next": "2026-12-11T18:44:44.967356+00:00",
-      "reason": "「サイソクの見方」の章が無い・足りない（自動で足しても事実確認で残らなかった）: 「サイソクの見方」の章に読者の判断の目安が無い（「〜ならA、〜ならB」の形で、確かめる・申し込む・待つ・見送るを書く）",
-      "title": "ニトリグループからラーメンが新登場！札幌の人気行列店「けやき」監修のラーメン3種類を発売",
-      "tries": 1,
-      "url": "https://www.nitorihd.co.jp/news/items/9accfe439f73d1d3e0faee41838084c1.pdf"
     },
     "946316c26d847fe2": {
       "first": "2026-12-11T18:27:30.100491+00:00",
@@ -23872,6 +23864,14 @@
       "skipped": true,
       "url": "https://elevenlabs.io/blog/ai-in-payments"
     },
+    "93658a7e43f813dd": {
+      "at": "2026-12-11T19:03:51.209559+00:00",
+      "costUsd": 0.0107,
+      "model": "gemini-3.6-flash",
+      "reason": "quality: 元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「取扱店は第1弾の全国288店舗」、「品企画で1月上旬までに約500店舗」、「## 1食あたり195円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える",
+      "skipped": true,
+      "url": "https://www.nitorihd.co.jp/news/items/9accfe439f73d1d3e0faee41838084c1.pdf"
+    },
     "937313e173b21a63": {
       "at": "2026-12-05T15:45:04.570046+00:00",
       "costUsd": 0.0099,
@@ -27963,14 +27963,6 @@
       "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
       "skipped": true,
       "url": "https://www.aboutamazon.com/news/aws/amazon-bedrock-gateway-smart-routing-reduced-ai-costs?utm_source=rss"
-    },
-    "c4f362a32f54da32": {
-      "at": "2026-11-27T19:03:01.072083+00:00",
-      "kind": "update",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 100,
-      "updated": "potassium-hydroxide-tariff-extension-2026",
-      "url": "https://www.mof.go.jp/policy/customs_tariff/trade/plan/futou/ka20261127-3.html"
     },
     "c50804125eee7c5f": {
       "at": "2026-12-07T08:05:26.807808+00:00",
@@ -32289,14 +32281,6 @@
       "slug": "asanuma-shoyu-kuramiso-recall",
       "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036250"
     },
-    "f372102bfc80bf34": {
-      "at": "2026-11-27T19:02:36.087774+00:00",
-      "costUsd": 0.0346,
-      "model": "openai-api:gpt-6.1-terra",
-      "reason": "都道府県の決算統計の公表であり、投資・マネージャンルの対象となる制度変更や金融商品の情報ではないため。",
-      "skipped": true,
-      "url": "https://www.soumu.go.jp/menu_news/s-news/01zaisei07_02000462.html"
-    },
     "f37baa7b850f0546": {
       "at": "2026-12-07T06:47:13.455226+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（を開催）",
@@ -33704,31 +33688,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-10T15:33:44.579749+00:00",
-      "attempt": 1,
-      "id": "f16ded69407e2fc7",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 145.2,
-        "avg_sentence": 80.7,
-        "long_share": 0.722,
-        "max_paragraph": 289,
-        "paragraphs": 10,
-        "sentences": 18
-      },
-      "score": 100,
-      "source": "fsa",
-      "title": "公開買付者との契約締結者による（株）アイロムグループ株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（BX）",
-        "同じ数字が多い（「615万円」が6回）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-10T15:34:00.141765+00:00",
@@ -41221,6 +41180,31 @@
         "初めて出たところで言い換えていない略語（LITRON）",
         "読みやすさ: 文が長い（1文の平均 63.7字・60字超の文が 64% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 178.4字・最長 271字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-11T19:03:02.045520+00:00",
+      "attempt": 1,
+      "id": "93658a7e43f813dd",
+      "kind": "broad",
+      "model": "gemini-3.6-flash",
+      "problems": [
+        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「取扱店は第1弾の全国288店舗」、「品企画で1月上旬までに約500店舗」、「## 1食あたり195円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」"
+      ],
+      "readability": {
+        "avg_paragraph": 47.9,
+        "avg_sentence": 42.9,
+        "long_share": 0.158,
+        "max_paragraph": 76,
+        "paragraphs": 17,
+        "sentences": 19
+      },
+      "score": null,
+      "source": "nitori",
+      "title": "ニトリグループからラーメンが新登場！札幌の人気行列店「けやき」監修のラーメン3種類を発売",
+      "warnings": [
+        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す"
       ]
     }
   ],
