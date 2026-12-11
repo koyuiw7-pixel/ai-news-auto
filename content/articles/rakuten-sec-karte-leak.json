@@ -81,9 +81,8 @@
     }
   ],
   "todayActions": [
-    "楽天証券を名乗るメールやSMSが届いたら、本文のURLを開かず、公式のログイン画面から確かめる",
-    "パスキー認証をまだ設定していない人は、楽天証券のログイン設定を確認する",
-    "不安な点は楽天証券の窓口0120-862-274（無料）に問い合わせる"
+    "パスキー未設定なら、楽天証券の「パスキー認証について」を開いて設定を進める。",
+    "影響や個別連絡について不安があれば、楽天証券の本件窓口へ電話で確認する。"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -147,5 +146,72 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/rakuten-sec-karte-leak-figure-541181bc.jpg"
-  }
+  },
+  "officialDesk": [
+    {
+      "name": "本件に関するお客様からのお問い合わせ先",
+      "url": "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html",
+      "source": "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html",
+      "howTo": [
+        "ホーム",
+        "お知らせ"
+      ],
+      "phone": "0120-862-274（無料）",
+      "hours": "平日8：30～21：00 土日9：00～17：00",
+      "note": "平日の営業時間については、変更となる可能性がございます。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "パスキー未設定なら、楽天証券の「パスキー認証について」を開いて設定を進める。",
+      "source": "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html",
+      "steps": [
+        "楽天証券の公式発表を開く",
+        "「パスキー認証について」を選ぶ"
+      ],
+      "url": "https://www.rakuten-sec.co.jp/web/security/passkey/"
+    },
+    {
+      "action": "影響や個別連絡について不安があれば、楽天証券の本件窓口へ電話で確認する。",
+      "source": "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html",
+      "steps": [
+        "楽天証券の公式発表を開く",
+        "本件に関するお問い合わせ先へ電話する"
+      ],
+      "url": "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html"
+    }
+  ],
+  "cause": {
+    "text": "楽天証券のシステムではなく、外部委託先が提供する「KARTE」が第三者による不正アクセスを受けました。侵入経路や技術的要因は、プレイド社が詳細を調査中です。",
+    "status": "investigating",
+    "source": "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html"
+  },
+  "worries": [
+    {
+      "q": "今回漏れた情報だけで口座にログインされる？",
+      "a": "楽天証券は、ログインに必要なID・パスワードは漏えい情報に含まれず、現時点で本件に起因する不正アクセスや不正取引は確認されていないとしています。",
+      "source": "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html",
+      "action": "パスキーをまだ設定していない場合は、楽天証券の「パスキー認証について」を確認して設定する。"
+    },
+    {
+      "q": "住所やメールアドレス、電話番号も漏れたの？",
+      "a": "楽天証券は、住所、メールアドレス、電話番号などの連絡先に関する情報は漏えいした情報に含まれていないとしています。",
+      "source": "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html",
+      "action": "楽天証券を名乗る不審な連絡が届いたら、本文に記載されたURLへアクセスしたり個人情報を入力したりしない。"
+    },
+    {
+      "q": "メールのURLを開いてIDやパスワードを入力してしまったら？",
+      "a": "フィッシングサイトに普段使っているIDやパスワードを入力した場合、警察庁は、それらを利用しているすべてのサービスでパスワード等を速やかに変更するよう案内しています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "入力したIDやパスワードを使っているすべてのサービスで、パスワード等を速やかに変更する。",
+      "general": true
+    }
+  ],
+  "depthHeadings": {
+    "cause": "侵入経路はプレイド社が調査中",
+    "steps": "パスキー設定と窓口確認を先に",
+    "desk": "楽天証券へ直接確認する方法",
+    "worries": "ログインや便乗メールへの不安"
+  },
+  "depthAt": "2026-12-11T01:07:32+00:00"
 }
