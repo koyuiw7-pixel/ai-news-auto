@@ -64,7 +64,7 @@
   "videoTitle": "第三者による不正アクセスに伴うお客様情報の漏えいに関するお詫びとお知らせ | ホームセンターのCAINZ 公式企業サイト",
   "publishedAt": "2026-12-09T15:00:00+00:00",
   "generatedAt": "2026-12-11T04:39:04.390509+00:00",
-  "thumbnail": "https://www.cainz.co.jp/wp-content/themes/corparate/assets/images/placeholder/og-image_400x248.png",
+  "thumbnail": "https://ai-tech-express.jp/img/cainz-reform-data-leak-figure-f36f0279.jpg",
   "model": "claude:sonnet",
   "affiliates": [],
   "newsType": "security",
@@ -79,9 +79,8 @@
     }
   ],
   "todayActions": [
-    "対象期間に施工した人は、送信元が「info@ma.cainz.com」の案内メールが届いていないか確認する",
-    "連絡が届かない・不明な点がある人は、CAINZ Reformカスタマーサービスセンター（0120-88-5279、9:00〜18:00、日曜定休）に問い合わせる",
-    "登録したアドレスに来た不審なメールは開かない。カインズはパスワードやカード情報を尋ねないとしている"
+    "受信したメールの送信元が「カインズ＜info@ma.cainz.com＞」か確かめる",
+    "連絡が届かない・不明点があれば、CAINZ Reformカスタマーサービスセンターに電話する"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -112,17 +111,137 @@
   "searchTitle": "CAINZ Reformの情報流出、対象は17,127件",
   "layout": "noir",
   "summaryLine": "カインズの「CAINZ Reform」で、最大ではなく可能性のある対象は**17,127件**。メールアドレスや受注金額などが含まれる",
+  "insight": [
+    {
+      "text": "カインズコンタクトセンターは元日を除く10:00〜18:00の受付で、CAINZ Reformカスタマーサービスセンターとは受付時間が違います。",
+      "source": "https://www.cainz.co.jp/news/19269/"
+    },
+    {
+      "text": "問い合わせフォームは、内容によって返信までお時間がかかる場合があると書かれています。すぐ確認したい場合は電話番号のほうを選んでください。",
+      "source": "https://www.cainz.co.jp/news/19269/"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "CAINZ Reformカスタマーサービスセンター",
+      "url": "https://www.cainz.co.jp/news/19269/",
+      "source": "https://www.cainz.co.jp/news/19269/",
+      "phone": "0120-88-5279",
+      "hours": "9:00〜18:00（日曜定休）",
+      "note": "本件のお問い合わせ先として案内されています。"
+    },
+    {
+      "name": "カインズ お問い合わせフォーム",
+      "url": "https://customer.cainz.com/inquiry/",
+      "source": "https://www.cainz.co.jp/news/19269/",
+      "note": "内容によっては返信までお時間がかかる場合があります。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "受信したメールの送信元が「カインズ＜info@ma.cainz.com＞」か確かめる",
+      "source": "https://www.cainz.co.jp/news/19269/",
+      "steps": [
+        "受信したメールの送信元の表示を見る",
+        "「カインズ＜info@ma.cainz.com＞」と一致するか確かめる",
+        "パスワードやカード情報を求める内容なら開かず、返信もしない"
+      ],
+      "url": "https://www.cainz.co.jp/news/19269/"
+    },
+    {
+      "action": "連絡が届かない・不明点があれば、CAINZ Reformカスタマーサービスセンターに電話する",
+      "source": "https://www.cainz.co.jp/news/19269/",
+      "steps": [
+        "電話番号 0120-88-5279 にかける",
+        "受付は9:00〜18:00（日曜定休）",
+        "フォームは返信まで時間がかかる場合がある"
+      ],
+      "url": "https://www.cainz.co.jp/news/19269/"
+    }
+  ],
+  "cause": {
+    "text": "日本国内外からシステムの脆弱性を狙い、第三者が不正にアクセスを試みた可能性が高いと判断しています。経路の特定と原因の究明は、調査を進めているとされています。",
+    "status": "stated",
+    "source": "https://www.cainz.co.jp/news/19269/"
+  },
+  "worries": [
+    {
+      "q": "クレジットカードの情報も盗まれてしまいましたか？",
+      "a": "今回の不正アクセスによるクレジットカード情報の漏えいはないとされています。現時点で、本件に起因する不正利用や二次被害も確認されていません。",
+      "source": "https://www.cainz.co.jp/news/19269/",
+      "action": "身に覚えのない支払いがあれば、そのまま放置せずクレジットカード会社の相談窓口に連絡する",
+      "actionSource": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "actionGeneral": true
+    },
+    {
+      "q": "メールアドレスは漏れた？届いた案内は本物か見分けたい",
+      "a": "漏えいの可能性があるメールアドレスは7,174件で、該当者には送信元「カインズ＜info@ma.cainz.com＞」から案内が届くとされています。",
+      "source": "https://www.cainz.co.jp/news/19269/",
+      "action": "届いた案内の送信元が「カインズ＜info@ma.cainz.com＞」か確かめ、一致しなければリンクを開かない",
+      "actionSource": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "actionGeneral": true
+    },
+    {
+      "q": "ほかのカインズのサービスにも影響がある？",
+      "a": "今回の発表では、対象はCAINZ Reformで施工し事例紹介に承諾した人とされています。ほかのサービスも含めて調査を続けており、新たに分かれば速やかに公表するとしています。",
+      "source": "https://www.cainz.co.jp/news/19269/",
+      "action": "カインズからの案内の内容を確かめ、公式サイトやアプリのお知らせも見る"
+    },
+    {
+      "q": "送信元が本物っぽければ、メールを開いても安心？",
+      "a": "送信元の名前やアドレスは偽装できるため、表示だけでは本物かどうか判断しにくいとされています。メールのリンクも偽装されることがあります。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "メールのリンクは押さず、公式サイトやアプリを自分で開き直して確かめる",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "案内を待つか、自分から問い合わせるか？",
+      "situation": "対象期間に施工し、案内メールがまだ届かない",
+      "recommend": "しばらく待ってもよい",
+      "reason": "案内はメールアドレスのある人へ送られ、登録がない人にはダイレクトメールで順次届きます。届く時期の目安は書かれていないため、届かなければ問い合わせるとよいです。",
+      "source": "https://www.cainz.co.jp/news/19269/"
+    },
+    {
+      "question": "案内を待つか、自分から問い合わせるか？",
+      "situation": "連絡が届かず、施工内容にも不明な点がある",
+      "recommend": "電話で問い合わせる",
+      "reason": "CAINZ Reformカスタマーサービスセンターは9:00〜18:00（日曜定休）で電話を受け付けています。フォームは返信に時間がかかる場合があるため、急ぐなら電話が向いています。",
+      "source": "https://www.cainz.co.jp/news/19269/"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "問い合わせは電話か、フォームか、時間を先に確かめる",
+    "cause": "なぜ狙われたのか、いま分かっていること",
+    "steps": "対象の人が今日確かめること",
+    "desk": "問い合わせ先の電話番号と受付時間",
+    "worries": "カードやメールは大丈夫？よくある不安",
+    "guide": "案内を待つか、問い合わせるか迷ったら"
+  },
+  "depthAt": "2026-12-11T05:06:49+00:00",
+  "imageCredit": {
+    "kind": "figure",
+    "imageKind": "cover",
+    "number": "17,127件",
+    "label": "対象",
+    "provider": "サイソクニュース",
+    "width": 1200,
+    "height": 630,
+    "aiCapped": true,
+    "at": "2026-12-11T05:07:41+00:00"
+  },
   "imageFocus": {
-    "x": 0.508,
-    "y": 0.489,
+    "x": 0.483,
+    "y": 0.524,
     "box": [
-      0.269,
-      0.298,
-      0.747,
-      0.679
+      0.028,
+      0.054,
+      0.938,
+      0.994
     ],
     "ar": 1.9048,
-    "src": "https://www.cainz.co.jp/wp-content/themes/corparate/assets/images/placeholder/og-image_400x248.png"
+    "src": "https://ai-tech-express.jp/img/cainz-reform-data-leak-figure-f36f0279.jpg"
   },
   "gptReview": {
     "reviewedBy": "gpt-6.1-terra",
