@@ -30032,6 +30032,21 @@
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120803"
     },
+    "e4785e2c2dfd066d": {
+      "at": "2026-12-11T04:26:09.522028+00:00",
+      "axisPass": true,
+      "costUsd": 0.0109,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 93,
+      "section": "public",
+      "slug": "palmie-unauthorized-access-email-leak",
+      "url": "https://www.palmie.jp/subscription_informations/586"
+    },
     "e48ed8cbef722012": {
       "at": "2026-11-30T10:19:47.329929+00:00",
       "axisPass": true,
@@ -32493,84 +32508,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-09T18:34:26.956873+00:00",
-      "attempt": 0,
-      "id": "b998f43080fc302c",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「近くのスーパーやコンビニで『…』を探してみる」→全国発売との記載はありますが、販売店の種類までは元記事で確認できません。; 「ドミノ・デラックスの味を再現」「味わいを再現した」→元記事は「味わいを表現」としており、完全に再現したと受け取れる表現はやや強めです。"
-      ],
-      "readability": {
-        "avg_paragraph": 86.4,
-        "avg_sentence": 55.9,
-        "long_share": 0.471,
-        "max_paragraph": 140,
-        "paragraphs": 11,
-        "sentences": 17
-      },
-      "score": 97,
-      "source": "nissin",
-      "title": "清食品 「カップヌードル ドミノ・ピザ チリトマト」(12月14日発売)",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（OFF）",
-        "同じ数字が多い（「1,000円」が5回）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-09T18:35:55.740996+00:00",
-      "attempt": 1,
-      "id": "20db46fc0b32841c",
-      "kind": "ai",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [
-        "「提供状況=demo」→ 元記事は各取り組みの開発・検討やシミュレーション結果を伝えていますが、記事全体の提供状況を「demo」とする記述はなく、提供段階の創作です。"
-      ],
-      "readability": {
-        "avg_paragraph": 85.9,
-        "avg_sentence": 44.1,
-        "long_share": 0.135,
-        "max_paragraph": 141,
-        "paragraphs": 19,
-        "sentences": 37
-      },
-      "score": 88,
-      "source": "nvidia-japan-blog",
-      "title": "日本の半導体業界、NVIDIA のテクノロジで AI デファインド ファブの実現へ前進",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（DREAM・ACS）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-09T18:53:42.154815+00:00",
-      "attempt": 1,
-      "id": "40540b57ab6d6eca",
-      "kind": "broad",
-      "model": "gemini-flash-latest",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「たり税別358円(税込約386円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 99.8,
-        "avg_sentence": 46.9,
-        "long_share": 0.235,
-        "max_paragraph": 142,
-        "paragraphs": 8,
-        "sentences": 17
-      },
-      "score": null,
-      "source": "nissin",
-      "title": "明星食品 「明星 博多ラーメン和監修 バリカタ豚骨ラーメン」（12月21日発売）",
-      "warnings": [
-        "同じ数字が多い（「358円」が6回）",
-        "読みやすさ: 文が長い（1文の平均 46.9字・60字超の文が 24% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-09T18:54:26.757693+00:00",
@@ -40009,6 +39946,81 @@
         "見出しが47字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（TOKYO・MX）",
         "読みやすさ: 文が長い（1文の平均 58.0字・60字超の文が 43% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-11T04:25:04.231266+00:00",
+      "attempt": 1,
+      "id": "e4785e2c2dfd066d",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「お絵かき講座パルミー」は、絵の描き方を学ぶためのオンライン講座サービスです。→ 元記事にはサービスの内容（絵の描き方の講座、オンライン提供）を示す記述がなく、根拠のない説明である。",
+        "不正アクセスの発生は12月3日の約14分間です。→ 20:16から20:30の差から出した「約14分間」だが、計算結果であることが明記されていない。",
+        "一部の会員のメールアドレスなどが第三者に閲覧されたおそれがあります。→ 元記事は「一部のお客様」としており、「会員」という区分は元記事にない。"
+      ],
+      "readability": {
+        "avg_paragraph": 111.6,
+        "avg_sentence": 45.6,
+        "long_share": 0.182,
+        "max_paragraph": 205,
+        "paragraphs": 9,
+        "sentences": 22
+      },
+      "score": 82,
+      "source": "fast",
+      "title": "不正アクセスによる個人情報漏えいのおそれについてのお詫びとお知らせ| お絵かき講座パルミー",
+      "warnings": [
+        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "読みやすさ: 文が長い（1文の平均 45.6字・60字超の文が 18% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-11T04:25:27.038300+00:00",
+      "attempt": 1,
+      "id": "e4785e2c2dfd066d",
+      "kind": "broad",
+      "model": "anthropic-api:claude-haiku-5-5",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 109.8,
+        "avg_sentence": 47.0,
+        "long_share": 0.238,
+        "max_paragraph": 177,
+        "paragraphs": 9,
+        "sentences": 21
+      },
+      "score": 92,
+      "source": "fast",
+      "title": "不正アクセスによる個人情報漏えいのおそれについてのお詫びとお知らせ| お絵かき講座パルミー",
+      "warnings": [
+        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "読みやすさ: 文が長い（1文の平均 47.0字・60字超の文が 24% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-11T04:25:54.246947+00:00",
+      "attempt": 0,
+      "id": "e4785e2c2dfd066d",
+      "kind": "broad",
+      "model": "anthropic-api:claude-haiku-5-5",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 86.6,
+        "avg_sentence": 37.1,
+        "long_share": 0.036,
+        "max_paragraph": 158,
+        "paragraphs": 12,
+        "sentences": 28
+      },
+      "score": 93,
+      "source": "fast",
+      "title": "不正アクセスによる個人情報漏えいのおそれについてのお詫びとお知らせ| お絵かき講座パルミー",
+      "warnings": [
+        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す"
       ]
     }
   ],
