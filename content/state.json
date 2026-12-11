@@ -8108,6 +8108,14 @@
       "tries": 1,
       "url": "https://www.nli-research.co.jp/topics_detail1/id=87533?site=nli"
     },
+    "7b2543691b179801": {
+      "first": "2026-12-11T17:43:38.865921+00:00",
+      "next": "2026-12-11T20:43:38.865921+00:00",
+      "reason": "「サイソクの見方」の章が無い・足りない（自動で足しても事実確認で残らなかった）: 「## サイソクの見方：…」の章が無い（公式の発表の言い換えだけになっている）。本文の事実を根拠に、なぜ今か・誰にどのくらい影響するか・読者の判断の目安（〜ならA、〜ならB）を2〜4文で書く",
+      "title": "【賃料動向】ファミリータイプの掲載賃料は東京23区で2ヵ月連続で過去最高値を更新、城東・城南・城西・城北の4エリアでも過去最高値を更新（LIFULL HOME'Sマーケットレポート2026年11月）",
+      "tries": 1,
+      "url": "https://lifull.com/news/51611/"
+    },
     "826b33e77245583e": {
       "first": "2026-12-11T16:44:03.576649+00:00",
       "next": "2026-12-11T19:44:03.576649+00:00",
@@ -8123,6 +8131,14 @@
       "title": "「東京都民生・児童委員活動企業等協力推進事業」を開始します！働く民生委員・児童委員を応援しませんか",
       "tries": 1,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121113"
+    },
+    "8719fd144af255c5": {
+      "first": "2026-12-11T17:45:53.066967+00:00",
+      "next": "2026-12-11T20:45:53.066967+00:00",
+      "reason": "threads_post が「書き出し／事実2文／問いかけ」の3つのかたまりになっていない",
+      "title": "東京電力ホールディングス株式会社 柏崎刈羽原子力発電所6、7号機における原子力施設事態即応センターに係る原子炉設置変更許可申請の補正書の提出について",
+      "tries": 1,
+      "url": "https://www.tepco.co.jp/press/release/2026/1673783_21588.html"
     },
     "93658a7e43f813dd": {
       "first": "2026-12-11T15:44:44.967356+00:00",
@@ -16100,12 +16116,6 @@
       "skipped": true,
       "url": "https://services.digital.go.jp/mynaportal/news/88492d419c2a902c4f27f/"
     },
-    "3697dbf994e7cf80": {
-      "at": "2026-11-27T17:41:25.255158+00:00",
-      "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
-      "skipped": true,
-      "url": "https://openai.com/chatgpt/pricing/#entry-2026-11-28-08b844"
-    },
     "36ab8abcfde260e6": {
       "at": "2026-12-05T06:22:57.013255+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（表敬）",
@@ -16225,6 +16235,12 @@
       "reason": "cap: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://www.salesforce.com/jp/news/stories/agent-identity-business-context/"
+    },
+    "383881514a23c99d": {
+      "at": "2026-12-11T17:47:46.692227+00:00",
+      "reason": "prefilter: 価値の薄いお知らせ（表彰）",
+      "skipped": true,
+      "url": "https://lifull.com/news/51641/"
     },
     "38d1fc09766a283f4a9f2aabb20d728f529e2ec8": {
       "at": "2026-11-30T04:06:48.110247+00:00",
@@ -21045,6 +21061,12 @@
       "skipped": true,
       "url": "https://www.env.go.jp/press/press_05842.html"
     },
+    "6fb5a627e7dac4a8": {
+      "at": "2026-12-11T17:43:39.271620+00:00",
+      "reason": "prefilter: 価値の薄いお知らせ（審議会）",
+      "skipped": true,
+      "url": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00990.html"
+    },
     "6fd41f064f2459fa": {
       "at": "2026-11-28T15:49:54.060772+00:00",
       "costUsd": 0.0486,
@@ -22493,6 +22515,17 @@
       "reason": "quality: 元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「29兆円超え、前年同期比11.5%」、「,362億円で前年同期比11.4%」、「,690億円(前年同期比0.5%」、「209億円で、前年同期比16.6%」、「,900億円(前年同期比2.3%」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き",
       "skipped": true,
       "url": "https://www.mof.go.jp/tax_policy/reference/taxes_and_stamp_revenues/202610.pdf"
+    },
+    "82d65bcf8ca1b26a": {
+      "at": "2026-12-11T17:47:46.181780+00:00",
+      "costUsd": 0.019,
+      "intent": "query",
+      "mix": "life",
+      "model": "gemini-3.5-flash-lite",
+      "score": 88,
+      "section": "lifestyle",
+      "slug": "jr-kyushu-timetable-revision-2027",
+      "url": "https://www.jrkyushu.co.jp/common/inc/news/newtopics/__icsFiles/afieldfile/2026/12/11/20261211_Spring_2027_timetable_revision.pdf"
     },
     "82ed075ef8fe9984": {
       "at": "2026-12-10T16:02:59.151937+00:00",
@@ -31421,6 +31454,12 @@
       "slug": "north-korea-missile-prime-minister-directive",
       "url": "https://www.kantei.go.jp/jp/105/discourse/20261209shiji.html"
     },
+    "e9e709dd7903baff": {
+      "at": "2026-12-11T17:45:53.623095+00:00",
+      "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security"
+    },
     "ea000ab4e8ef1054": {
       "at": "2026-12-06T08:18:33.121302+00:00",
       "costUsd": 0.0331,
@@ -33618,120 +33657,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-10T09:03:30.047568+00:00",
-      "attempt": 1,
-      "id": "3ffdf1a1037115e1",
-      "kind": "broad",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 150.2,
-        "avg_sentence": 46.2,
-        "long_share": 0.154,
-        "max_paragraph": 223,
-        "paragraphs": 8,
-        "sentences": 26
-      },
-      "score": 100,
-      "source": "mlit-press",
-      "title": "公共交通機関のバリアフリー整備のあり方について議論します～「令和８年度第１回公共交通機関のバリアフリー基準等に関する検討会」の開催～",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（AB）",
-        "読みやすさ: 文が長い（1文の平均 46.2字・60字超の文が 15% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 150.2字・最長 223字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-10T09:03:42.725338+00:00",
-      "attempt": 0,
-      "id": "3ffdf1a1037115e1",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 76.4,
-        "avg_sentence": 38.2,
-        "long_share": 0.031,
-        "max_paragraph": 129,
-        "paragraphs": 16,
-        "sentences": 32
-      },
-      "score": 99,
-      "source": "mlit-press",
-      "title": "公共交通機関のバリアフリー整備のあり方について議論します～「令和８年度第１回公共交通機関のバリアフリー基準等に関する検討会」の開催～",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（AB）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-10T09:16:26.287245+00:00",
-      "attempt": 1,
-      "id": "eb021f9afbdb1eb9",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 86.5,
-        "avg_sentence": 39.1,
-        "long_share": 0.129,
-        "max_paragraph": 155,
-        "paragraphs": 14,
-        "sentences": 31
-      },
-      "score": 98,
-      "source": "caa-recall",
-      "title": "アリスト「【機能性】メダリスト500mL用（30袋）、メダリスト500mL用（30袋）」のリコール（返金／回収）",
-      "warnings": [
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-10T09:18:24.450624+00:00",
-      "attempt": 1,
-      "id": "5ed27849cf99c9f6",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 101.4,
-        "avg_sentence": 52.7,
-        "long_share": 0.28,
-        "max_paragraph": 184,
-        "paragraphs": 13,
-        "sentences": 25
-      },
-      "score": 100,
-      "source": "mof",
-      "title": "外為法改正に伴う届出書及び報告書の取扱いについて（経過措置期間：令和9年1月4日～2月2日）",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 52.7字・60字超の文が 28% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-10T09:18:39.316824+00:00",
-      "attempt": 0,
-      "id": "5ed27849cf99c9f6",
-      "kind": "broad",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 80.6,
-        "avg_sentence": 43.0,
-        "long_share": 0.133,
-        "max_paragraph": 118,
-        "paragraphs": 16,
-        "sentences": 30
-      },
-      "score": 99,
-      "source": "mof",
-      "title": "外為法改正に伴う届出書及び報告書の取扱いについて（経過措置期間：令和9年1月4日～2月2日）"
-    },
     {
       "accepted": true,
       "at": "2026-12-10T10:20:27.663785+00:00",
@@ -41107,6 +41032,134 @@
       "warnings": [
         "読みやすさ: 文が長い（1文の平均 55.0字・60字超の文が 33% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 144.5字・最長 225字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-11T17:43:13.251342+00:00",
+      "attempt": 1,
+      "id": "7b2543691b179801",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 103.6,
+        "avg_sentence": 62.1,
+        "long_share": 0.467,
+        "max_paragraph": 188,
+        "paragraphs": 9,
+        "sentences": 15
+      },
+      "score": 92,
+      "source": "lifull",
+      "title": "【賃料動向】ファミリータイプの掲載賃料は東京23区で2ヵ月連続で過去最高値を更新、城東・城南・城西・城北の4エリアでも過去最高値を更新（LIFULL HOME'",
+      "warnings": [
+        "見出しが58字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（LIFULL・HOME・DK）",
+        "読みやすさ: 文が長い（1文の平均 62.1字・60字超の文が 47% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-11T17:43:38.865567+00:00",
+      "attempt": 0,
+      "id": "7b2543691b179801",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: かんたん版「都心だけでなく城東・城南・城西・城北の4エリアすべてで過去最高値を記録」→ 元記事で過去最高と示されているのは城東・城南・城西・城北のみで、都心（ファミリー468,067円、前月比99.0%）は過去最高の表示がなく前月比も下落しており、都心も過去最高"
+      ],
+      "readability": {
+        "avg_paragraph": 103.6,
+        "avg_sentence": 62.1,
+        "long_share": 0.467,
+        "max_paragraph": 188,
+        "paragraphs": 9,
+        "sentences": 15
+      },
+      "score": 92,
+      "source": "lifull",
+      "title": "【賃料動向】ファミリータイプの掲載賃料は東京23区で2ヵ月連続で過去最高値を更新、城東・城南・城西・城北の4エリアでも過去最高値を更新（LIFULL HOME'",
+      "warnings": [
+        "見出しが58字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（LIFULL・HOME・DK）",
+        "読みやすさ: 文が長い（1文の平均 62.1字・60字超の文が 47% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-11T17:45:28.343552+00:00",
+      "attempt": 1,
+      "id": "8719fd144af255c5",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [
+        "threads_post が「書き出し／事実2文／問いかけ」の3つのかたまりになっていない"
+      ],
+      "readability": {
+        "avg_paragraph": 140.7,
+        "avg_sentence": 58.6,
+        "long_share": 0.458,
+        "max_paragraph": 187,
+        "paragraphs": 10,
+        "sentences": 24
+      },
+      "score": null,
+      "source": "tepco",
+      "title": "東京電力ホールディングス株式会社 柏崎刈羽原子力発電所6、7号機における原子力施設事態即応センターに係る原子炉設置変更許可申請の補正書の提出について",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 58.6字・60字超の文が 46% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 140.7字・最長 187字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-11T17:47:04.763877+00:00",
+      "attempt": 1,
+      "id": "82d65bcf8ca1b26a",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 103.9,
+        "avg_sentence": 58.4,
+        "long_share": 0.625,
+        "max_paragraph": 173,
+        "paragraphs": 9,
+        "sentences": 16
+      },
+      "score": 88,
+      "source": "jrkyushu",
+      "title": "運輸サービス 2027年3月13日にダイヤ改正を実施します",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（JR）",
+        "読みやすさ: 文が長い（1文の平均 58.4字・60字超の文が 62% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-11T17:47:40.706563+00:00",
+      "attempt": 0,
+      "id": "82d65bcf8ca1b26a",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「判定: 提供状況=soon 価格=運賃は区間に依存」→ 元記事に無い提供状況・運賃の記述が、読者向け本文の末尾に判定メモとして混入している。運賃に関する主張は元記事・確認済みの文脈のどちらにも無い。; 「今回の改正で利用者に直接関わる変化は、次の2点です」→ "
+      ],
+      "readability": {
+        "avg_paragraph": 103.9,
+        "avg_sentence": 58.4,
+        "long_share": 0.625,
+        "max_paragraph": 173,
+        "paragraphs": 9,
+        "sentences": 16
+      },
+      "score": 88,
+      "source": "jrkyushu",
+      "title": "運輸サービス 2027年3月13日にダイヤ改正を実施します",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（JR）",
+        "読みやすさ: 文が長い（1文の平均 58.4字・60字超の文が 62% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
