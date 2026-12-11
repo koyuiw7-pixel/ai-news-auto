@@ -23256,6 +23256,21 @@
       "skipped": true,
       "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/setsuzoku_seisaku/02kiban03_04001203.html"
     },
+    "9493c55288686347": {
+      "at": "2026-12-11T04:39:24.638989+00:00",
+      "axisPass": true,
+      "costUsd": 0.0015,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 93,
+      "section": "public",
+      "slug": "cainz-reform-data-leak",
+      "url": "https://www.cainz.co.jp/news/19269/"
+    },
     "94c3753377efef68": {
       "at": "2026-12-03T06:40:37.653348+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（募集）",
@@ -24410,6 +24425,21 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "http://global.nissannews.com/ja-JP/releases/261206-01-j"
+    },
+    "a305e0498b5438fa": {
+      "at": "2026-12-11T04:39:58.662842+00:00",
+      "axisPass": true,
+      "costUsd": 0.0012,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 88,
+      "section": "public",
+      "slug": "tokyu-power-supply-unauthorized-access",
+      "url": "https://www.tokyu-ps.co.jp/home/denkigas/information/2026/12091500/"
     },
     "a309e17eedca08fc": {
       "at": "2026-12-07T14:35:14.036686+00:00",
@@ -32496,59 +32526,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-09T18:54:26.757693+00:00",
-      "attempt": 1,
-      "id": "40540b57ab6d6eca",
-      "kind": "broad",
-      "model": "strike:今日やること",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 81.7,
-        "avg_sentence": 37.7,
-        "long_share": 0.154,
-        "max_paragraph": 135,
-        "paragraphs": 6,
-        "sentences": 13
-      },
-      "score": 100,
-      "source": "nissin",
-      "title": "明星食品 「明星 博多ラーメン和監修 バリカタ豚骨ラーメン」（12月21日発売）",
-      "warnings": [
-        "work_money（「仕事・お金にどう活かせる？」欄）が無い"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-09T18:56:04.998140+00:00",
-      "attempt": 1,
-      "id": "cac37112f7504a48",
-      "kind": "ai",
-      "model": "gemini-flash-latest",
-      "problems": [
-        "要点・「サイソクの見方」の「提供済み」「すでに…解放」→ 元記事はAgent Identityなどの基本機能を2026年12月8日に提供開始予定としており、提供済みとは記していません。",
-        "FAQ「枠を超える作業を行う場合…従量課金」→ 元記事では超過分にFlex Creditsを使う方法のほか、利用枠の多いエディションへ移行する選択肢も示されています。",
-        "FAQ「承認フローや権限外の操作は行えない仕様」→ 元記事は既存ルールを尊重する機能やスコープを限定したアクセスを説明していますが、権限外の操作が一切できないという保証までは述べていません。",
-        "本文「これまでは…主要な対話型AIでの利用が中心」→ 元記事は既存AIとの統合を挙げていますが、従来の利用が主要な対話型AI中心だったとは説明していません。"
-      ],
-      "readability": {
-        "avg_paragraph": 125.0,
-        "avg_sentence": 65.5,
-        "long_share": 0.619,
-        "max_paragraph": 263,
-        "paragraphs": 11,
-        "sentences": 21
-      },
-      "score": 68,
-      "source": "salesforce-jp",
-      "title": "Salesforce、AIforceを拡張し、新世代のAIアプリケーションを支援",
-      "warnings": [
-        "見出しが51字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（MCP・UI）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-09T18:57:39.753166+00:00",
       "attempt": 1,
       "id": "cac37112f7504a48",
@@ -40008,6 +39985,50 @@
       "warnings": [
         "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す"
       ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-11T04:39:13.554721+00:00",
+      "attempt": 1,
+      "id": "9493c55288686347",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 78.0,
+        "avg_sentence": 39.0,
+        "long_share": 0.136,
+        "max_paragraph": 149,
+        "paragraphs": 11,
+        "sentences": 22
+      },
+      "score": 93,
+      "source": "fast",
+      "title": "第三者による不正アクセスに伴うお客様情報の漏えいに関するお詫びとお知らせ | ホームセンターのCAINZ 公式企業サイト",
+      "warnings": [
+        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（CAINZ）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-11T04:39:52.174346+00:00",
+      "attempt": 1,
+      "id": "a305e0498b5438fa",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 86.4,
+        "avg_sentence": 43.2,
+        "long_share": 0.143,
+        "max_paragraph": 136,
+        "paragraphs": 7,
+        "sentences": 14
+      },
+      "score": 88,
+      "source": "fast",
+      "title": "【重要】料金計算システムへの不正アクセス発生に伴う一部サービスの停止について - お知らせ - 東急でんき＆ガス"
     }
   ],
   "short_text_retry": {
