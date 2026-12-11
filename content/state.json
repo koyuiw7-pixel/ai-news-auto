@@ -27525,6 +27525,20 @@
       "skipped": true,
       "url": "https://www.meg-snow.com/news/detail/36164"
     },
+    "ccdfe2fdd14eb834": {
+      "at": "2026-12-11T00:47:46.434783+00:00",
+      "costUsd": 0.004,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 97,
+      "section": "public",
+      "slug": "rakuten-sec-karte-leak",
+      "url": "https://www.rakuten-sec.co.jp/web/info/info20261210-02.html"
+    },
     "ccf4ae478b929140": {
       "at": "2026-12-09T06:52:32.539797+00:00",
       "reason": "dedupe: 見出しが類似（0.71）: 張本勲関連ニュース｜dメニューニュース（NTTドコモ）",
@@ -32006,14 +32020,6 @@
       "url": "https://www.mhlw.go.jp/content/001309213.pdf",
       "writer": "muse"
     },
-    "muse-6ec824a38e": {
-      "at": "2026-11-27T00:45:37.692695+00:00",
-      "mix": "other",
-      "score": 100,
-      "slug": "amazon-black-friday-2026-schedule-muse-6ec",
-      "url": "https://press.aboutamazon.com/jp/2026/11/black-friday-2026",
-      "writer": "muse"
-    },
     "muse-706974df37": {
       "at": "2026-12-07T00:05:26.745645+00:00",
       "mix": "life",
@@ -32102,83 +32108,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-09T15:41:50.978055+00:00",
-      "attempt": 1,
-      "id": "1c06407b0fa94cd6",
-      "kind": "ai",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [
-        "題名で料金・価格を約束しているのに、本文に金額（円・ドル・無料など）が無い。元記事の金額を書くか、題名から料金の話を外す"
-      ],
-      "readability": {
-        "avg_paragraph": 102.1,
-        "avg_sentence": 43.1,
-        "long_share": 0.156,
-        "max_paragraph": 218,
-        "paragraphs": 19,
-        "sentences": 45
-      },
-      "score": null,
-      "source": "google-cloud-blog-ja",
-      "title": "Google、クラウドおよび AI サービスにおいて NATO 制限付きワークロードの承認を取得",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（NATO・NU・NR）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-09T15:43:28.382148+00:00",
-      "attempt": 1,
-      "id": "e7a03e85916f9769",
-      "kind": "ai",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [
-        "リード「人が最終確認するサービスです」→ 元記事が示すのは、人が最終確認に専念する形を目指すという設計意図であり、実際の運用として断定するのはやや強い表現です。",
-        "開発者向け「オープンソース（無料で公開されたソフト）」→ 元記事はオープンソースとしていますが、無料で利用できることまでは述べていません。"
-      ],
-      "readability": {
-        "avg_paragraph": 75.1,
-        "avg_sentence": 39.1,
-        "long_share": 0.08,
-        "max_paragraph": 121,
-        "paragraphs": 26,
-        "sentences": 50
-      },
-      "score": 95,
-      "source": "aws-japan-blog",
-      "title": "AXLBIT株式会社がAmazonBedrockAgentCoreで実現した 帳票確認・転記業務のマルチエージェント自動化",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（SAIS・AXLBIT）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-09T15:45:56.516313+00:00",
-      "attempt": 1,
-      "id": "fa6670a9d869b496",
-      "kind": "ai",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [
-        "「提供状況=limited」→ 元記事と確認済み情報はGoogle SecOpsの提供状況が限定的だとは示しておらず、提供状況の断定を裏付けられません。"
-      ],
-      "readability": {
-        "avg_paragraph": 78.2,
-        "avg_sentence": 40.1,
-        "long_share": 0.0,
-        "max_paragraph": 116,
-        "paragraphs": 20,
-        "sentences": 39
-      },
-      "score": 93,
-      "source": "google-cloud-blog-ja",
-      "title": "ソニー・ミュージックエンタテインメント: 内製 SIEM から Google SecOps に移行し、制作現場の「熱気」と「スピード感」を支えるセキュリティ運用",
-      "warnings": [
-        "見出しが47字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（SMEJ・YARA・SOC）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-09T15:53:46.837422+00:00",
@@ -39652,6 +39581,71 @@
       "score": 100,
       "source": "japanpost",
       "title": "令和8年11月20日からの大雪に対する現金書留郵便物の料金の免除"
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-11T00:46:47.616720+00:00",
+      "attempt": 1,
+      "id": "ccdfe2fdd14eb834",
+      "kind": "update",
+      "model": "openai-api:gpt-6.1-terra",
+      "problems": [
+        "「ZOZOに加え」→確認済みの文脈で漏えいが確認されているのはZOZOTOWNであり、ZOZO自体が影響を受けたと読める表現は対象の取り違えです。"
+      ],
+      "score": 94,
+      "source": "fast",
+      "title": "外部委託先サービス「KARTE」への不正アクセスに伴う情報漏えいについて:楽天証券"
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-11T00:47:24.914395+00:00",
+      "attempt": 1,
+      "id": "ccdfe2fdd14eb834",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "「手続きが必要という案内はありません」→ 元記事に手続きが不要との記載はなく、公式発表の内容として裏付けられていません。",
+        "「口座の資産に直接の影響は出ていません」→ 現時点で不正アクセス・不正取引が確認されていないことは発表されていますが、資産に直接の影響がないとまでは確認されていません。"
+      ],
+      "readability": {
+        "avg_paragraph": 67.6,
+        "avg_sentence": 33.8,
+        "long_share": 0.036,
+        "max_paragraph": 102,
+        "paragraphs": 14,
+        "sentences": 28
+      },
+      "score": 84,
+      "source": "fast",
+      "title": "外部委託先サービス「KARTE」への不正アクセスに伴う情報漏えいについて:楽天証券",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（KARTE・SMS）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-11T00:47:42.215145+00:00",
+      "attempt": 1,
+      "id": "ccdfe2fdd14eb834",
+      "kind": "broad",
+      "model": "openai-api:gpt-6-luna",
+      "problems": [
+        "「対象かどうかは自分では判別できません」→対象者を自分で判別できないとは元記事に記載がなく、個別連絡があるとの発表からも断定できません。"
+      ],
+      "readability": {
+        "avg_paragraph": 64.5,
+        "avg_sentence": 33.4,
+        "long_share": 0.037,
+        "max_paragraph": 100,
+        "paragraphs": 14,
+        "sentences": 27
+      },
+      "score": 97,
+      "source": "fast",
+      "title": "外部委託先サービス「KARTE」への不正アクセスに伴う情報漏えいについて:楽天証券",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（KARTE・SMS）"
+      ]
     }
   ],
   "short_text_retry": {
