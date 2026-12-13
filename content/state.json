@@ -3134,6 +3134,7 @@
     "5d078dad7c92e12c7eda7790528746ab2c80dce3": 2,
     "5d08808ba5b77d1ce4aa8e2ee98be5ebc14488ff": 2,
     "5d08f43984b9061532d8f3511cae394be40e1387": 2,
+    "5d0b5e3fe475a51b4322d6c2d02e736f341de37e": 1,
     "5d0c499e715f4198f0a27a9b28bca2b33beb3f82": 2,
     "5d12d90691167b397f696804e8d0a89f1e5408ad": 2,
     "5d20ae59e1fe320b4210fe7f4831c87ca899687a": 2,
@@ -13087,12 +13088,6 @@
       "slug": "railway-public-interest-management",
       "url": "http://www.mlit.go.jp/report/press/tetsudo04_hh_000140.html"
     },
-    "10cad037c89faa05": {
-      "at": "2026-11-29T23:14:07.057813+00:00",
-      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
-      "skipped": true,
-      "url": "https://www.gov-online.go.jp/press_conferences/chief_cabinet_secretary/202611/video-327716.html"
-    },
     "10e6767c00a50479": {
       "at": "2026-12-10T08:36:09.115490+00:00",
       "reason": "stale: 発表から136時間（96時間を超えた発表は通常の記事にしない）",
@@ -13250,6 +13245,13 @@
       "reason": "prefilter: 価値の薄いお知らせ（開催について）",
       "skipped": true,
       "url": "https://www.maff.go.jp/j/press/syouan/douei/261213.html"
+    },
+    "13707220a51a59c3": {
+      "at": "2026-12-13T23:29:51.195210+00:00",
+      "model": "gemini-3.5-flash",
+      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い） / d.公式の出典のリンク（公式の出典のリンクが無い）",
+      "skipped": true,
+      "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/a052435242407ae2ae3447ecb0fa3ac2b1b168d2dfbf8277ca2936a4edac29a7"
     },
     "138f7112fb63abdb": {
       "at": "2026-12-09T15:57:44.768814+00:00",
@@ -14705,12 +14707,6 @@
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
       "skipped": true,
       "url": "https://www.kantei.go.jp/jp/105/actions/202612/03teigen.html"
-    },
-    "25f85f0901e381cf": {
-      "at": "2026-11-29T23:14:07.059286+00:00",
-      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
-      "skipped": true,
-      "url": "https://www.gov-online.go.jp/press_conferences/chief_cabinet_secretary/202611/video-327698.html"
     },
     "2600b466aa7b83fa": {
       "at": "2026-11-30T02:48:32.826074+00:00",
@@ -17524,12 +17520,6 @@
       "reason": "prefilter: 価値の薄いお知らせ（セミナー）",
       "skipped": true,
       "url": "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo03_hh_000001_00147.html"
-    },
-    "4a5db01e141013e2": {
-      "at": "2026-11-29T23:14:07.058648+00:00",
-      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
-      "skipped": true,
-      "url": "https://www.fsa.go.jp/common/conference/minister/2026b/20261120-1.html"
     },
     "4aaafe6621429fda": {
       "at": "2026-12-09T02:03:29.493354+00:00",
@@ -25285,17 +25275,6 @@
       "skipped": true,
       "url": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/004/siryo/mext_00018.html"
     },
-    "b2f52d1fe6d94f0e": {
-      "at": "2026-11-29T23:15:18.804205+00:00",
-      "costUsd": 0.0096,
-      "intent": "neutral",
-      "mix": "other",
-      "model": "openai-api:gpt-6-luna",
-      "score": 98,
-      "section": "public",
-      "slug": "digital-agency-gennai-openai",
-      "url": "https://www.digital.go.jp/news/e950673b-73eb-4f65-bf6a-339e4f0e7ef1"
-    },
     "b2feafecc37df9b8": {
       "at": "2026-12-03T19:06:26.885200+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -25719,12 +25698,6 @@
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
       "skipped": true,
       "url": "https://www.fsa.go.jp/ordinary/kanyu/20090731.html"
-    },
-    "b815b68afe62a193": {
-      "at": "2026-11-29T23:14:07.048381+00:00",
-      "reason": "prefilter: 価値の薄いお知らせ（懇談会）",
-      "skipped": true,
-      "url": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/20261111182723.html"
     },
     "b81ee5da10ad5b43": {
       "at": "2026-12-05T15:43:34.697195+00:00",
@@ -27628,12 +27601,6 @@
       "skipped": true,
       "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/properly-use-alert/0004.html"
     },
-    "cd9b57f8ef7e8608": {
-      "at": "2026-11-29T23:14:07.059880+00:00",
-      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
-      "skipped": true,
-      "url": "https://www.mhlw.go.jp/stf/newpage_77679.html"
-    },
     "cd9cee1b01543929": {
       "at": "2026-12-03T15:26:34.702828+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -29045,12 +29012,6 @@
       "reason": "quality: 記事の基準に足りない（自動で手直ししても残った）: 1.最初の3行で、だれに・どのくらい・いつから（最初の3行にだれにが無い） / 3.自分の場合（早見の表・計算・判断の目安）（早見の表・式つきの計算・「〜の人は〜」の判断の目安が無い）",
       "skipped": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/95f1f5a3eb46313107bde222531fde1fdd9bd586a0acc11c15d7c58d6a5d4527"
-    },
-    "dcf05303bef05d36": {
-      "at": "2026-11-29T23:17:33.231630+00:00",
-      "reason": "dedupe: 同じ出典URL",
-      "skipped": true,
-      "url": "https://www.felissimo.co.jp/company/contents/press/news/hotline261128/"
     },
     "dcf5c4bccccf1162": {
       "at": "2026-12-04T05:04:18.173372+00:00",
@@ -31989,55 +31950,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T03:46:09.077809+00:00",
-      "attempt": 0,
-      "id": "ef3f37a2a24beef5",
-      "kind": "ai",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 88.0,
-        "avg_sentence": 40.6,
-        "long_share": 0.205,
-        "max_paragraph": 174,
-        "paragraphs": 18,
-        "sentences": 39
-      },
-      "score": 86,
-      "source": "google-cloud-blog-ja",
-      "title": "エンタープライズ グレードの信頼性を実現する設計: AI 時代を支える Google の自己修復型グローバル ネットワークの仕組み",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（SDN・POP・VM）",
-        "読みやすさ: 文が長い（1文の平均 40.6字・60字超の文が 20% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T04:17:09.599753+00:00",
-      "attempt": 1,
-      "id": "08c86e11c6c29b62",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 102.0,
-        "avg_sentence": 70.6,
-        "long_share": 0.615,
-        "max_paragraph": 187,
-        "paragraphs": 9,
-        "sentences": 13
-      },
-      "score": 96,
-      "source": "radar-official",
-      "title": "規約違反による制裁決定について",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（LEAGUE・JBA）",
-        "読みやすさ: 文が長い（1文の平均 70.6字・60字超の文が 62% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T04:17:42.168844+00:00",
@@ -39596,6 +39508,53 @@
       "warnings": [
         "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（SMS・SIM）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-13T23:29:48.368137+00:00",
+      "attempt": 1,
+      "id": "13707220a51a59c3",
+      "kind": "broad",
+      "model": "gemini-3.5-flash",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 95.8,
+        "avg_sentence": 50.2,
+        "long_share": 0.286,
+        "max_paragraph": 157,
+        "paragraphs": 11,
+        "sentences": 21
+      },
+      "score": 100,
+      "source": "radar-official",
+      "title": "三井住友信託銀行関連ニュース｜dメニューニュース（NTTドコモ）",
+      "warnings": [
+        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "読みやすさ: 文が長い（1文の平均 50.2字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-13T23:29:51.190122+00:00",
+      "attempt": 0,
+      "id": "13707220a51a59c3",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 88.5,
+        "avg_sentence": 44.3,
+        "long_share": 0.136,
+        "max_paragraph": 148,
+        "paragraphs": 11,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "radar-official",
+      "title": "三井住友信託銀行関連ニュース｜dメニューニュース（NTTドコモ）",
+      "warnings": [
+        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す"
       ]
     }
   ],
