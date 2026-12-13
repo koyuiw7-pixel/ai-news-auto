@@ -80,8 +80,9 @@
     }
   ],
   "todayActions": [
-    "愛用している保存食や調味料の価格改定・値上げ率を各メーカーの公式サイトで確認する",
-    "値上げ率が7%を超える日持ちする食品は2027年1月〜2月の値上げ前に購入する計画を立てる"
+    "ハウス食品の即席袋麺・マロニーの改定日と対象を、お知らせで確かめる",
+    "理研ビタミンのノンオイル青じその改定率を、お知らせの表で確かめる",
+    "ヤクルト本社の値上げ対象46品を一覧で、自分の買う商品と照らし合わせる"
   ],
   "writer": "muse",
   "refreshMode": "editorial",
@@ -219,5 +220,115 @@
     "provider": "Cloudflare Workers AI",
     "relevant": true,
     "at": "2026-12-13T01:21:19+00:00"
-  }
+  },
+  "insight": [
+    {
+      "text": "うまかっちゃんと同じ5個パックの「好きやねん しょうゆ味 5個パック」も、680円から730円（税別）に上がります。好きやねんは一部地区発売です。",
+      "source": "https://housefoods-group.com/newsrelease/pdf/newsrelease_20261109_01.pdf"
+    },
+    {
+      "text": "理研ビタミンの値上げは190mlと380mlの計13品で、改定率は5.3～6.2%です。2027年1月1日納品分からです。",
+      "source": "https://www.rikenvitamin.jp/news/detail/news/news_file/file/261106.pdf"
+    },
+    {
+      "text": "帝国データバンクの4,144品目には、年内に複数回値上げした品目を、それぞれ別品目として数えた分が含まれます。",
+      "source": "https://www.tdb.co.jp/report/economic/20261130-neage26y12/"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "ハウス食品お客様相談センター",
+      "url": "https://housefoods-group.com/newsrelease/pdf/newsrelease_20261109_01.pdf",
+      "source": "https://housefoods-group.com/newsrelease/pdf/newsrelease_20261109_01.pdf",
+      "phone": "0120(50)1231"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "ハウス食品の即席袋麺・マロニーの改定日と対象を、お知らせで確かめる",
+      "source": "https://housefoods-group.com/newsrelease/pdf/newsrelease_20261109_01.pdf",
+      "steps": [
+        "お知らせのPDFを開く",
+        "「3.改定時期」で納品日を見る",
+        "「主な製品と希望小売価格」で新価格を見る"
+      ],
+      "url": "https://housefoods-group.com/newsrelease/pdf/newsrelease_20261109_01.pdf"
+    },
+    {
+      "action": "理研ビタミンのノンオイル青じその改定率を、お知らせの表で確かめる",
+      "source": "https://www.rikenvitamin.jp/news/detail/news/news_file/file/261106.pdf",
+      "steps": [
+        "お知らせのPDFを開く",
+        "「２．価格改定率」の表を見る",
+        "青じその190mlと380mlの欄を見る"
+      ],
+      "url": "https://www.rikenvitamin.jp/news/detail/news/news_file/file/261106.pdf"
+    },
+    {
+      "action": "ヤクルト本社の値上げ対象46品を一覧で、自分の買う商品と照らし合わせる",
+      "source": "https://www.yakult.co.jp/maintenance/news/pdf/20261113_16.pdf",
+      "steps": [
+        "お知らせのPDFを開く",
+        "「価格改定商品一覧(46品)」を見る",
+        "現行と改定後の価格・改定率を確かめる"
+      ],
+      "url": "https://www.yakult.co.jp/maintenance/news/pdf/20261113_16.pdf"
+    }
+  ],
+  "cause": {
+    "text": "食品メーカーが挙げた値上げの理由は、原材料高（93.9％）、エネルギー（76.4％）、物流費（70.7％）などです。4月以降は値下げを求められ値上げしにくいため、2〜3月に値上げが集中すると予想されています。",
+    "status": "background",
+    "source": "https://www.tdb.co.jp/report/economic/20261130-neage26y12/"
+  },
+  "worries": [
+    {
+      "q": "うまかっちゃんの値上げは、いつからになりますか？",
+      "a": "ハウス食品は、即席袋麺やマロニー製品などを2027年2月1日（月）納品分から値上げすると発表しています。対象にはうまかっちゃん5個パックも含まれます。",
+      "source": "https://housefoods-group.com/newsrelease/pdf/newsrelease_20261109_01.pdf",
+      "action": "買い置きする前に、いつの納品分から上がるかを確かめて、買う時期を決める。"
+    },
+    {
+      "q": "ハウス食品の即席袋麺は、どのくらい上がりますか？",
+      "a": "ハウス食品は対象20品の希望小売価格を7.4%～24.2%値上げすると発表しています。たとえばうまかっちゃん5個パックは税別680円から730円になります。",
+      "source": "https://housefoods-group.com/newsrelease/pdf/newsrelease_20261109_01.pdf",
+      "action": "対象の商品は、表の現行価格と新価格を見比べてから、買う量を決める。"
+    },
+    {
+      "q": "リケンのノンオイルは、値上げ幅がどれくらいですか？",
+      "a": "理研ビタミンの対象は、ノンオイルシリーズの190mlと380mlの計13品です。改定率は5.3～6.2%で、380mlの青じそは税別369円から392円になります。",
+      "source": "https://www.rikenvitamin.jp/news/detail/news/news_file/file/261106.pdf",
+      "action": "自分が買うノンオイルの容量と、お知らせの改定率を照らして、買う量を考える。"
+    },
+    {
+      "q": "ヤクルトの飲み物や食品は、何品が値上げされますか？",
+      "a": "ヤクルト本社は、清涼飲料36品と食品10品、計46品を2027年2月1日(月)から値上げすると発表しています。改定率は+3～21%です。",
+      "source": "https://www.yakult.co.jp/maintenance/news/pdf/20261113_16.pdf",
+      "action": "よく買うヤクルト製品が一覧の何番かを、お知らせで探して改定率を見る。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "値上げ前に買い置きするべき？",
+      "situation": "理研ビタミンのノンオイル青じそを買うことがある",
+      "recommend": "急がなくてよい",
+      "reason": "理研ビタミンの改定率は5.3～6.2%で、対象は190mlと380mlの計13品です。2027年1月1日納品分から上がるため、買う時期の目安はこの日付になります。",
+      "source": "https://www.rikenvitamin.jp/news/detail/news/news_file/file/261106.pdf"
+    },
+    {
+      "question": "値上げ前に買い置きするべき？",
+      "situation": "ハウス食品の即席袋麺をよく買う",
+      "recommend": "改定日の前に買う時期を決めておく",
+      "reason": "対象は20品で、希望小売価格は7.4%～24.2%上がり、2027年2月1日（月）納品分から改定されます。買い置きで避けられるのは、改定日以降に納品される分の値上げです。",
+      "source": "https://housefoods-group.com/newsrelease/pdf/newsrelease_20261109_01.pdf"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "好きやねんも同じ680円から730円に上がる",
+    "cause": "なぜ値上げが増えて、減税前に集まるのか",
+    "steps": "値上げ対象の商品を、メーカーのお知らせで確かめる",
+    "desk": "ハウス食品のお客様相談センターに聞けること",
+    "worries": "値上げはいつから、どれくらい上がるのか",
+    "guide": "買い置きするか、改定日まで待つか迷ったら"
+  },
+  "depthAt": "2026-12-13T01:29:10+00:00"
 }
