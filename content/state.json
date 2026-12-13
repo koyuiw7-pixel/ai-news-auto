@@ -6942,6 +6942,7 @@
     "d1d71ba2ef7b5b50110fb69dc73e738bcabb2005": 2,
     "d1d738a1640b39df8cdb4549fe38242777cab1db": 2,
     "d1d9a5ad3c540c09f8a3d25cfbc72b8726b21b4d": 2,
+    "d1d9bc3bab467a6a68bf7590a44e8d00901701e7": 1,
     "d1da2f76eb1848461d1848b83bdb7cfb100687ac": 2,
     "d1df776fe1e1aa4bb5a867fccee340ce1506ad87": 2,
     "d1e10b52f689b36458fb217ef73a4bdfbf8c2d27": 2,
@@ -17060,6 +17061,13 @@
       "skipped": true,
       "url": "https://www.jfa.jp/news/00037103/"
     },
+    "43a5481e4b997c4d": {
+      "at": "2026-12-13T22:10:39.064537+00:00",
+      "model": "gemini-flash-latest",
+      "reason": "提供された資料がプレスリリースの一覧ページであり、「第30期 株主優待制度に関するお知らせ」の具体的な優待内容や進呈条件などの本文が含まれておらず、中心となる事実を確認できないため。",
+      "skipped": true,
+      "url": "https://corp.rakuten.co.jp/news/press/"
+    },
     "43ba51de0358e7ed": {
       "at": "2026-12-08T04:40:00.212948+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -17140,6 +17148,13 @@
       "section": "public",
       "slug": "tokyo-app-partners-announced",
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120709"
+    },
+    "44ac1f640fbcb2fc": {
+      "at": "2026-12-13T22:09:30.598393+00:00",
+      "model": "gemini-flash-latest",
+      "reason": "cap: 今日の30本に達したあとは、軸の記事で中身の門を全部通ったものだけ出す（軸の外・門の足りない記事は出さない）",
+      "skipped": true,
+      "url": "https://corp.rakuten.co.jp/investors/stock/preferential.html"
     },
     "44da750797d36d67": {
       "at": "2026-12-07T16:31:59.567122+00:00",
@@ -31996,63 +32011,6 @@
   },
   "quality_log": [
     {
-      "accepted": false,
-      "at": "2026-12-11T03:42:54.755493+00:00",
-      "attempt": 1,
-      "id": "6a0d786471effd93",
-      "kind": "ai",
-      "model": "gemini-3.7-flash",
-      "problems": [
-        "判定欄の「価格=追加料金なし」→ 確認済みの文脈では、RG/Serverlessは別途のクエリ料金なしだが、RA3クラスターからは Redshift Spectrum の料金が請求されるため、追加料金なしと言い切るのは誤り",
-        "仕事・お金の欄「障害対応にかかる復旧工数を大幅に圧縮できます」→ 元記事に工数削減の程度に関する記述はなく、「大幅に」は根拠のない誇張",
-        "サイソクの見方「保守負荷は確実に軽減されます」→ 元記事に無い効果を断定している（見通しとしての言い過ぎ）",
-        "リード「直近1週間前を表す関数や計算式も指定できます」→ 元記事は SYSDATE や INTERVAL を使う式を挙げているだけで、「直近1週間前」を表す関数という説明は不正確",
-        "仕事・お金の欄「誤書き込みからの復旧も迅速化」→ 元記事は復旧方法を示すが、迅速化とは書かれていない",
-        "かんたん版「誤ってデータを書き換えてしまったときも、壊れる直前の日時に戻して復旧できる」は元記事に沿うが、本文の「安全に元通りの状態へ復元」は安全性の保証を含み言い過ぎ"
-      ],
-      "readability": {
-        "avg_paragraph": 76.2,
-        "avg_sentence": 62.4,
-        "long_share": 0.455,
-        "max_paragraph": 161,
-        "paragraphs": 18,
-        "sentences": 22
-      },
-      "score": 60,
-      "source": "aws-japan-blog",
-      "title": "Amazon Redshift で Apache Iceberg テーブルのタイムトラベルが可能に",
-      "warnings": [
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（AS・OF・SQL）",
-        "読みやすさ: 文が長い（1文の平均 62.4字・60字超の文が 46% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T03:45:43.114719+00:00",
-      "attempt": 1,
-      "id": "ef3f37a2a24beef5",
-      "kind": "ai",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 86.1,
-        "avg_sentence": 45.6,
-        "long_share": 0.235,
-        "max_paragraph": 158,
-        "paragraphs": 18,
-        "sentences": 34
-      },
-      "score": 88,
-      "source": "google-cloud-blog-ja",
-      "title": "エンタープライズ グレードの信頼性を実現する設計: AI 時代を支える Google の自己修復型グローバル ネットワークの仕組み",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（SDN・POP・VM）",
-        "読みやすさ: 文が長い（1文の平均 45.6字・60字超の文が 24% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
       "accepted": true,
       "at": "2026-12-11T03:46:09.077809+00:00",
       "attempt": 0,
@@ -39610,6 +39568,55 @@
       "warnings": [
         "見出しが48字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（SMS）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-13T22:08:57.384075+00:00",
+      "attempt": 1,
+      "id": "44ac1f640fbcb2fc",
+      "kind": "broad",
+      "model": "gemini-flash-latest",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 84.0,
+        "avg_sentence": 47.0,
+        "long_share": 0.28,
+        "max_paragraph": 140,
+        "paragraphs": 14,
+        "sentences": 25
+      },
+      "score": 88,
+      "source": "radar-official",
+      "title": "株主優待制度｜楽天グループ株式会社",
+      "warnings": [
+        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SMS・SIM）",
+        "読みやすさ: 文が長い（1文の平均 47.0字・60字超の文が 28% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-13T22:09:30.577812+00:00",
+      "attempt": 0,
+      "id": "44ac1f640fbcb2fc",
+      "kind": "broad",
+      "model": "anthropic-api:claude-haiku-5-5",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 68.8,
+        "avg_sentence": 39.0,
+        "long_share": 0.067,
+        "max_paragraph": 146,
+        "paragraphs": 17,
+        "sentences": 30
+      },
+      "score": 88,
+      "source": "radar-official",
+      "title": "株主優待制度｜楽天グループ株式会社",
+      "warnings": [
+        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SMS・SIM）"
       ]
     }
   ],
