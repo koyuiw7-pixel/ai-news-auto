@@ -114,5 +114,97 @@
     "relevant": true,
     "at": "2026-12-13T21:10:58+00:00",
     "reused": true
-  }
+  },
+  "insight": [
+    {
+      "text": "このページが載せるのは、JR-EASTの列車で30分を超える遅れや運休の見込みと、実際の状況です。",
+      "source": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "JR東日本 運行情報（東北エリア）",
+      "url": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx",
+      "source": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx",
+      "hours": "午前4時から翌日午前2時まで、30分を超える遅れを掲載",
+      "note": "この画面は自動では更新されません。画面の「Current as of」の時刻を確かめてください。実際の運行は表示と違う場合があると書かれています。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "出発前に、運行情報（東北エリア）のページを開き直して、乗る列車の表示を確かめる",
+      "source": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx",
+      "steps": [
+        "運行情報（東北エリア）のページを開く",
+        "ページを再読み込みして最新の表示にする",
+        "「Ōu Line」「Senzan Line」の「Notice」を読む"
+      ],
+      "url": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx"
+    },
+    {
+      "action": "表示の時刻を確かめ、奥羽線か仙山線に「Notice」が出ていたら、代行がないことを前提に移動手段を決める",
+      "source": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx",
+      "steps": [
+        "ページの「Current as of」の時刻を見る",
+        "「Notice」の欄で対象区間の案内を読む",
+        "代行輸送はないと書かれていることを確かめる"
+      ],
+      "url": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx"
+    }
+  ],
+  "cause": {
+    "text": "大雪が見込まれるため、仙山線（仙台〜山形間）と奥羽線（福島〜山形間）は始発から12時まで、遅れや運休が発生する場合があると案内されています。代行輸送は行われません。",
+    "status": "stated",
+    "source": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx"
+  },
+  "worries": [
+    {
+      "q": "代行バスはないの？代わりの移動手段は？",
+      "a": "奥羽線（福島〜山形間）と仙山線（仙台〜山形間）は、どちらも代行輸送を行わないと案内されています。",
+      "source": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx",
+      "action": "運休になったときに備え、出発前に別の時間の列車や移動手段を決めておき、代行はないものとして考えましょう。"
+    },
+    {
+      "q": "遅れや運休は、もう決まっているのですか？",
+      "a": "決まっていません。公式の案内は、大雪が見込まれるため遅れや運休が発生する場合がある、という内容です。実際の運行は表示と異なることがあると書かれています。",
+      "source": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx",
+      "action": "この画面は自動で更新されないため、出発前に再読み込みして、新しい表示が出ていないか確かめてください。"
+    },
+    {
+      "q": "30分より短い遅れも、このページに出ますか？",
+      "a": "このページが載せるのは、JR-EASTの列車で30分を超える遅れや運休の見込みと実際の状況です。4時から翌2時まで掲載されると書かれています。",
+      "source": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx",
+      "action": "乗換えがある人や時間に余裕がない人は、早めの列車を選び、出発前に運行情報で乗る列車を確かめてください。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "山形方面へ午前に行く、列車の時間を変える？",
+      "situation": "出発前に表示を見て、遅れの案内がない",
+      "recommend": "予定どおりでよいが、出発前に再確認する",
+      "reason": "このページは30分を超える遅れを載せ、表示は自動では更新されません。表示時刻より後の状況は分からないため、出発前に見直すのが確実です。",
+      "source": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx"
+    },
+    {
+      "question": "山形方面へ午前に行く、列車の時間を変える？",
+      "situation": "表示に遅れや運休の案内が出ている",
+      "recommend": "急がず、早めの列車か代わりの手段を比べる",
+      "reason": "奥羽線と仙山線は代行輸送を行わないと書かれています。運休は決まったわけではなく発生する場合がある案内なので、乗る列車の表示を確かめてから決めるとよいです。",
+      "source": "https://traininfo.jreast.co.jp/train_info/e/tohoku.aspx"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "30分超の遅れだけ載る、この画面の読み方",
+    "cause": "大雪の見込みで、遅れや運休が出るおそれ",
+    "steps": "出発前に確かめる順番",
+    "desk": "見るのはこの運行情報の画面",
+    "worries": "代バスはない、運休したらどうする？",
+    "guide": "早い列車にするか、迷ったときの考え方"
+  },
+  "todayActions": [
+    "出発前に、運行情報（東北エリア）のページを開き直して、乗る列車の表示を確かめる",
+    "表示の時刻を確かめ、奥羽線か仙山線に「Notice」が出ていたら、代行がないことを前提に移動手段を決める"
+  ],
+  "depthAt": "2026-12-13T21:18:12+00:00",
+  "discoverCandidate": true
 }
