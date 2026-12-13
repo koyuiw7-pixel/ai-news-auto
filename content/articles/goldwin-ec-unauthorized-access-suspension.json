@@ -75,9 +75,9 @@
     }
   ],
   "todayActions": [
-    "同社のNewsページで、12月11日付の第二報など最新のお知らせを読む",
-    "購入や修理、MARK ONの申し込みを予定している人は、再開までの代わりの手段を考える",
-    "不明点はカスタマーサービスセンター（0120-307-560、平日9:30〜17:00）に問い合わせる"
+    "同社Newsページで、サービス再開のお知らせが出ていないか確かめる",
+    "メールやSMSのリンクは押さず、公式サイトを開き直して確かめる",
+    "不明点は、カスタマーサービスセンターに電話かメールで問い合わせる"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -119,7 +119,8 @@
       7
     ],
     "repaired": false,
-    "repairLater": true
+    "repairLater": true,
+    "laterTriedAt": "2026-12-13T00:55:31+00:00"
   },
   "qualityScore": 92,
   "late": true,
@@ -160,5 +161,94 @@
     "original": "https://about.goldwin.co.jp/cms/wp-content/themes/goldwin2024/assets/img/common/og.png",
     "at": "2026-12-13T00:38:50+00:00",
     "reused": true
-  }
+  },
+  "officialDesk": [
+    {
+      "name": "株式会社ゴールドウイン カスタマーサービスセンター",
+      "url": "https://about.goldwin.co.jp/news/page-41146",
+      "source": "https://about.goldwin.co.jp/news/page-41146",
+      "phone": "0120-307-560",
+      "hours": "9:30～17:00（土日祝日、年末年始を除く）",
+      "note": "問い合わせは電話のほか、メール（support@goldwinwebstore.jp）でも受け付けると書かれています。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "同社Newsページで、サービス再開のお知らせが出ていないか確かめる",
+      "source": "https://about.goldwin.co.jp/news/page-41146",
+      "steps": [
+        "「重要なお知らせ」の欄を見る",
+        "「一覧に戻る」で他のお知らせも確かめる"
+      ],
+      "url": "https://about.goldwin.co.jp/news"
+    },
+    {
+      "action": "メールやSMSのリンクは押さず、公式サイトを開き直して確かめる",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "steps": [
+        "届いたメールやSMSのリンクはクリックしない",
+        "お気に入りやブックマークから公式サイトを開く",
+        "ログインを求められても入力せず、公式で確かめる"
+      ]
+    },
+    {
+      "action": "不明点は、カスタマーサービスセンターに電話かメールで問い合わせる",
+      "source": "https://about.goldwin.co.jp/news/page-41146",
+      "steps": [
+        "平日9:30〜17:00に0120-307-560へ電話する",
+        "またはsupport@goldwinwebstore.jpへメールする"
+      ],
+      "url": "https://about.goldwin.co.jp/news/page-41146"
+    }
+  ],
+  "cause": {
+    "text": "同社は「不正アクセスの詳細な経緯や原因、影響範囲、情報漏えいの有無などについて、現在調査を進めております」としています。原因は調査中と発表されています。",
+    "status": "investigating",
+    "source": "https://about.goldwin.co.jp/news/page-41146"
+  },
+  "worries": [
+    {
+      "q": "ゴールドウインを装った連絡が来たら？",
+      "a": "「個人情報の漏えい」「不正アクセス検知」などの言葉で焦らせる偽のメールやSMSが多く確認されています。送信元の名前だけでは本物かどうか判断しにくいとされています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "メールやSMSのリンクは押さず、お気に入りなどから公式サイトを開き直す。",
+      "general": true
+    },
+    {
+      "q": "注文やマイページはいつ使えるようになる？",
+      "a": "Goldwin Online Storeの製品購入やマイページのログインなどが停止中です。再開の時期は、確認のうえ改めて同社ウェブサイトで知らせるとしています。",
+      "source": "https://about.goldwin.co.jp/news/page-41146",
+      "action": "急ぎの購入は別の手段を考え、再開の案内は同社ウェブサイトで確かめる。"
+    },
+    {
+      "q": "リペアやMARK ONの申し込みは止まっている？",
+      "a": "リペアサービスとカスタムプリント「MARK ON」は、お申し込みが停止中です。店舗ではスタッフオーダーと「141 CUSTOMS」のお申し込みが止まっています。",
+      "source": "https://about.goldwin.co.jp/news/page-41146",
+      "action": "修理やMARK ONを予定している人は、再開まで待つか別の方法を先に考えておく。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "急ぎで買い物をする必要がある？",
+      "situation": "購入や修理を予定している",
+      "recommend": "急がないなら続報を待つ。急ぐなら別の購入方法を考える",
+      "reason": "公式ストアなどの購入は停止中で、再開時期はまだ決まっていません。再開の案内は同社ウェブサイトで知らせるとしています。",
+      "source": "https://about.goldwin.co.jp/news/page-41146"
+    },
+    {
+      "question": "個人情報が心配なときは問い合わせる？",
+      "situation": "登録情報の扱いが気になっている",
+      "recommend": "気になるなら窓口に問い合わせる。急ぐ必要はない場合は続報を待つ",
+      "reason": "情報漏えいの有無は調査中で、第一報の時点では示されていません。窓口に電話かメールで確かめることはできます。",
+      "source": "https://about.goldwin.co.jp/news/page-41146"
+    }
+  ],
+  "depthHeadings": {
+    "cause": "なぜ起きた？いま分かっていること",
+    "steps": "まず公式の続報を確かめる",
+    "desk": "問い合わせ先と受付時間",
+    "worries": "個人情報や買い物はどうなる？",
+    "guide": "急ぎの買い物と、問い合わせるかの判断"
+  },
+  "depthAt": "2026-12-13T00:55:31+00:00"
 }
