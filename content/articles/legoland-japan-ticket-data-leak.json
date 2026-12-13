@@ -76,9 +76,8 @@
     }
   ],
   "todayActions": [
-    "レゴランド・ジャパンを名乗り、支払いや認証コードを求めるメール・SMSは返信もリンクのクリックもしない",
-    "不審な連絡を受けたら、レゴランド・ジャパンの専用お問い合わせフォームに知らせる",
-    "対象者向けのメールが届くか、受信箱と迷惑メールフォルダーを確認する"
+    "レゴランド名義の支払い・認証コード要求には、返信もリンクのクリックもしない",
+    "不審な連絡は、専用お問い合わせフォームで知らせる"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -139,5 +138,96 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/legoland-japan-ticket-data-leak-figure-d975a30b.jpg"
-  }
+  },
+  "insight": [
+    {
+      "text": "専用お問い合わせフォームは、個人情報への不正アクセスに関する専用の窓口で、「お問い合わせの種類」「お問い合わせの内容」「メールアドレス」を入力する形式です。",
+      "source": "https://www.legoland.jp/about-us/contact-us/accesso-inquiries/"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "レゴランド・ジャパン 専用お問い合わせフォーム",
+      "url": "https://www.legoland.jp/about-us/contact-us/accesso-inquiries/",
+      "source": "https://www.legoland.jp/about-us/contact-us/accesso-inquiries/",
+      "howTo": [
+        "チケットご購入者様の個人情報への不正アクセスに関するお詫びと",
+        "専用お問い合わせフォーム"
+      ],
+      "note": "「お問い合わせの種類」「お問い合わせの内容」「メールアドレス」を入力する形式のフォームです。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "レゴランド名義の支払い・認証コード要求には、返信もリンクのクリックもしない",
+      "source": "https://www.legoland.jp/operation/news/news-release/news20261211/",
+      "steps": [
+        "同社は支払い・カード番号・認証コード・ログイン情報を求めないと案内",
+        "求められた連絡には返信しない",
+        "メール内のリンクを押さない"
+      ],
+      "url": "https://www.legoland.jp/about-us/contact-us/accesso-inquiries/"
+    },
+    {
+      "action": "不審な連絡は、専用お問い合わせフォームで知らせる",
+      "source": "https://www.legoland.jp/about-us/contact-us/accesso-inquiries/",
+      "steps": [
+        "お問い合わせの種類を選ぶ",
+        "お問い合わせの内容を入力する",
+        "メールアドレスを入力する"
+      ],
+      "url": "https://www.legoland.jp/about-us/contact-us/accesso-inquiries/"
+    }
+  ],
+  "cause": {
+    "text": "チケットの仕組みを提供するaccesso社で、第三者による不正アクセスがあったとされています。期間は11月22日から11月30日の間で、同社は経路を遮断し、防御措置と監視体制を強化したとしています。",
+    "status": "stated",
+    "source": "https://www.legoland.jp/operation/news/news-release/news20261211/"
+  },
+  "worries": [
+    {
+      "q": "クレジットカードや銀行口座の情報も漏れた？",
+      "a": "現時点で、クレジットカード情報及び銀行口座情報は今回の漏えいの対象に含まれていないとしています。対象は氏名、居住エリア、一部伏せられたメールアドレスと電話番号、チケットのバーコード番号です。",
+      "source": "https://www.legoland.jp/operation/news/news-release/news20261211/",
+      "action": "カード番号や口座の情報を求める連絡には応じず、返信もリンクのクリックもしない"
+    },
+    {
+      "q": "個人情報を使った偽の連絡が来ることはある？",
+      "a": "個人情報を悪用したフィッシングメールやSMS、LINE、WhatsApp、電話などによる不審な連絡が行われる可能性があるとしています。同社は支払い、カード番号、認証コード、ログイン情報の提供を求めないとしています。",
+      "source": "https://www.legoland.jp/operation/news/news-release/news20261211/",
+      "action": "支払いや認証コードを求める連絡には返信せず、リンクもクリックせず専用フォームで知らせる"
+    },
+    {
+      "q": "来園するとき、チケットは本当に使えるの？",
+      "a": "本件により入場に支障をきたすことはないとしています。ただし、これは現時点の確認結果です。対象にはチケットのバーコード番号が含まれます。",
+      "source": "https://www.legoland.jp/operation/news/news-release/news20261211/",
+      "action": "入場に支障はないとされているので、慌てて買い直したり情報を入れ直したりしない"
+    },
+    {
+      "q": "届いたメールが本物かどうか、見た目で分かる？",
+      "a": "送信元名称や送信元メールアドレスは変更が容易で、実在の企業になりすますことができます。そのため、送信元の表示だけで真偽を判断するのは困難です。リンク先も偽装されることがあります。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "送信元の表示だけで信用せず、公式サイトを「お気に入り」に登録して、そこから連絡を確かめる",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "支払いや認証コードを求める連絡が来たら？",
+      "situation": "支払いや認証コードを求める連絡が届いた",
+      "recommend": "返信もリンクのクリックもせず、フォームで知らせる",
+      "reason": "同社は支払い、カード番号、認証コード、ログイン情報の提供を求めないとしています。そうした連絡には返信せず、専用お問い合わせフォームで知らせるよう案内しています。",
+      "source": "https://www.legoland.jp/operation/news/news-release/news20261211/"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "専用フォームは、この件だけの窓口です",
+    "cause": "なぜ起きた？いま分かっていること",
+    "steps": "支払いを求められたらどうするか",
+    "desk": "問い合わせは専用フォームへ",
+    "worries": "カードは対象外？入場はどうなる？",
+    "guide": "メールを待つか、すぐ問い合わせるか"
+  },
+  "depthAt": "2026-12-13T02:30:37+00:00",
+  "coverTries": 1
 }
