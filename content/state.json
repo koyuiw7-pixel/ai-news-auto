@@ -13652,6 +13652,20 @@
       "skipped": true,
       "url": "https://openai.com/chatgpt/pricing/#entry-2026-12-11-453728"
     },
+    "179e2c9895a23b6b": {
+      "at": "2026-12-13T02:15:57.230229+00:00",
+      "costUsd": 0.0053,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 93,
+      "section": "public",
+      "slug": "legoland-japan-ticket-data-leak",
+      "url": "https://www.legoland.jp/operation/news/news-release/news20261211/"
+    },
     "17c5f25b3ee5ade3": {
       "at": "2026-12-05T05:32:34.254281+00:00",
       "costUsd": 0.0112,
@@ -33006,53 +33020,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-12-11T02:43:37.964226+00:00",
-      "attempt": 1,
-      "id": "2c5c2cbc617f8ad6",
-      "kind": "ai",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 101.7,
-        "avg_sentence": 46.6,
-        "long_share": 0.203,
-        "max_paragraph": 192,
-        "paragraphs": 27,
-        "sentences": 59
-      },
-      "score": 100,
-      "source": "aws-japan-blog",
-      "title": "Karpenter v1.15: GPU 対応プロビジョニング、スマートなノード修復、その他の新機能",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（EKS・EFA・DRANET）",
-        "読みやすさ: 文が長い（1文の平均 46.6字・60字超の文が 20% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T02:43:55.406682+00:00",
-      "attempt": 0,
-      "id": "2c5c2cbc617f8ad6",
-      "kind": "ai",
-      "model": "openai-api:gpt-6-luna",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 98.7,
-        "avg_sentence": 41.2,
-        "long_share": 0.119,
-        "max_paragraph": 139,
-        "paragraphs": 28,
-        "sentences": 67
-      },
-      "score": 100,
-      "source": "aws-japan-blog",
-      "title": "Karpenter v1.15: GPU 対応プロビジョニング、スマートなノード修復、その他の新機能",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（EKS・EFA・DRANET）"
-      ]
-    },
-    {
       "accepted": false,
       "at": "2026-12-11T03:25:01.320804+00:00",
       "attempt": 1,
@@ -40607,6 +40574,55 @@
       "warnings": [
         "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
         "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-13T02:15:29.063326+00:00",
+      "attempt": 1,
+      "id": "179e2c9895a23b6b",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 82.6,
+        "avg_sentence": 47.8,
+        "long_share": 0.263,
+        "max_paragraph": 157,
+        "paragraphs": 11,
+        "sentences": 19
+      },
+      "score": 93,
+      "source": "fast",
+      "title": "【公式】その他の情報 | レゴランド・ジャパン・リゾート",
+      "warnings": [
+        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SMS）",
+        "読みやすさ: 文が長い（1文の平均 47.8字・60字超の文が 26% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-13T02:15:47.457813+00:00",
+      "attempt": 0,
+      "id": "179e2c9895a23b6b",
+      "kind": "broad",
+      "model": "anthropic-api:claude-haiku-5-5",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 78.0,
+        "avg_sentence": 40.7,
+        "long_share": 0.174,
+        "max_paragraph": 147,
+        "paragraphs": 12,
+        "sentences": 23
+      },
+      "score": 93,
+      "source": "fast",
+      "title": "【公式】その他の情報 | レゴランド・ジャパン・リゾート",
+      "warnings": [
+        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SMS）"
       ]
     }
   ],
