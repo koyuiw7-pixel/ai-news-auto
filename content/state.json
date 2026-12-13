@@ -16369,12 +16369,6 @@
       "skipped": true,
       "url": "https://www.mhlw.go.jp/stf/newpage_77822.html"
     },
-    "3accf3bc15497543": {
-      "at": "2026-11-29T17:30:55.054637+00:00",
-      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
-      "skipped": true,
-      "url": "https://www.digital.go.jp/resources/govdashboard/account_registration_status"
-    },
     "3af205a64ee6d329": {
       "at": "2026-12-08T04:27:30.615944+00:00",
       "costUsd": 0.0116,
@@ -17108,6 +17102,13 @@
       "section": "public",
       "slug": "ghg-emissions-fy2024-results",
       "url": "https://www.meti.go.jp/press/2026/12/20261203002.html"
+    },
+    "43bbd8684f7d32bd": {
+      "at": "2026-12-13T17:44:14.575513+00:00",
+      "model": "gemini-3.5-flash",
+      "reason": "cap: 今日の30本に達したあとは、軸の記事で中身の門を全部通ったものだけ出す（軸の外・門の足りない記事は出さない）",
+      "skipped": true,
+      "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/0000121431_00485.html"
     },
     "43c1d64630ad00f7": {
       "at": "2026-12-09T18:34:39.451077+00:00",
@@ -19258,17 +19259,6 @@
       "reason": "prefilter: 扱わない話題（事件・ゴシップ・選挙・医療効果・噂）",
       "skipped": true,
       "url": "https://www.nli-research.co.jp/topics_detail1/id=87466?site=nli"
-    },
-    "5f2984cfc72b9369": {
-      "at": "2026-11-29T17:32:29.582094+00:00",
-      "costUsd": 0.0116,
-      "intent": "neutral",
-      "mix": "other",
-      "model": "gemini-3.5-flash-lite",
-      "score": 98,
-      "section": "public",
-      "slug": "government-ai-gennai-official-logo",
-      "url": "https://www.digital.go.jp/news/bfe6c5a3-8f12-4555-a98d-8a3502a307df"
     },
     "5f3356fb9a851055": {
       "at": "2026-12-05T16:02:29.685764+00:00",
@@ -21844,12 +21834,6 @@
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/10/2026100109"
     },
-    "829ccc76b4b007fd": {
-      "at": "2026-11-29T17:30:55.053868+00:00",
-      "reason": "prefilter: 価値の薄いお知らせ（会議）",
-      "skipped": true,
-      "url": "https://www.gov-online.go.jp/press_conferences/chief_cabinet_secretary/202611/video-327752.html"
-    },
     "82a9563edf078dc5": {
       "at": "2026-12-11T04:19:47.975511+00:00",
       "costUsd": 0.0149,
@@ -21994,12 +21978,6 @@
       "reason": "prefilter: 価値の薄いお知らせ（会議）",
       "skipped": true,
       "url": "https://www.env.go.jp/press/press_05902.html"
-    },
-    "855809ffb2bd99b6": {
-      "at": "2026-11-29T17:30:55.055323+00:00",
-      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
-      "skipped": true,
-      "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu4/siryo/mext_00004.html"
     },
     "85c5596e58fb8e5d": {
       "at": "2026-12-04T07:19:34.148707+00:00",
@@ -23988,12 +23966,6 @@
       "slug": "biore-magical-charm-uv-donki",
       "url": "https://ppih.co.jp/news/pdf/news_261210_magicalcharmuv.pdf"
     },
-    "9e2948386610f08b": {
-      "at": "2026-11-29T17:42:30.371407+00:00",
-      "reason": "prefilter: 価値の薄いお知らせ（会議）",
-      "skipped": true,
-      "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202611/video-327744.html"
-    },
     "9e4469f57e469a96": {
       "at": "2026-12-05T16:16:51.236215+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（会議）",
@@ -24663,14 +24635,6 @@
       "section": "ai",
       "slug": "aws-quick-company-wide-trial",
       "url": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/"
-    },
-    "a75fb2537a6d7e2d": {
-      "at": "2026-11-29T17:30:49.520525+00:00",
-      "costUsd": 0.0059,
-      "model": "gemini-3.5-flash-lite",
-      "reason": "quality: 元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「## 増額前の推定年俸は3200万円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える",
-      "skipped": true,
-      "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/b11baa03b104e00fd774becc2a100fb69852dac6e13a8185159248b91dabc78e"
     },
     "a76475b9f7f11d67": {
       "at": "2026-12-04T00:59:29.281215+00:00",
@@ -25456,12 +25420,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://openai.com/chatgpt/pricing/#entry-2026-12-07-345a87"
-    },
-    "b3bd3622ce889823": {
-      "at": "2026-11-29T17:30:52.937433+00:00",
-      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
-      "skipped": true,
-      "url": "https://www.gov-online.go.jp/press_conferences/minister_of_state/202611/video-327675.html"
     },
     "b3c408c7831cb54f": {
       "at": "2026-12-09T17:24:32.879977+00:00",
@@ -30702,12 +30660,6 @@
       "skipped": true,
       "url": "https://www.kantei.go.jp/jp/105/discourse/20261211message.html"
     },
-    "f099b9f2a7de4407": {
-      "at": "2026-11-29T17:30:55.055979+00:00",
-      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
-      "skipped": true,
-      "url": "https://www.fsa.go.jp/status/kasikin/20261126/index.html"
-    },
     "f0a55977089d3071": {
       "at": "2026-12-10T07:10:36.624399+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（受賞）",
@@ -32192,53 +32144,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-11T03:29:25.933120+00:00",
-      "attempt": 1,
-      "id": "902231dc3110b12a",
-      "kind": "update",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "本文「NVIDIA日本版ブログは12月11日」→ 元記事に公開日の記載がなく、この日付は裏付けがない",
-        "本文「Steamで12月4日に発売された同作」→ 元記事は12月4日発売を「発売される」（予定）と書いており、発売済みとする記述は元記事と食い違う",
-        "タイトルの「対応タイトルの詳細」→ 本文の内容と大きくは矛盾しないが、DLSS 5の対応内容の詳細は元記事の範囲を超える部分がある"
-      ],
-      "score": 62,
-      "source": "nvidia-japan-blog",
-      "title": "クラウドに新たな夜明け：『Warhammer 40,000: Dawn of War IV』が GeForce NOW に登場予定"
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T03:30:48.031948+00:00",
-      "attempt": 1,
-      "id": "902231dc3110b12a",
-      "kind": "ai",
-      "model": "claude:sonnet",
-      "problems": [
-        "リード「対象になるのは、RTX 5080搭載のクラウドゲーミングマシンでストリーミングする環境です」→ 元記事は『RTX 5080搭載マシンでストリーミングするUltimateメンバーを含め』と書いており、対象をこの環境に限定していない。対象の範囲を狭めている。",
-        "本文「対象になるのはクラウド上のハイエンド環境です」→ 元記事に『ハイエンド』という表現はなく、補足として書かれた内容が元記事にない。",
-        "「今週のライブラリには、次の10本が加わります」→ 元記事は『今週』と書きつつ、日付は11月10日から11月13日であり、公開日（2026-12-11）とずれている。元記事の日付の不整合を読者に説明せずそのまま書いている。",
-        "「War Thunder」について「月内配信予定の更新」と書いている→ 元記事は『11月中旬配信予定』であり、公開日（12月11日）時点では既に過ぎた時期を『月内』と書くのは時点の取り違えになる。",
-        "『サイソクの見方』の「RTX 5080搭載マシンのUltimateという条件」→ 元記事の条件（RTX 5080搭載マシンでのストリーミングを含むUltimate会員）を『条件』として断定的にまとめており、限定の程度が元記事より強い。"
-      ],
-      "readability": {
-        "avg_paragraph": 93.9,
-        "avg_sentence": 44.2,
-        "long_share": 0.235,
-        "max_paragraph": 213,
-        "paragraphs": 16,
-        "sentences": 34
-      },
-      "score": 80,
-      "source": "nvidia-japan-blog",
-      "title": "クラウドに新たな夜明け：『Warhammer 40,000: Dawn of War IV』が GeForce NOW に登場予定",
-      "warnings": [
-        "見出しが49字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（NOW・RTX・DLSS）",
-        "読みやすさ: 文が長い（1文の平均 44.2字・60字超の文が 24% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T03:31:16.763906+00:00",
@@ -39796,6 +39701,56 @@
         "読みやすさ: 文が長い（1文の平均 45.1字・60字超の文が 12% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 110.9字・最長 254字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
       ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-13T17:43:21.081025+00:00",
+      "attempt": 1,
+      "id": "43bbd8684f7d32bd",
+      "kind": "broad",
+      "model": "gemini-3.5-flash",
+      "problems": [
+        "本文「全国約5,000か所の定点医療機関」→ 元記事に定点医療機関の総数は無く、この数値は創作。",
+        "サイソクの見方「気密性が高まり換気が減る冬場の環境変化が影響しているとみられます」→ 元資料に原因の記載がなく、根拠の無い推測を事実寄りに書いている。",
+        "サイソクの見方「学校や保育施設などを起点とした感染にも気を配る必要があります」→ 施設での感染を示す元データは無く、10歳未満の割合から飛躍した推測。",
+        "サイソクの見方「今後全国的な広がりに注意が必要です」→ 将来の見通しを元資料の根拠なしに述べている。",
+        "本文「10代前半・20代・30代・70代がそれぞれ0.08人」「50代が0.09人」→ 年代別表の列対応が判読しにくく、元資料で確実に確認できない。",
+        "本文「前週からは増加に転じています」→ 前週までは0.84→0.81と減少していたため、「転じ」は表現として不正確とは言い切れないが、やや誇張。"
+      ],
+      "readability": {
+        "avg_paragraph": 80.2,
+        "avg_sentence": 44.6,
+        "long_share": 0.278,
+        "max_paragraph": 124,
+        "paragraphs": 10,
+        "sentences": 18
+      },
+      "score": 62,
+      "source": "mhlw",
+      "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 44.6字・60字超の文が 28% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-13T17:44:14.513447+00:00",
+      "attempt": 1,
+      "id": "43bbd8684f7d32bd",
+      "kind": "broad",
+      "model": "anthropic-api:claude-haiku-5-5",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 58.9,
+        "avg_sentence": 42.1,
+        "long_share": 0.143,
+        "max_paragraph": 117,
+        "paragraphs": 10,
+        "sentences": 14
+      },
+      "score": 88,
+      "source": "mhlw",
+      "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました"
     }
   ],
   "short_text_retry": {},
