@@ -26240,6 +26240,20 @@
       "skipped": true,
       "url": "https://www.atlassian.com/blog/context/teamwork-graph-ai-impact"
     },
+    "b54c7732772b57fa": {
+      "at": "2026-12-13T00:38:29.730367+00:00",
+      "costUsd": 0.0016,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 92,
+      "section": "public",
+      "slug": "goldwin-ec-unauthorized-access-suspension",
+      "url": "https://about.goldwin.co.jp/news/page-41146"
+    },
     "b57211f9bd22c1ca": {
       "at": "2026-12-11T02:25:25.987113+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
@@ -33061,31 +33075,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-11T02:39:34.174165+00:00",
-      "attempt": 1,
-      "id": "17f42b5b421413c8",
-      "kind": "broad",
-      "model": "openai-api:gpt-6.1-terra",
-      "problems": [
-        "確かなことと、まだ分かっていないこと（調査中・現時点では公表されていない など）を分けて書く"
-      ],
-      "readability": {
-        "avg_paragraph": 78.2,
-        "avg_sentence": 37.2,
-        "long_share": 0.095,
-        "max_paragraph": 112,
-        "paragraphs": 10,
-        "sentences": 21
-      },
-      "score": null,
-      "source": "pref-aichi",
-      "title": "土砂災害防止法に基づく土砂災害警戒区域等の基礎調査の結果の公表並びに区域指定、解除の状況について",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-11T02:40:43.878304+00:00",
@@ -40663,6 +40652,29 @@
         "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
         "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
         "同じ数字が多い（「5件」が6回）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-13T00:38:18.028013+00:00",
+      "attempt": 1,
+      "id": "b54c7732772b57fa",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 66.0,
+        "avg_sentence": 40.6,
+        "long_share": 0.154,
+        "max_paragraph": 130,
+        "paragraphs": 8,
+        "sentences": 13
+      },
+      "score": 92,
+      "source": "fast",
+      "title": "当社ECシステムへの不正アクセス確認とサービス停止に関するお詫びとお知らせ（第一報：12月7日 午後4時00分時点） ｜ News お知らせ ｜ Goldwin",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（EC・MARK・ON）"
       ]
     }
   ],
