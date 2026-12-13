@@ -23933,6 +23933,21 @@
       "skipped": true,
       "url": "https://aws.amazon.com/blogs/machine-learning/from-approval-to-enforcement-how-hyland-and-aws-built-ai-agent-governance-with-agentcore/"
     },
+    "9e7d7d73fd76e9f7": {
+      "at": "2026-12-13T21:52:34.011675+00:00",
+      "axisPass": true,
+      "costUsd": 0.0087,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 85,
+      "section": "public",
+      "slug": "naoshima-eventos-data-leak",
+      "url": "https://benesse-artsite.jp/news/20261212-3698.html"
+    },
     "9e87815c417f9f7f": {
       "at": "2026-12-04T20:47:44.254038+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -31981,55 +31996,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-12-11T03:31:16.763906+00:00",
-      "attempt": 1,
-      "id": "902231dc3110b12a",
-      "kind": "ai",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 95.5,
-        "avg_sentence": 46.3,
-        "long_share": 0.273,
-        "max_paragraph": 183,
-        "paragraphs": 16,
-        "sentences": 33
-      },
-      "score": 90,
-      "source": "nvidia-japan-blog",
-      "title": "クラウドに新たな夜明け：『Warhammer 40,000: Dawn of War IV』が GeForce NOW に登場予定",
-      "warnings": [
-        "見出しが49字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（NOW・RTX・DLSS）",
-        "読みやすさ: 文が長い（1文の平均 46.3字・60字超の文が 27% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T03:31:50.218438+00:00",
-      "attempt": 0,
-      "id": "902231dc3110b12a",
-      "kind": "ai",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 82.9,
-        "avg_sentence": 39.4,
-        "long_share": 0.125,
-        "max_paragraph": 117,
-        "paragraphs": 19,
-        "sentences": 40
-      },
-      "score": 90,
-      "source": "nvidia-japan-blog",
-      "title": "クラウドに新たな夜明け：『Warhammer 40,000: Dawn of War IV』が GeForce NOW に登場予定",
-      "warnings": [
-        "見出しが49字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（NOW・RTX・DLSS）"
-      ]
-    },
-    {
       "accepted": false,
       "at": "2026-12-11T03:42:54.755493+00:00",
       "attempt": 1,
@@ -39587,6 +39553,64 @@
       "score": 88,
       "source": "mhlw",
       "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました"
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-13T21:52:00.718110+00:00",
+      "attempt": 1,
+      "id": "9e7d7d73fd76e9f7",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "本文「これはeventosの全利用企業の合計で、直島の36万2,004件はその一部です（bravesoft公式発表、12/14確認）」→ bravesoftの発表は約198万件を「現時点で確認できた件数」とするだけで、全利用企業の合計とは書いていない。直島の件数が198万件の一部だという関係も元記事に無く、創作にあたる",
+        "「サイソクの見方」の「直島の36万2,004件は、bravesoftが示す約198万件の一部です」→ 上の創作の関係を前提にした断定で、元記事で確認できない。",
+        "リード「2026年12月12日の発表時点で二次被害の報告はなく」→ 元記事は二次被害の報告が無いのを「2026年12月11日時点」（18:00時点）としており、日付の書き方が本文と食い違う。",
+        "「メールアドレス、氏名、電話番号、生年月日がセットで漏れているため、本人らしく見せた連絡が来ることも考えられます」→ 項目が漏れたのは事実だが、「セット」で全員から漏れたとの根拠は元記事に無く、推測の度合いが強い。",
+        "「eventosは、イベントやチケットの予約を受け付ける運営サービスです」→ 元記事はイベント運営サービスとし、チケット予約とは書いていない。軽い言い換えの域を超えている。"
+      ],
+      "readability": {
+        "avg_paragraph": 83.8,
+        "avg_sentence": 43.3,
+        "long_share": 0.161,
+        "max_paragraph": 155,
+        "paragraphs": 16,
+        "sentences": 31
+      },
+      "score": 62,
+      "source": "fast",
+      "title": "【重要】外部サービス「eventos」への不正アクセスに伴う個人情報漏えいについて | ニュース | ベネッセアートサイト直島",
+      "warnings": [
+        "見出しが48字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SMS）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-13T21:52:26.783494+00:00",
+      "attempt": 1,
+      "id": "9e7d7d73fd76e9f7",
+      "kind": "broad",
+      "model": "anthropic-api:claude-haiku-5-5",
+      "problems": [
+        "見出し「直島の件数は全体の一部」→ 元記事では直島の36万2,004件がbravesoftの198万件に含まれるかは示されておらず、本文も「対応するかは分からない」としているため、見出しの断定は根拠がない",
+        "「同じeventosを使う他の企業のイベントにも登録している人は、別の通知が届く可能性があります」→ 元記事に無い推測で、別の通知が届くという見通しを事実のように書いている",
+        "「直島に登録した覚えがある人は、予約や決済を装うメールやSMSが来ても、公式サイトから確認するのが安全です」→ 一般的な助言の範囲内だが、公式サイトの確認先が元記事に示されていない点は補足が必要"
+      ],
+      "readability": {
+        "avg_paragraph": 80.7,
+        "avg_sentence": 43.0,
+        "long_share": 0.167,
+        "max_paragraph": 155,
+        "paragraphs": 16,
+        "sentences": 30
+      },
+      "score": 85,
+      "source": "fast",
+      "title": "【重要】外部サービス「eventos」への不正アクセスに伴う個人情報漏えいについて | ニュース | ベネッセアートサイト直島",
+      "warnings": [
+        "見出しが48字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SMS）"
+      ]
     }
   ],
   "short_text_retry": {},
