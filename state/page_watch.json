@@ -1,7 +1,6 @@
 {
  "pages": {
   "chatgpt-pricing": {
-   "error": "HTTPError: HTTP Error 401: Unauthorized",
    "hash": "196e106682bd1bbb",
    "lines": [
     "About",
@@ -455,7 +454,6 @@
    "since": "2026-12-13T02:36:11+00:00"
   },
   "chatgpt-release-notes": {
-   "error": "HTTPError: HTTP Error 401: Unauthorized",
    "last_date": "2026-12-11",
    "minor": [
     {
@@ -512,7 +510,7 @@
    "ok": "2026-12-15"
   },
   "claude-apps-release-notes": {
-   "last_date": "2026-12-13",
+   "last_date": "2026-12-14",
    "minor": [
     {
      "date": "2026-11-17",
@@ -972,7 +970,7 @@
    "since": "2026-11-30T17:41:51+00:00"
   },
   "gemini-release-notes": {
-   "last_date": "2026-11-19",
+   "last_date": "2026-12-14",
    "ok": "2026-12-15"
   },
   "gemini-subscriptions": {
@@ -1441,6 +1439,34 @@
    "summary": "【Google AI プラン（Gemini）料金ページ（https://gemini.google/us/subscriptions/?hl=en）の変更点。前回の確認（2026-12-13T02:13:36+00:00）から 2026-12-13T02:36+00:00 までの差分】\n（下の「- 削除:」「- 追加:」の行は公式ページの表示の差分そのもの。記事には貼らず、何がどう変わったかを日本語の文か表で説明する）\n- 削除: $0 / month with a Google Account\n- 削除: Access to our AI creative studio to create cinematic scenes and stories, including limited access to Nano Banana Pro.\n- 削除: $4.99 / month\n- 削除: Get 2x higher usage access than Free\n- 削除: Get double the usage limits than Free and access to more features like video generation and Daily Brief.\n- 削除: $19.99 / month\n- 削除: Get 4x higher usage acce",
    "title": "Geminiの料金・プランのページが更新（料金・利用上限の記載が変更）",
    "url": "https://gemini.google/us/subscriptions/?hl=en#entry-2026-12-13-bc4706"
+  },
+  {
+   "content": "【Claude リリースノート（アプリ）の 2026-12-14 の項目】（https://support.claude.com/en/articles/12138966-release-notes）\n## Model router now available in beta\nAdmins at eligible Claude Enterprise organizations can now turn on Auto, a model router in beta that picks the model and effort level for each new chat in the unified Claude experience.\nベータ版管理者コントロール使用量と請求\n\n【項目のリンク先の公式ページ: Model router now available in beta（https://claude.com/ja/changelog/auto-model-router-beta）】\nClaude Enterprise admins can now turn on a model router for the unified Claude experience in Organization settings > Models. With Auto selected in the model picker, the router chooses Claude Haiku 5.5, Claude Sonnet 5.5, or Claude Opus 5.5 and an effort level based on the first message of each new chat. Members can still switch models at any time.\nTurning on Auto makes it the default for the whole organization or chosen custom roles, and overrides any model and effort limits on Haiku 5.5, Sonnet 5.5, and Opus 5.5 in the unified Claude experience. Each chat is billed at the standard rate for the model Auto picks, so the effect on cost varies by organization.\nNot every organization is eligible. Learn more in the Help Center.\n2026年12月13日\nVS Code のターミナルについて質問\nVS Code で、ターミナルの出力をプロンプトにコピーしなくても、ビルドが失敗した理由を Claude に質問できるようになりました。\nClaude CodeIDEエンジニアリング\n2026年12月12日\n今週のその他のリリース：12月7日〜11日\n開発者は Claude Code で中断したところから作業を再開できるようになりました。また、管理者はサードパーティ（3P）環境の Claude Code と Claude Desktop 向けの新しい管理機能を利用できます。\nClaude\n2026年12月11日\nClaude Cowork の Dispatch は提供を終了しました\nClaude Cowork の Dispatch は提供を終了しました。なお、Dispatch のデータは、一定期間、Claude デスクトップアプリから引き続き保存できます。\n非推奨Claudeデスクトップ\n2026年12月11日\nClaude の稼働状況ページで、稼働率を成功したリクエストに基づいて測定するようになりました\nClaude の稼働状況ページに表示される稼働率は、成功したリクエストの割合から算出されるようになりました。稼働率は Claude API の各モデルクラス、claude.ai、Claude Code ごとに個別に表示されます。\nClaudeClaude PlatformClaude Code\n2026年12月10日\n既存の Claude アカウントで artifact の招待を承認する\nClaude で使用していないメールアドレスに送られた招待でも、既存の Claude アカウントで artifact の招待を承認できるようになりました。\nArtifactsClaudeIndividual\n2026年12月10日\nClaude Duet が研究プレビューを終了\nClaude Duet は、メールやカレンダーなどの接続済みツールを確認し、指示を待たずにタスクを開始するプロアクティブなエージェントです。研究プレビューを終了しました。Pro、Max、Ultra、Team plan でご利用いただけます。\nClaudeClaude DuetIndividual\n2026年12月10日\n「組織設定」に新しいメニューが追加されました\nTeam プランと Enterprise プランでは、「組織設定」メニューのセクションを折りたためるようになり、ページ上部に検索と通知ベルが追加されました。\n管理者コントロールClaudeTeam\n2026年12月10日\nプロジェクトタグ用 Admin API が利用可能になりました\nClaude Enterprise の組織は、ベータ版として自社システムからプロジェクトタグを設定できるようになりました。これにより、使用状況およびコストレポートを既存のコードでグループ化できます。\nベータ版管理者コントロールClaude\n\n【項目のリンク先の公式ページ: 変更ログ（https://claude.com/ja/changelog?stage=beta）】\n2026年12月14日\nModel router now available in beta\nAdmins at eligible Claude Enterprise organizations can now turn on Auto, a model router in beta that picks the model and effort level for each new chat in the unified Claude experience.\nベータ版管理者コントロール使用量と請求\n2026年12月10日\nプロジェクトタグ用 Admin API が利用可能になりました\nClaude Enterprise の組織は、ベータ版として自社システムからプロジェクトタグを設定できるようになりました。これにより、使用状況およびコストレポートを既存のコードでグループ化できます。\nベータ版管理者コントロールClaude\n2026年12月9日\nClaude Managed Agents のカスタムツールに対する自動モード\nClaude Managed Agents のカスタムツールで、ベータ版として auto を含む任意の権限ポリシーを設定できるようになりました。\nベータ版セキュリティとコンプライアンスClaude Platform\n2026年12月9日\nIP Allowlist API のベータ版が利用可能になりました\nClaude Enterprise および Claude Console の組織は、Admin API を使用して IP 許可リストをベータ版で管理できるようになりました。\nベータ版管理者コントロールセキュリティとコンプライアンス\n2026年12月9日\nExplore のベータ版が公開されました\n新しい Explore ページで、同僚が共有したアーティファクトを見つけて活用できます。ウェブおよびデスクトップでベータ版として公開されました。\nベータ版ArtifactsClaude\n2026年12月9日\nAPI を通じてコネクタリクエストを管理する\nベータ版として、Enterprise plan の管理者は Admin API を使用してコネクタリクエストの管理と組織のコネクタ一覧の取得が可能になりました。\nベータ版プラグイン管理者コントロール\n2026年12月9日\nCompliance API でベータ版として Microsoft Purview 秘密度ラベルを表示\nベータ版として、対象の Claude Enterprise 組織は Compliance API を通じてアップロードされたファイルの Microsoft Purview 秘密度ラベルを取得できるようになりました。\nベータ版セキュリティとコンプライアンスClaude\n2026年12月8日\nWorkload Authorization Grant のベータ版が利用可能になりました\n共有 API キーの代わりに、Claude Tag の各エージェントに自社システム向けの短期間有効な認証情報を付与できます。\nベータ版ClaudeClaude Tag\n2026年12月8日\nCowork 使用状況タグがサードパーティクラウドでベータ版として提供開始\nサードパーティクラウドで Claude Desktop を運用している管理者が、ベータ版としてクライアントなどの Cowork プロジェクトタグ別に使用状況を確認できるようになりました。\nベータ版使用量と請求Claude\n2026年12月4日\n推論フックでアップロードされたファイルを確認できるようになりました\n推論フックのベータ版として提供されるファイルチェック機能により、組織のエンドポイントが claude.ai へのファイルアップロードを Claude が保存する前に拒否できます。\nベータ版セキュリティとコンプライアンスClaude\n2026年12月4日\nComputer use in Claude Code is now in beta on Team and Enterprise\nIn Claude Code, you can now direct Claude to click and type in desktop apps you approve, in a beta rolling out on Team and Enterprise plans.\nベータ版Claude Codeデスクトップ\n2026年12月3日\nTerraform で Claude Platform を管理する\nAnthropic の Terraform プロバイダーがベータ版として利用可能になりました。Claude Platform のリソースをコードとして管理できます。\nベータ版Claude PlatformClaude Managed Agents\n2026年12月2日\nClaude Science へのアクセスが Claude に統合\nClaude Science（ベータ版）へのアクセスが、ウェブおよび Claude デスクトップアプリの Claude 内でロールアウト中です。スタンドアロンの Claude Science アプリ経由でのアクセスは終了します。\nベータ版ClaudeClaude Science\n2026年12月1日\nAmazon Bedrock 向け Claude Managed Agents がベータ版として提供開始\nサポート対象リージョンの Amazon Bedrock カスタマーは、ベータ版として Claude Managed Agents を実行できるようになりました。\nベータ版Claude PlatformClaude Managed Agents\n2026年11月30日\nプロジェクトが Team および Enterprise でベータ版として提供開始\nClaude が関連する作業を並列スレッドとして実行する新しいプロジェクトが、Team および Enterprise プランでベータ版として提供開始されました。\nベータ版プロジェクトClaude\n2026年11月30日\nアーティファクト内から Claudeに質問する（ベータ版）\n一部の Pro、Max、Ultra アカウントへのベータ展開として、アーティファクトを離れることなく Claude に変更を依頼できるようになりました。\nベータ版ArtifactsClaude\n2026年11月30日\nClaude Code クラウドセッションでローカルツールが利用可能になりました\nClaude Code クラウドセッションが、Pro、Max、Ultra プランの研究プレビューとして、お使いのコンピューターでコマンドを実行できるようになりました。\nベータ版Claude Codeデスクトップ\n2026年11月24日\nClaude Security プラグインがファインディングをトリアージ\nClaude Code 向け Claude Security プラグインが、既存のファインディングのトリアージ、リポジトリの攻撃対象領域の分析、GitHub Actions でのプルリクエストのレビューに対応しました（ベータ版）。\nベータ版プラグインClaude Code\n2026年11月24日\nClaude の成果物をアプリとしてインストール\nClaude の成果物を Mac または Windows のデスクトップアプリとして、専用アイコンとウィンドウ付きでインストールできます。現在ベータ版として提供中です。\nベータ版ArtifactsClaude\n2026年11月24日\nMCP サーバーによるスキルの提供が可能に\nベータ版として、MCP サーバーが独自のスキルを提供できるようになりました。/login でサインインする Team および Enterprise メンバーの場合、管理者が有効にするまで MCP 経由のスキルはオフになっています。\nベータ版プラグインClaude",
+   "detectedAt": "2026-12-14T17:41:27+00:00",
+   "entity": "anthropic",
+   "id": "9de77efd128a9bac",
+   "lang": "en",
+   "published_at": "2026-12-14T17:41:27.070167+00:00",
+   "published_guessed": true,
+   "source_name": "Claude リリースノート（アプリ）",
+   "source_slug": "watch-claude-apps-release-notes",
+   "summary": "【Claude リリースノート（アプリ）の 2026-12-14 の項目】（https://support.claude.com/en/articles/12138966-release-notes）\n## Model router now available in beta\nAdmins at eligible Claude Enterprise organizations can now turn on Auto, a model router in beta that picks the model and effort level for each new chat in the unified Claude experience.\nベータ版管理者コントロール使用量と請求\n\n【項目のリンク先の公式ページ: Model router now available in beta（https://claude.com/ja/changelog/auto-model-router-beta）】\nClaude Enterprise admins can now turn on a model router for the unified Claude experience in Organization settings > Models. With Auto selected in",
+   "title": "Claude: Model router now available in beta",
+   "url": "https://support.claude.com/en/articles/12138966-release-notes#entry-2026-12-14"
+  },
+  {
+   "content": "【Gemini アプリ リリースノートの 2026-12-14 の項目】（https://gemini.google/us/release-notes/?hl=en）\n### Meet the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation\nWhat: Introducing the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation, whether you're typing or talking. Hand off a few tasks at once, like tracking down savings or planning a weekend away, and keep chatting while Gemini works. Wake up to a tailored morning brief, plus timely nudges on urgent updates and loose ends so nothing slips through the cracks. It works with your Gmail and Calendar once you connect them, shows its progress live, and checks with you before it acts.\nRolling out free of charge in English in the U.S., Canada, and Australia, plus French in Canada and Korean in South Korea, for people 18+ with personal Google accounts on web, Android, iOS, and desktop. In the U.S., Gemini can also call local businesses and check out with Google Pay. To get started, tap ‘Agent’ in the left menu of the Gemini app.\nWhy: Your to-dos, reminders, and quick questions end up scattered across apps and chats. Now Gemini keeps it all in one place and helps you stay a step ahead, and separate chats are still there anytime you want to go deep on something.\n### Talk it out, and watch Gemini get to work\nWhat: Today we're introducing the next generation of Gemini Live. Go Live and hand off a few to-dos at once, like moving dinner to Friday, tracking the delivery dates across shipments, and sending a reply to a buried email. Keep talking while Gemini works, or change your mind mid-sentence. Point your camera or share your screen to turn what's in front of you into organized action. You can watch progress live or review status and progress in the activity monitor. Tasks keep running after you hang up, and Gemini will let you know when something's ready or needs your attention.\nRolling out free of charge on Android and iOS. Available everywhere Gemini Live is available except the EEA, U.K., Switzerland, and Nigeria. Compatibility may vary. Some features require setup or subscription. Supervise closely, interrupt when needed. 18+\nWhy: Some things are easier to say than type, especially when your hands are busy. Now you can rattle off what you need in one go, then get back to your day while Gemini handles the rest.",
+   "detectedAt": "2026-12-14T17:41:27+00:00",
+   "entity": "google",
+   "id": "a00aaff4e9ea1dfb",
+   "lang": "en",
+   "published_at": "2026-12-14T17:41:27.070167+00:00",
+   "published_guessed": true,
+   "source_name": "Gemini アプリ リリースノート",
+   "source_slug": "watch-gemini-release-notes",
+   "summary": "【Gemini アプリ リリースノートの 2026-12-14 の項目】（https://gemini.google/us/release-notes/?hl=en）\n### Meet the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation\nWhat: Introducing the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation, whether you're typing or talking. Hand off a few tasks at once, like tracking down savings or planning a weekend away, and keep chatting while Gemini works. Wake up to a tailored morning brief, plus timely nudges on urgent updates and loose ends so nothing slips through the cracks. It works with your Gm",
+   "title": "Gemini: Meet the new Gemini agent: personal, proactive, and powerful, now in one continuous conversation ほか1件",
+   "url": "https://gemini.google/us/release-notes/?hl=en#entry-2026-12-14"
   }
  ]
 }
