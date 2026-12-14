@@ -3307,7 +3307,7 @@
     "61203e11c6055f58059c557c2b65f3bb24d82a56": 2,
     "6125d646ae45b017eeeb91dc2d436ace2adbc75c": 2,
     "61279e4f1234f8115ad27d0c744b03632f261e43": 2,
-    "612faf9f31104d4c79c350e168d9cd7892693c05": 1,
+    "612faf9f31104d4c79c350e168d9cd7892693c05": 2,
     "6132a983cef8b29b994c6bd279982cf8f0948627": 2,
     "613bb267f9bef36b9955a27e3954b15ea5cef5ed": 2,
     "6152e4a3101c10107ade0e158043774b331421ad": 2,
@@ -5867,7 +5867,7 @@
     "ad0c4e06f170b946235118d1c9249166ef6b0c36": 2,
     "ad0dc3edb9096471e7e4c0676d882643bb8b4777": 1,
     "ad18784b566e5ae49abf730a3a6c2f8c5500b5a1": 2,
-    "ad18b5c6a667f38fc6f76005ee26cf9290322238": 1,
+    "ad18b5c6a667f38fc6f76005ee26cf9290322238": 2,
     "ad18be4303602d804d343966356598330467d06d": 2,
     "ad18f58d29eb11926a9ad4f408af727e5d3418b9": 2,
     "ad25f3aee3e4e8484198d212437a01d82af911ba": 2,
@@ -7341,7 +7341,7 @@
     "dbdd65570789ca4b57dfd166dd2eace96639649e": 2,
     "dbddc9253d7d4f9b079250448f3c9ba33d2a8531": 2,
     "dbe484e75126412a47fad5ff01b4c0993a3e94f9": 2,
-    "dbe86ba1c6484cabba25aff962b43e782cc1ca7d": 1,
+    "dbe86ba1c6484cabba25aff962b43e782cc1ca7d": 2,
     "dbede6d4b646c191b65019eb15ee32e7df2304a6": 2,
     "dbf05059ff0da640c9afb9ce5a265b1a3f6e2e0a": 2,
     "dbf16097a35fa11c3a298aea7ac98f4bc854620b": 2,
@@ -8215,6 +8215,7 @@
     "f5dd0f2e7f568fc2a48c20cedf5c6dedfa902d87": 2,
     "f5de7773f7176335d461fa15d61930d139889339": 2,
     "f5ded0fa9dd90433e23216b2e78bd89c5d576084": 2,
+    "f5e05d33615bafa28026cef12e4a516ab5a3c30f": 1,
     "f5e8fc3b6abd5164bf97ae2ff34cc985fe9dcb6e": 2,
     "f5ee91bfcd6ed8871d56b6eb21272164735b130f": 2,
     "f5efe41bbcef377cc306226fbfa3b7cea7565817": 2,
@@ -13067,6 +13068,13 @@
       "reason": "quality: 題名で料金・価格を約束しているのに、本文に金額（円・ドル・無料など）が無い。元記事の金額を書くか、題名から料金の話を外す",
       "skipped": true,
       "url": "https://www.cfa.go.jp/press/6e912785-b5e3-458f-b23f-80a7270d390a"
+    },
+    "0f30cb6dec416fe5": {
+      "at": "2026-12-14T21:23:43.566218+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: b.期限・日付（期限・日付（いつから・いつまで）も「期限は無い」も書いていない） / c.窓口・手続きと公式の URL（窓口・手続き（どこで・どうやって）が無い）",
+      "skipped": true,
+      "url": "https://www.jil.go.jp/kokunai/statistics/databook/2026/05/d2026_5G-1.pdf"
     },
     "0f49f2f7cce07c63": {
       "at": "2026-12-10T05:55:36.756015+00:00",
@@ -29797,6 +29805,13 @@
       "skipped": true,
       "url": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02shingi03_02000018.html"
     },
+    "ea5568284e23ba56": {
+      "at": "2026-12-14T21:22:28.612302+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "reason": "quality: 記事の基準に足りない（自動で手直ししても残った）: 3.自分の場合（早見の表・計算・判断の目安）（早見の表・式つきの計算・「〜の人は〜」の判断の目安が無い） / 5.読者がすること（何を・どこで・期限）（読者がすること（何を・どこで・期限）も「手続きは不要」も無い）",
+      "skipped": true,
+      "url": "https://www.jil.go.jp/kokunai/blt/backnumber/2026/10/kokunai_07.html"
+    },
     "ea8ae0b65a273d59": {
       "at": "2026-12-11T15:19:09.529715+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -31746,92 +31761,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T07:40:27.073025+00:00",
-      "attempt": 0,
-      "id": "8760d799365353b0",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 55.2,
-        "avg_sentence": 35.5,
-        "long_share": 0.0,
-        "max_paragraph": 82,
-        "paragraphs": 9,
-        "sentences": 14
-      },
-      "score": 93,
-      "source": "meti-press",
-      "title": "再生可能エネルギー特別措置法に基づき、納付金を納付しない電気事業者を公表します",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T07:43:35.152021+00:00",
-      "attempt": 1,
-      "id": "642492a6afeb4a3d",
-      "kind": "update",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "score": 92,
-      "source": "fast",
-      "title": "【第二報】当社が利用するクラウドサービス委託先への不正アクセスに伴うお取引先、当社従業員および当社サービスご利用の求職者様（ワーカー様）の一部情報漏えいについて"
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T07:56:52.464957+00:00",
-      "attempt": 1,
-      "id": "d37f29b05923b197",
-      "kind": "broad",
-      "model": "gemini-3.6-flash",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 72.6,
-        "avg_sentence": 54.4,
-        "long_share": 0.438,
-        "max_paragraph": 131,
-        "paragraphs": 12,
-        "sentences": 16
-      },
-      "score": 92,
-      "source": "radar-official",
-      "title": "会社概要 | 日本取引所グループ",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（JPX）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "要点の1つ目（「株式取引の基盤を担う東京証券取引所は資本金115…」）が一番のニュースになっていない。題名・リードの1文目と同じ中心の事実（情報・確定申告・必要・株価）を、リードとは違う言い方で1つ目に書く"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T07:57:16.782763+00:00",
-      "attempt": 0,
-      "id": "d37f29b05923b197",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 65.9,
-        "avg_sentence": 45.1,
-        "long_share": 0.211,
-        "max_paragraph": 130,
-        "paragraphs": 13,
-        "sentences": 19
-      },
-      "score": 93,
-      "source": "radar-official",
-      "title": "会社概要 | 日本取引所グループ",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（JPX）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "要点の1つ目（「株式取引の基盤を担う東京証券取引所は資本金115…」）が一番のニュースになっていない。題名・リードの1文目と同じ中心の事実（情報・確定申告・必要・株価）を、リードとは違う言い方で1つ目に書く"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-11T07:58:27.146573+00:00",
@@ -39282,6 +39211,98 @@
       "title": "もうかるはずが、ダマされる!SNS型投資詐欺",
       "warnings": [
         "初めて出たところで言い換えていない略語（NISA・IP・SOS）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T21:22:18.615216+00:00",
+      "attempt": 1,
+      "id": "ea5568284e23ba56",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 164.7,
+        "avg_sentence": 61.8,
+        "long_share": 0.438,
+        "max_paragraph": 208,
+        "paragraphs": 6,
+        "sentences": 16
+      },
+      "score": 100,
+      "source": "radar-official",
+      "title": "賃金",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 61.8字・60字超の文が 44% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 164.7字・最長 208字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T21:22:28.609231+00:00",
+      "attempt": 0,
+      "id": "ea5568284e23ba56",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 107.9,
+        "avg_sentence": 40.5,
+        "long_share": 0.125,
+        "max_paragraph": 187,
+        "paragraphs": 9,
+        "sentences": 24
+      },
+      "score": 100,
+      "source": "radar-official",
+      "title": "賃金"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T21:23:34.096084+00:00",
+      "attempt": 1,
+      "id": "0f30cb6dec416fe5",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 120.9,
+        "avg_sentence": 56.9,
+        "long_share": 0.294,
+        "max_paragraph": 192,
+        "paragraphs": 8,
+        "sentences": 17
+      },
+      "score": 100,
+      "source": "radar-official",
+      "title": "5-1 時間当たり賃金(製造業)",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（JILPT）",
+        "読みやすさ: 文が長い（1文の平均 56.9字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 120.9字・最長 192字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T21:23:43.556664+00:00",
+      "attempt": 0,
+      "id": "0f30cb6dec416fe5",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 117.8,
+        "avg_sentence": 42.8,
+        "long_share": 0.045,
+        "max_paragraph": 194,
+        "paragraphs": 8,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "radar-official",
+      "title": "5-1 時間当たり賃金(製造業)",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（JILPT）"
       ]
     }
   ],
