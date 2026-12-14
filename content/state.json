@@ -633,7 +633,7 @@
     "1081bfc7333fb9aad54379660e77d5a1e9c77ab6": 2,
     "109ff885792201e20011ca4534cf940c4f3c59e6": 2,
     "10a4905367d2bdf68d70b19b845168198e94f60a": 2,
-    "10a4c7c6d28425f1b49a7451a5cc64e68f13a5eb": 1,
+    "10a4c7c6d28425f1b49a7451a5cc64e68f13a5eb": 2,
     "10a521104e6f07d643c452d4a4dc34e752a1662f": 2,
     "10b92dcdfbe467b74df578e488eda20c873e8d71": 2,
     "10c01e944410a9b91e16173323afa3362ce7ce90": 2,
@@ -12296,12 +12296,6 @@
       "skipped": true,
       "url": "https://www.nintendo.com/jp/topics/category?c=%E3%83%AC%E3%82%A4%E3%83%88%E3%83%B3%E6%95%99%E6%8E%88%E3%81%A8%E8%92%B8%E6%B0%97%E3%81%AE%E6%96%B0%E4%B8%96%E7%95%8C"
     },
-    "06d76bd16bdce131": {
-      "at": "2026-11-30T02:03:39.153551+00:00",
-      "reason": "prefilter: 価値の薄いお知らせ（受賞）",
-      "skipped": true,
-      "url": "https://www.nii.ac.jp/news/award/2026/1112-1.html"
-    },
     "06f7423070f6926e": {
       "at": "2026-12-12T10:27:25.691597+00:00",
       "model": "gemini-flash-latest",
@@ -20293,6 +20287,20 @@
       "skipped": true,
       "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/zaisei/2026/1209kimatsukinben.html"
     },
+    "6ced6d7fd5bd5502": {
+      "at": "2026-12-14T02:10:03.290286+00:00",
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "dobest-lip-cheek-recall",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036282"
+    },
     "6cfe56c0bafe410a": {
       "at": "2026-12-09T07:05:50.173313+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -23102,12 +23110,6 @@
       "skipped": true,
       "url": "https://support.claude.com/en/articles/12138966-release-notes#entry-2026-12-07"
     },
-    "947c0f190b78e63b": {
-      "at": "2026-11-30T02:03:39.137542+00:00",
-      "reason": "short text 215",
-      "skipped": true,
-      "url": "https://jr-central.co.jp/news/release/nws000001_00661.html"
-    },
     "9481c9bad7bc5229": {
       "at": "2026-12-03T19:06:26.773145+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -24538,17 +24540,6 @@
       "reason": "trend: 重複: 同じ言葉の記事がある（rakuten-mobile-trade-in-maintenance-dec2）",
       "skipped": true,
       "url": "https://kabutan.jp/news/marketnews/?b=n202612040165"
-    },
-    "a71423a931a15015": {
-      "at": "2026-11-30T02:05:26.065320+00:00",
-      "costUsd": 0.0548,
-      "intent": "neutral",
-      "mix": "other",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 100,
-      "section": "ai",
-      "slug": "aws-quick-company-wide-trial",
-      "url": "https://aws.amazon.com/jp/blogs/news/mitsubishi-electric-digital-innovation-quick-vol1/"
     },
     "a76475b9f7f11d67": {
       "at": "2026-12-04T00:59:29.281215+00:00",
@@ -31942,30 +31933,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T04:53:10.801008+00:00",
-      "attempt": 0,
-      "id": "d6286464615e5cc8",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 81.2,
-        "avg_sentence": 43.3,
-        "long_share": 0.133,
-        "max_paragraph": 149,
-        "paragraphs": 16,
-        "sentences": 30
-      },
-      "score": 90,
-      "source": "radar-official",
-      "title": "PS Blogスタッフ",
-      "warnings": [
-        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（PS）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-11T04:55:00.868421+00:00",
@@ -39527,6 +39494,30 @@
       "title": "イワタニ理化「アララ薬用泡ハンドソープ 4Lボトル、ほか6商品」のリコール（回収）",
       "warnings": [
         "初めて出たところで言い換えていない略語（FAX）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T02:10:01.605857+00:00",
+      "attempt": 1,
+      "id": "6ced6d7fd5bd5502",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 72.7,
+        "avg_sentence": 39.6,
+        "long_share": 0.136,
+        "max_paragraph": 120,
+        "paragraphs": 12,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "ドゥ・ベスト「口紅、頬紅：KM チェーン付きリップ&チーク 01c、ほか2商品」のリコール（回収）",
+      "warnings": [
+        "見出しが49字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（KM・CG・FAX）"
       ]
     }
   ],
