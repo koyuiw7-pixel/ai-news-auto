@@ -6002,7 +6002,7 @@
     "b1ef23f67fdf0df4dd02e1cdb40fc5bbada375f5": 2,
     "b1f0862d68a53dbf37133081359429b70e5b6d70": 2,
     "b20e240bd6d03bc0b9deaaa6c8b4b16d5a6fa9ee": 2,
-    "b21aedd20f7efcd918818ba18d3093bebd975fa8": 1,
+    "b21aedd20f7efcd918818ba18d3093bebd975fa8": 2,
     "b21b83d7ab456301f24df2ec2316c4c1fc08420f": 2,
     "b21db5dd89545f58da7719cd5699b9e4643c52d0": 2,
     "b2262c40755f1df12e674826e14330a9ba0781af": 2,
@@ -6207,7 +6207,7 @@
     "b8f8d57bd43deb59796d624e0fa42c77ed9cd094": 2,
     "b8fa7d6bafa3b93b4f7f3edbe8d0f9a1a745ffdd": 2,
     "b9054138c7f21fea405f107a345dda0d728896f1": 2,
-    "b90b0e2e27a6d0d0bbb8b84430381a68a7e59cef": 1,
+    "b90b0e2e27a6d0d0bbb8b84430381a68a7e59cef": 2,
     "b90d34264e65cc34d77a9a98719a61b019b794dd": 2,
     "b9118749b9c20489d98d5bc9ccfa4c35b8fd1e51": 2,
     "b9124c30a00dab53e39dbffb78d300e23e4a1fc8": 2,
@@ -6594,6 +6594,7 @@
     "c5a9b1cd7379d4f2154d6d45a790927e7bbf2647": 2,
     "c5ade12cee4e3ec81bea96a8d20e217fbcfad542": 2,
     "c5b64a6e40d516b3084fa9bbf3a450ff1981406e": 2,
+    "c5c379a357bf8aaf7d33de09b73d9364e803fca2": 1,
     "c5cb4fcac6e549aa26086c92a8c39d73a17230db": 2,
     "c5d4b2b6ed69dabc09bf7f99dfe8bbb9fe1c768b": 2,
     "c5d8a40e0110693dfb849bf440aeac3006a9ee01": 2,
@@ -18276,6 +18277,13 @@
       "skipped": true,
       "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu4/053/gijiroku/0002_00005.html"
     },
+    "55e88072027e7074": {
+      "at": "2026-12-14T09:50:31.629077+00:00",
+      "model": "gemini-3.8-flash",
+      "reason": "cap: 今日の30本に達したあとは、軸の記事で中身の門を全部通ったものだけ出す（軸の外・門の足りない記事は出さない）",
+      "skipped": true,
+      "url": "https://www.nli-research.co.jp/topics_detail1/id=87612?site=nli"
+    },
     "55efa4c980987bc3": {
       "at": "2026-12-03T16:30:50.262713+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -19775,6 +19783,21 @@
       "skipped": true,
       "url": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/yuseijigyo_seisakuiinkai/02ryutsu14_04000234.html"
     },
+    "683b8306f466008f": {
+      "at": "2026-12-14T09:47:13.898565+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "toyosuisan-nabe-shime-ramen-recall",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036294"
+    },
     "68454be734e1c2c7": {
       "at": "2026-12-05T00:41:33.478761+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
@@ -19966,14 +19989,6 @@
       "reason": "prefilter: 価値の薄いお知らせ（会議）",
       "skipped": true,
       "url": "https://www.kantei.go.jp/jp/105/actions/202612/03keizai.html"
-    },
-    "6a72f496797e825a": {
-      "at": "2026-11-30T09:31:56.308021+00:00",
-      "costUsd": 0.0096,
-      "model": "gemini-3.6-flash",
-      "reason": "quality: タイトルと「ひとことで言うと」の「2040年に約57万人の介護人材が不足」は、元記事が示す「約57万人の介護人材が新たに必要になる」という試算を人材不足の人数と言い換えており、同じ意味とは確認できません。; 「残業時間の減少率」は、元記事・確認済みの定義にある指標「残業時間の減少（1ヶ月の平均）」とは異なる指標名で、減少率を測るとの根拠はありません。; 「新要件データはまだ反映さ",
-      "skipped": true,
-      "url": "https://www.digital.go.jp/resources/govdashboard/nursing-care-productivity"
     },
     "6ac41826c1654446": {
       "at": "2026-12-09T17:08:23.900452+00:00",
@@ -20761,6 +20776,21 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://www.redhat.com/en/blog/red-hat-aws-reinvent-2026-accelerating-hybrid-cloud-and-ai-innovation"
+    },
+    "75c1aaa1627c1617": {
+      "at": "2026-12-14T09:46:23.725240+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "montoile-fuwafuwa-baum-recall",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036293"
     },
     "75d52237b1187df6": {
       "at": "2026-12-07T06:52:40.762469+00:00",
@@ -22811,14 +22841,6 @@
       "score": 100,
       "updated": "housing-2026-3d-print-iot-monitoring",
       "url": "http://www.mlit.go.jp/report/press/house04_hh_001381.html"
-    },
-    "92ddac09da08315b": {
-      "at": "2026-11-30T09:29:55.539803+00:00",
-      "costUsd": 0.006,
-      "model": "gemini-3.6-flash",
-      "reason": "quality: 「採択率は高い水準」→採択率の比較対象や評価は元記事に示されておらず、根拠のない評価です。; 「店舗・設備の復旧や、販売促進」→補助対象となる具体的な取り組み例は元記事に記載されていません。; 「採択通知書」「見積書等を提出」「交付決定通知書を受け取る」という熊本地震枠の手続き→引用された確認済み情報は能登半島地震等の枠についてであり、熊本地震枠に同じ手続きが適用されるとは確認で",
-      "skipped": true,
-      "url": "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/261130001.html"
     },
     "92e17999c6cc638b": {
       "at": "2026-12-08T04:31:17.232541+00:00",
@@ -31588,6 +31610,14 @@
       "url": "https://www.qsr.mlit.go.jp/content/000003529.pdf",
       "writer": "muse"
     },
+    "muse-a18aca7f70": {
+      "at": "2026-12-14T09:28:21.281446+00:00",
+      "mix": "life",
+      "score": 100,
+      "slug": "kosei-line-wind-delay-dec-2026",
+      "url": "https://global.trafficinfo.westjr.co.jp/tc/kansai",
+      "writer": "muse"
+    },
     "muse-a41b2bb30e": {
       "at": "2026-12-12T09:21:46.487668+00:00",
       "mix": "other",
@@ -31659,143 +31689,9 @@
       "slug": "recall-cracker-sand-peanut-cream-summary-matome",
       "url": "",
       "writer": "roundup"
-    },
-    "muse-a18aca7f70": {
-      "at": "2026-12-14T09:28:21.281446+00:00",
-      "mix": "life",
-      "score": 100,
-      "slug": "kosei-line-wind-delay-dec-2026",
-      "url": "https://global.trafficinfo.westjr.co.jp/tc/kansai",
-      "writer": "muse"
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T05:33:19.461619+00:00",
-      "attempt": 0,
-      "id": "aa428fcc230d1cb0",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 指示文の見出しが本文に混ざった（# 今の原稿の数値）"
-      ],
-      "readability": {
-        "avg_paragraph": 101.6,
-        "avg_sentence": 56.4,
-        "long_share": 0.222,
-        "max_paragraph": 149,
-        "paragraphs": 10,
-        "sentences": 18
-      },
-      "score": 95,
-      "source": "pref-aichi",
-      "title": "中小企業デジタル化・ＤＸ促進補助金事務局運営事業の実施委託事業者を募集します",
-      "warnings": [
-        "見出しが58字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 56.4字・60字超の文が 22% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T05:50:57.276480+00:00",
-      "attempt": 1,
-      "id": "0a5a5b2e99fdaee9",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [
-        "「公式ヘルプの手順を確認してください（[国土交通省](https://www.mlit.go.jp/jidosha/carinf/rcl/faq_sub/answer007.html)）」→ このURLは元記事のリンク一覧にも確認済みの文脈にもなく、出典として裏付けられない。",
-        "「対象になるのは、ピーシーアイ株式会社が届け出た「MUTT 125」と「MUTT 250」です」→ 元記事の一覧表には HILTS・MONGREL・FSR の行もあり、対象モデルの範囲を MUTT に限ると断定する根拠が示されていない。",
-        "「ホースのクイックコネクターのボタン色が緑と黒で、圧着後に緑のマーキングがあるものが良品を見分ける手がかり」→ 元記事は説明図でボタン色を示しているだけで、良品の見分け方とは書かれていない。",
-        "「範囲は2018年9月ごろから2024年1月ごろまでの製造期間にまたがるようです」→ 一覧表の日付の意味（製造期間か届出関連の期間か）は元資料で明示されておらず、製造期間と解釈するのは推測。",
-        "「「リコール情報検索」は…2026年10月31日までの届出が収められていて」→ 元資料の注記どおりだが、これは検索対象の届出期間であり、本文の文脈で比較の条件（届出日の範囲）が補われていない点は軽微。"
-      ],
-      "readability": {
-        "avg_paragraph": 88.5,
-        "avg_sentence": 39.7,
-        "long_share": 0.069,
-        "max_paragraph": 136,
-        "paragraphs": 13,
-        "sentences": 29
-      },
-      "score": 70,
-      "source": "mlit-press",
-      "title": "リコールの届出について（MUTT MUTT 250 HILTS 他）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（MUTT・HILTS・FSR）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T05:51:32.173642+00:00",
-      "attempt": 1,
-      "id": "0a5a5b2e99fdaee9",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 87.4,
-        "avg_sentence": 40.6,
-        "long_share": 0.107,
-        "max_paragraph": 130,
-        "paragraphs": 13,
-        "sentences": 28
-      },
-      "score": 85,
-      "source": "mlit-press",
-      "title": "リコールの届出について（MUTT MUTT 250 HILTS 他）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（MUTT・HILTS・FSR）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T05:52:28.659964+00:00",
-      "attempt": 1,
-      "id": "feab446d22f50103",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 79.6,
-        "avg_sentence": 39.8,
-        "long_share": 0.1,
-        "max_paragraph": 108,
-        "paragraphs": 15,
-        "sentences": 30
-      },
-      "score": 90,
-      "source": "mlit-press",
-      "title": "リコールの届出について（日立 ZC220P-6 他）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（ZC・HN・WHH）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T05:53:56.555233+00:00",
-      "attempt": 1,
-      "id": "9fdf2915f0e45d33",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 114.3,
-        "avg_sentence": 85.8,
-        "long_share": 0.917,
-        "max_paragraph": 173,
-        "paragraphs": 9,
-        "sentences": 12
-      },
-      "score": 88,
-      "source": "jrwest",
-      "title": "2027年春のダイヤ改正について",
-      "warnings": [
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（JR）",
-        "読みやすさ: 文が長い（1文の平均 85.8字・60字超の文が 92% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T05:54:29.720709+00:00",
@@ -39214,6 +39110,126 @@
       "warnings": [
         "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す"
       ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T09:46:21.760291+00:00",
+      "attempt": 1,
+      "id": "75c1aaa1627c1617",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 77.8,
+        "avg_sentence": 38.9,
+        "long_share": 0.045,
+        "max_paragraph": 134,
+        "paragraphs": 11,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "モントワール「低糖質堂 我慢しなくてもいい ふんわりバウム」のリコール（返金／回収）",
+      "warnings": [
+        "見出しが48字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（LOOP）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-14T09:46:56.427923+00:00",
+      "attempt": 1,
+      "id": "683b8306f466008f",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "不安を煽る言葉を使わない（「衝撃」）。起きたことと公式の発表を落ち着いて書く"
+      ],
+      "readability": {
+        "avg_paragraph": 74.5,
+        "avg_sentence": 33.1,
+        "long_share": 0.056,
+        "max_paragraph": 153,
+        "paragraphs": 8,
+        "sentences": 18
+      },
+      "score": null,
+      "source": "caa-recall",
+      "title": "東洋水産「鍋の〆に食べるラーメン」のリコール（返金／回収）",
+      "warnings": [
+        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（JAN・QUO）",
+        "リードに煽りの言葉（「衝撃」）。落ち着いた言葉で事実を書く"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T09:47:10.964173+00:00",
+      "attempt": 1,
+      "id": "683b8306f466008f",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 74.4,
+        "avg_sentence": 33.1,
+        "long_share": 0.056,
+        "max_paragraph": 153,
+        "paragraphs": 8,
+        "sentences": 18
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "東洋水産「鍋の〆に食べるラーメン」のリコール（返金／回収）",
+      "warnings": [
+        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（JAN・QUO）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-14T09:49:58.283522+00:00",
+      "attempt": 1,
+      "id": "55e88072027e7074",
+      "kind": "broad",
+      "model": "gemini-3.8-flash",
+      "problems": [
+        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「定のルール(5年ルールや125%」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
+      ],
+      "readability": {
+        "avg_paragraph": 81.3,
+        "avg_sentence": 45.4,
+        "long_share": 0.118,
+        "max_paragraph": 135,
+        "paragraphs": 19,
+        "sentences": 34
+      },
+      "score": null,
+      "source": "nli-research",
+      "title": "日銀短観（12月調査）～景況感や設備投資計画は堅調、緩和的な金融環境の継続を示唆",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 45.4字・60字超の文が 12% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T09:50:31.545112+00:00",
+      "attempt": 1,
+      "id": "55e88072027e7074",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 80.4,
+        "avg_sentence": 44.9,
+        "long_share": 0.118,
+        "max_paragraph": 129,
+        "paragraphs": 19,
+        "sentences": 34
+      },
+      "score": 100,
+      "source": "nli-research",
+      "title": "日銀短観（12月調査）～景況感や設備投資計画は堅調、緩和的な金融環境の継続を示唆"
     }
   ],
   "short_text_retry": {},
