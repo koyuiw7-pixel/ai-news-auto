@@ -7559,6 +7559,7 @@
     "e324346f056adeda78d1fd24ff4270101ee65883": 2,
     "e32504ff34033b8ce04d34288ddb4d7b847d5aac": 2,
     "e3343e305d606f9e69761d1a5eea874bacaee533": 2,
+    "e3401bf8866679ba6058fbadf5cbfec496564590": 1,
     "e34608b7ee1f85cf9ef320fc2a6dca5e2ff2861f": 2,
     "e3466d017509631a749462b063ee8b5304f2b313": 2,
     "e34a1dc0290657e331d809ca7d55f9d1a22cf5d0": 2,
@@ -8514,6 +8515,14 @@
       "tries": 1,
       "url": "https://www.digital.go.jp/resources/govdashboard/pmh-medical-expense-subsidies"
     },
+    "6721e0870fa74ef3": {
+      "first": "2026-12-14T06:16:39.158178+00:00",
+      "next": "2026-12-14T09:16:39.158178+00:00",
+      "reason": "確かなことと、まだ分かっていないこと（調査中・現時点では公表されていない など）を分けて書く; 題名で料金・価格を約束しているのに、本文に金額（円・ドル・無料など）が無い。元記事の金額を書くか、題名から料金の話を外す",
+      "title": "令和八年五月二十三日から九月三十日までの間の豪雨及び暴風雨により被災されたお客さまに対する電気料金等の特別措置を実施します－電気料金の支払期日の延長、不使用月または不使用日の電気料金の免除などを実施－",
+      "tries": 1,
+      "url": "https://www.kyuden.co.jp/press/2026/h261214-1.html"
+    },
     "93eb4064b0b855fb": {
       "first": "2026-12-14T04:26:07.636542+00:00",
       "next": "2026-12-14T07:26:07.636542+00:00",
@@ -8562,7 +8571,6 @@
     "df7c0d746a8f579c": "2026-12-11T18:41:03.096303+00:00",
     "ef84155c5b1c16c4": "2026-12-11T08:16:52.377351+00:00",
     "f07c0266867372d2": "2026-12-11T11:09:03.046163+00:00",
-    "f6f8803568646c81": "2026-12-10T06:01:04.223012+00:00",
     "f85a4b1874cabaec": "2026-12-10T16:11:13.726759+00:00",
     "fae75a1633f524e5": "2026-12-11T11:09:03.046163+00:00"
   },
@@ -20356,6 +20364,20 @@
       "skipped": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/caed6a589a4c40d1ce1f2d44ab6dd0ec3cf78ed919e0aad296729065d36915c0"
     },
+    "6f39573d63aa0f7b": {
+      "at": "2026-12-14T06:14:15.008216+00:00",
+      "costUsd": 0.0,
+      "intent": "neutral",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "fsa-securities-unauthorized-access-update",
+      "url": "https://www.fsa.go.jp/ordinary/chuui/chuui_phishing.html"
+    },
     "6f580d32510133b7": {
       "at": "2026-12-07T01:58:18.390130+00:00",
       "costUsd": 0.0192,
@@ -29591,6 +29613,12 @@
       "skipped": true,
       "url": "https://mistral.ai/news/mistral-crash-dynamics/"
     },
+    "e7150cd43aa02610": {
+      "at": "2026-12-14T06:14:52.018659+00:00",
+      "reason": "short text 215",
+      "skipped": true,
+      "url": "https://jr-central.co.jp/news/release/nws000001_00680.html"
+    },
     "e722b717f5d60498": {
       "at": "2026-12-04T17:24:57.689664+00:00",
       "model": "openai-api:gpt-6.1-terra",
@@ -30623,6 +30651,27 @@
       "skipped": true,
       "url": "https://www.salesforce.com/news/stories/ai-shopping-brand-agents/"
     },
+    "f5c2a155d164873f": {
+      "at": "2026-12-14T06:14:43.464616+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "tunnocks-caramel-wafer-recall",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036286"
+    },
+    "f5c5202f493e8782": {
+      "at": "2026-12-14T06:14:50.595202+00:00",
+      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
+      "skipped": true,
+      "url": "https://www.env.go.jp/press/press_05956.html"
+    },
     "f5d13629a352a3b0": {
       "at": "2026-11-30T16:08:43.090211+00:00",
       "costUsd": 0.0087,
@@ -31372,17 +31421,6 @@
       "skipped": true,
       "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga/"
     },
-    "fcb004223817cf97": {
-      "at": "2026-11-30T06:01:19.146345+00:00",
-      "costUsd": 0.0527,
-      "intent": "query",
-      "mix": "other",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 100,
-      "section": "business",
-      "slug": "october-housing-starts-japan",
-      "url": "http://www.mlit.go.jp/report/press/joho04_hh_001404.html"
-    },
     "fcd11487b8471926": {
       "at": "2026-12-10T06:03:39.518193+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -31748,137 +31786,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T05:03:34.307887+00:00",
-      "attempt": 1,
-      "id": "5b4fd67b2a516c33",
-      "kind": "ai",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 142.9,
-        "avg_sentence": 53.1,
-        "long_share": 0.371,
-        "max_paragraph": 275,
-        "paragraphs": 13,
-        "sentences": 35
-      },
-      "score": 92,
-      "source": "softbank-news-ai",
-      "title": "行政運営にAIを活用し、より便利で豊かなまちづくりを。宮城県名取市と連携協定を締結",
-      "warnings": [
-        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（ICT）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T05:04:08.085943+00:00",
-      "attempt": 0,
-      "id": "5b4fd67b2a516c33",
-      "kind": "ai",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 97.7,
-        "avg_sentence": 41.2,
-        "long_share": 0.089,
-        "max_paragraph": 146,
-        "paragraphs": 19,
-        "sentences": 45
-      },
-      "score": 88,
-      "source": "softbank-news-ai",
-      "title": "行政運営にAIを活用し、より便利で豊かなまちづくりを。宮城県名取市と連携協定を締結",
-      "warnings": [
-        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（ICT）",
-        "1つの文を2つに割っている（「特徴があります。全市職員へのAIアカウントの付与や有償アカウントの拡大は、市長が」）。1文にまとめる"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T05:12:30.904232+00:00",
-      "attempt": 1,
-      "id": "3380681c1dc2954a",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「、被災後の再度災害防止が29.53億円」、「.53億円で、事前防災の18.70億円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 93.3,
-        "avg_sentence": 43.3,
-        "long_share": 0.179,
-        "max_paragraph": 249,
-        "paragraphs": 13,
-        "sentences": 28
-      },
-      "score": null,
-      "source": "mlit-press",
-      "title": "\"防災・減災対策等強化へ\"48億円配分～豪雨災害等への緊急対策に必要な予算を支援します～",
-      "warnings": [
-        "読みやすさ: 段落が長い（平均 93.3字・最長 249字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T05:12:55.194027+00:00",
-      "attempt": 1,
-      "id": "3380681c1dc2954a",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [
-        "タイトル「豪雨被害地の河川・道路など38件」→ 元記事では38件のうち事前防災（突発的事象への対策）が含まれ、豪雨被害地が対象と限定されていない。タイトルの豪雨限定は元記事に無い主張",
-        "リード「豪雨などの被災地で再度の災害を防ぐ工事に、38件・計48億円」→ 配分の一部は突発的な事象への事前防災であり、全件が被災地の再度災害防止ではない",
-        "「サイソクの見方：再発防止が6割強」→ 29.53/48.23は約61%で計算上は問題ないが、その前段の「被害が出た場所の手当てが中心」は元記事の区分（再度災害防止と事前防災）を超えた解釈"
-      ],
-      "readability": {
-        "avg_paragraph": 92.7,
-        "avg_sentence": 43.0,
-        "long_share": 0.179,
-        "max_paragraph": 249,
-        "paragraphs": 13,
-        "sentences": 28
-      },
-      "score": 80,
-      "source": "mlit-press",
-      "title": "\"防災・減災対策等強化へ\"48億円配分～豪雨災害等への緊急対策に必要な予算を支援します～",
-      "warnings": [
-        "読みやすさ: 段落が長い（平均 92.7字・最長 249字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T05:14:22.801898+00:00",
-      "attempt": 1,
-      "id": "41cdb7ebd5faabb7",
-      "kind": "ai",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「対象となるのは…一般の利用者が直接操作を変更するような変更はありません」→ 元記事に利用者への影響や操作変更の有無についての記述がなく、根拠のない断定である。",
-        "「必ず専門家が最終的な判断を下す仕組み」→ 元記事は専門家が最終判断すると述べるのみで、「必ず」という強さは言い過ぎである。",
-        "「先端的なAI研究を手がけるスタートアップ」「大手企業」→ 元記事に企業規模や立場の記載はなく、補足として書かれた内容が元記事に無い。",
-        "「わずかなシステム障害や脆弱性への対応が大きな影響を及ぼす」→ 元記事に無い一般論を筆者の見解として示しており、事実と区別されていない。",
-        "「産業現場の安全対策のあり方が変わる可能性」→ 元記事に無い将来の見通しで、根拠が示されていない。"
-      ],
-      "readability": {
-        "avg_paragraph": 111.6,
-        "avg_sentence": 69.8,
-        "long_share": 0.625,
-        "max_paragraph": 192,
-        "paragraphs": 10,
-        "sentences": 16
-      },
-      "score": 80,
-      "source": "sakana-ai",
-      "title": "日立製作所と、サイバーセキュリティとソブリンAIの分野で戦略的アライアンスを締結",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 69.8字・60字超の文が 62% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T05:14:45.473715+00:00",
@@ -39324,6 +39231,130 @@
       "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知",
       "warnings": [
         "初めて出たところで言い換えていない略語（IP）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-14T06:14:01.155878+00:00",
+      "attempt": 1,
+      "id": "6f39573d63aa0f7b",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「、2025年1月から累計1万件」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
+      ],
+      "readability": {
+        "avg_paragraph": 91.1,
+        "avg_sentence": 45.5,
+        "long_share": 0.231,
+        "max_paragraph": 161,
+        "paragraphs": 13,
+        "sentences": 26
+      },
+      "score": null,
+      "source": "fsa",
+      "title": "「インターネット取引サービスへの不正アクセス・不正取引にご注意ください」のページを更新しました。",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（SMS・IP）",
+        "読みやすさ: 文が長い（1文の平均 45.5字・60字超の文が 23% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T06:14:10.336523+00:00",
+      "attempt": 1,
+      "id": "6f39573d63aa0f7b",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 91.1,
+        "avg_sentence": 45.5,
+        "long_share": 0.231,
+        "max_paragraph": 161,
+        "paragraphs": 13,
+        "sentences": 26
+      },
+      "score": 100,
+      "source": "fsa",
+      "title": "「インターネット取引サービスへの不正アクセス・不正取引にご注意ください」のページを更新しました。",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（SMS・IP）",
+        "読みやすさ: 文が長い（1文の平均 45.5字・60字超の文が 23% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T06:14:14.965716+00:00",
+      "attempt": 0,
+      "id": "6f39573d63aa0f7b",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 69.1,
+        "avg_sentence": 33.5,
+        "long_share": 0.0,
+        "max_paragraph": 124,
+        "paragraphs": 16,
+        "sentences": 33
+      },
+      "score": 100,
+      "source": "fsa",
+      "title": "「インターネット取引サービスへの不正アクセス・不正取引にご注意ください」のページを更新しました。",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（SMS・IP）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T06:14:41.229399+00:00",
+      "attempt": 1,
+      "id": "f5c2a155d164873f",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 74.0,
+        "avg_sentence": 33.6,
+        "long_share": 0.091,
+        "max_paragraph": 158,
+        "paragraphs": 10,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "HERITAGE JAPAN「ターノック キャラメルウエハース 30gx4個」のリコール（交換／返金）",
+      "warnings": [
+        "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（JAPAN・QUO・POP）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-14T06:16:36.890329+00:00",
+      "attempt": 1,
+      "id": "6721e0870fa74ef3",
+      "kind": "broad",
+      "model": "gemini-3.7-flash",
+      "problems": [
+        "確かなことと、まだ分かっていないこと（調査中・現時点では公表されていない など）を分けて書く",
+        "題名で料金・価格を約束しているのに、本文に金額（円・ドル・無料など）が無い。元記事の金額を書くか、題名から料金の話を外す"
+      ],
+      "readability": {
+        "avg_paragraph": 99.7,
+        "avg_sentence": 46.0,
+        "long_share": 0.154,
+        "max_paragraph": 170,
+        "paragraphs": 6,
+        "sentences": 13
+      },
+      "score": null,
+      "source": "kyuden",
+      "title": "令和八年五月二十三日から九月三十日までの間の豪雨及び暴風雨により被災されたお客さまに対する電気料金等の特別措置を実施します－電気料金の支払期日の延長、不使用月ま",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 46.0字・60字超の文が 15% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
