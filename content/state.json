@@ -122,7 +122,7 @@
     "0116b09a6964310a327c6f72e2188227ff061395": 2,
     "011766c63fbea28113aaa99c9c14d8a0fa601882": 2,
     "0117a89284d0c928f64163993629c7143a521e75": 2,
-    "01186cb34140a5ea68993d7fe76119f0fc20147a": 1,
+    "01186cb34140a5ea68993d7fe76119f0fc20147a": 2,
     "0120fe3cc1efd20ec082b409ab5e2dc83bc57fdc": 2,
     "0132c97f24a8e59f94447185300cd043b1189faa": 2,
     "013546c823785b2aa22af6e27f6ba5c37f6d0209": 2,
@@ -2490,7 +2490,7 @@
     "48cfc71263199a4d70f889910ef58e664a515f32": 2,
     "48e198e82a8099cc3334e2c8a0b0fe92a39efb83": 2,
     "48e76d9ccac3aa3fa1905366891cf4e51bedfb45": 2,
-    "48f2053e7155fb41563e2461a7839df1f786d533": 1,
+    "48f2053e7155fb41563e2461a7839df1f786d533": 2,
     "48feb36e344adf2dab666287e43d8ddf3141ad41": 2,
     "49033e85e87bd14368f45c77f97325d28f6c4a00": 2,
     "49054f8a868c1f1634463a9860af1fd7a65cf73d": 2,
@@ -12179,18 +12179,6 @@
       "reason": "prefilter: 価値の薄いお知らせ（会議）",
       "skipped": true,
       "url": "https://www.cfa.go.jp/councils/koseibo-jumbi/21189421"
-    },
-    "0547332b8255d2ed": {
-      "at": "2026-11-30T07:20:55.092492+00:00",
-      "axisPass": true,
-      "costUsd": 0.0496,
-      "intent": "neutral",
-      "mix": "money",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 100,
-      "section": "public",
-      "slug": "pension-income-tax-refund-chatbot",
-      "url": "https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202611/113002.html"
     },
     "058ff9c97536c836": {
       "at": "2026-12-04T16:31:55.985837+00:00",
@@ -22958,6 +22946,13 @@
       "skipped": true,
       "url": "https://www.ipa.go.jp/digital/architecture/public_comment/guide_cmp_1_0.html"
     },
+    "93eb4064b0b855fb": {
+      "at": "2026-12-14T07:30:38.455705+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "reason": "cap: 今日の30本に達したあとは、軸の記事で中身の門を全部通ったものだけ出す（軸の外・門の足りない記事は出さない）",
+      "skipped": true,
+      "url": "https://www.caa.go.jp/notice/entry/048497/"
+    },
     "93f29e2d536e6d24": {
       "at": "2026-12-05T02:32:45.944362+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
@@ -23119,12 +23114,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://blog.github.com/changelog/2026-12-04-repository-code-coverage-view-is-now-in-public-preview/"
-    },
-    "95c509aee0e42a54": {
-      "at": "2026-11-30T07:17:54.469425+00:00",
-      "reason": "short text 525",
-      "skipped": true,
-      "url": "http://www.mlit.go.jp/report/press/joho04_hh_001403.html"
     },
     "95dc0cc9cefaaaac": {
       "at": "2026-12-10T05:57:41.484247+00:00",
@@ -26370,12 +26359,6 @@
       "reason": "followup quality: 本文「財務省は12月11日の閣議後会見で」→ 元記事に日付・会見の種類の記載がなく、12月11日という日付は元記事にも確認済みの文脈にも無い。; 本文「法案を担当する片山財務相は」→ 元記事は担当大臣とだけ書いており、氏名「片山」は元記事に無い固有名詞の補足。; かんたん版「財務省は12月11日、」→ 本文と同じく元記事に無い日付を使っている。; 本文「同日中に",
       "skipped": true,
       "url": "https://www.mof.go.jp/public_relations/conference/my20261211.html"
-    },
-    "c0dad1aec27fcc67": {
-      "at": "2026-11-30T07:17:51.435908+00:00",
-      "reason": "prefilter: お知らせ・統計の書き写しになる発表（記事にしない）",
-      "skipped": true,
-      "url": "https://www.jpx.co.jp/corporate/news/news-releases/0060/20261130-01.html"
     },
     "c101852ec07b328a": {
       "at": "2026-12-03T17:05:18.507409+00:00",
@@ -31146,12 +31129,6 @@
       "skipped": true,
       "url": "https://www.gov-online.go.jp/press_conferences/minister_of_state/202612/video-328073.html"
     },
-    "f97ded7d42a6ab94": {
-      "at": "2026-11-30T07:17:52.129756+00:00",
-      "reason": "prefilter: 不動産の話題ではない",
-      "skipped": true,
-      "url": "https://www.sumitomo-rd.co.jp/news/2026113022578/"
-    },
     "f98239e434d082b8": {
       "at": "2026-12-06T03:27:26.200108+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -31835,58 +31812,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T05:31:45.510156+00:00",
-      "attempt": 1,
-      "id": "80f482c3f9ae053c",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 123.3,
-        "avg_sentence": 67.3,
-        "long_share": 0.545,
-        "max_paragraph": 155,
-        "paragraphs": 6,
-        "sentences": 11
-      },
-      "score": 88,
-      "source": "jnet21",
-      "title": "ディープテック・スタートアップの海外企業との共同研究開発を支援",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（NEDO）",
-        "読みやすさ: 文が長い（1文の平均 67.3字・60字超の文が 55% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 123.3字・最長 155字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T05:31:56.177593+00:00",
-      "attempt": 0,
-      "id": "80f482c3f9ae053c",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 指示文の見出しが本文に混ざった（# 今の原稿の数値）"
-      ],
-      "readability": {
-        "avg_paragraph": 123.3,
-        "avg_sentence": 67.3,
-        "long_share": 0.545,
-        "max_paragraph": 155,
-        "paragraphs": 6,
-        "sentences": 11
-      },
-      "score": 88,
-      "source": "jnet21",
-      "title": "ディープテック・スタートアップの海外企業との共同研究開発を支援",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（NEDO）",
-        "読みやすさ: 文が長い（1文の平均 67.3字・60字超の文が 55% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 123.3字・最長 155字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-11T05:32:37.412531+00:00",
@@ -39383,6 +39308,54 @@
       "warnings": [
         "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（POP・JAN）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T07:30:35.113680+00:00",
+      "attempt": 1,
+      "id": "93eb4064b0b855fb",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 137.8,
+        "avg_sentence": 78.7,
+        "long_share": 0.714,
+        "max_paragraph": 238,
+        "paragraphs": 8,
+        "sentences": 14
+      },
+      "score": 100,
+      "source": "caa",
+      "title": "CSF(豚熱)に関する情報(2026年12月14日更新)",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 78.7字・60字超の文が 71% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 137.8字・最長 238字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T07:30:38.437062+00:00",
+      "attempt": 0,
+      "id": "93eb4064b0b855fb",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 139.5,
+        "avg_sentence": 48.5,
+        "long_share": 0.217,
+        "max_paragraph": 247,
+        "paragraphs": 8,
+        "sentences": 23
+      },
+      "score": 100,
+      "source": "caa",
+      "title": "CSF(豚熱)に関する情報(2026年12月14日更新)",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 48.5字・60字超の文が 22% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 139.5字・最長 247字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
       ]
     }
   ],
