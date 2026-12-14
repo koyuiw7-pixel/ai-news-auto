@@ -4809,7 +4809,7 @@
     "8e93619bc81835bc8b4a55866232d4fc810c4f96": 2,
     "8e9ab044d097f2ca37cfb986a12e3744b4c55083": 2,
     "8e9e9a8bc6d266a359641efd0a7320d9f008ac7a": 2,
-    "8ea505bc1137f55bc8feb16def49ceb0b016e95c": 1,
+    "8ea505bc1137f55bc8feb16def49ceb0b016e95c": 2,
     "8ea9f170dd509596a9a7842f2b945825d4660936": 2,
     "8eaa7f1b3a39d783222d16d49cbd07079130a5c7": 2,
     "8ead1be277100caae35f5694234b74ac8a97d825": 2,
@@ -5148,7 +5148,7 @@
     "98a3922c089257a70ac6ec44da6c1adaa70eb6ca": 2,
     "98abd70b8fe8c6f863a4f25aa7bcfcd1beb6a8df": 2,
     "98add914b31a1ed0fbf3565bcbeb81baca620b48": 2,
-    "98aef3232500c30e39191ef592ff573bb0faaf4e": 1,
+    "98aef3232500c30e39191ef592ff573bb0faaf4e": 2,
     "98b6611682d61ab8953a5b3b37bb0d4fda3ecc81": 2,
     "98c066204097e3f45a4f0d9849b4f2d92d6b1051": 2,
     "98c75d6986fac2119efa83f2de5055b84b6c24fd": 2,
@@ -8535,7 +8535,6 @@
   "pi_reopened": {
     "0b44da9469c8af62": "2026-12-11T11:09:03.046163+00:00",
     "0fe0798d9dbc757c": "2026-12-10T19:10:57.990897+00:00",
-    "15dfd157eceecb97": "2026-12-10T05:48:29.974406+00:00",
     "1a25f01e26e220d5": "2026-12-12T01:39:03.951908+00:00",
     "2ab1438d538493aa": "2026-12-10T16:11:13.726759+00:00",
     "2f6791514cbed4d1": "2026-12-11T11:09:03.046163+00:00",
@@ -8548,7 +8547,6 @@
     "7587858b514b00e0": "2026-12-11T01:31:05.084153+00:00",
     "815aac47cc4c86fa": "2026-12-10T16:11:13.726759+00:00",
     "828277d104d357dc": "2026-12-11T11:09:03.046163+00:00",
-    "87e832fd5ff56bc4": "2026-12-10T05:48:29.974406+00:00",
     "8c952a678e467a69": "2026-12-10T19:10:57.990897+00:00",
     "9130b1c285d85499": "2026-12-10T16:51:08.192363+00:00",
     "97211efa8848cc04": "2026-12-12T18:41:00.248516+00:00",
@@ -12216,12 +12214,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://blog.github.com/changelog/2026-12-10-issue-artifacts-ga/"
-    },
-    "06298dbefb2f3549": {
-      "at": "2026-11-30T05:51:10.678143+00:00",
-      "reason": "dedupe: 同じ発表の記事あり（同じ出典URL）: bilu-top-pizza-recall-tbhq",
-      "skipped": true,
-      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036213"
     },
     "064570b00b77d433": {
       "at": "2026-12-01T15:52:10.241563+00:00",
@@ -23955,19 +23947,25 @@
       "slug": "naruto-orange-madeleine-recall",
       "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036248"
     },
-    "a123c439d8f952fa": {
-      "at": "2026-11-30T05:46:08.097939+00:00",
-      "costUsd": 0.021,
-      "model": "gemini-3.5-flash-lite",
-      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: c.窓口・手続きと公式の URL（窓口・手続き（どこで・どうやって）が無い）",
-      "skipped": true,
-      "url": "https://www.nli-research.co.jp/topics_detail1/id=87439?site=nli"
-    },
     "a1252386479effde": {
       "at": "2026-12-08T04:31:17.258789+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（キャンペーン）",
       "skipped": true,
       "url": "http://www.mlit.go.jp/report/press/kouku08_hh_000093.html"
+    },
+    "a1337c52d3a4b3bd": {
+      "at": "2026-12-14T05:56:00.984239+00:00",
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "awajishima-onion-ring-recall",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036285"
     },
     "a164a3e2265ae6a4": {
       "at": "2026-12-02T05:51:32.923855+00:00",
@@ -31760,31 +31758,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-11T05:02:02.949984+00:00",
-      "attempt": 1,
-      "id": "212a4361be94ec21",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 242.6,
-        "avg_sentence": 53.9,
-        "long_share": 0.333,
-        "max_paragraph": 342,
-        "paragraphs": 8,
-        "sentences": 36
-      },
-      "score": 93,
-      "source": "familymart",
-      "title": "キャンペーン ファミマ初の『Minecraft』キャンペーン実施！ 「集めて楽しい！ファミマのマインクラフト」を12月15日（火）開催 ツリーに飾れるオーナメン",
-      "warnings": [
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（BOX）",
-        "読みやすさ: 文が長い（1文の平均 53.9字・60字超の文が 33% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-11T05:02:26.006128+00:00",
       "attempt": 0,
       "id": "212a4361be94ec21",
@@ -39337,6 +39310,29 @@
       "warnings": [
         "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（SCR・DG・SH）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T05:55:59.472472+00:00",
+      "attempt": 1,
+      "id": "a1337c52d3a4b3bd",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 59.6,
+        "avg_sentence": 33.5,
+        "long_share": 0.0,
+        "max_paragraph": 95,
+        "paragraphs": 9,
+        "sentences": 16
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "淡路島の恵み「冷凍オニオンリング」（吹き戻しの里で販売）のリコール（交換／返金）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（JAN）"
       ]
     }
   ],
