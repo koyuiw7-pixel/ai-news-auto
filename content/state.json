@@ -15450,6 +15450,21 @@
       "skipped": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/1f15745acf1ceb938a797b2de33ed324026cccecab2c7e132c7a477d9cfc0d79"
     },
+    "2faa215f3a03c46f": {
+      "at": "2026-12-14T12:27:46.641976+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "kakuyasu-hitomile-data-leak",
+      "url": "https://www.hitomile.co.jp/topics/20261214_notice.html"
+    },
     "2fb5124d739d65d9": {
       "at": "2026-12-10T01:12:29.432391+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -31638,58 +31653,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-11T05:54:29.720709+00:00",
-      "attempt": 0,
-      "id": "9fdf2915f0e45d33",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「山陽新幹線では臨時「のぞみ」が一部時間帯で1時間あたり最大9本になり」（リード）→ 元記事は改正後の最大本数だけを示し、改正前からの増加とは書いていない。「になり」は変化を言い過ぎている。; 「対象はゴールデンウィーク、夏期、年末年始などです」（本文）→ 元記"
-      ],
-      "readability": {
-        "avg_paragraph": 114.3,
-        "avg_sentence": 85.8,
-        "long_share": 0.917,
-        "max_paragraph": 173,
-        "paragraphs": 9,
-        "sentences": 12
-      },
-      "score": 88,
-      "source": "jrwest",
-      "title": "2027年春のダイヤ改正について",
-      "warnings": [
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（JR）",
-        "読みやすさ: 文が長い（1文の平均 85.8字・60字超の文が 92% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T05:55:07.723272+00:00",
-      "attempt": 1,
-      "id": "a6bfe78eb8490e5c",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 160.7,
-        "avg_sentence": 53.6,
-        "long_share": 0.611,
-        "max_paragraph": 244,
-        "paragraphs": 6,
-        "sentences": 18
-      },
-      "score": 95,
-      "source": "radar-official",
-      "title": "岡村隆史関連ニュース｜dメニューニュース（NTTドコモ）",
-      "warnings": [
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 53.6字・60字超の文が 61% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 160.7字・最長 244字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-11T05:55:35.369974+00:00",
       "attempt": 0,
       "id": "a6bfe78eb8490e5c",
@@ -39174,6 +39137,55 @@
       "score": 100,
       "source": "nli-research",
       "title": "日銀短観（12月調査）～景況感や設備投資計画は堅調、緩和的な金融環境の継続を示唆"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T12:26:40.071423+00:00",
+      "attempt": 1,
+      "id": "2faa215f3a03c46f",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 93.8,
+        "avg_sentence": 48.3,
+        "long_share": 0.242,
+        "max_paragraph": 161,
+        "paragraphs": 17,
+        "sentences": 33
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "カクヤスの情報流出に関するお知らせ",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（EC・SMS）",
+        "読みやすさ: 文が長い（1文の平均 48.3字・60字超の文が 24% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T12:27:44.621366+00:00",
+      "attempt": 0,
+      "id": "2faa215f3a03c46f",
+      "kind": "broad",
+      "model": "gemini-3.7-flash",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 67.2,
+        "avg_sentence": 38.4,
+        "long_share": 0.048,
+        "max_paragraph": 114,
+        "paragraphs": 24,
+        "sentences": 42
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "カクヤスの情報流出に関するお知らせ",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（EC・SMS）"
+      ]
     }
   ],
   "short_text_retry": {},
