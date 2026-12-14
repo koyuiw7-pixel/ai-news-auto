@@ -122,6 +122,7 @@
     "0116b09a6964310a327c6f72e2188227ff061395": 2,
     "011766c63fbea28113aaa99c9c14d8a0fa601882": 2,
     "0117a89284d0c928f64163993629c7143a521e75": 2,
+    "01186cb34140a5ea68993d7fe76119f0fc20147a": 1,
     "0120fe3cc1efd20ec082b409ab5e2dc83bc57fdc": 2,
     "0132c97f24a8e59f94447185300cd043b1189faa": 2,
     "013546c823785b2aa22af6e27f6ba5c37f6d0209": 2,
@@ -2489,6 +2490,7 @@
     "48cfc71263199a4d70f889910ef58e664a515f32": 2,
     "48e198e82a8099cc3334e2c8a0b0fe92a39efb83": 2,
     "48e76d9ccac3aa3fa1905366891cf4e51bedfb45": 2,
+    "48f2053e7155fb41563e2461a7839df1f786d533": 1,
     "48feb36e344adf2dab666287e43d8ddf3141ad41": 2,
     "49033e85e87bd14368f45c77f97325d28f6c4a00": 2,
     "49054f8a868c1f1634463a9860af1fd7a65cf73d": 2,
@@ -13901,6 +13903,12 @@
       "skipped": true,
       "url": "https://aws.amazon.com/jp/blogs/news/workflow-context-for-ai-agents-with-smartsheet-mcp-on-aws/"
     },
+    "1ca88623c7583c67": {
+      "at": "2026-12-14T07:14:42.006377+00:00",
+      "reason": "prefilter: 価値の薄いお知らせ（委員会）",
+      "skipped": true,
+      "url": "https://www.env.go.jp/press/press_05922.html"
+    },
     "1cdb8b0ab8873c9f": {
       "at": "2026-12-08T22:15:03.430230+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
@@ -19925,12 +19933,6 @@
       "slug": "expressway-agency-bond-guarantee-556",
       "url": "https://www.mof.go.jp/jgbs/topics/gov_guaranteed_bonds/hu2040.htm"
     },
-    "69bbfee08c7f9835": {
-      "at": "2026-11-30T07:05:45.696285+00:00",
-      "reason": "prefilter: 価値の薄いお知らせ（キャンペーン）",
-      "skipped": true,
-      "url": "https://www.docomo.ne.jp/binary/pdf/info/news_release/topics_261130_s1.pdf"
-    },
     "69c378239d633cf9": {
       "at": "2026-12-03T20:41:49.639921+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -20413,6 +20415,21 @@
       "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
       "skipped": true,
       "url": "https://gemini.google/us/subscriptions/?hl=en#entry-2026-12-01-0dc4aa"
+    },
+    "6f7688745f9d8b62": {
+      "at": "2026-12-14T07:14:09.373340+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "miyagi-kashiten-namakunpen-recall",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036291"
     },
     "6f7c10e8c3d64e08": {
       "at": "2026-12-09T15:34:51.818069+00:00",
@@ -31819,33 +31836,6 @@
   },
   "quality_log": [
     {
-      "accepted": false,
-      "at": "2026-12-11T05:30:20.031873+00:00",
-      "attempt": 1,
-      "id": "0afa8c4c014617ed",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「は、14〜16時の料金が360円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 94.2,
-        "avg_sentence": 49.2,
-        "long_share": 0.348,
-        "max_paragraph": 246,
-        "paragraphs": 12,
-        "sentences": 23
-      },
-      "score": null,
-      "source": "mlit-press",
-      "title": "東京湾アクアラインにおけるＥＴＣ時間帯別料金の社会実験内容を令和９年４月から変更します～社会実験を継続のうえ、料金を見直し～",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（IC・ETC・HP）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "同じ数字のくり返し（「400円」が10回）。本文では2〜3回までにする"
-      ]
-    },
-    {
       "accepted": true,
       "at": "2026-12-11T05:31:45.510156+00:00",
       "attempt": 1,
@@ -39370,6 +39360,30 @@
       "score": 60,
       "source": "caa-recall",
       "title": "中村屋「ロシアケーキ（コバン、プラム）」(千葉県、埼玉県で販売)のリコール（回収）"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T07:14:07.254567+00:00",
+      "attempt": 1,
+      "id": "6f7688745f9d8b62",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 72.1,
+        "avg_sentence": 33.0,
+        "long_share": 0.125,
+        "max_paragraph": 123,
+        "paragraphs": 11,
+        "sentences": 24
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "宮城菓子店「生くんぺん」（沖縄本島、石垣市で販売）のリコール（交換／返金）",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（POP・JAN）"
+      ]
     }
   ],
   "short_text_retry": {},
