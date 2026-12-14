@@ -22697,6 +22697,20 @@
       "skipped": true,
       "url": "https://www.gov-online.go.jp/press_conferences/minister_of_state/202612/video-328120.html"
     },
+    "911618299a935bae": {
+      "at": "2026-12-14T14:07:28.454952+00:00",
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "iis-cve-2026-142748-artex-attack",
+      "url": "https://www.cycraft.com/ja/news/nemesiis-20261214"
+    },
     "9130b1c285d85499": {
       "at": "2026-12-10T16:51:57.804765+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
@@ -31652,30 +31666,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-12-11T05:55:35.369974+00:00",
-      "attempt": 0,
-      "id": "a6bfe78eb8490e5c",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 126.2,
-        "avg_sentence": 38.8,
-        "long_share": 0.192,
-        "max_paragraph": 203,
-        "paragraphs": 8,
-        "sentences": 26
-      },
-      "score": 88,
-      "source": "radar-official",
-      "title": "岡村隆史関連ニュース｜dメニューニュース（NTTドコモ）",
-      "warnings": [
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 段落が長い（平均 126.2字・最長 203字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
       "accepted": false,
       "at": "2026-12-11T05:56:42.290359+00:00",
       "attempt": 1,
@@ -39185,6 +39175,29 @@
       "warnings": [
         "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（EC・SMS）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T14:07:28.423053+00:00",
+      "attempt": 1,
+      "id": "911618299a935bae",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 82.0,
+        "avg_sentence": 42.5,
+        "long_share": 0.148,
+        "max_paragraph": 220,
+        "paragraphs": 14,
+        "sentences": 27
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "AI 自律型攻撃ツール「ARTEX」による大規模サイバー攻撃が発生、CyCraft が実際の攻撃検知事例を発生当日に公開 ｜CyCraft",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（IIS・CVE・CVSS）"
       ]
     }
   ],
