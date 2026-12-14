@@ -633,6 +633,7 @@
     "1081bfc7333fb9aad54379660e77d5a1e9c77ab6": 2,
     "109ff885792201e20011ca4534cf940c4f3c59e6": 2,
     "10a4905367d2bdf68d70b19b845168198e94f60a": 2,
+    "10a4c7c6d28425f1b49a7451a5cc64e68f13a5eb": 1,
     "10a521104e6f07d643c452d4a4dc34e752a1662f": 2,
     "10b92dcdfbe467b74df578e488eda20c873e8d71": 2,
     "10c01e944410a9b91e16173323afa3362ce7ce90": 2,
@@ -8533,7 +8534,6 @@
     "0fe0798d9dbc757c": "2026-12-10T19:10:57.990897+00:00",
     "15dfd157eceecb97": "2026-12-10T05:48:29.974406+00:00",
     "1a25f01e26e220d5": "2026-12-12T01:39:03.951908+00:00",
-    "27535e6d1d1baf41": "2026-12-10T01:43:23.094950+00:00",
     "2ab1438d538493aa": "2026-12-10T16:11:13.726759+00:00",
     "2f6791514cbed4d1": "2026-12-11T11:09:03.046163+00:00",
     "39677ebb302038eb": "2026-12-11T16:20:55.992487+00:00",
@@ -14002,14 +14002,6 @@
       "slug": "honda-n-box-recall-rear-axle-beam",
       "url": "http://www.mlit.go.jp/report/press/jidosha08_hh_005916.html"
     },
-    "1df8f67c44585d8a": {
-      "at": "2026-11-30T01:41:37.815499+00:00",
-      "costUsd": 0.0337,
-      "model": "openai-api:gpt-6.1-terra",
-      "reason": "麻疹の感染拡大とワクチンの予防効果を主題に含む医療関連の記事のため、掲載対象外です。",
-      "skipped": true,
-      "url": "https://www.nli-research.co.jp/topics_detail1/id=87442?site=nli"
-    },
     "1e02f723ed76d97f": {
       "at": "2026-12-04T15:11:44.717189+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -19371,12 +19363,6 @@
       "skipped": true,
       "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates?utm_source=rss"
     },
-    "6146e3785669ea46": {
-      "at": "2026-11-30T01:41:37.826216+00:00",
-      "reason": "dedupe: 見出しが類似（0.66）: 令和８年度給水装置工事主任技術者試験合格者の発表～4,592 人の合格者、36.",
-      "skipped": true,
-      "url": "https://www.env.go.jp/press/press_05883.html"
-    },
     "615ff6836c4f6c9c": {
       "at": "2026-11-30T16:22:46.425796+00:00",
       "reason": "short text 568",
@@ -20547,12 +20533,6 @@
       "section": "public",
       "slug": "zozo-data-leak-second-report",
       "url": "https://corp.zozo.com/information/20261204-742162/"
-    },
-    "70234092c1d38071": {
-      "at": "2026-11-30T01:41:38.134567+00:00",
-      "reason": "prefilter: 価値の薄いお知らせ（会議）",
-      "skipped": true,
-      "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202611/video-327709.html"
     },
     "702f12165ebee7a1": {
       "at": "2026-11-30T09:10:35.277066+00:00",
@@ -24812,6 +24792,13 @@
       "skipped": true,
       "url": "https://www.mhlw.go.jp/stf/newpage_77667.html"
     },
+    "ab3eb0686c7b3bc2": {
+      "at": "2026-12-14T01:54:01.019423+00:00",
+      "model": "claude:sonnet",
+      "reason": "小中学生の絵画・作文コンクールの入賞結果の発表で、表彰・作品展示が中心。読者の手続き・給付・料金・規制に関わる内容がなく、対象範囲外と判断した。",
+      "skipped": true,
+      "url": "https://www.pref.aichi.jp/press-release/gekkanr8-sinnsakekka.html"
+    },
     "ab6efc768724c87e": {
       "at": "2026-12-05T15:24:43.980711+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -25801,6 +25788,21 @@
       "slug": "aichi-pref-tax-disaster-relief",
       "url": "https://www.pref.aichi.jp/soshiki/zeimu/0000018429.html"
     },
+    "b905f4446b81bf52": {
+      "at": "2026-12-14T01:54:50.010501+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "arara-medicated-hand-soap-recall",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036280"
+    },
     "b9352a732319cd1c": {
       "at": "2026-12-03T19:06:26.762800+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -25983,12 +25985,6 @@
       "skipped": true,
       "url": "https://j-net21.smrj.go.jp/news/e4uma1000000aw04.html"
     },
-    "bba4d2260ae0f18f": {
-      "at": "2026-11-30T01:41:38.136175+00:00",
-      "reason": "prefilter: 価値の薄いお知らせ（部会）",
-      "skipped": true,
-      "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu31/siryo/000019199_00026.htm"
-    },
     "bba84cf1a1b00444": {
       "at": "2026-12-03T19:06:26.911229+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -26134,12 +26130,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://blog.github.com/changelog/2026-12-03-pull-request-overview-page-improvements-nov-16-30-public-preview/"
-    },
-    "bd57296e83c8ae48": {
-      "at": "2026-11-30T01:41:37.827662+00:00",
-      "reason": "prefilter: 価値の薄いお知らせ（採用）",
-      "skipped": true,
-      "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-jiritsusuishin_00001.html"
     },
     "bd5acf05c8b4005f": {
       "at": "2026-12-07T05:34:02.031251+00:00",
@@ -31106,14 +31096,6 @@
       "skipped": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/f6ab327710b1fa5fc8693432c036d6f1ca2af0f6d109b34fadc39bba33c07acb"
     },
-    "f8736eb6ebee1ea2": {
-      "at": "2026-11-30T01:44:48.314238+00:00",
-      "costUsd": 0.0298,
-      "model": "openai-api:gpt-6.1-terra",
-      "reason": "無料ゲーム内の景品抽選を中心としたキャンペーン告知で、新製品やサービスの具体的な発表ではないため。",
-      "skipped": true,
-      "url": "https://news.samsung.com/jp/samsung-house2611?utm_source=rss&utm_medium=direct"
-    },
     "f88fb8a2e9538a7e3a4ebec28858ec75d44b84e8": {
       "at": "2026-11-30T07:36:27.352904+00:00",
       "reason": "trend: 公式の発表で記事にした（satomi-kotaro-90th-birthday-2026）",
@@ -31960,31 +31942,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T04:52:43.428244+00:00",
-      "attempt": 1,
-      "id": "d6286464615e5cc8",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 126.1,
-        "avg_sentence": 60.0,
-        "long_share": 0.476,
-        "max_paragraph": 236,
-        "paragraphs": 10,
-        "sentences": 21
-      },
-      "score": 92,
-      "source": "radar-official",
-      "title": "PS Blogスタッフ",
-      "warnings": [
-        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（PS）",
-        "読みやすさ: 文が長い（1文の平均 60.0字・60字超の文が 48% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T04:53:10.801008+00:00",
@@ -39547,6 +39504,29 @@
       "warnings": [
         "同じ数字が多い（「20件」が6回）",
         "読みやすさ: 文が長い（1文の平均 55.2字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T01:54:42.015221+00:00",
+      "attempt": 1,
+      "id": "b905f4446b81bf52",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 75.4,
+        "avg_sentence": 40.8,
+        "long_share": 0.167,
+        "max_paragraph": 133,
+        "paragraphs": 13,
+        "sentences": 24
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "イワタニ理化「アララ薬用泡ハンドソープ 4Lボトル、ほか6商品」のリコール（回収）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（FAX）"
       ]
     }
   ],
