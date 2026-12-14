@@ -1886,7 +1886,7 @@
     "365266caa97fd366da2e32d8ab2fa17d28523ed2": 2,
     "365e70af79546cee89c7ce5fc13a8a3736200356": 2,
     "366759d1289194176bc8242ae10f462ddb0f3c97": 2,
-    "367b89ebccce417b8c1d801ef000f53e94ce0452": 1,
+    "367b89ebccce417b8c1d801ef000f53e94ce0452": 2,
     "369c9d256203755a51749bd4589c04474b69983e": 2,
     "369cf99e1476e033e5756cd1be5764e06a49d988": 2,
     "36a73bee8af83720ef9d96c01150b98fddc3f32f": 2,
@@ -6327,6 +6327,7 @@
     "bd8bc2fca25587d0a75ce60e06d6a994606b6656": 2,
     "bd8f6dabfaa242b46351a7adaf8dc57b756789bc": 2,
     "bd9d0bb6d431c1dfddb48b6c455e82809d1513ec": 2,
+    "bda5a64b1b4e5d8fac6f9c296397c5b583e526fb": 1,
     "bda85fe8c11e3e8d440a82eedb39f1710a6a3ea6": 2,
     "bdab99c57742e563731152e5e5dbb52ce1d71c7f": 2,
     "bdbb9094bb8f77676ade7b9005aed349f409ae73": 2,
@@ -7798,6 +7799,7 @@
     "eb09794321229609bb4ba36c74766c283fc9d693": 2,
     "eb0fc8e9f144c8f0147becf60c5b8775c2312cfa": 2,
     "eb0fed0504439387e576edf575e8405dd33166ef": 2,
+    "eb14cee57e6fd5eaf5deebe4bb8ed2f6e979eb5b": 1,
     "eb36292831e73be37e902043a4c53cf6251229fb": 2,
     "eb44f1387c7c5955a6815a4d209db5b184b7e8ea": 2,
     "eb45b40a062e0c75cad8d2e6387a889224d68dd9": 2,
@@ -8512,6 +8514,14 @@
       "tries": 1,
       "url": "https://www.pref.aichi.jp/press-release/0802ricchihozyo.html"
     },
+    "93eb4064b0b855fb": {
+      "first": "2026-12-14T04:26:07.636542+00:00",
+      "next": "2026-12-14T07:26:07.636542+00:00",
+      "reason": "記事の基準に足りない（自動で手直ししても残った）: 1.最初の3行で、だれに・どのくらい・いつから（最初の3行にどのくらい・いつからが無い） / 3.自分の場合（早見の表・計算・判断の目安）（早見の表・式つきの計算・「〜の人は〜」の判断の目安が無い）",
+      "title": "CSF(豚熱)に関する情報(2026年12月14日更新)",
+      "tries": 1,
+      "url": "https://www.caa.go.jp/notice/entry/048497/"
+    },
     "946316c26d847fe2": {
       "first": "2026-12-11T18:27:30.100491+00:00",
       "next": "2026-12-11T21:27:30.100491+00:00",
@@ -8519,14 +8529,6 @@
       "title": "「安保関連三文書策定」に向けた今後の対応についての会見-令和8年12月11日",
       "tries": 1,
       "url": "https://www.gov-online.go.jp/press_conferences/prime_minister/202612/video-328332.html"
-    },
-    "b76321b7d0d855b5": {
-      "first": "2026-12-14T01:23:44.092256+00:00",
-      "next": "2026-12-14T04:23:44.092256+00:00",
-      "reason": "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「れ年額プランに加入 | 11,800円」、「れ月額プランに加入 | 14,400円」、「| 14,400円 | 7,200円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える; 元記事・確認済みの資料に無い画面の手順・メニ",
-      "title": "Amazon、一部のプライム特典を家族と共有できる「Amazonファミリー」を日本でも提供開始",
-      "tries": 1,
-      "url": "https://www.aboutamazon.jp/news/amazon-prime/amazon-family?utm_source=rss"
     }
   },
   "major_tries": {},
@@ -15268,18 +15270,6 @@
       "reason": "dedupe: 見出しが類似（0.62）: ゲッターズ飯田関連ニュース｜dメニューニュース（NTTドコモ）",
       "skipped": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/c9912a93fd708378a7ff525fd138e3e886f6a0ef3012cb2f729ada5ffe30283b"
-    },
-    "2d77404632ac7fda": {
-      "at": "2026-11-30T04:24:22.770327+00:00",
-      "axisPass": true,
-      "costUsd": 0.0539,
-      "intent": "neutral",
-      "mix": "other",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 100,
-      "section": "business",
-      "slug": "small-business-ai-adoption-cost",
-      "url": "https://j-net21.smrj.go.jp/solution/qa/systems/Q1551.html"
     },
     "2d808cc93a31a703": {
       "at": "2026-12-03T17:05:16.890456+00:00",
@@ -25544,6 +25534,13 @@
       "skipped": true,
       "url": "http://www.mlit.go.jp/report/press/joho05_hh_000928.html"
     },
+    "b76321b7d0d855b5": {
+      "at": "2026-12-14T04:24:41.821737+00:00",
+      "model": "gemini-flash-latest",
+      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: b.期限・日付（期限・日付（いつから・いつまで）も「期限は無い」も書いていない） / c.窓口・手続きと公式の URL（窓口・手続き（どこで・どうやって）が無い）",
+      "skipped": true,
+      "url": "https://www.aboutamazon.jp/news/amazon-prime/amazon-family?utm_source=rss"
+    },
     "b79627cef533a4f7": {
       "at": "2026-12-01T05:17:30.117770+00:00",
       "costUsd": 0.0082,
@@ -31788,86 +31785,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-11T04:55:00.868421+00:00",
-      "attempt": 1,
-      "id": "57a0887a4cb0e711",
-      "kind": "ai",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「判定: 提供状況=available 価格=法人向け」→ 元記事に価格や「法人向け」という提供対象の記載はなく、創作された記述である",
-        "「信用金庫の職員でない読者は、このサービスを個人として申し込めない」→ 元記事に個人の申し込み可否の記載はなく、推測を断定している",
-        "リード「提供を本格化し」→ 元記事は「提供を開始しました」としており、「本格化」は言い過ぎである",
-        "「かんたん版」の「本格展開」→ 同様に元記事の「提供開始」より強い言い方である",
-        "「個別のシステム構築なしでセキュアなAI環境を導入できます」→ 元記事は個別構築に比べ負担を抑えると述べるにとどまり、個別構築が不要とまでは書かれていない"
-      ],
-      "readability": {
-        "avg_paragraph": 111.6,
-        "avg_sentence": 52.7,
-        "long_share": 0.389,
-        "max_paragraph": 188,
-        "paragraphs": 17,
-        "sentences": 36
-      },
-      "score": 82,
-      "source": "ntt-news-ai",
-      "title": "共同利用型生成AIサービス「LITRON(R) Generative Assistant on finposs(R)」を信用金庫業界に提供",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（LITRON・FISC・TEL）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "faq の質問が疑問文になっていない（「LITRON Generative As」）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T04:55:56.014117+00:00",
-      "attempt": 1,
-      "id": "57a0887a4cb0e711",
-      "kind": "ai",
-      "model": "strike:本文 2 文・要点 1 個・仕事・お金の欄・よくある質問・判定カード",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 112.8,
-        "avg_sentence": 53.1,
-        "long_share": 0.382,
-        "max_paragraph": 188,
-        "paragraphs": 16,
-        "sentences": 34
-      },
-      "score": 92,
-      "source": "ntt-news-ai",
-      "title": "共同利用型生成AIサービス「LITRON(R) Generative Assistant on finposs(R)」を信用金庫業界に提供",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（LITRON・TEL）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 53.1字・60字超の文が 38% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T04:56:29.987090+00:00",
-      "attempt": 0,
-      "id": "57a0887a4cb0e711",
-      "kind": "ai",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 115.7,
-        "avg_sentence": 38.6,
-        "long_share": 0.062,
-        "max_paragraph": 192,
-        "paragraphs": 16,
-        "sentences": 48
-      },
-      "score": 88,
-      "source": "ntt-news-ai",
-      "title": "共同利用型生成AIサービス「LITRON(R) Generative Assistant on finposs(R)」を信用金庫業界に提供",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（LITRON・TEL）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-11T04:57:31.504740+00:00",
@@ -39373,6 +39290,79 @@
       "warnings": [
         "見出しが49字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（KM・CG・FAX）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T04:24:41.814104+00:00",
+      "attempt": 1,
+      "id": "b76321b7d0d855b5",
+      "kind": "broad",
+      "model": "gemini-flash-latest",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 88.5,
+        "avg_sentence": 44.2,
+        "long_share": 0.125,
+        "max_paragraph": 160,
+        "paragraphs": 8,
+        "sentences": 16
+      },
+      "score": 100,
+      "source": "about-amazon-jp",
+      "title": "Amazon、一部のプライム特典を家族と共有できる「Amazonファミリー」を日本でも提供開始",
+      "warnings": [
+        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T04:26:05.419163+00:00",
+      "attempt": 1,
+      "id": "93eb4064b0b855fb",
+      "kind": "broad",
+      "model": "gemini-flash-latest",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 73.1,
+        "avg_sentence": 50.2,
+        "long_share": 0.25,
+        "max_paragraph": 138,
+        "paragraphs": 11,
+        "sentences": 16
+      },
+      "score": 100,
+      "source": "caa",
+      "title": "CSF(豚熱)に関する情報(2026年12月14日更新)",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（CSF・ASF）",
+        "読みやすさ: 文が長い（1文の平均 50.2字・60字超の文が 25% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T04:26:07.633511+00:00",
+      "attempt": 0,
+      "id": "93eb4064b0b855fb",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 読みやすさが改善しなかった（50.2→50.2字）"
+      ],
+      "readability": {
+        "avg_paragraph": 73.1,
+        "avg_sentence": 50.2,
+        "long_share": 0.25,
+        "max_paragraph": 138,
+        "paragraphs": 11,
+        "sentences": 16
+      },
+      "score": 100,
+      "source": "caa",
+      "title": "CSF(豚熱)に関する情報(2026年12月14日更新)",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（CSF・ASF）",
+        "読みやすさ: 文が長い（1文の平均 50.2字・60字超の文が 25% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
