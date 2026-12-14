@@ -5719,7 +5719,7 @@
     "a908aaba1baa06625ee7fbadd3629b6913463a0f": 2,
     "a91ab9248f569b43a0b031bc803dc075c2e8dba7": 2,
     "a91c765967f51c546c04aaa47d4a68a3716c5193": 2,
-    "a91e1c283e601a65bf7f7bcee4c1653f4c0e2567": 1,
+    "a91e1c283e601a65bf7f7bcee4c1653f4c0e2567": 2,
     "a92c66a11207b5fc9ff6d45a51a522e9456e341c": 2,
     "a934a21137bdadd0edcb67a0a25663b4c9d611c1": 2,
     "a949ea95c298c3cd9cd3aabadc6a06a89a527c01": 2,
@@ -14399,6 +14399,13 @@
       "skipped": true,
       "url": "http://global.nissannews.com/ja-JP/releases/261207-01-j"
     },
+    "22be50537a02d291": {
+      "at": "2026-12-14T06:58:04.251566+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "reason": "followup quality: 本文: 「消費者庁のリコール情報サイトは2026年12月14日、...発表しました。」→元記事には日付「2026年12月14日」の記載や「発表しました」という表現はなく、創作が含まれている。",
+      "skipped": true,
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036290"
+    },
     "22c174b641e7b67c": {
       "at": "2026-12-09T18:58:04.426753+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（を開催）",
@@ -15139,6 +15146,21 @@
       "trendKeyword": "hashicorp",
       "trendLane": true,
       "url": "https://newsroom.ibm.com/2025-02-27-ibm-completes-acquisition-of-hashicorp,-creates-comprehensive,-end-to-end-hybrid-cloud-platform"
+    },
+    "2bd049fbc808656b": {
+      "at": "2026-12-14T06:57:59.997003+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "nakamuraya-russian-cake-recall-walnut",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036289"
     },
     "2bdc358516cc6ad6": {
       "at": "2026-11-30T18:06:42.174894+00:00",
@@ -15919,6 +15941,12 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/"
+    },
+    "35a684a2391bebe9": {
+      "at": "2026-12-14T06:58:14.374432+00:00",
+      "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://network.mobile.rakuten.co.jp/information/failure/4045/"
     },
     "360286463788ac6e": {
       "at": "2026-12-07T08:11:23.287215+00:00",
@@ -31791,53 +31819,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-12-11T05:18:06.109410+00:00",
-      "attempt": 0,
-      "id": "3e4ba320ed2eb035",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 89.6,
-        "avg_sentence": 44.8,
-        "long_share": 0.143,
-        "max_paragraph": 152,
-        "paragraphs": 14,
-        "sentences": 28
-      },
-      "score": 90,
-      "source": "boj",
-      "title": "さくらレポート別冊「2027年度の地域企業の賃上げスタンス」"
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T05:29:12.835075+00:00",
-      "attempt": 1,
-      "id": "0c3d961108adfc8a",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "題名で料金・価格を約束しているのに、本文に金額（円・ドル・無料など）が無い。元記事の金額を書くか、題名から料金の話を外す"
-      ],
-      "readability": {
-        "avg_paragraph": 89.9,
-        "avg_sentence": 51.4,
-        "long_share": 0.214,
-        "max_paragraph": 117,
-        "paragraphs": 8,
-        "sentences": 14
-      },
-      "score": null,
-      "source": "mlit-housing",
-      "title": "不動産価格指数（ 令和８年８月・令和８年第２四半期分）を公表～不動産価格指数、住宅は前月比1.9％減少、商業用は前期比0.4％増加～",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "本文の最初の文がリードのくり返し。本文はリードに無い新しい事実から始める",
-        "読みやすさ: 文が長い（1文の平均 51.4字・60字超の文が 21% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
       "accepted": false,
       "at": "2026-12-11T05:30:20.031873+00:00",
       "attempt": 1,
@@ -39355,6 +39336,40 @@
         "初めて出たところで言い換えていない略語（DI）",
         "同じ数字が多い（「8.5%」が5回）"
       ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-14T06:57:58.269085+00:00",
+      "attempt": 1,
+      "id": "2bd049fbc808656b",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 73.1,
+        "avg_sentence": 36.5,
+        "long_share": 0.115,
+        "max_paragraph": 149,
+        "paragraphs": 13,
+        "sentences": 26
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "中村屋「ロシアケーキ（ホワイト、ハート）」(千葉県、埼玉県で販売)のリコール（回収）"
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-14T06:58:04.251430+00:00",
+      "attempt": 1,
+      "id": "22be50537a02d291",
+      "kind": "update",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [
+        "本文: 「消費者庁のリコール情報サイトは2026年12月14日、...発表しました。」→元記事には日付「2026年12月14日」の記載や「発表しました」という表現はなく、創作が含まれている。"
+      ],
+      "score": 60,
+      "source": "caa-recall",
+      "title": "中村屋「ロシアケーキ（コバン、プラム）」(千葉県、埼玉県で販売)のリコール（回収）"
     }
   ],
   "short_text_retry": {},
