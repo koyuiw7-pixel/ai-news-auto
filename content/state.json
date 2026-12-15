@@ -25098,6 +25098,21 @@
       "slug": "denpatou-height-tokyotower",
       "url": "https://www.nli-research.co.jp/topics_detail1/id=87469?site=nli"
     },
+    "b3b89e9be8e56f5d": {
+      "at": "2026-12-15T09:13:20.123814+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "lacoste-online-store-data-leak",
+      "url": "https://www.lacoste.jp/important-annoucement"
+    },
     "b3ba3846aed284d5": {
       "at": "2026-12-06T15:41:53.566604+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -31502,54 +31517,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T10:23:24.102004+00:00",
-      "attempt": 1,
-      "id": "ec9b927207bf9d5e",
-      "kind": "broad",
-      "model": "openrouter:meta/muse-ember-1.1:free",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 71.6,
-        "avg_sentence": 32.7,
-        "long_share": 0.114,
-        "max_paragraph": 142,
-        "paragraphs": 16,
-        "sentences": 35
-      },
-      "score": 92,
-      "source": "meti-press",
-      "title": "IAEAタスクフォースにより、放出開始後7回目となるALPS処理水の海洋放出に関する安全性レビューミッションが行われました",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（IAEA）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T10:35:53.865247+00:00",
-      "attempt": 1,
-      "id": "cc27cc11579ed3a5",
-      "kind": "broad",
-      "model": "gemini-flash-lite-latest",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 174.8,
-        "avg_sentence": 47.7,
-        "long_share": 0.182,
-        "max_paragraph": 310,
-        "paragraphs": 6,
-        "sentences": 22
-      },
-      "score": 92,
-      "source": "radar-official",
-      "title": "梅宮アンナ関連ニュース｜dメニューニュース（NTTドコモ）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（TBS・NEWS）",
-        "読みやすさ: 文が長い（1文の平均 47.7字・60字超の文が 18% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 174.8字・最長 310字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T10:36:22.154615+00:00",
@@ -38981,6 +38948,55 @@
       "warnings": [
         "初めて出たところで言い換えていない略語（PN・PM）",
         "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T09:12:43.389508+00:00",
+      "attempt": 1,
+      "id": "b3b89e9be8e56f5d",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 96.1,
+        "avg_sentence": 46.1,
+        "long_share": 0.16,
+        "max_paragraph": 179,
+        "paragraphs": 12,
+        "sentences": 25
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "ラコステの情報流出に関するお知らせ",
+      "warnings": [
+        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SMS）",
+        "読みやすさ: 文が長い（1文の平均 46.1字・60字超の文が 16% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T09:13:17.399077+00:00",
+      "attempt": 0,
+      "id": "b3b89e9be8e56f5d",
+      "kind": "broad",
+      "model": "gemini-3.5-flash",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 62.7,
+        "avg_sentence": 37.6,
+        "long_share": 0.067,
+        "max_paragraph": 104,
+        "paragraphs": 18,
+        "sentences": 30
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "ラコステの情報流出に関するお知らせ",
+      "warnings": [
+        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SMS）"
       ]
     }
   ],
