@@ -8600,14 +8600,6 @@
       "tries": 1,
       "url": "https://toyotatimes.jp/business/010.html?padid=ag478_from_newsroom"
     },
-    "90c649dad7b60321": {
-      "first": "2026-12-15T09:41:51.853754+00:00",
-      "next": "2026-12-15T12:41:51.853754+00:00",
-      "reason": "記事の基準に足りない（自動で手直ししても残った）: 3.自分の場合（早見の表・計算・判断の目安）（早見の表・式つきの計算・「〜の人は〜」の判断の目安が無い） / 5.読者がすること（何を・どこで・期限）（することは書いてあるが、どこで（窓口・ページ）・いつまでが無い）",
-      "title": "ブロードバンドに関するユニバーサルサービス制度に基づく交付金の額及び交付方法の認可並びに負担金の額及び徴収方法の認可",
-      "tries": 1,
-      "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban07_02000136.html"
-    },
     "93eb4064b0b855fb": {
       "first": "2026-12-14T04:26:07.636542+00:00",
       "next": "2026-12-14T07:26:07.636542+00:00",
@@ -22554,6 +22546,13 @@
       "skipped": true,
       "url": "https://www.jpx.co.jp/corporate/news/news-releases/1020/20261207-01.html"
     },
+    "90c649dad7b60321": {
+      "at": "2026-12-15T12:50:46.324837+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "skipped": true,
+      "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban07_02000136.html"
+    },
     "90db19e760c0d99d": {
       "at": "2026-12-10T15:11:38.570183+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -31414,55 +31413,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-12-11T10:59:30.679358+00:00",
-      "attempt": 1,
-      "id": "5e09821f22f46e47",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 74.6,
-        "avg_sentence": 54.3,
-        "long_share": 0.364,
-        "max_paragraph": 113,
-        "paragraphs": 8,
-        "sentences": 11
-      },
-      "score": 95,
-      "source": "miraiz-chuden",
-      "title": "中部電力グループによる大垣共立銀行への太陽光発電による電力供給の開始",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（PPA・CO）",
-        "読みやすさ: 文が長い（1文の平均 54.3字・60字超の文が 36% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T10:59:45.748230+00:00",
-      "attempt": 0,
-      "id": "5e09821f22f46e47",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 75.6,
-        "avg_sentence": 40.3,
-        "long_share": 0.0,
-        "max_paragraph": 122,
-        "paragraphs": 8,
-        "sentences": 15
-      },
-      "score": 93,
-      "source": "miraiz-chuden",
-      "title": "中部電力グループによる大垣共立銀行への太陽光発電による電力供給の開始",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（PPA・CO）"
-      ]
-    },
-    {
       "accepted": false,
       "at": "2026-12-11T11:00:28.150904+00:00",
       "attempt": 1,
@@ -38913,6 +38863,52 @@
       "warnings": [
         "初めて出たところで言い換えていない略語（CP・ATM）",
         "読みやすさ: 文が長い（1文の平均 46.0字・60字超の文が 24% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T12:50:42.068998+00:00",
+      "attempt": 1,
+      "id": "90c649dad7b60321",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 115.4,
+        "avg_sentence": 61.5,
+        "long_share": 0.533,
+        "max_paragraph": 198,
+        "paragraphs": 8,
+        "sentences": 15
+      },
+      "score": 100,
+      "source": "soumu",
+      "title": "ブロードバンドに関するユニバーサルサービス制度に基づく交付金の額及び交付方法の認可並びに負担金の額及び徴収方法の認可",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 61.5字・60字超の文が 53% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T12:50:46.319221+00:00",
+      "attempt": 0,
+      "id": "90c649dad7b60321",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 83.2,
+        "avg_sentence": 46.2,
+        "long_share": 0.167,
+        "max_paragraph": 115,
+        "paragraphs": 10,
+        "sentences": 18
+      },
+      "score": 100,
+      "source": "soumu",
+      "title": "ブロードバンドに関するユニバーサルサービス制度に基づく交付金の額及び交付方法の認可並びに負担金の額及び徴収方法の認可",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 46.2字・60字超の文が 17% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
