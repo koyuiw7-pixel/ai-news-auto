@@ -86,9 +86,9 @@
     }
   ],
   "todayActions": [
-    "2011年以降にラコステ公式オンラインストアで買った人は、登録のメールアドレスに届く案内を確認する",
-    "カード会社のWeb明細か利用明細書で、身に覚えのない請求がないか確かめる",
-    "ラコステ関連を名乗る不審なメール・SMSは、リンクを開かずに削除する"
+    "ラコステ公式オンラインストアで購入した人は登録メールアドレスに届く案内を確認する",
+    "カード会社のWeb明細か利用明細書で身に覚えのない請求がないか確かめる",
+    "ラコステやカード会社を装った不審なメールやSMSはリンクを開かずに削除する"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -148,5 +148,100 @@
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/lacoste-online-store-data-leak-01abab9e.jpg"
   },
-  "coverTries": 1
+  "coverTries": 2,
+  "insight": [
+    {
+      "text": "対象データの約99％は2011〜2013年の注文であり、当時使用されたカードは一般的な有効期限を踏まえると既に期限切れと考えられると説明されています。",
+      "source": "https://www.lacoste.jp/important-annoucement"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "ラコステお客様センター",
+      "url": "https://www.lacoste.jp/contact",
+      "source": "https://www.lacoste.jp/announcement?srsltid=AY6E963I_l8k3IB78umO5bifwWP2Sl_tL_ywpBHddqqLojoKCxyV9sag",
+      "phone": "0120-37-0202",
+      "hours": "月~土曜日：9:00 ~ 18:00、日曜日：9:00 ~ 17:00（祝休）",
+      "note": "現在、お問い合わせが集中しており、お電話やメールでのご返信にお時間をいただく場合がございます。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "ラコステ公式オンラインストアで購入した人は登録メールアドレスに届く案内を確認する",
+      "source": "https://www.lacoste.jp/important-annoucement",
+      "steps": [
+        "2011年5月9日から2026年11月1日までの期間に購入したか確認する",
+        "登録のメールアドレスに順次届く案内メールを確認する"
+      ],
+      "url": "https://www.lacoste.jp/important-annoucement"
+    },
+    {
+      "action": "カード会社のWeb明細か利用明細書で身に覚えのない請求がないか確かめる",
+      "source": "https://www.lacoste.jp/important-annoucement",
+      "steps": [
+        "クレジットカード会社の利用明細書またはWeb明細を開く",
+        "身に覚えのない請求項目がないか確認する"
+      ],
+      "url": "https://www.lacoste.jp/important-annoucement"
+    },
+    {
+      "action": "ラコステやカード会社を装った不審なメールやSMSはリンクを開かずに削除する",
+      "source": "https://www.lacoste.jp/important-annoucement",
+      "steps": [
+        "心当たりのない連絡や不審なURLを確認する",
+        "リンクを開かずにそのまま削除する"
+      ],
+      "url": "https://www.lacoste.jp/important-annoucement"
+    }
+  ],
+  "cause": {
+    "text": "第三者による不正アクセスを受け、一部のお客様の個人情報が外部に閲覧・取得された事実が判明しました。また、過去の購買データに付随する個人情報について、委託先を含むデータ管理が十分でなく、長期間にわたり情報が残存していたことが判明しています。",
+    "status": "stated",
+    "source": "https://www.lacoste.jp/important-annoucement"
+  },
+  "worries": [
+    {
+      "q": "クレジットカードは不正利用されませんか？",
+      "a": "カード番号の全桁や有効期限、ログインパスワードは流出していません。対象データの大半は2011〜2013年の注文であり、当時のカードは既に有効期限を迎えているものと考えられます。ただし2025〜2026年の注文8件ではセキュリティコードの漏えいが確認されています。",
+      "source": "https://www.lacoste.jp/important-annoucement",
+      "action": "念のためカード会社の利用明細書またはWeb明細を確認し、身に覚えのない請求があればカード裏面の窓口に連絡します。"
+    },
+    {
+      "q": "自分宛てにメールが届かない場合はどうすればいいですか？",
+      "a": "対象データの大半が古い情報であるため、住所・電話番号の変更等による第三者への誤った情報開示を防ぐ目的で郵送や電話での連絡は行われません。メールをお届けできないお客様には、公式の公表をもってご案内に代えさせていただきます。",
+      "source": "https://www.lacoste.jp/important-annoucement",
+      "action": "ご不明な点やご不安な点がある場合は、ラコステお客様センターまでお問い合わせください。"
+    },
+    {
+      "q": "届いたメールやSMSに不審な点があるときは？",
+      "a": "漏えいした個人情報を悪用し、弊社やクレジットカード会社を装った不審なメールやSMSが送信される可能性があります。",
+      "source": "https://www.lacoste.jp/important-annoucement",
+      "action": "心当たりのない連絡や不審なURLが記載されたメールやSMSは、リンクを開かずに削除してください。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "身に覚えのない請求があったときはどうする？",
+      "situation": "カードの明細に不審な請求がある",
+      "recommend": "カード会社の窓口へ連絡する",
+      "reason": "カード会社の利用明細書またはWeb明細を確認し、身に覚えのない請求項目があった場合は、カード裏面に記載のクレジットカード会社窓口へ問い合わせてください。",
+      "source": "https://www.lacoste.jp/important-annoucement"
+    },
+    {
+      "question": "案内メールが届かないときはどう確認する？",
+      "situation": "対象者のはずだがメールが来ない",
+      "recommend": "お客様センターへ問い合わせる",
+      "reason": "住所や電話番号の変更による誤送信を防ぐため郵送や電話の連絡は行われません。メールが届かない場合は公表が案内の代わりとなりますが、不明点は窓口へ確認できます。",
+      "source": "https://www.lacoste.jp/important-annoucement"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "古い注文が中心でもメールやSMSには警戒を",
+    "cause": "不正アクセスとデータ管理の不備で判明",
+    "steps": "明細の確認と不審な連絡の削除を行う",
+    "desk": "ラコステお客様センターの連絡先",
+    "worries": "カードの安全性や案内メールについて",
+    "guide": "身に覚えのない請求やメールへの対応"
+  },
+  "depthAt": "2026-12-15T09:26:45+00:00"
 }
