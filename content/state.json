@@ -19503,6 +19503,18 @@
       "skipped": true,
       "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
     },
+    "63c34682e95eb4ae": {
+      "at": "2026-12-15T06:44:16.058609+00:00",
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "other",
+      "model": "claude:sonnet",
+      "score": 100,
+      "section": "ai",
+      "slug": "sakana-code-fugu-max-v2-release",
+      "url": "https://sakana.ai/sakana-code-release/"
+    },
     "63eaa3185e0f618e": {
       "at": "2026-12-01T19:21:52.327892+00:00",
       "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
@@ -31543,31 +31555,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-12-11T09:23:48.643169+00:00",
-      "attempt": 0,
-      "id": "cc65acc463fd0782",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 79.4,
-        "avg_sentence": 46.7,
-        "long_share": 0.235,
-        "max_paragraph": 158,
-        "paragraphs": 10,
-        "sentences": 17
-      },
-      "score": 93,
-      "source": "nissan",
-      "title": "日産自動車、次世代SUV、ピックアップトラック、ハイブリッド車の生産に向け、米国の生産拠点に14億ドルを投資",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（ICE・POWER・SUV）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 46.7字・60字超の文が 24% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
       "accepted": false,
       "at": "2026-12-11T09:52:25.255751+00:00",
       "attempt": 1,
@@ -39030,6 +39017,30 @@
       "title": "スマレジECのお客様情報を管理する当社システムへの不正アクセスについて（第2報） | EC受発注ならスマレジEC・B2B",
       "warnings": [
         "初めて出たところで言い換えていない略語（EC）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T06:44:15.997100+00:00",
+      "attempt": 1,
+      "id": "63c34682e95eb4ae",
+      "kind": "ai",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 93.5,
+        "avg_sentence": 43.8,
+        "long_share": 0.149,
+        "max_paragraph": 134,
+        "paragraphs": 22,
+        "sentences": 47
+      },
+      "score": 100,
+      "source": "sakana-ai",
+      "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+      "warnings": [
+        "見出しが57字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（MMMU・SWE）"
       ]
     }
   ],

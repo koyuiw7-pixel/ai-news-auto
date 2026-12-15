@@ -1,0 +1,181 @@
+{
+  "slug": "sakana-code-fugu-max-v2-release",
+  "sourceType": "web",
+  "sourceUrl": "https://sakana.ai/sakana-code-release/",
+  "sourceName": "Sakana AI公式ブログ",
+  "title": "Sakana Code公開　無料のコーディングAIとFugu Max v2、API料金は入力100万トークン1ドル",
+  "seoTitle": "Sakana Codeとは？使い方と料金：Fugu Max v2",
+  "threadsPost": "開発やAIで資料づくりをする人に、押さえておきたい話です。\n\nSakana AIがオープンソースのコーディングAI「Sakana Code」を公開しました。\n標準モデルのFugu Max v2は、入力100万トークンあたり1ドルです。\n\n仕事で使うAIの道具、ふだんどう選んでいますか？",
+  "threadsHook": "callout",
+  "threadsQuestions": [
+    {
+      "pattern": "ab",
+      "question": "AIの道具は、中身を読める公開型と手軽な既製品のどちらを選びますか？"
+    },
+    {
+      "pattern": "price",
+      "question": "仕事で使うAIに、自分のお金で毎月いくらまでなら出せますか？"
+    }
+  ],
+  "threadsStyle": 3,
+  "writingVoice": "honest",
+  "lede": "Sakana AIのコーディングエージェント「Sakana Code」が、12月15日からmacOSのデスクトップアプリとmacOS・Linux用CLIで使えます。中核部分はApache 2.0のオープンソースで、標準モデルの「Fugu Max v2」のAPI料金は入力100万トークンあたり1ドルです。日本での提供条件はまだ発表されていないため、利用前に公式ページで確認する必要があります。",
+  "description": "Sakana AIがオープンソースのコーディングエージェント「Sakana Code」とFugu Max v2を公開。API料金は入力1ドル・出力4.5ドル、ベンチマーク結果と拡張の仕組みを解説します。",
+  "keywords": [
+    "Sakana Code",
+    "Fugu Max v2",
+    "Sakana AI",
+    "コーディングエージェント",
+    "オープンソース",
+    "Apache 2.0",
+    "API料金",
+    "Terminal-Bench",
+    "Codex 比較",
+    "オーケストレーションモデル"
+  ],
+  "tags": [
+    "Sakana AI",
+    "Sakana Code",
+    "Fugu Max v2",
+    "コーディングエージェント",
+    "生成AI",
+    "オープンソース"
+  ],
+  "highlights": [
+    "Sakana CodeはApache 2.0で公開、macOSアプリとmacOS・Linux用CLIで12月15日から利用できる",
+    "Fugu Max v2のAPIは入力1ドル・出力4.5ドル・キャッシュ入力0.1ドル（各100万トークン）",
+    "5つの試験の平均解決率は75.4%（xhigh）で、比較した組み合わせの中で最高、1タスク0.57ドル"
+  ],
+  "timetable": [],
+  "verdict": {
+    "status": "available",
+    "japan": "unknown",
+    "price": "API従量課金",
+    "free": null,
+    "audience": "開発者",
+    "take": "まずGitHubの公開版かCLIで手元の作業を試し、API料金と自分の用途での費用を比べるとよいでしょう。",
+    "judgedAt": "2026-12-15T06:44:12.007348+00:00"
+  },
+  "workMoney": {
+    "relevance": "medium",
+    "points": [
+      "開発者は、Fugu Max v2のAPIを入力100万トークン1ドルで使えます。",
+      "Sakana Codeは資料や表計算からの報告書作成にも使え、調査や文書づくりが多い人にも関係します。",
+      "Codexなど既存の道具との費用差は、手元の作業で試して比べられます。"
+    ]
+  },
+  "body": "対象は、コードを書く開発者と、資料や表計算から報告書を作りたい人です。Sakana Codeは12月15日から、macOSのデスクトップアプリとmacOS・Linux用のCLI（文字で操作する画面）で使えます。Windows向けの提供はまだ発表されていません。\n\nSakana Codeは、AIにコードの修正や調査を任せるためのコーディングエージェント（自分で手順を進めるAI）です。Sakana AIの公式ブログによると、社内でもコード、文書、調査に使っているツールをそのまま公開したものです。\n\n## Fugu Max v2の料金は入力100万トークン1ドル\n\nSakana CodeのCLIでは、Fugu Max v2が標準のモデルに設定されています。Fugu Max v2はAPIでも直接使えます。トークン（AIが文字を数える単位）100万個あたりの料金は次のとおりです。\n\n- 入力：1.0ドル（約160円）\n- 出力：4.5ドル（約718円）\n- キャッシュ入力：0.1ドル\n\n円は1ドル=159.64円で計算した税別の目安です（サイソク編集部の計算、為替はECB参照レート、11/30確認）。\n\nFugu Max v2は、複数のAIモデルに仕事を割り振る「オーケストレーションモデル」です。公式ブログによると、公開モデル、非公開モデル、独自調整のモデルから、作業ごとに最適なものを選びます。\n\nSakana AIは、6月と9月に公開した初代のFuguシリーズから効率と性能が向上したと説明しています。前の版との料金比較は示されていません。\n\n## コードだけでなく報告書づくりにも使える\n\n作業を文章で伝えると、エージェントがコードや参照ファイルを調べ、変更案を先に見せます。許可すると、コマンドを実行しながら内容を説明します。\n\n文書、データセット、表計算ファイルを渡すと、出典つきの分析とグラフを含む報告書を作り、指定したフォルダーに保存します。Google Driveからは個別のファイルだけを選べるため、ドライブ全体へのアクセスは不要です。\n\n## 中身を読んで書き換えられる設計\n\n中核エンジンとCLIは、GitHubでApache 2.0ライセンスのオープンソース（無料で公開されたソフト）として公開されています。制御の流れ、道具の一式、ミドルウェア（処理の間に入る部品）、画面は、プラグインで入れ替えられます。\n\nモデルに送る指示文は、同梱のミドルウェアにテンプレートとして入っています。設定画面で読み、書き換えられます。WebAssemblyで自作のミドルウェアを書き、本体の中で動かすこともできます。\n\n## Fugu Max v2の試験結果\n\nSakana AIは、8つの主要ベンチマーク（性能テスト）でFugu Max v2を評価しました。他社モデルの数字は、OpenRouter、Artificial Analysis、Zapierが公表した評価から取っています。条件が各社で異なる点は、公式ブログも注記しています。\n\n**コーディング系ではFugu Max v2が上回り、費用は小さいとSakana AIは説明しています。**\n\n| 試験 | Fugu Max v2 | 比べた最高の他モデル | 有利なのは |\n|---|---|---|---|\n| Terminal-Bench 4.0 | 72.2%（xhigh）、1タスク1.53ドル | Kimi K3.1 Pro 68.8%、3.90ドル | **Fugu Max v2** |\n| DeepSWE | 85.0%（high）、0.56ドル | Gemini 4 Carbon 79.6%、6.15ドル | **Fugu Max v2** |\n| SWE-Atlas-QnA | 76.9%（xhigh）、0.89ドル | Gemini 4 Neon 71.8%、1.57ドル | **Fugu Max v2** |\n| Terminal-Bench-Science 0.1 | 69.0%（high）、1.48ドル | GPT-6.2 Astra 78.6%、6.27ドル | **GPT-6.2 Astra** |\n\n3.90ドルは約623円です（サイソク編集部の計算、11/30確認の為替）。Terminal-Bench-Science 0.1では、GPT-6.2 Astraだけが明確に上でした。\n\nMMMU-Pro（Vision）でも、89.0%（0.03ドル）で首位です。AutomationBench、Tau3-Banking、社内試験のSWE-Fish 2.0では2位でした。Fugu Max v2のスコアは、Sakana AIが各タスク3回の平均で出しています。\n\n## Codexより解決率が高かったとSakana AI\n\n次に、同じモデルを別のエージェント環境で動かして比べました。5つの試験の平均解決率は次のとおりです。\n\n| 組み合わせ | 平均（5試験） | 1タスクの費用 |\n|---|---|---|\n| Sakana Code＋Fugu Max v2（xhigh） | 75.4% | 0.57ドル |\n| Pi＋Fugu Max v2（xhigh） | 73.4% | 0.55ドル |\n| Codex＋Fugu Max v2（xhigh） | 72.5% | 0.59ドル |\n| Sakana Code＋Fugu Max v2（high） | 72.1% | 0.33ドル |\n\nhighでは、最高点との差が0.1点以内で、費用は最も低い0.33ドルでした。Piも同じ費用で並んでいます。\n\nモデルをGPT-6.2 Solに固定しても、Sakana CodeはCodexより高い解決率でした。xhighでは65.7%と64.8%です。\n\nSWE-PolyBench Verifiedは平均から除かれています。実行条件がそろわず、一部の実行でネットワークが隔離されておらず、エージェントが正解の修正を取得した例があったためです。\n\n## サイソクの見方：まず費用とモデルを分けて試す\n\nSakana Code＋Fugu Max v2のxhighは、Codex＋Fugu Max v2のxhighより平均が2.9点高いです（75.4−72.5、サイソク編集部の計算）。ただし、これはSakana AI自身の測定です。\n\n高い精度が要る修正ならxhigh、費用を抑えたいならhighという使い分けが考えられます。highは0.33ドルで、xhighの0.57ドルより安く、平均は3.3点低いです（75.4−72.1、サイソク編集部の計算）。\n\nすでにCodexやClaude Codeを使っている人は、まずSakana CodeのCLIで同じ作業を試し、結果と費用を比べるのが現実的です。Fugu Max v2のAPIは、Sakana Code以外のツールからも使えます。\n\n## まだ分からないこと\n\n- 日本での提供条件や日本語での使い勝手はまだ発表されていません。\n- Windows版の提供時期はまだ発表されていません。\n- Sakana Codeの利用料金は示されておらず、モデルのAPI料金だけが公表されています。\n\nサイソクは過去に、Sakana AIのスタートアップ支援として最大1,500ドル分のAPIクレジットの話を報じています（[Sakana AIがスタートアップ支援プログラム開始](/articles/sakana-ai-startup-program-launched)、12/3）。対象と条件はその記事で確認できます。",
+  "easy": "## ひとことで言うと\n\nSakana AIが、中身を公開したコーディングAI「Sakana Code」と、新しいAIモデル「Fugu Max v2」を公開しました。12月15日から、macOSのアプリやCLI（文字で操作する画面）で使えます。\n\n## 使うには\n\nSakana CodeはmacOSのアプリか、macOS・Linuxで動くCLIで使えます。標準のAIモデルはFugu Max v2です。\n\nFugu Max v2は、API（アプリから呼び出す仕組み）でも使えます。料金は、入力100万トークン（AIが文字を数える単位）あたり1ドルです。出力は4.5ドル、保存済みの入力は0.1ドルです。\n\n## 何ができるか\n\nコードの修正だけでなく、文書や表計算ファイルから出典つきの報告書を作れます。Google Driveは、使うファイルだけを選んで渡せます。\n\n中核部分はApache 2.0という条件で公開されています。指示文や機能は、設定や追加の部品で入れ替えられます。\n\n比べた試験では、Sakana CodeとFugu Max v2の組み合わせの平均が75.4%でした。Codexなどより高かったとSakana AIは説明しています。日本での提供条件はまだ発表されていません。",
+  "channel": "Sakana AI公式ブログ",
+  "channelId": "",
+  "channelSlug": "sakana-ai",
+  "genre": "AI・テクノロジー",
+  "genreSlug": "ai",
+  "disclaimer": "本記事は公式発表の文章をもとにAIが要約・解説して自動生成したものです。誤りが含まれる可能性があるため、正確な仕様・料金は公式発表をご確認ください。",
+  "videoId": "",
+  "videoUrl": "",
+  "videoTitle": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
+  "publishedAt": "2026-12-14T15:00:00+00:00",
+  "generatedAt": "2026-12-15T06:44:12.007335+00:00",
+  "thumbnail": "https://ai-tech-express.jp/img/sakana-code-fugu-max-v2-release-figure-c720f83b.jpg",
+  "model": "claude:sonnet",
+  "affiliates": [],
+  "newsType": "product",
+  "faq": [
+    {
+      "q": "Sakana CodeはどのOSで使えますか？",
+      "a": "デスクトップアプリはmacOS向けです。CLIはmacOSとLinuxで使えます。"
+    },
+    {
+      "q": "Fugu Max v2で障害が起きたらどうなりますか？",
+      "a": "障害や致命的な失敗があると、応答の途中でも別の提供元に振り替えます。特定の1社への依存をなくす仕組みだと、Sakana AIは説明しています。"
+    }
+  ],
+  "todayActions": [
+    "GitHubで公開されたSakana CodeのCLIを、macOSかLinuxで手元の小さな作業に使って試す",
+    "Fugu Max v2の料金（入力1ドル・出力4.5ドル）を、今使っているAPIの請求額と見比べる",
+    "同じ作業をxhighとhighで実行し、結果と1タスクの費用を比べる"
+  ],
+  "relatedSlugs": [
+    "sakana-ai-startup-program-launched"
+  ],
+  "yourNumber": {
+    "kind": "money",
+    "missing": [
+      "c"
+    ],
+    "before": [
+      "c"
+    ],
+    "repaired": false,
+    "notes": {
+      "c": "窓口・手続きの公式の URL が本文に無い"
+    },
+    "checkedAt": "2026-12-15T06:44:12+00:00",
+    "repairLater": true
+  },
+  "qualityBar": {
+    "score": 5,
+    "missing": [
+      1,
+      5,
+      6
+    ],
+    "notes": {
+      "1": "最初の3行にだれにが無い",
+      "5": "することは書いてあるが、どこで（窓口・ページ）・いつまでが無い",
+      "6": "言い換えの無い略語（MMMU・SWE）"
+    },
+    "checkedAt": "2026-12-15T06:44:16+00:00",
+    "before": [
+      1,
+      5,
+      6
+    ],
+    "repaired": false,
+    "repairLater": true
+  },
+  "qualityScore": 100,
+  "factSources": [
+    {
+      "label": "料金",
+      "name": "Anthropic公式の料金ページ",
+      "url": "https://claude.com/pricing",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "label": "計算",
+      "name": "サイソク編集部の計算（元記事と上の資料の数字から）",
+      "url": "",
+      "checkedAt": ""
+    }
+  ],
+  "sourcePublishedAt": "2026-12-14T15:00:00+00:00",
+  "detectedAt": "2026-12-15T06:41:24+00:00",
+  "fastLane": true,
+  "layout": "noir",
+  "summaryLine": "Sakana CodeはApache 2.0で公開、macOSアプリとmacOS・Linux用CLIで12月15日から利用できる",
+  "imageCredit": {
+    "kind": "figure",
+    "imageKind": "cover",
+    "number": "",
+    "label": "Sakana Code公開",
+    "provider": "サイソクニュース",
+    "width": 1200,
+    "height": 630,
+    "aiCapped": true,
+    "at": "2026-12-15T06:44:53+00:00"
+  },
+  "imageFocus": {
+    "x": 0.483,
+    "y": 0.414,
+    "box": [
+      0.037,
+      0.036,
+      0.928,
+      0.792
+    ],
+    "ar": 1.9048,
+    "src": "https://ai-tech-express.jp/img/sakana-code-fugu-max-v2-release-figure-c720f83b.jpg"
+  }
+}
