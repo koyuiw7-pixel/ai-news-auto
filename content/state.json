@@ -18179,6 +18179,20 @@
       "skipped": true,
       "url": "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/r082gai.html"
     },
+    "549796807cd048f4": {
+      "at": "2026-12-15T06:17:54.565122+00:00",
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "smaregi-ec-unauthorized-access-report2",
+      "url": "https://ec.smaregi.jp/b2b/news/20261214-3/"
+    },
     "549c5a1ff4e937f0": {
       "at": "2026-12-01T17:06:53.336644+00:00",
       "costUsd": 0.0111,
@@ -31543,31 +31557,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-11T09:23:22.047967+00:00",
-      "attempt": 1,
-      "id": "cc65acc463fd0782",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 90.9,
-        "avg_sentence": 54.5,
-        "long_share": 0.467,
-        "max_paragraph": 158,
-        "paragraphs": 9,
-        "sentences": 15
-      },
-      "score": 93,
-      "source": "nissan",
-      "title": "日産自動車、次世代SUV、ピックアップトラック、ハイブリッド車の生産に向け、米国の生産拠点に14億ドルを投資",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（ICE・POWER・SUV）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 54.5字・60字超の文が 47% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-11T09:23:48.643169+00:00",
       "attempt": 0,
       "id": "cc65acc463fd0782",
@@ -39031,6 +39020,29 @@
       "warnings": [
         "初めて出たところで言い換えていない略語（ESTA・ETA・GUAM）",
         "読みやすさ: 文が長い（1文の平均 58.9字・60字超の文が 32% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T06:17:52.904311+00:00",
+      "attempt": 1,
+      "id": "549796807cd048f4",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 82.7,
+        "avg_sentence": 40.2,
+        "long_share": 0.081,
+        "max_paragraph": 170,
+        "paragraphs": 18,
+        "sentences": 37
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "スマレジECのお客様情報を管理する当社システムへの不正アクセスについて（第2報） | EC受発注ならスマレジEC・B2B",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（EC）"
       ]
     }
   ],
