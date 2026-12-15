@@ -92,9 +92,8 @@
     }
   ],
   "todayActions": [
-    "GitHubで公開されたSakana CodeのCLIを、macOSかLinuxで手元の小さな作業に使って試す",
-    "Fugu Max v2の料金（入力1ドル・出力4.5ドル）を、今使っているAPIの請求額と見比べる",
-    "同じ作業をxhighとhighで実行し、結果と1タスクの費用を比べる"
+    "GitHubで公開されたSakana CodeのCLIをmacOSかLinuxで試す",
+    "Fugu Max v2の料金と現在利用中のAPI料金を比較する"
   ],
   "relatedSlugs": [
     "sakana-ai-startup-program-launched"
@@ -133,7 +132,8 @@
       6
     ],
     "repaired": false,
-    "repairLater": true
+    "repairLater": true,
+    "laterTriedAt": "2026-12-15T06:58:40+00:00"
   },
   "qualityScore": 100,
   "factSources": [
@@ -177,5 +177,60 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/sakana-code-fugu-max-v2-release-figure-c720f83b.jpg"
-  }
+  },
+  "insight": [
+    {
+      "text": "「Sakana Code」のCLIは、GitHubで「Apache 2.0」ライセンスのオープンソースとして公開されており、制御の流れや道具一式、画面などをプラグインで入れ替え可能です。",
+      "source": "https://sakana.ai/sakana-code-release/"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "GitHubで公開されたSakana CodeのCLIをmacOSかLinuxで試す",
+      "source": "https://sakana.ai/sakana-code-release/",
+      "steps": [
+        "Sakana AIの公式ブログを開く",
+        "Sakana Codeのリンクをクリックする",
+        "GitHubの公開ページへ移動する"
+      ],
+      "url": "https://sakana.ai/sakana-code-release/"
+    },
+    {
+      "action": "Fugu Max v2の料金と現在利用中のAPI料金を比較する",
+      "source": "https://sakana.ai/sakana-code-release/",
+      "steps": [
+        "公式ブログの料金表を確認する",
+        "現在利用しているAPIの請求額と照らし合わせる"
+      ],
+      "url": "https://sakana.ai/sakana-code-release/"
+    }
+  ],
+  "cause": {
+    "text": "Sakana AIが社内でコード、文書、調査に使っているツールをそのまま公開したものです。",
+    "status": "background",
+    "source": "https://sakana.ai/sakana-code-release/"
+  },
+  "decisionGuide": [
+    {
+      "question": "どのモデルの構成で作業すべきですか？",
+      "situation": "高い精度が必要な修正",
+      "recommend": "xhighを検討する価値がある",
+      "reason": "xhighは高い精度が期待できますが、費用は0.57ドルかかります。",
+      "source": "https://sakana.ai/sakana-code-release/"
+    },
+    {
+      "question": "どのモデルの構成で作業すべきですか？",
+      "situation": "費用を抑えたい場合",
+      "recommend": "highを検討する価値がある",
+      "reason": "highは0.33ドルで利用でき、xhighより費用を抑えられます。",
+      "source": "https://sakana.ai/sakana-code-release/"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "Sakana Codeの仕組みとAPI料金",
+    "cause": "公開の背景と目的",
+    "steps": "CLIの試用と料金比較",
+    "guide": "作業内容に応じたモデルの選び方"
+  },
+  "depthAt": "2026-12-15T06:58:40+00:00"
 }

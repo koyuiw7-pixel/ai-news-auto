@@ -6,57 +6,51 @@
   "companyName": "OpenAI",
   "category": "開発ツール",
   "overview": {
-    "text": "Codexは、プログラムの作成や修正をAIに任せるOpenAIの開発者向けツールです。企業の業務ツール内製化やシステムの障害自動復旧を支援するAIとして紹介されています。",
+    "text": "Codexは、OpenAIが提供するプログラムの作成や修正を支援する開発ツールです。AIがコードの生成や障害の自動復旧をサポートし、開発者の業務効率化を実現します。",
     "sources": [
-      "chatgpt-codex-shared-usage-limits",
+      "cultfit-codex-internal-apps",
       "openai-codex-production-monitoring-demo"
     ]
   },
   "facts": [
     {
-      "label": "料金",
-      "value": "ChatGPTの有料プランなどに準拠",
+      "label": "日本での提供",
+      "value": "利用可能",
       "sources": [
         "openai-codex-astra-merge-ceo-interview"
       ]
     },
     {
-      "label": "日本での提供",
-      "value": "ChatGPTとAPIが利用可能",
-      "sources": [
-        "cultfit-codex-internal-apps"
-      ]
-    },
-    {
       "label": "向いている人",
-      "value": "開発者や業務アプリを自作したい人",
+      "value": "開発者、業務効率化を目指すビジネス職",
       "sources": [
+        "cultfit-codex-internal-apps",
         "openai-codex-astra-merge-ceo-interview"
       ]
     }
   ],
   "capabilities": [
     {
-      "text": "自然言語の指示からコードを生成し、アプリや業務ツールを構築できます。",
+      "text": "自然言語による指示からコードを生成し、業務ツールを自作できます。",
       "sources": [
         "openai-codex-astra-merge-ceo-interview",
         "openai-codex-benefit-street-partners-financial-tool"
       ]
     },
     {
-      "text": "システムのエラーログやソースコードを分析し、数分で修正パッチを作成できます。",
+      "text": "本番環境の障害原因を特定し、修正パッチを自動生成して復旧を支援します。",
       "sources": [
         "openai-codex-production-monitoring-demo"
       ]
     },
     {
-      "text": "過去の判例や契約書案を照合し、変更履歴付きの修正案を自動作成します。",
+      "text": "契約書案と過去の判例を照合し、変更履歴付きの修正案を作成できます。",
       "sources": [
         "sullivan-cromwell-openai-codex-legal-tool"
       ]
     },
     {
-      "text": "外部の公開データなどを自動で収集・抽出するスクレイピング用スクリプトを作成できます。",
+      "text": "Webサイトのスクレイピングやデータ集計を自動化できます。",
       "sources": [
         "openai-codex-benefit-street-partners-financial-tool"
       ]
@@ -64,96 +58,108 @@
   ],
   "pricing": [
     {
-      "text": "Plus、Pro、Businessの各プランの利用枠に含まれています。",
+      "text": "API利用はトークン単位の従量課金制です。",
       "sources": [
-        "chatgpt-dots-agent-released",
-        "chatgpt-codex-shared-usage-limits"
+        "cultfit-codex-internal-apps",
+        "openai-codex-benefit-street-partners-financial-tool"
       ]
     },
     {
-      "text": "APIを利用する場合は、トークン単位の従量課金制となります。",
+      "text": "ChatGPTの有料プラン（Plus、Pro、Business）の利用枠に含まれます。",
       "sources": [
-        "cultfit-codex-internal-apps"
+        "chatgpt-codex-shared-usage-limits"
       ]
     }
   ],
   "japan": [
     {
-      "text": "ChatGPTとOpenAIのAPIは日本から利用できます。",
+      "text": "日本からAPIやChatGPT経由で利用可能です。",
       "sources": [
-        "cultfit-codex-internal-apps",
         "openai-codex-astra-merge-ceo-interview"
-      ]
-    },
-    {
-      "text": "独自の障害自動復旧機能など、一部の機能は日本では未提供となっています。",
-      "sources": [
-        "openai-codex-production-monitoring-demo"
       ]
     }
   ],
   "howto": [
     {
-      "text": "OpenAIのアカウントを作成し、ChatGPTの有料プランやAPIを利用して始められます。",
+      "text": "OpenAIの公式サイトでアカウントを作成し、APIやChatGPTから利用を開始します。",
       "sources": [
         "openai-codex-astra-merge-ceo-interview"
-      ]
-    },
-    {
-      "text": "12月からはChatGPTとCodexが1つの利用枠を分け合う形になります。",
-      "sources": [
-        "chatgpt-codex-shared-usage-limits"
       ]
     }
   ],
   "differences": [
     {
-      "text": "指示の足りない部分を、AIが「常識」を使って自動で補完できるようになりました。",
+      "text": "以前はChatGPTと利用枠が別でしたが、12月からは共通化されます。",
       "sources": [
-        "openai-codex-astra-merge-ceo-interview"
+        "chatgpt-codex-shared-usage-limits"
       ]
     },
     {
-      "text": "12月からはChatGPTのチャットと利用枠が共通化され、1つの枠から差し引かれるようになります。",
+      "text": "指示の抜け漏れをAIが常識に基づいて自動補完する機能が強化されています。",
       "sources": [
-        "chatgpt-codex-shared-usage-limits"
+        "openai-codex-astra-merge-ceo-interview"
       ]
     }
   ],
   "faq": [
     {
-      "q": "無料でも使えますか？",
-      "a": "料金ページでは無料版は対象外とされており、Plusなどの有料プランやAPIが必要になります。",
+      "q": "無料で試せますか？",
+      "a": "APIは従量課金ですが、ChatGPTのプランに含まれる機能として提供されています。",
       "sources": [
-        "chatgpt-dots-agent-released"
+        "chatgpt-codex-shared-usage-limits",
+        "openai-codex-benefit-street-partners-financial-tool"
       ]
     },
     {
-      "q": "プログラミングの知識がなくても使えますか？",
-      "a": "非エンジニアのメンバーが自分用のツールやアプリを自作した事例が公開されています。",
+      "q": "誰に向いていますか？",
+      "a": "開発者だけでなく、業務ツールを自作したいビジネス職にも向いています。",
       "sources": [
-        "cultfit-codex-internal-apps",
         "openai-codex-astra-merge-ceo-interview"
       ]
     },
     {
-      "q": "利用枠の上限に達した場合はどうなりますか？",
-      "a": "回復を待つ、上位のプランに変える、クレジットを買うの3つの選択肢があります。",
+      "q": "安全性はどうですか？",
+      "a": "人間が最終判断を行うヒューマン・イン・ザ・ループ設計が可能です。",
       "sources": [
-        "chatgpt-codex-shared-usage-limits"
+        "sullivan-cromwell-openai-codex-legal-tool"
       ]
     }
   ],
   "timeline": [
+    {
+      "date": "2026-07-24",
+      "slug": "gamma-ceo-openai-innovation-velocity",
+      "event": "Gammaが開発にCodexを活用"
+    },
+    {
+      "date": "2026-10-08",
+      "slug": "stack-overflow-devday-2026-codex",
+      "event": "Stack OverflowがCodex活用製品を発表"
+    },
     {
       "date": "2026-10-09",
       "slug": "openai-codex-production-monitoring-demo",
       "event": "障害自動復旧デモを公開"
     },
     {
+      "date": "2026-10-24",
+      "slug": "openai-codex-benefit-street-partners-financial-tool",
+      "event": "Benefit Street Partnersの活用事例公開"
+    },
+    {
+      "date": "2026-10-27",
+      "slug": "sullivan-cromwell-openai-codex-legal-tool",
+      "event": "サリバン＆クロムウェルの活用事例公開"
+    },
+    {
       "date": "2026-11-02",
       "slug": "chatgpt-codex-shared-usage-limits",
-      "event": "利用枠の共通化を発表"
+      "event": "ChatGPTと利用枠を共通化"
+    },
+    {
+      "date": "2026-11-06",
+      "slug": "cultfit-codex-internal-apps",
+      "event": "cult.fitが開発をCodexに統一"
     }
   ],
   "related": [
@@ -163,6 +169,7 @@
     "gpt-6"
   ],
   "articles": [
+    "sakana-code-fugu-max-v2-release",
     "chatgpt-dots-agent-released",
     "amplitude-wave-openai-product-improvements",
     "gilbert-tobin-chatgpt-work-case",
@@ -206,9 +213,9 @@
     "stack-overflow-devday-2026-codex",
     "gamma-ceo-openai-innovation-velocity"
   ],
-  "signature": "57ef09859c434685",
+  "signature": "7ca35e074c39be57",
   "primarySignature": "e7e19af5d9dc4bb3",
-  "model": "gemini-3.5-flash-lite",
+  "model": "gemini-3.1-flash-lite",
   "createdAt": "2026-10-27T10:42:14+00:00",
-  "updatedAt": "2026-12-04T18:29:07+00:00"
+  "updatedAt": "2026-12-15T06:58:15+00:00"
 }

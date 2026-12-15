@@ -2681,7 +2681,7 @@
     "4e358279fb1d888dae2cfcf6f8ba4dd7ef99f772": 2,
     "4e416fec44544c46a4fab1b092a9ab609350f01c": 2,
     "4e5243bffe9e4c07f8b42deb8952c77c638221f8": 2,
-    "4e5353eba719d8175443db67e7fc1b1145025e7c": 1,
+    "4e5353eba719d8175443db67e7fc1b1145025e7c": 2,
     "4e5b00c908c13ccf43febb8928ab8fcf67aff085": 2,
     "4e61bbb241de69d6eaa811d7bbd2c2a43e073994": 2,
     "4e69dc3b8f02fe427a5411ba443af96f514cc2eb": 2,
@@ -8665,6 +8665,14 @@
       "title": "巧妙化・複雑化するサイバー攻撃への対策の在り方に関する検討会（第6回）",
       "tries": 1,
       "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/komyoka_fukuzatsukasuru/02cyber01_04000001_00361.html"
+    },
+    "d53fda0bf3cd1025": {
+      "first": "2026-12-15T06:58:04.104833+00:00",
+      "next": "2026-12-15T09:58:04.104833+00:00",
+      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "title": "インド消費者物価（26年11月）～総合ＣＰＩは6.2％に小幅上昇、先行きに緩和の兆し",
+      "tries": 1,
+      "url": "https://www.nli-research.co.jp/topics_detail1/id=87629?site=nli"
     },
     "d7f7b417ead4df23": {
       "first": "2026-12-14T15:16:42.685862+00:00",
@@ -15363,12 +15371,6 @@
       "skipped": true,
       "url": "https://povo.jp/news/newsrelease/20261201_02/"
     },
-    "2cecb437158dad5e": {
-      "at": "2026-12-01T06:50:38.805824+00:00",
-      "reason": "prefilter: 価値の薄いお知らせ（職員）",
-      "skipped": true,
-      "url": "https://www.digital.go.jp/recruitment/other"
-    },
     "2cf5f02862c112da": {
       "at": "2026-12-08T20:03:48.543368+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -19101,12 +19103,6 @@
       "slug": "yokohama-business-park-share-lab-2027",
       "url": "https://www.nomura-re-hd.co.jp/news/008205.html"
     },
-    "5e6f38e912b4bbd2": {
-      "at": "2026-12-01T06:52:30.368786+00:00",
-      "reason": "prefilter: 価値の薄いお知らせ（データベース届出情報の更新）",
-      "skipped": true,
-      "url": "https://www.caa.go.jp/notice/entry/048338/"
-    },
     "5e774ba7b0e2441c": {
       "at": "2026-12-09T06:52:33.640554+00:00",
       "reason": "dedupe: 見出しが類似（0.68）: 張本勲関連ニュース｜dメニューニュース（NTTドコモ）",
@@ -20606,6 +20602,12 @@
       "skipped": true,
       "url": "https://www.jfa.jp/news/00037167/"
     },
+    "727d2f433510d4b1": {
+      "at": "2026-12-15T06:58:04.754342+00:00",
+      "reason": "prefilter: お知らせ・統計の転載（statistics）",
+      "skipped": true,
+      "url": "https://www.caa.go.jp/notice/entry/048506/"
+    },
     "7289ff59f855fb21": {
       "at": "2026-12-11T02:26:27.572293+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（公募）",
@@ -20937,12 +20939,6 @@
       "reason": "trend: 公式の発表で記事にした（ryukyu-golden-kings-bleague-sanction）",
       "skipped": true,
       "url": "https://goldenkings.jp/news/detail/id=26654"
-    },
-    "784d03421e66feb7": {
-      "at": "2026-12-01T06:52:30.368940+00:00",
-      "reason": "prefilter: お知らせ・統計の転載（statistics）",
-      "skipped": true,
-      "url": "https://www.caa.go.jp/notice/entry/048353/"
     },
     "785cbd1a85b0243e": {
       "at": "2026-12-03T11:36:58.719495+00:00",
@@ -22080,14 +22076,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://www.jfa.jp/news/00037120/"
-    },
-    "88814405732b0c32": {
-      "at": "2026-12-01T06:52:29.879988+00:00",
-      "costUsd": 0.0127,
-      "model": "gemini-3.5-flash-lite",
-      "reason": "quality: タイトル「公的年金シミュレーターの進捗と今後の広報方針を協議」→第24回の議題にシミュレーターは記載されておらず、進捗を協議するとの裏付けがありません。; 本文「携帯電話など音の出る機器の使用はできません」→元記事は電源を切るかマナーモードに設定するよう求めており、機器の使用自体を禁止しているわけではありません。; かんたん版「今後の情報発信のアップデートについて協議」／判定「今",
-      "skipped": true,
-      "url": "https://www.mhlw.go.jp/stf/newpage_77316.html"
     },
     "88c517399dc47dbb9ea34fa60b21100a0167a247": {
       "at": "2026-12-01T21:45:45.347255+00:00",
@@ -31568,55 +31556,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-12-11T09:53:20.980629+00:00",
-      "attempt": 1,
-      "id": "7f78eaffc70872a0",
-      "kind": "broad",
-      "model": "strike:本文 2 文・要点 1 個",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 149.4,
-        "avg_sentence": 58.5,
-        "long_share": 0.522,
-        "max_paragraph": 197,
-        "paragraphs": 9,
-        "sentences": 23
-      },
-      "score": 85,
-      "source": "mext",
-      "title": "国際卓越研究大学の認定等に関する有識者会議（アドバイザリーボード）（第10回）",
-      "warnings": [
-        "work_money（「仕事・お金にどう活かせる？」欄）が無い",
-        "読みやすさ: 文が長い（1文の平均 58.5字・60字超の文が 52% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 149.4字・最長 197字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T09:53:52.831294+00:00",
-      "attempt": 0,
-      "id": "7f78eaffc70872a0",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 70.0,
-        "avg_sentence": 42.5,
-        "long_share": 0.214,
-        "max_paragraph": 175,
-        "paragraphs": 17,
-        "sentences": 28
-      },
-      "score": 82,
-      "source": "mext",
-      "title": "国際卓越研究大学の認定等に関する有識者会議（アドバイザリーボード）（第10回）",
-      "warnings": [
-        "work_money（「仕事・お金にどう活かせる？」欄）が無い",
-        "読みやすさ: 文が長い（1文の平均 42.5字・60字超の文が 21% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
       "accepted": false,
       "at": "2026-12-11T09:58:11.400056+00:00",
       "attempt": 1,
@@ -39051,6 +38990,55 @@
       "title": "当社クラウド環境への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
       "warnings": [
         "初めて出たところで言い換えていない略語（SMS）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T06:57:59.887243+00:00",
+      "attempt": 1,
+      "id": "d53fda0bf3cd1025",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 142.4,
+        "avg_sentence": 62.6,
+        "long_share": 0.48,
+        "max_paragraph": 267,
+        "paragraphs": 11,
+        "sentences": 25
+      },
+      "score": 100,
+      "source": "nli-research",
+      "title": "インド消費者物価（26年11月）～総合ＣＰＩは6.2％に小幅上昇、先行きに緩和の兆し",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（RBI・CFPI・CPI）",
+        "読みやすさ: 文が長い（1文の平均 62.6字・60字超の文が 48% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 142.4字・最長 267字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T06:58:04.098994+00:00",
+      "attempt": 0,
+      "id": "d53fda0bf3cd1025",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 106.4,
+        "avg_sentence": 45.2,
+        "long_share": 0.152,
+        "max_paragraph": 192,
+        "paragraphs": 14,
+        "sentences": 33
+      },
+      "score": 100,
+      "source": "nli-research",
+      "title": "インド消費者物価（26年11月）～総合ＣＰＩは6.2％に小幅上昇、先行きに緩和の兆し",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（RBI・CFPI・CPI）",
+        "読みやすさ: 文が長い（1文の平均 45.2字・60字超の文が 15% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],

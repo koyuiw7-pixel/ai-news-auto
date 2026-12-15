@@ -69,9 +69,8 @@
     }
   ],
   "todayActions": [
-    "自分の在籍・退職時期が、表の(1)〜(3)のどれに当たるか確認する",
-    "人事・給与担当や年金事務所などを名乗る電話・SMSには、情報を答えない",
-    "不安な点は052-551-1855（月〜金10:00〜16:00）かjouhou@valor.co.jpへ問い合わせる"
+    "自分が今回の情報漏えいの対象者かどうか、在籍・退職時期から区分を確認する。",
+    "人事や年金事務所を名乗る不審な連絡への警戒を強める。"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -139,5 +138,78 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/valor-holdings-employee-data-leak-figure-7ab915bb.jpg"
-  }
+  },
+  "officialDesk": [
+    {
+      "name": "株式会社バローホールディングス お問い合わせ窓口",
+      "url": "https://valorholdings.co.jp/wp-content/uploads/2026/12/news20261214hd.pdf",
+      "source": "https://valorholdings.co.jp/wp-content/uploads/2026/12/news20261214hd.pdf",
+      "phone": "052-551-1855",
+      "hours": "月〜金曜 10:00〜16:00",
+      "note": "混雑時にはつながりにくい場合があります。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "自分が今回の情報漏えいの対象者かどうか、在籍・退職時期から区分を確認する。",
+      "source": "https://valorholdings.co.jp/wp-content/uploads/2026/12/news20261214hd.pdf",
+      "steps": [
+        "公式PDFの「2.漏えいした個人情報の概要」を開く",
+        "自身の在籍・退職時期が(1)〜(3)のどの区分に該当するか照合する"
+      ],
+      "url": "https://valorholdings.co.jp/wp-content/uploads/2026/12/news20261214hd.pdf"
+    },
+    {
+      "action": "人事や年金事務所を名乗る不審な連絡への警戒を強める。",
+      "source": "https://valorholdings.co.jp/wp-content/uploads/2026/12/news20261214hd.pdf",
+      "steps": [
+        "身に覚えのない電話やSMSには情報を答えない",
+        "不安な場合は公式窓口へ自分から問い合わせる"
+      ],
+      "url": "https://valorholdings.co.jp/wp-content/uploads/2026/12/news20261214hd.pdf"
+    }
+  ],
+  "cause": {
+    "text": "システム管理を委託している会社の環境が不正アクセスを受け、バローホールディングスのクラウド環境へアクセスするための管理者情報が盗まれました。この情報が悪用され、2026年12月8日に不正アクセスが発生しました。",
+    "status": "stated",
+    "source": "https://valorholdings.co.jp/wp-content/uploads/2026/12/news20261214hd.pdf"
+  },
+  "worries": [
+    {
+      "q": "年金事務所や銀行を名乗る電話が来たらどうすればいい？",
+      "a": "人事・給与担当、年金事務所、金融機関などを装った連絡には十分注意し、個人情報や口座情報を一切答えないでください。真偽を確認したい場合は、会社が示した窓口へ自分から問い合わせてください。",
+      "source": "https://valorholdings.co.jp/wp-content/uploads/2026/12/news20261214hd.pdf",
+      "action": "不審な連絡があった際は、相手の情報を答える前に一度電話を切り、公式の窓口へ確認してください。"
+    },
+    {
+      "q": "家族の個人情報も漏れたようですが、家族に詐欺の電話が来る？",
+      "a": "漏えいした情報には家族の氏名や生年月日が含まれる区分があります。家族を装った詐欺や、漏れた情報を悪用した不審な連絡が来る可能性があるため、家族にも注意を呼びかけてください。",
+      "source": "https://valorholdings.co.jp/wp-content/uploads/2026/12/news20261214hd.pdf",
+      "action": "家族にも今回の件を共有し、身に覚えのない連絡には情報を教えないよう伝えてください。"
+    },
+    {
+      "q": "もし情報を教えてしまったらどうすればいいですか？",
+      "a": "フィッシングや詐欺の被害に遭った場合は、金融機関やクレジットカード会社などのサービス提供会社に相談してください。また、最寄りの警察署やサイバー事案の相談窓口へ通報・相談してください。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "被害に遭った可能性がある場合は、速やかにサービス提供会社と警察へ相談してください。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "不審な連絡が来たとき、どう対応すべき？",
+      "situation": "年金事務所や金融機関を名乗る連絡",
+      "recommend": "情報を答えず、公式窓口へ確認する",
+      "reason": "現時点で不正利用は確認されていませんが、漏えいした情報を悪用した詐欺の恐れがあります。電話やSMSで情報を聞かれても答えず、会社が公表している窓口へ自分から問い合わせるのが安全です。",
+      "source": "https://valorholdings.co.jp/wp-content/uploads/2026/12/news20261214hd.pdf"
+    }
+  ],
+  "depthHeadings": {
+    "cause": "委託先から管理者情報が盗まれた経緯",
+    "steps": "対象者か確認し、不審な連絡を避ける",
+    "desk": "バローホールディングスのお問い合わせ窓口",
+    "worries": "不審な電話や家族への連絡が心配なとき",
+    "guide": "年金や銀行を名乗る連絡への対応"
+  },
+  "depthAt": "2026-12-15T06:58:33+00:00"
 }
