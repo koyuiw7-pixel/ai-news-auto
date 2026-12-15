@@ -71,9 +71,9 @@
     }
   ],
   "todayActions": [
-    "コーセーを装った不審なメールやSMSは、URLを開かず添付ファイルも開かない",
-    "アカウントの確認は、コスメデコルテ公式オンラインブティックに直接アクセスして行う",
-    "不安なときは、PBCサービス個人情報相談窓口（0120-526-776、平日9時〜17時）に電話する"
+    "不審なメールやSMSのURLにアクセスせず、添付ファイルを開かないようにする。",
+    "アカウントの確認や登録情報の変更はコスメデコルテ公式オンラインブティックに直接アクセスして行う。",
+    "不安なときは専用の相談窓口に電話で問い合わせる。"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -140,5 +140,129 @@
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/kose-decorte-pbc-data-leak-figure-10fdd0d8.jpg"
   },
-  "discoverCandidate": true
+  "discoverCandidate": true,
+  "sectionTitles": {
+    "body": {
+      "漏えいを確認した情報と件数": "漏えいした個人情報と対象者数"
+    }
+  },
+  "sectionsPolishedAt": "2026-12-15T23:54:31+00:00",
+  "insight": [
+    {
+      "text": "コスメデコルテのオンラインカウンセリングサービスから、氏名や住所、生年月日などの登録情報5,727件に加え、肌解析画像3,644件（対象者2,958名）などが漏れました。",
+      "source": "https://koseholdings.co.jp/ja/kose/news/10379/"
+    },
+    {
+      "text": "第三者が漏れたメールアドレスを用いてパスワード再設定画面で手続きをしたため、一部の客に本人の操作によらない再設定の案内メールが届きました。",
+      "source": "https://koseholdings.co.jp/ja/kose/news/10379/"
+    },
+    {
+      "text": "メール内のリンク先は正規のパスワード変更ページであり、このページで変更してもパスワードが第三者に取られたり漏れたりすることはないとコーセーは説明しています。",
+      "source": "https://koseholdings.co.jp/ja/kose/news/10379/"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "コスメデコルテ PBCサービス個人情報相談窓口",
+      "url": "https://koseholdings.co.jp/ja/kose/news/10379/",
+      "source": "https://koseholdings.co.jp/ja/kose/news/10379/",
+      "phone": "0120-526-776",
+      "hours": "平日 9時～17時"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "不審なメールやSMSのURLにアクセスせず、添付ファイルを開かないようにする。",
+      "source": "https://koseholdings.co.jp/ja/kose/news/10379/",
+      "steps": [
+        "不審なメールやSMSのURLは開かない",
+        "添付ファイルは開かない",
+        "誘導先で個人情報やパスワード等を入力しない"
+      ],
+      "url": "https://koseholdings.co.jp/ja/kose/news/10379/"
+    },
+    {
+      "action": "アカウントの確認や登録情報の変更はコスメデコルテ公式オンラインブティックに直接アクセスして行う。",
+      "source": "https://koseholdings.co.jp/ja/kose/news/10379/",
+      "steps": [
+        "コスメデコルテ公式オンラインブティックに直接アクセスする",
+        "アカウントの確認や登録情報の変更を行う"
+      ],
+      "url": "https://koseholdings.co.jp/ja/kose/news/10379/"
+    },
+    {
+      "action": "不安なときは専用の相談窓口に電話で問い合わせる。",
+      "source": "https://koseholdings.co.jp/ja/kose/news/10379/",
+      "steps": [
+        "手元に電話を用意する",
+        "コスメデコルテ PBCサービス個人情報相談窓口に電話をかける"
+      ],
+      "url": "https://koseholdings.co.jp/ja/kose/news/10379/"
+    }
+  ],
+  "cause": {
+    "text": "システムに対する外部からの不正アクセスにより認証制御の不備が生じ、個人情報の漏えいが判明しました。詳細な経緯や影響範囲については、外部専門機関に調査を依頼する予定と発表されています。",
+    "status": "stated",
+    "source": "https://koseholdings.co.jp/ja/kose/news/10379/"
+  },
+  "worries": [
+    {
+      "q": "パスワードやクレジットカード情報も漏れてしまったの？",
+      "a": "パスワードおよびクレジットカード情報は、今回の不正アクセスでは漏えいしていないとコーセーは説明しています。",
+      "source": "https://koseholdings.co.jp/ja/kose/news/10379/",
+      "action": "パスワードの再設定案内メールが届いた場合は、正規の変更ページであることを確認した上で不安なら窓口に相談しましょう。"
+    },
+    {
+      "q": "自分が対象かどうかはどのようにすれば分かりますか？",
+      "a": "今回の個人情報漏えいの対象となった方には、コーセーから個別にお詫びと、漏えいした情報や問い合わせ先などが案内されます。",
+      "source": "https://koseholdings.co.jp/ja/kose/news/10379/",
+      "action": "コーセーからの個別の連絡を待ち、不安な場合は専用の相談窓口に問い合わせましょう。"
+    },
+    {
+      "q": "身に覚えのないパスワード再設定メールが届いたときは？",
+      "a": "第三者がパスワード再設定画面で手続きをしたため送信されたもので、メール内のリンク先は正規のパスワード変更ページです。このページでの変更でパスワードが漏れることはありません。",
+      "source": "https://koseholdings.co.jp/ja/kose/news/10379/",
+      "action": "不審に思った場合や不安なときは、公式の窓口に電話で相談しましょう。"
+    },
+    {
+      "q": "名前や連絡先を知っている連絡でも疑うべきですか？",
+      "a": "相手がお客様のお名前や連絡先等を知っていても、正規の連絡とは限らないと注意喚起されています。",
+      "source": "https://koseholdings.co.jp/ja/kose/news/10379/",
+      "action": "不審な連絡が来たらURLを開かず、公式オンラインブティックに直接アクセスして確かめましょう。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "身に覚えのない再設定メールが来たらどうする？",
+      "situation": "身に覚えのないパスワード再設定案内メールが届いた",
+      "recommend": "窓口に相談する",
+      "reason": "メール内のリンク先は正規のパスワード変更ページであり、そこで変更してもパスワードが漏れることはないと説明されていますが、不安な場合は専用の相談窓口に相談しましょう。",
+      "source": "https://koseholdings.co.jp/ja/kose/news/10379/"
+    },
+    {
+      "question": "不審な連絡が届いたときはどう確認する？",
+      "situation": "サービスを使った覚えがあり不審な連絡が来た",
+      "recommend": "公式サイトから確かめる",
+      "reason": "名前や連絡先を知っていても正規の連絡とは限らないため、届いたメールやSMSのリンクは開かず、公式オンラインブティックに直接アクセスして確認しましょう。",
+      "source": "https://koseholdings.co.jp/ja/kose/news/10379/"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "肌解析画像や登録情報の漏えいと再設定メールの真相",
+    "cause": "外部からの不正アクセスによる認証制御の不備",
+    "steps": "不審な連絡を避けて公式オンラインブティックで確認する",
+    "desk": "コスメデコルテの専用相談窓口",
+    "worries": "パスワードや自分自身が対象かどうかの不安",
+    "guide": "身に覚えのない再設定メールや不審な連絡への対応"
+  },
+  "depthAt": "2026-12-15T23:54:42+00:00",
+  "coverImage": "https://ai-tech-express.jp/img/kose-decorte-pbc-data-leak-cover-1f607c84.jpg",
+  "coverCredit": {
+    "kind": "ai",
+    "model": "flux-2-klein-4b",
+    "prompt": "A close‑up of a person's hands holding a smartphone, the screen displaying a blurred, color‑coded skin map being captured for a beauty analysis.",
+    "provider": "Cloudflare Workers AI",
+    "relevant": true,
+    "at": "2026-12-15T23:56:42+00:00"
+  }
 }
