@@ -8650,6 +8650,14 @@
       "tries": 1,
       "url": "http://www.mlit.go.jp/report/press/jidosha10_hh_000365.html"
     },
+    "b1e7143fae1775d4": {
+      "first": "2026-12-15T07:44:21.608717+00:00",
+      "next": "2026-12-15T10:44:21.608717+00:00",
+      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "title": "楽天銀行、預金口座数が1,900万口座を突破",
+      "tries": 1,
+      "url": "https://corp.rakuten.co.jp/news/press/2026/1215_02.html"
+    },
     "b23290a9d59a980c": {
       "first": "2026-12-14T15:24:49.482500+00:00",
       "next": "2026-12-14T18:24:49.482500+00:00",
@@ -12651,14 +12659,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://cloud.google.com/blog/topics/startups/prescribing-innovation-lessons-from-myralis-ai-journey-with-cortex-framework/"
-    },
-    "09dada146b21b7e5": {
-      "at": "2026-12-01T07:34:12.446180+00:00",
-      "costUsd": 0.0092,
-      "model": "gemini-3.5-flash-lite",
-      "reason": "quality: 記事の基準に足りない（自動で手直ししても残った）: 5.読者がすること（何を・どこで・期限）（することは書いてあるが、どこで（窓口・ページ）・いつまでが無い）",
-      "skipped": true,
-      "url": "https://global.nissannews.com/ja-JP/releases/261201-01-j"
     },
     "09e37263977adec8": {
       "at": "2026-12-04T18:28:38.197306+00:00",
@@ -31553,56 +31553,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-11T10:01:57.513320+00:00",
-      "attempt": 0,
-      "id": "94f2e67dee8e2e9b",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 74.6,
-        "avg_sentence": 28.5,
-        "long_share": 0.0,
-        "max_paragraph": 128,
-        "paragraphs": 13,
-        "sentences": 34
-      },
-      "score": 93,
-      "source": "chusho",
-      "title": "第7回アトツギ甲子園 地方大会出場者決定！"
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T10:09:10.082302+00:00",
-      "attempt": 1,
-      "id": "9cc0e1417cdb9ffa",
-      "kind": "ai",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "リード・見出し「管理コストを削減しました」→ 元記事に管理コストが削減されたという記述も数値もなく、結果は「管理チームを待たずに反映されるようになった」にとどまるため、削減効果は元記事に無い主張である",
-        "「管理画面の日次スナップショットによる監視」節の「公式ヘルプの手順を確認してください（CyberAgent Developers Blogの案内）」→ 元記事に公式ヘルプの手順は無く、ブログ記事への誘導文が手順の案内のように誤って付けられている",
-        "「社内から900名以上が参加」→ 元記事は「社内勉強会としておそらく過去最多の900名以上が参加」とあり、概ね一致するが社内参加者の内訳は元記事で明示されていない（軽微）",
-        "「ベンダーと連携した勉強会」節→ 『OpenAIやAnthropicの協力を得て』は元記事と一致する（問題なし）",
-        "「仕事・お金にどう活かせる？」→ 管理部門の手作業を減らせるという助言は一般的な範囲だが、『管理コスト削減』の前提が元記事で裏付けられていない",
-        "「## サイソクの見方」→ 『今後は間接業務へのAIエージェントの導入が進むとみられ』は元記事の計画に沿う見通しで、解釈として許容範囲"
-      ],
-      "readability": {
-        "avg_paragraph": 110.5,
-        "avg_sentence": 63.1,
-        "long_share": 0.619,
-        "max_paragraph": 193,
-        "paragraphs": 12,
-        "sentences": 21
-      },
-      "score": 55,
-      "source": "cyberagent-developers",
-      "title": "「配って終わり」にしない。データで回すサイバーエージェントの全社AI運用",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 63.1字・60字超の文が 62% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-11T10:09:33.477969+00:00",
       "attempt": 1,
       "id": "9cc0e1417cdb9ffa",
@@ -39038,6 +38988,55 @@
       "warnings": [
         "本文が見出しで始まっている（最初の段落は見出しなしで、だれに関係するか・関係しない人はどうかを書く）",
         "読みやすさ: 文が長い（1文の平均 91.6字・60字超の文が 91% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T07:44:03.261296+00:00",
+      "attempt": 1,
+      "id": "b1e7143fae1775d4",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 140.6,
+        "avg_sentence": 59.2,
+        "long_share": 0.526,
+        "max_paragraph": 305,
+        "paragraphs": 8,
+        "sentences": 19
+      },
+      "score": 100,
+      "source": "rakuten",
+      "title": "楽天銀行、預金口座数が1,900万口座を突破",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（ATM）",
+        "読みやすさ: 文が長い（1文の平均 59.2字・60字超の文が 53% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 140.6字・最長 305字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T07:44:21.601541+00:00",
+      "attempt": 0,
+      "id": "b1e7143fae1775d4",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 75.9,
+        "avg_sentence": 42.9,
+        "long_share": 0.261,
+        "max_paragraph": 125,
+        "paragraphs": 13,
+        "sentences": 23
+      },
+      "score": 100,
+      "source": "rakuten",
+      "title": "楽天銀行、預金口座数が1,900万口座を突破",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（ATM）",
+        "読みやすさ: 文が長い（1文の平均 42.9字・60字超の文が 26% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
