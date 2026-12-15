@@ -355,6 +355,7 @@
     "079e3ebb57a63b82c25a3471dc7a19873cbb8407": 2,
     "07a372b93eeb397c9a706c5edd1e432eaa203812": 2,
     "07ad2e9a6734927c04b867aff6cde12c241f70c0": 2,
+    "07b0e46533707dbc9f2f47a42ae4cdbbe003b3b2": 1,
     "07c02573132dbe5dc01eaa285bc8ec0362a53bd8": 2,
     "07c7cdbcc3c596bf21b7a55befb24d1f8d484de9": 2,
     "07cc6e92008434fd23c0fc83d1474651fd42cee0": 2,
@@ -732,6 +733,7 @@
     "12e8d22ff24616e4234ae890e6ff85aa5161d80f": 2,
     "12eeb93f4b21767caafb60038be84e1d3dab022f": 2,
     "12f7a0e33d457b8b4edfe70b801e84e021c9ea0a": 2,
+    "12f7e877825defaaa41ee064fb2748c178c0ed6d": 1,
     "12fadd287759b3cbfe89d4300c3bf36f39c55826": 2,
     "12fbc49d7478811f6848e157611d50cebf8513e1": 2,
     "12ffc939bd1ce21f9eb66b64287c52e16aa6df03": 2,
@@ -8565,14 +8567,6 @@
       "title": "周波数再編アクションプラン（令和8年度版）の公表",
       "tries": 1,
       "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000607.html"
-    },
-    "453280ca50b3df43": {
-      "first": "2026-12-15T02:30:51.307169+00:00",
-      "next": "2026-12-15T05:30:51.307169+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
-      "title": "決算に関する情報（年金特別会計）",
-      "tries": 1,
-      "url": "https://www.mhlw.go.jp/wp/yosan/kaiji/nenkin01.html"
     },
     "55e88072027e7074": {
       "first": "2026-12-14T06:44:44.364752+00:00",
@@ -17156,6 +17150,18 @@
       "skipped": true,
       "url": "https://www.caa.go.jp/notice/entry/048385/"
     },
+    "453280ca50b3df43": {
+      "at": "2026-12-15T05:41:11.973963+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "neutral",
+      "mix": "money",
+      "model": "gemini-3.5-flash",
+      "score": 100,
+      "section": "investment",
+      "slug": "mhlw-pension-special-account-settlement",
+      "url": "https://www.mhlw.go.jp/wp/yosan/kaiji/nenkin01.html"
+    },
     "454fadeea8389a94": {
       "at": "2026-12-07T01:11:34.648082+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（委員会）",
@@ -21795,12 +21801,6 @@
       "reason": "quality: タイトル・本文の「悪質商法被害が1.9万件」「悪質商法に関する相談件数」→元記事の約1万9,000件は29歳以下の若者から寄せられた相談全体で、悪質商法の被害件数とはしていません。; リードの「1万9,000件を超え」「1月1日から3月31日まで」→元記事は「約19,000件」とし、キャンペーン期間も1月～3月までで、超過や開始・終了日の具体的な日付は示していません。; 本文の「",
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120206"
-    },
-    "862e7b1f52e1c495f51739e20cff91faefc605f4": {
-      "at": "2026-12-01T05:33:51.455712+00:00",
-      "reason": "trend: 公式の発表で記事にした（miyama-ryoki-album-bbq-2026）",
-      "skipped": true,
-      "url": "https://news.yahoo.co.jp/articles/c506f78cc1c37791a0555079e1966f8e7f57d23c"
     },
     "8652d9a92dfb0002": {
       "at": "2026-12-11T16:10:31.933597+00:00",
@@ -30298,20 +30298,6 @@
       "skipped": true,
       "url": "https://www.cyberagent.co.jp/news/detail/id=34071"
     },
-    "f3ca918e59365c83": {
-      "at": "2026-12-01T05:33:51.455460+00:00",
-      "costUsd": 0.0155,
-      "intent": "neutral",
-      "kind": "trend",
-      "mix": "",
-      "model": "gemini-3.5-flash-lite",
-      "score": 98,
-      "section": "entertainment",
-      "slug": "miyama-ryoki-album-bbq-2026",
-      "trendKeyword": "三山凌輝",
-      "trendLane": true,
-      "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/817a2fe148f85af3434e7fca307fd605fcfdeb89654fe87392bd056947dfa7eb"
-    },
     "f3d84356f8ac2a24": {
       "at": "2026-12-03T17:26:03.482838+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -31542,59 +31528,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-11T09:04:06.088440+00:00",
-      "attempt": 1,
-      "id": "941a85997698b99e",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "リード『都民が利用にあたって個別に行う手続きは不要です』→ 元記事に利用者の手続きの有無は書かれていない。供給の条件を創作している。",
-        "本文『都民や都内事業者がこの電気を利用するにあたって、個別で申し込みや契約切り替えなどの手続きを行う必要はありません』→ 元記事に無い手続きの有無の断定。",
-        "よくある質問『手続きは不要です。…利用者が個別に書類を提出したり契約を変更したりする必要はありません』→ 元記事・確認済みの文脈に無い条件の創作。",
-        "かんたん版『都民のみなさんがこの電気を利用するために特別な手続きをする必要はありません』→ 同じ創作的断定の繰り返し。",
-        "『都電荒川線の全線運行』『都電荒川線もこの電気で100%走る』→ 元記事は『東京さくらトラム（都電荒川線）を100％東京産水力発電の電気で運行』としており、全線の語は補足だが概ね一致。",
-        "表の判定欄『次点』『採用なし』→ 元記事に順位の記載はなく、解釈として付けた表現。"
-      ],
-      "readability": {
-        "avg_paragraph": 81.7,
-        "avg_sentence": 54.4,
-        "long_share": 0.444,
-        "max_paragraph": 133,
-        "paragraphs": 12,
-        "sentences": 18
-      },
-      "score": 55,
-      "source": "tokyo-metro",
-      "title": "交通局の水力発電所で発電した電気の売却先を決定しました",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 54.4字・60字超の文が 44% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T09:04:33.250718+00:00",
-      "attempt": 1,
-      "id": "941a85997698b99e",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 73.9,
-        "avg_sentence": 52.2,
-        "long_share": 0.471,
-        "max_paragraph": 133,
-        "paragraphs": 12,
-        "sentences": 17
-      },
-      "score": 92,
-      "source": "tokyo-metro",
-      "title": "交通局の水力発電所で発電した電気の売却先を決定しました",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 52.2字・60字超の文が 47% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T09:04:57.811640+00:00",
@@ -39064,6 +38997,53 @@
       "title": "東京水道～企業の森（ネーミングライツ）協定締結先が決定しました！",
       "warnings": [
         "読みやすさ: 文が長い（1文の平均 57.7字・60字超の文が 33% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T05:40:59.216932+00:00",
+      "attempt": 1,
+      "id": "453280ca50b3df43",
+      "kind": "broad",
+      "model": "gemini-3.5-flash",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 86.9,
+        "avg_sentence": 43.4,
+        "long_share": 0.219,
+        "max_paragraph": 154,
+        "paragraphs": 16,
+        "sentences": 32
+      },
+      "score": 100,
+      "source": "mhlw",
+      "title": "決算に関する情報（年金特別会計）",
+      "warnings": [
+        "かんたん版に決まった型の見出し（「自分に関係ある？」）。中身の言葉にするか見出しを消す",
+        "読みやすさ: 文が長い（1文の平均 43.4字・60字超の文が 22% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T05:41:11.880596+00:00",
+      "attempt": 0,
+      "id": "453280ca50b3df43",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 67.1,
+        "avg_sentence": 33.6,
+        "long_share": 0.062,
+        "max_paragraph": 114,
+        "paragraphs": 16,
+        "sentences": 32
+      },
+      "score": 100,
+      "source": "mhlw",
+      "title": "決算に関する情報（年金特別会計）",
+      "warnings": [
+        "かんたん版に決まった型の見出し（「自分に関係ある？」）。中身の言葉にするか見出しを消す"
       ]
     }
   ],
