@@ -18964,14 +18964,6 @@
       "slug": "maple-french-recall-maebashi-egg",
       "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036224"
     },
-    "5d201a890fa335c4": {
-      "at": "2026-12-01T08:11:33.580351+00:00",
-      "costUsd": 0.0118,
-      "model": "gemini-3.5-flash",
-      "reason": "quality: タイトルの「深刻な脆弱性」→ 元記事は脆弱性の深刻度を評価しておらず、深刻度の断定は裏付けがありません。; かんたん版の「削除することで攻撃を防げます」→ 元記事が示す効果は攻撃の影響を軽減することであり、攻撃を防げると断定するのは過大です。; 本文末の「サイトの改ざんやサーバー内情報の流出につながる」→ 元記事に記載のない被害を具体的に挙げています。; 「『mt-wizard.",
-      "skipped": true,
-      "url": "https://www.jpcert.or.jp/at/2026/at260036.html"
-    },
     "5d2a2dd9fa3bb929": {
       "at": "2026-12-12T03:49:56.342296+00:00",
       "costUsd": 0.0158,
@@ -24807,14 +24799,6 @@
       "skipped": true,
       "url": "https://www.mhlw.go.jp/toukei/list/sanren/r7-sanren-chosa.html"
     },
-    "ae27988a23f21c4c": {
-      "at": "2026-12-01T08:09:14.230999+00:00",
-      "kind": "update",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 100,
-      "updated": "bat-gut-microbiota-hiroshima-univ",
-      "url": "https://www.hiroshima-u.ac.jp/index.php/news/101643"
-    },
     "ae2ff38e4d83494b": {
       "at": "2026-12-14T01:24:27.107034+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（会議）",
@@ -30154,6 +30138,12 @@
       "reason": "quality: 元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「## 修理時間は16〜28%」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える",
       "skipped": true,
       "url": "https://cloud.google.com/blog/ja/topics/ai-infrastructure/how-google-cloud-uses-ai-to-diagnose-and-repair-hardware-faster/"
+    },
+    "f1e254a1a1d543d3": {
+      "at": "2026-12-15T08:15:54.191897+00:00",
+      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
+      "skipped": true,
+      "url": "https://www.fsa.go.jp/news/r8/sonota/20261215/20261215.html"
     },
     "f1e41f2d5f587181": {
       "at": "2026-12-11T08:25:40.222964+00:00",
