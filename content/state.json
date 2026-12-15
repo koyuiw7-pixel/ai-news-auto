@@ -8582,14 +8582,6 @@
       "tries": 1,
       "url": "https://www.nli-research.co.jp/topics_detail1/id=87612?site=nli"
     },
-    "628c6aa9599ae4d8": {
-      "first": "2026-12-15T07:12:14.970649+00:00",
-      "next": "2026-12-15T10:12:14.970649+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
-      "title": "二酸化炭素排出抑制対策事業費等補助金 （プラスチック資源・金属資源等のバリューチェーン脱炭素化のための高度化設備導入等促進事業）の令和８年度４次公募について",
-      "tries": 1,
-      "url": "https://www.env.go.jp/press/press_05917.html"
-    },
     "78e7911d2eac18c7": {
       "first": "2026-12-14T15:18:25.183233+00:00",
       "next": "2026-12-14T18:18:25.183233+00:00",
@@ -19373,6 +19365,13 @@
       "skipped": true,
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/holiday-trends-tips-prompts-2026/"
     },
+    "628c6aa9599ae4d8": {
+      "at": "2026-12-15T10:15:37.179735+00:00",
+      "model": "gemini-3.6-flash",
+      "reason": "quality: 元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「リサイクル設備導入に総額6,000万円」、「適用されると補助額は最大3,000万円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える",
+      "skipped": true,
+      "url": "https://www.env.go.jp/press/press_05917.html"
+    },
     "629fc5b38b24b763": {
       "at": "2026-12-10T05:44:16.307528+00:00",
       "costUsd": 0.0181,
@@ -19469,12 +19468,6 @@
       "reason": "prefilter: 価値の薄いお知らせ（委員会）",
       "skipped": true,
       "url": "http://www.mlit.go.jp/report/press/mizukokudo03_hh_001375.html"
-    },
-    "63c1a6bc34181006": {
-      "at": "2026-12-01T10:10:01.378378+00:00",
-      "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
-      "skipped": true,
-      "url": "https://blogs.nvidia.com/blog/open-model-risk-management-framework/"
     },
     "63c34682e95eb4ae": {
       "at": "2026-12-15T06:44:16.058609+00:00",
@@ -24034,14 +24027,6 @@
       "section": "ai",
       "slug": "gemini-api-key-security-guide",
       "url": "https://cloud.google.com/blog/ja/topics/developers-practitioners/how-to-fix-your-teams-api-keys/"
-    },
-    "a27e00195e339e9c": {
-      "at": "2026-12-01T10:04:59.331205+00:00",
-      "costUsd": 0.012,
-      "model": "gemini-3.5-flash-lite",
-      "reason": "quality: 記事の基準に足りない（自動で手直ししても残った）: 5.読者がすること（何を・どこで・期限）（することは書いてあるが、どこで（窓口・ページ）・いつまでが無い）",
-      "skipped": true,
-      "url": "https://www.tsr-net.co.jp/data/detail/1203549_1527.html"
     },
     "a280588b6b42dd03": {
       "at": "2026-12-10T04:58:21.457435+00:00",
@@ -31514,31 +31499,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T10:55:51.412368+00:00",
-      "attempt": 0,
-      "id": "71a6f7ef0acffc70",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 78.2,
-        "avg_sentence": 36.1,
-        "long_share": 0.0,
-        "max_paragraph": 105,
-        "paragraphs": 12,
-        "sentences": 26
-      },
-      "score": 80,
-      "source": "soumu",
-      "title": "太陽光発電設備等の導入に関する調査 ＜勧告に対する改善措置状況（2回目のフォローアップ）＞",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "初めて出たところで言い換えていない略語（FIT・FIP）",
-        "リードの1文目が「〇〇を発表しました」で終わり、何が新しいか（中身・数字）を言っていない。1文目で新しい事実を言い切る"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T10:56:59.091284+00:00",
@@ -39015,6 +38975,31 @@
       "warnings": [
         "初めて出たところで言い換えていない略語（CPI・RBI・WPI）",
         "読みやすさ: 文が長い（1文の平均 55.5字・60字超の文が 43% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-15T10:14:49.411518+00:00",
+      "attempt": 1,
+      "id": "628c6aa9599ae4d8",
+      "kind": "broad",
+      "model": "gemini-3.6-flash",
+      "problems": [
+        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「リサイクル設備導入に総額6,000万円」、「適用されると補助額は最大3,000万円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
+      ],
+      "readability": {
+        "avg_paragraph": 69.8,
+        "avg_sentence": 46.6,
+        "long_share": 0.222,
+        "max_paragraph": 148,
+        "paragraphs": 12,
+        "sentences": 18
+      },
+      "score": null,
+      "source": "env-press",
+      "title": "二酸化炭素排出抑制対策事業費等補助金 （プラスチック資源・金属資源等のバリューチェーン脱炭素化のための高度化設備導入等促進事業）の令和８年度４次公募について",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 46.6字・60字超の文が 22% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
