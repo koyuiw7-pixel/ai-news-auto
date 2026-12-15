@@ -68,9 +68,8 @@
     }
   ],
   "todayActions": [
-    "同社の公式ページ（wantedlyinc.com/notice/1.html）で、続報の有無を確かめる",
-    "Wantedlyと同じパスワードを使っている他のサービスがないか、洗い出す",
-    "停止中に必要な採用・応募の連絡は、メールなどWantedly以外の手段に切り替える"
+    "ウォンテッドリーの公式ページにアクセスし、続報やサービス再開の案内を確認する。",
+    "Wantedlyでの応募や面談の連絡に備え、別の連絡手段を確保しておく。"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -137,5 +136,77 @@
     "relevant": true,
     "at": "2026-12-15T03:04:52+00:00",
     "reused": true
-  }
+  },
+  "insight": [
+    {
+      "text": "ウォンテッドリーの停止対象は「Wantedly」をはじめ、「Engagement Suite」や「Mendy」など全5つのサービスに及びます。",
+      "source": "https://wantedlyinc.com/notice/1.html"
+    },
+    {
+      "text": "不正アクセスの確認から約3時間半後の2026年12月13日14時8分に被害拡大を防ぐため全サービスが止められました。",
+      "source": "https://wantedlyinc.com/notice/1.html"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "ウォンテッドリーの公式ページにアクセスし、続報やサービス再開の案内を確認する。",
+      "source": "https://wantedlyinc.com/notice/1.html",
+      "steps": [
+        "公式ページ（https://wantedlyinc.com/notice/1.html）を開く",
+        "最新の発表内容を確認する"
+      ],
+      "url": "https://wantedlyinc.com/notice/1.html"
+    },
+    {
+      "action": "Wantedlyでの応募や面談の連絡に備え、別の連絡手段を確保しておく。",
+      "source": "https://wantedlyinc.com/notice/1.html",
+      "steps": [
+        "相手と別の連絡方法を確認する"
+      ]
+    }
+  ],
+  "cause": {
+    "text": "第三者による不正アクセスが確認されたため、被害の拡大を防ぐ目的で全サービスが一時停止されました。現在は対象の範囲や原因を調査中と説明されています。",
+    "status": "stated",
+    "source": "https://wantedlyinc.com/notice/1.html"
+  },
+  "worries": [
+    {
+      "q": "サービスが停止している間、パスワードの変更は必要ですか？",
+      "a": "現時点でパスワードの変更などの具体的な指示は出ていません。ただし、他のサービスと同じパスワードを使い回している場合は、変更する選択肢があります。",
+      "source": "https://wantedlyinc.com/notice/1.html",
+      "action": "同じパスワードを使っている他のサービスがある場合は、続報を待つ間に変更しておきましょう。"
+    },
+    {
+      "q": "停止中の企業の契約や請求はどうなりますか？",
+      "a": "サービス停止中のご契約やご請求のお取り扱いについては、安全の確認や調査結果を踏まえてあらためて案内される予定です。",
+      "source": "https://wantedlyinc.com/notice/1.html",
+      "action": "会社の案内が出るまで待ち、案内を受けてから社内で判断するようにしましょう。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "同じパスワードを他のサービスでも使っている",
+      "situation": "他サイトとパスワードを共通にしている",
+      "recommend": "変更を検討する",
+      "reason": "ウォンテッドリーからの具体的な指示は出ていませんが、警察庁の一般情報では、同じパスワードを複数のサービスで使い回していると全てのサービスが乗っ取られる恐れがあるため変更が推奨されています。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "general": true
+    },
+    {
+      "question": "Wantedlyで連絡を取り合っている",
+      "situation": "応募や面談のやり取りをしている",
+      "recommend": "別の連絡手段を確認する",
+      "reason": "サービスが停止しておりWantedlyを通じた連絡ができないため、相手と別の方法で連絡が取れるかあらかじめ確認しておくと安心です。",
+      "source": "https://wantedlyinc.com/notice/1.html"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "停止中のサービスと不正アクセス発覚の経緯",
+    "cause": "なぜサービスが止まったのか、いま分かっていること",
+    "steps": "利用者がいま確認しておくべきこと",
+    "worries": "個人情報の漏洩やパスワード、契約の不安",
+    "guide": "パスワードの扱いや連絡手段で迷ったとき"
+  },
+  "depthAt": "2026-12-15T03:19:42+00:00"
 }
