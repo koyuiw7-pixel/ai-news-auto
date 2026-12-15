@@ -11959,9 +11959,17 @@
       "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/"
     },
     "002c3af8544cd975": {
-      "at": "2026-12-15T07:27:17.846880+00:00",
-      "reason": "public-interest: 資料が短い 977字",
-      "skipped": true,
+      "at": "2026-12-15T23:38:21.446610+00:00",
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "mmf-chatplus-data-leak-possible",
       "url": "https://www.mitsubishi-motors.com/jp/newsroom/notice/notice20261215/index.html"
     },
     "0038aa0833c93555": {
@@ -21208,12 +21216,6 @@
       "trendLane": true,
       "url": "https://www.mext.go.jp/b_menu/shingi/chousa/shinkou/075/gijiroku/00010.html"
     },
-    "7f790d7fc14b2d9f": {
-      "at": "2026-12-01T23:35:38.663909+00:00",
-      "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
-      "skipped": true,
-      "url": "https://openai.com/chatgpt/pricing/#entry-2026-12-02-cd9ffa"
-    },
     "7f91facfee77ecd1": {
       "at": "2026-12-06T02:38:36.137746+00:00",
       "reason": "dedupe: 見出しが類似（0.65）: 藤浪晋太郎関連ニュース｜dメニューニュース（NTTドコモ）",
@@ -22840,17 +22842,6 @@
       "reason": "prefilter: タイトルが短すぎる（一覧リンク等）",
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120304"
-    },
-    "966e3a3c89974d2a": {
-      "at": "2026-12-01T23:38:14.801265+00:00",
-      "costUsd": 0.044,
-      "intent": "neutral",
-      "mix": "other",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 100,
-      "section": "business",
-      "slug": "japan-store-export-support",
-      "url": "https://www.aboutamazon.jp/news/economic-and-community-contributions/japan-store-5th-anniversary?utm_source=rss"
     },
     "9670c5327bcff901": {
       "at": "2026-12-07T16:31:59.574677+00:00",
@@ -24718,6 +24709,20 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/"
+    },
+    "b1d9ac2db886f704": {
+      "at": "2026-12-15T23:39:13.455071+00:00",
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "kose-decorte-pbc-data-leak",
+      "url": "https://koseholdings.co.jp/ja/kose/news/10379/"
     },
     "b1e7143fae1775d4": {
       "at": "2026-12-15T10:47:09.008503+00:00",
@@ -31036,53 +31041,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T11:15:29.133905+00:00",
-      "attempt": 1,
-      "id": "3e20bb11a8a6dcc8",
-      "kind": "ai",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 89.1,
-        "avg_sentence": 50.1,
-        "long_share": 0.312,
-        "max_paragraph": 118,
-        "paragraphs": 9,
-        "sentences": 16
-      },
-      "score": 92,
-      "source": "pfn-news",
-      "title": "当社システムへの不正アクセスに関するお知らせ（第１報）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（PFN・ISO・IEC）",
-        "読みやすさ: 文が長い（1文の平均 50.1字・60字超の文が 31% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T11:15:48.958157+00:00",
-      "attempt": 0,
-      "id": "3e20bb11a8a6dcc8",
-      "kind": "ai",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 92.0,
-        "avg_sentence": 41.4,
-        "long_share": 0.1,
-        "max_paragraph": 126,
-        "paragraphs": 9,
-        "sentences": 20
-      },
-      "score": 93,
-      "source": "pfn-news",
-      "title": "当社システムへの不正アクセスに関するお知らせ（第１報）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（PFN・ISO・IEC）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-11T15:14:03.319450+00:00",
@@ -38515,6 +38473,54 @@
       "warnings": [
         "読みやすさ: 文が長い（1文の平均 50.0字・60字超の文が 30% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 125.0字・最長 167字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T23:38:16.941626+00:00",
+      "attempt": 1,
+      "id": "002c3af8544cd975",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 88.8,
+        "avg_sentence": 42.1,
+        "long_share": 0.158,
+        "max_paragraph": 182,
+        "paragraphs": 9,
+        "sentences": 19
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "三菱自動車ファイナンス株式会社による個人情報漏えいの可能性に関するお知らせ",
+      "warnings": [
+        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（MMF・SMS）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T23:39:08.928328+00:00",
+      "attempt": 1,
+      "id": "b1d9ac2db886f704",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 61.1,
+        "avg_sentence": 35.7,
+        "long_share": 0.042,
+        "max_paragraph": 216,
+        "paragraphs": 14,
+        "sentences": 24
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "オンラインカウンセリングサービス 「DECORTÉ Personal Beauty Concierge」への不正アクセスによる 個人情報漏えいに関するお詫びとお",
+      "warnings": [
+        "見出しが50字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（DECORT・SMS・PBC）"
       ]
     }
   ],
