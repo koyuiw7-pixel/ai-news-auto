@@ -1034,6 +1034,7 @@
     "1bc91a85f8f8e11417d8064bc7c269a9018d1844": 2,
     "1bd678a03d4da5109a05c37aea2fc63dd84e0e5a": 2,
     "1be6dff8b3618b75b3b105393a27aae347b55576": 2,
+    "1bfa1875dd92384c87b118ff66b0cdb83ac205be": 1,
     "1bfea869693d0d20eb6bb756eb021637cfa39874": 2,
     "1c0a2d579c76fc8bc20b22abbd2467bbe59c1f00": 2,
     "1c11c6917d203ab11f8a21e0506681dc5a22976c": 2,
@@ -3021,7 +3022,7 @@
     "58b9bc36f03dcba2f4e88c5851efd7e011b39b49": 2,
     "58c1a005656a91fec1afae3e4bb8c312f46ae182": 2,
     "58c5c50789b1d0e48e81f041b3dea55743a7db74": 2,
-    "58c9f63a41f21052695ba21dced397d05c68afa7": 1,
+    "58c9f63a41f21052695ba21dced397d05c68afa7": 2,
     "58cd76e06415d1852334e472fb29a77aeeeac003": 2,
     "58f19986234fb825bbd4eca5db64f64afe6d35c8": 2,
     "58fb7d09fdbbcb07833cb67b9d40fcd2eb204c35": 2,
@@ -8564,6 +8565,14 @@
       "tries": 1,
       "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000607.html"
     },
+    "453280ca50b3df43": {
+      "first": "2026-12-15T02:30:51.307169+00:00",
+      "next": "2026-12-15T05:30:51.307169+00:00",
+      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "title": "決算に関する情報（年金特別会計）",
+      "tries": 1,
+      "url": "https://www.mhlw.go.jp/wp/yosan/kaiji/nenkin01.html"
+    },
     "55e88072027e7074": {
       "first": "2026-12-14T06:44:44.364752+00:00",
       "next": "2026-12-14T09:44:44.364752+00:00",
@@ -8681,10 +8690,8 @@
     "5b8b783730afbbfa": "2026-12-11T18:41:03.096303+00:00",
     "828277d104d357dc": "2026-12-11T11:09:03.046163+00:00",
     "97211efa8848cc04": "2026-12-12T18:41:00.248516+00:00",
-    "9ec034af26d6f82b": "2026-12-11T02:20:53.322715+00:00",
     "abcbf2e32e93bc6e": "2026-12-11T16:01:02.933567+00:00",
     "ac9f5b76c048dcdd": "2026-12-11T11:09:03.046163+00:00",
-    "b57211f9bd22c1ca": "2026-12-11T02:20:53.322715+00:00",
     "b801f443ba006c9c": "2026-12-11T03:22:58.174773+00:00",
     "bc89fab492cfb167": "2026-12-11T16:20:55.992487+00:00",
     "d3b0ca5a199faeb0": "2026-12-14T15:40:52.716172+00:00",
@@ -12928,6 +12935,13 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://www.databricks.com/blog/cellcentric-gets-more-teams-building-dashboards-databricks-aibi"
+    },
+    "0df5b1bf7deac351": {
+      "at": "2026-12-15T02:31:27.957578+00:00",
+      "model": "gemini-3.5-flash",
+      "reason": "cap: 今日の30本に達したあとは、軸の記事で中身の門を全部通ったものだけ出す（軸の外・門の足りない記事は出さない）",
+      "skipped": true,
+      "url": "https://www.docomo-fg.com/info/news_release/20261215_001.html"
     },
     "0dfaacba9b39f565": {
       "at": "2026-12-03T05:38:38.860006+00:00",
@@ -24786,6 +24800,13 @@
       "skipped": true,
       "url": "https://nvidianews.nvidia.com/news/nvidia-accelerates-us-leadership-with-infrastructure-across-energy-robotics-healthcare-and-quantum-research"
     },
+    "adc5c48e9cc05bad": {
+      "at": "2026-12-15T02:29:46.874975+00:00",
+      "model": "claude:sonnet",
+      "reason": "資料は転送案内ページで、本文に中身がありません。題名からは、ランサムウェアグループに関わる人物の身柄拘束という事件の報道が主題とみられ、サイソクの対象外です。読者が取れる行動や制度・手続きの情報も、この資料からは確認できません。",
+      "skipped": true,
+      "url": "http://www.npa.go.jp/newlyarrived/2026/20261209001.html"
+    },
     "adc6e8a71f48544f": {
       "at": "2026-12-03T17:05:16.893682+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -30193,12 +30214,6 @@
       "skipped": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/ef27a7c87d2b5723906d8b0a4028464e2cd7822092f75484c73de41645978803"
     },
-    "f0ffd93f2e181c27": {
-      "at": "2026-12-01T02:19:58.518137+00:00",
-      "reason": "followup: 新しい事実なし（avian-influenza-consumer-safety-2026）",
-      "skipped": true,
-      "url": "https://www.caa.go.jp/notice/entry/048354/"
-    },
     "f16bbb3e28e32250": {
       "at": "2026-12-01T03:13:38.791928+00:00",
       "reason": "dedupe: 同じ出典URL",
@@ -30517,6 +30532,12 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://elevenlabs.io/blog/eurobank"
+    },
+    "f62ef34bf8a3101a": {
+      "at": "2026-12-15T02:29:32.342984+00:00",
+      "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://openai.com/chatgpt/pricing/#entry-2026-12-15-33c6cd"
     },
     "f63f4939ea9c5b46": {
       "at": "2026-12-10T17:31:54.408703+00:00",
@@ -31621,109 +31642,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T08:05:50.821475+00:00",
-      "attempt": 0,
-      "id": "c04d16d02ec3657b",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「急ぎの用件がある場合は、通常の事務所番号ではなく専用のダイヤル窓口を利用します」→ 元記事に急ぎの用件の区別や「通常の事務所番号」の扱いについての記載がなく、根拠のない案内になっている。; 「国民年金の加入や保険料に関するお問い合わせは…ねんきん加入者ダイヤル"
-      ],
-      "readability": {
-        "avg_paragraph": 99.0,
-        "avg_sentence": 61.9,
-        "long_share": 0.625,
-        "max_paragraph": 165,
-        "paragraphs": 5,
-        "sentences": 8
-      },
-      "score": 92,
-      "source": "nenkin",
-      "title": "市川年金事務所（千葉県市川市）における電話不具合について",
-      "warnings": [
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 61.9字・60字超の文が 62% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T08:06:53.589774+00:00",
-      "attempt": 1,
-      "id": "52b2a6ebc4c6b41e",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「今回の更新は12月11日付のデータで、前回の公開は2026年7月7日でした」→ 元記事は2026年7月7日を「公開」日としか示しておらず、前回の更新日や更新履歴は確認できないため、「前回の公開」とするのは根拠の無い断定である。",
-        "「ダッシュボードの使いやすさを改善するため」→ 元記事の目的は「改善・向上」であり、使いやすさに限定した表現は言い換えとして不正確である。",
-        "「医療保険情報取得API（開発者がアプリから呼び出す仕組み）」→ 元記事には説明が無く、一般的な補足として読めるが出典の無い解説である。"
-      ],
-      "readability": {
-        "avg_paragraph": 126.8,
-        "avg_sentence": 56.3,
-        "long_share": 0.407,
-        "max_paragraph": 244,
-        "paragraphs": 12,
-        "sentences": 27
-      },
-      "score": 84,
-      "source": "digital-agency",
-      "title": "医療DXに関するダッシュボードを更新しました",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（CSV・PMH・ATM）",
-        "読みやすさ: 文が長い（1文の平均 56.3字・60字超の文が 41% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 126.8字・最長 244字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T08:07:16.190037+00:00",
-      "attempt": 1,
-      "id": "52b2a6ebc4c6b41e",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 123.8,
-        "avg_sentence": 55.0,
-        "long_share": 0.407,
-        "max_paragraph": 226,
-        "paragraphs": 12,
-        "sentences": 27
-      },
-      "score": 92,
-      "source": "digital-agency",
-      "title": "医療DXに関するダッシュボードを更新しました",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（CSV・PMH・ATM）",
-        "読みやすさ: 文が長い（1文の平均 55.0字・60字超の文が 41% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 123.8字・最長 226字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T08:07:46.708649+00:00",
-      "attempt": 0,
-      "id": "52b2a6ebc4c6b41e",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 72.2,
-        "avg_sentence": 38.1,
-        "long_share": 0.111,
-        "max_paragraph": 137,
-        "paragraphs": 19,
-        "sentences": 36
-      },
-      "score": 88,
-      "source": "digital-agency",
-      "title": "医療DXに関するダッシュボードを更新しました",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（CSV・ATM・PHR）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T08:09:18.445383+00:00",
@@ -39149,6 +39067,106 @@
         "見出しが48字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（SB・DOOM・FPS）",
         "同じ数字が多い（「20件」が5回）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T02:30:43.207437+00:00",
+      "attempt": 1,
+      "id": "453280ca50b3df43",
+      "kind": "broad",
+      "model": "gemini-3.5-flash",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 92.1,
+        "avg_sentence": 53.3,
+        "long_share": 0.421,
+        "max_paragraph": 179,
+        "paragraphs": 11,
+        "sentences": 19
+      },
+      "score": 100,
+      "source": "mhlw",
+      "title": "決算に関する情報（年金特別会計）",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 53.3字・60字超の文が 42% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T02:30:51.301567+00:00",
+      "attempt": 0,
+      "id": "453280ca50b3df43",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 読みやすさが改善しなかった（53.3→53.2字）"
+      ],
+      "readability": {
+        "avg_paragraph": 92.1,
+        "avg_sentence": 53.3,
+        "long_share": 0.421,
+        "max_paragraph": 179,
+        "paragraphs": 11,
+        "sentences": 19
+      },
+      "score": 100,
+      "source": "mhlw",
+      "title": "決算に関する情報（年金特別会計）",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 53.3字・60字超の文が 42% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T02:31:23.327601+00:00",
+      "attempt": 1,
+      "id": "0df5b1bf7deac351",
+      "kind": "broad",
+      "model": "gemini-3.5-flash",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 116.5,
+        "avg_sentence": 62.1,
+        "long_share": 0.6,
+        "max_paragraph": 238,
+        "paragraphs": 8,
+        "sentences": 15
+      },
+      "score": 100,
+      "source": "ntt-news",
+      "title": "「dカード」の不正利用調査にAIを導入～調査業務を効率化し、身に覚えのない利用への対応を迅速化～",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（FG・WEB）",
+        "読みやすさ: 文が長い（1文の平均 62.1字・60字超の文が 60% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T02:31:27.943851+00:00",
+      "attempt": 0,
+      "id": "0df5b1bf7deac351",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 読みやすさが改善しなかった（62.1→62.4字）"
+      ],
+      "readability": {
+        "avg_paragraph": 116.5,
+        "avg_sentence": 62.1,
+        "long_share": 0.6,
+        "max_paragraph": 238,
+        "paragraphs": 8,
+        "sentences": 15
+      },
+      "score": 100,
+      "source": "ntt-news",
+      "title": "「dカード」の不正利用調査にAIを導入～調査業務を効率化し、身に覚えのない利用への対応を迅速化～",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（FG・WEB）",
+        "読みやすさ: 文が長い（1文の平均 62.1字・60字超の文が 60% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
