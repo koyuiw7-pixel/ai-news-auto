@@ -8666,14 +8666,6 @@
       "tries": 1,
       "url": "https://global.toyota/jp/newsroom/toyota/45055475.html"
     },
-    "cfe1659e4a0c99d9": {
-      "first": "2026-12-15T04:20:52.087706+00:00",
-      "next": "2026-12-15T07:20:52.087706+00:00",
-      "reason": "記事の基準に足りない（自動で手直ししても残った）: 3.自分の場合（早見の表・計算・判断の目安）（早見の表・式つきの計算・「〜の人は〜」の判断の目安が無い）",
-      "title": "巧妙化・複雑化するサイバー攻撃への対策の在り方に関する検討会（第6回）",
-      "tries": 1,
-      "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/komyoka_fukuzatsukasuru/02cyber01_04000001_00361.html"
-    },
     "d53fda0bf3cd1025": {
       "first": "2026-12-15T06:58:04.104833+00:00",
       "next": "2026-12-15T09:58:04.104833+00:00",
@@ -11973,6 +11965,12 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://engineering.fb.com/2026/12/07/ml-applications/from-domain-expertise-to-ai-agents-scaling-ads-inference-fleet-optimization-at-meta/"
+    },
+    "002c3af8544cd975": {
+      "at": "2026-12-15T07:27:17.846880+00:00",
+      "reason": "public-interest: 資料が短い 977字",
+      "skipped": true,
+      "url": "https://www.mitsubishi-motors.com/jp/newsroom/notice/notice20261215/index.html"
     },
     "0038aa0833c93555": {
       "at": "2026-12-07T06:47:12.879453+00:00",
@@ -22221,12 +22219,6 @@
       "trendLane": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/0a4d1e81604e0652a0a92ef65d32fcc264ecc67cf58d55d95e8dc54045b23f23"
     },
-    "8a8b63e26f189d29": {
-      "at": "2026-12-01T07:16:35.800550+00:00",
-      "reason": "short text 334",
-      "skipped": true,
-      "url": "https://www.cfa.go.jp/press/44e2a47b-c2a3-48ee-9477-fa8886a9b2bc"
-    },
     "8ab028df403dd3c6": {
       "at": "2026-12-09T16:53:04.104200+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -27557,6 +27549,13 @@
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121114"
     },
+    "cfe1659e4a0c99d9": {
+      "at": "2026-12-15T07:28:25.223253+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "reason": "quality: 記事の基準に足りない（自動で手直ししても残った）: 3.自分の場合（早見の表・計算・判断の目安）（早見の表・式つきの計算・「〜の人は〜」の判断の目安が無い）",
+      "skipped": true,
+      "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/komyoka_fukuzatsukasuru/02cyber01_04000001_00361.html"
+    },
     "cff391eb6dbb10f0": {
       "at": "2026-12-05T15:24:43.498299+00:00",
       "costUsd": 0.0428,
@@ -31552,49 +31551,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T09:59:18.748027+00:00",
-      "attempt": 0,
-      "id": "b820e7dc06a472aa",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 58.7,
-        "avg_sentence": 43.1,
-        "long_share": 0.0,
-        "max_paragraph": 89,
-        "paragraphs": 11,
-        "sentences": 15
-      },
-      "score": 88,
-      "source": "mof",
-      "title": "フィンランドとの新租税条約について実質合意に至りました"
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T10:01:33.626672+00:00",
-      "attempt": 1,
-      "id": "94f2e67dee8e2e9b",
-      "kind": "broad",
-      "model": "openrouter:meta/muse-ember-1.1:free",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 122.8,
-        "avg_sentence": 28.9,
-        "long_share": 0.0,
-        "max_paragraph": 210,
-        "paragraphs": 8,
-        "sentences": 34
-      },
-      "score": 92,
-      "source": "chusho",
-      "title": "第7回アトツギ甲子園 地方大会出場者決定！",
-      "warnings": [
-        "読みやすさ: 段落が長い（平均 122.8字・最長 210字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T10:01:57.513320+00:00",
@@ -39033,6 +38989,55 @@
       "warnings": [
         "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（CO・FAX）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T07:28:00.462747+00:00",
+      "attempt": 1,
+      "id": "cfe1659e4a0c99d9",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 200.6,
+        "avg_sentence": 100.3,
+        "long_share": 1.0,
+        "max_paragraph": 232,
+        "paragraphs": 5,
+        "sentences": 10
+      },
+      "score": 100,
+      "source": "soumu",
+      "title": "巧妙化・複雑化するサイバー攻撃への対策の在り方に関する検討会（第6回）",
+      "warnings": [
+        "本文が見出しで始まっている（最初の段落は見出しなしで、だれに関係するか・関係しない人はどうかを書く）",
+        "読みやすさ: 文が長い（1文の平均 100.3字・60字超の文が 100% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 200.6字・最長 232字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T07:28:25.220453+00:00",
+      "attempt": 0,
+      "id": "cfe1659e4a0c99d9",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 112.0,
+        "avg_sentence": 91.6,
+        "long_share": 0.909,
+        "max_paragraph": 204,
+        "paragraphs": 9,
+        "sentences": 11
+      },
+      "score": 100,
+      "source": "soumu",
+      "title": "巧妙化・複雑化するサイバー攻撃への対策の在り方に関する検討会（第6回）",
+      "warnings": [
+        "本文が見出しで始まっている（最初の段落は見出しなしで、だれに関係するか・関係しない人はどうかを書く）",
+        "読みやすさ: 文が長い（1文の平均 91.6字・60字超の文が 91% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
