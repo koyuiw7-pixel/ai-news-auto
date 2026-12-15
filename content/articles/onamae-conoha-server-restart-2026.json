@@ -85,8 +85,7 @@
   ],
   "todayActions": [
     "お名前.comやConoHa WINGからの再開案内メールが届いているか受信箱を確認する。",
-    "サーバー再開後、2026年12月12日19時50分以降に更新したサイトデータや設定の再反映作業を行う。",
-    "便乗した不審なメールやSMSに注意し、メールや電話でパスワードを尋ねられても絶対に教えない。"
+    "サービス再開後、サイトにアクセスして表示や内容が直前の状態に戻っているか確認する。"
   ],
   "writer": "muse",
   "refreshMode": "editorial",
@@ -158,5 +157,132 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/onamae-conoha-server-restart-2026-cf9fc847.jpg"
+  },
+  "insight": [
+    {
+      "text": "復元には、不正アクセスを検知した2026年12月12日19時50分より前に取得された最新のバックアップが使用されます。",
+      "source": "https://www.onamae.com/news/article/11709"
+    },
+    {
+      "text": "お名前.comとConoHa WINGともに、再開の時期は2026年12月15日夕方以降に利用者ごとのメールで案内されます。",
+      "source": "https://www.onamae.com/news/article/11709"
+    },
+    {
+      "text": "お名前.comでは、メールサーバーへの不正アクセスの痕跡は確認されておらず、お客様のクレジットカード情報も保持していません。",
+      "source": "https://www.onamae.com/news/article/11709"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "お名前.com レンタルサーバー 告知ページ",
+      "url": "https://www.onamae.com/news/article/11709",
+      "source": "https://www.onamae.com/news/article/11709",
+      "note": "再開時期や調査中の事項が随時更新されます。"
+    },
+    {
+      "name": "ConoHa WING 告知ページ",
+      "url": "https://www.conoha.jp/news/?ap=2015055103",
+      "source": "https://www.conoha.jp/news/?ap=2015055103",
+      "note": "再開時期やデータの復元方法が案内されています。"
+    },
+    {
+      "name": "お名前.com サービス別設定ガイド一覧",
+      "url": "https://www.onamae.com/service/guide/",
+      "source": "https://www.onamae.com/news/article/11709",
+      "howTo": [
+        "設定方法がわからない方",
+        "サービス別設定ガイド一覧"
+      ],
+      "note": "契約管理ツール「お名前.com Navi」をはじめ各種設定方法が記載されています。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "お名前.comやConoHa WINGからの再開案内メールが届いているか受信箱を確認する。",
+      "source": "https://www.onamae.com/news/article/11709",
+      "steps": [
+        "メールの受信箱を開く",
+        "再開時期を知らせるメールが届いているか確認する"
+      ],
+      "url": "https://www.onamae.com/news/article/11709"
+    },
+    {
+      "action": "サービス再開後、サイトにアクセスして表示や内容が直前の状態に戻っているか確認する。",
+      "source": "https://www.onamae.com/news/article/11709",
+      "steps": [
+        "自身のサイトを開く",
+        "表示や内容が正しく表示されているか確認する",
+        "必要に応じて再度の反映作業を行う"
+      ],
+      "url": "https://www.onamae.com/news/article/11709"
+    }
+  ],
+  "cause": {
+    "text": "当社が管理するWebサーバーや別のレンタルサーバーサービスに対し、第三者による不正アクセスが行われたことが判明しています。侵入経路および原因については引き続き調査中とされています。",
+    "status": "stated",
+    "source": "https://www.onamae.com/news/article/11709"
+  },
+  "worries": [
+    {
+      "q": "クレジットカード情報は大丈夫？",
+      "a": "両社ともに、お客様のクレジットカード情報を保持していないと案内されています。",
+      "source": "https://www.onamae.com/news/article/11709",
+      "action": "公式サイトの告知文で最新のセキュリティ状況を確認しましょう。"
+    },
+    {
+      "q": "メールサーバーも止まっているの？",
+      "a": "お名前.comとConoHa WINGともに、メールの送受信は2026年12月13日19時00分に再開されています。",
+      "source": "https://www.conoha.jp/news/?ap=2015055103",
+      "action": "メールソフトを開いて送受信が正常に行えるか確かめましょう。"
+    },
+    {
+      "q": "便乗した不審なメールや電話が来たら？",
+      "a": "お名前.comやConoHaからの便乗した不審なメールやSMSに注意してください。当社からメールや電話でパスワードをおたずねすることはありません。",
+      "source": "https://www.onamae.com/news/article/11706",
+      "action": "パスワードを尋ねられても絶対に教えず、不審なリンクはクリックしないようにしましょう。"
+    },
+    {
+      "q": "他のサービスでも同じIDやパスワードを使っている場合は？",
+      "a": "フィッシングサイト等に普段から利用しているIDやパスワード等を入力してしまった場合は、そのIDやパスワード等を利用している全てのサービスにおいて速やかに変更してください。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "被害を防ぐため、他サービスのパスワードも早急に変更しましょう。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "再開メールが来たらどうすればいい？",
+      "situation": "再開の案内メールを受け取ったとき",
+      "recommend": "サイトの表示と内容を確認する",
+      "reason": "復元には不正アクセス検知前の12月12日19時50分より前のバックアップが使われるため、その後に加えた更新が残っていない場合があります。必要に応じて再度の反映作業を行ってください。",
+      "source": "https://www.onamae.com/news/article/11709"
+    },
+    {
+      "question": "メールや電話でパスワードを聞かれたら？",
+      "situation": "サービスを装った連絡を受けたとき",
+      "recommend": "絶対に教えずに無視する",
+      "reason": "お名前.comやConoHaからメールや電話でパスワードをおたずねすることはないと案内されています。便乗した不審な連絡には十分注意してください。",
+      "source": "https://www.onamae.com/news/article/11706"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "最新バックアップと再開の仕組み",
+    "cause": "不正アクセスの発生と調査中の事項",
+    "steps": "再開メール受信後に行うこと",
+    "desk": "公式の告知と設定ガイド一覧",
+    "worries": "カード情報やメール、詐欺への不安",
+    "guide": "再開後の確認と不審な連絡への対応"
+  },
+  "depthAt": "2026-12-15T08:38:54+00:00",
+  "coverImage": "https://ai-tech-express.jp/img/onamae-conoha-server-restart-2026-cf9fc847.jpg",
+  "coverCredit": {
+    "kind": "ai",
+    "model": "flux-2-klein-4b",
+    "prompt": "A technician's hands connect network cables to a server rack in a dimly lit data center, focusing on the plugs and ports.",
+    "provider": "Cloudflare Workers AI",
+    "relevant": true,
+    "original": "https://www.onamae.com/common/images/og.jpg",
+    "at": "2026-12-15T08:27:04+00:00",
+    "reused": true
   }
 }
