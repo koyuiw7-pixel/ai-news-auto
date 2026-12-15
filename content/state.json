@@ -8586,6 +8586,14 @@
       "tries": 1,
       "url": "https://www.nli-research.co.jp/topics_detail1/id=87612?site=nli"
     },
+    "628c6aa9599ae4d8": {
+      "first": "2026-12-15T07:12:14.970649+00:00",
+      "next": "2026-12-15T10:12:14.970649+00:00",
+      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "title": "二酸化炭素排出抑制対策事業費等補助金 （プラスチック資源・金属資源等のバリューチェーン脱炭素化のための高度化設備導入等促進事業）の令和８年度４次公募について",
+      "tries": 1,
+      "url": "https://www.env.go.jp/press/press_05917.html"
+    },
     "78e7911d2eac18c7": {
       "first": "2026-12-14T15:18:25.183233+00:00",
       "next": "2026-12-14T18:18:25.183233+00:00",
@@ -13751,12 +13759,6 @@
       "skipped": true,
       "url": "https://www.ntt.com/about-us/press-releases/news/article/2026/1208.html"
     },
-    "1833c3d159fce08d": {
-      "at": "2026-12-01T07:00:28.047518+00:00",
-      "reason": "prefilter: 不動産の話題ではない",
-      "skipped": true,
-      "url": "https://www.sumitomo-rd.co.jp/news/2026120122582/"
-    },
     "184b70c7d00064c4": {
       "at": "2026-12-08T22:17:21.877428+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -15436,6 +15438,12 @@
       "reason": "prefilter: お知らせ・統計の転載（campaign）",
       "skipped": true,
       "url": "https://www.caa.go.jp/notice/entry/044440/"
+    },
+    "2df551d2ec43323b": {
+      "at": "2026-12-15T07:12:15.643905+00:00",
+      "reason": "prefilter: 価値の薄いお知らせ（公募）",
+      "skipped": true,
+      "url": "https://www.env.go.jp/press/press_05893.html"
     },
     "2e474f8cfe15e4ba": {
       "at": "2026-12-08T22:15:03.447443+00:00",
@@ -30732,17 +30740,6 @@
       "skipped": true,
       "url": "https://www.jfa.jp/news/00037125/"
     },
-    "f8b4c9b142e9153d": {
-      "at": "2026-12-01T07:01:51.775147+00:00",
-      "costUsd": 0.0511,
-      "intent": "query",
-      "mix": "other",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 99,
-      "section": "business",
-      "slug": "boj-december-rate-decision",
-      "url": "http://www.boj.or.jp/about/press/kaiken_2026/kk261201a.pdf"
-    },
     "f8ba35aef2956141": {
       "at": "2026-12-03T23:41:23.657618+00:00",
       "costUsd": 0.0042,
@@ -31555,58 +31552,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-11T09:58:11.400056+00:00",
-      "attempt": 1,
-      "id": "b820e7dc06a472aa",
-      "kind": "broad",
-      "model": "gemini-3.7-flash",
-      "problems": [
-        "「現行条約が発効した1972年から半世紀以上が経過し、デジタル取引や国境をまたぐ知的財産のやり取りなど、現代のビジネス環境に合わせた改定が求められていました」→ 元記事にも確認済みの文脈にも、改定の背景としてデジタル取引や知的財産の話は無く、創作された理由づけである。",
-        "「今日やること」の公式発表ページURLが「.../tax_con」で途切れており、リンクとして機能しない。",
-        "「今回の発表段階では、個別の事業者が税務署へ提出する申請や切り替え手続きは不要です」→ 元記事に手続き不要とは書かれていない（「今すぐ必要な手続きはない」は推測の域）。",
-        "「新条約の署名後に公開される具体的な源泉税率や免税要件」→ 元記事に税率・条文の公表予定は書かれておらず、公表を前提とした記述になっている。",
-        "「適用が始まる発効日はまだ決まっておらず」→ 元記事は発効日について言及していないため、未定と断定する根拠が元記事にない。"
-      ],
-      "readability": {
-        "avg_paragraph": 85.8,
-        "avg_sentence": 53.6,
-        "long_share": 0.312,
-        "max_paragraph": 154,
-        "paragraphs": 10,
-        "sentences": 16
-      },
-      "score": 72,
-      "source": "mof",
-      "title": "フィンランドとの新租税条約について実質合意に至りました",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 53.6字・60字超の文が 31% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T09:59:00.123065+00:00",
-      "attempt": 1,
-      "id": "b820e7dc06a472aa",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 63.3,
-        "avg_sentence": 48.7,
-        "long_share": 0.154,
-        "max_paragraph": 94,
-        "paragraphs": 10,
-        "sentences": 13
-      },
-      "score": 90,
-      "source": "mof",
-      "title": "フィンランドとの新租税条約について実質合意に至りました",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 48.7字・60字超の文が 15% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T09:59:18.748027+00:00",
@@ -39039,6 +38984,55 @@
       "warnings": [
         "初めて出たところで言い換えていない略語（RBI・CFPI・CPI）",
         "読みやすさ: 文が長い（1文の平均 45.2字・60字超の文が 15% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T07:12:08.254467+00:00",
+      "attempt": 1,
+      "id": "628c6aa9599ae4d8",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 152.4,
+        "avg_sentence": 54.4,
+        "long_share": 0.429,
+        "max_paragraph": 301,
+        "paragraphs": 5,
+        "sentences": 14
+      },
+      "score": 100,
+      "source": "env-press",
+      "title": "二酸化炭素排出抑制対策事業費等補助金 （プラスチック資源・金属資源等のバリューチェーン脱炭素化のための高度化設備導入等促進事業）の令和８年度４次公募について",
+      "warnings": [
+        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（CO・FAX）",
+        "読みやすさ: 文が長い（1文の平均 54.4字・60字超の文が 43% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T07:12:14.966148+00:00",
+      "attempt": 0,
+      "id": "628c6aa9599ae4d8",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 72.3,
+        "avg_sentence": 36.1,
+        "long_share": 0.05,
+        "max_paragraph": 131,
+        "paragraphs": 10,
+        "sentences": 20
+      },
+      "score": 100,
+      "source": "env-press",
+      "title": "二酸化炭素排出抑制対策事業費等補助金 （プラスチック資源・金属資源等のバリューチェーン脱炭素化のための高度化設備導入等促進事業）の令和８年度４次公募について",
+      "warnings": [
+        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（CO・FAX）"
       ]
     }
   ],
