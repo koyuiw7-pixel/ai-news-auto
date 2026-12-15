@@ -212,7 +212,7 @@
     "037e486bc15942bb6a32d0f6b3949a021c38fd6d": 2,
     "0380fc880de7be614a9a9d7bcbc1ab11c60baf1a": 2,
     "038f70a343c10b1c05414222bc9dd4b527ee3dbd": 2,
-    "0393e2e15cc86ed85cbeb39f07d745831bc1b330": 1,
+    "0393e2e15cc86ed85cbeb39f07d745831bc1b330": 2,
     "0395a6c58d79af67c124bc2e0f715e9d6d428051": 2,
     "0399e5ae2bd21b5710f2668b768cad0d863a8c69": 2,
     "03a3baa4eff0e9ce54d9331740d33669e8d4175c": 2,
@@ -748,6 +748,7 @@
     "1342deae74740daba11981fa2d288ba090c19168": 2,
     "13451d4492e1eadbca4058232749ed6ea96c04f0": 2,
     "13492cd492bc44c73c5dab291a068c76baaf276d": 2,
+    "134fa07b129781a608ce571c4eff76fdaac697d4": 1,
     "13592a13cc69a3bf797e2738787778b06e3a51d6": 2,
     "135aec9ddc8b1b4f3305b792959c2b008b500179": 2,
     "1370943791c644d80f6431cf4afb2d900a4a5fcf": 2,
@@ -15804,18 +15805,6 @@
       "skipped": true,
       "url": "https://www.pref.chiba.lg.jp/doukei/aqualine/kentoukai.html"
     },
-    "3372aa5041420c58": {
-      "at": "2026-12-01T00:25:37.600265+00:00",
-      "axisPass": true,
-      "costUsd": 0.047,
-      "intent": "query",
-      "mix": "life",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 100,
-      "section": "public",
-      "slug": "nisa-tsumitate-product-list-update",
-      "url": "https://www.fsa.go.jp/policy/nisa2/products/index.html"
-    },
     "3380681c1dc2954a": {
       "at": "2026-12-11T05:12:55.235652+00:00",
       "costUsd": 0.0049,
@@ -18229,6 +18218,13 @@
       "section": "business",
       "slug": "tama-nissan-serena-autonomous-driving",
       "url": "http://global.nissannews.com/ja-JP/releases/261201-02-j"
+    },
+    "54c461aa8d8680e0": {
+      "at": "2026-12-15T00:33:38.206128+00:00",
+      "model": "gemini-3.5-flash",
+      "reason": "災害の死傷者・被害に関する報道および首脳間の見舞い書簡発出に関する発表であり、読者個人の生活や手続きに直接関わる制度・行政情報ではないため。",
+      "skipped": true,
+      "url": "https://www.kantei.go.jp/jp/105/discourse/20261214message.html"
     },
     "54cac811f80123cc": {
       "at": "2026-12-03T17:13:06.467667+00:00",
@@ -24350,14 +24346,6 @@
       "skipped": true,
       "url": "http://www.mlit.go.jp/report/press/toshi05_hh_000538.html"
     },
-    "a6112d9f9e85e32d": {
-      "at": "2026-12-01T00:23:25.772069+00:00",
-      "costUsd": 0.0398,
-      "model": "openai-api:gpt-6.1-terra",
-      "reason": "法人企業統計の検索一覧と調査方法は掲載されていますが、今回更新された統計の具体的な結果や企業活動の変化を示す数字がなく、ニュースとして扱う材料が不足しています。",
-      "skipped": true,
-      "url": "https://www.mof.go.jp/insideLink/20261130174057.html"
-    },
     "a63762041b97191b": {
       "at": "2026-12-11T11:01:02.862469+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -25622,14 +25610,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://developer.nvidia.com/blog/combine-tile-code-and-simt-library-calls-in-one-kernel-with-nvidia-cuda-tile/"
-    },
-    "b855273819a605dd": {
-      "at": "2026-12-01T00:24:22.350025+00:00",
-      "costUsd": 0.0321,
-      "model": "openai-api:gpt-6.1-terra",
-      "reason": "提示された本文は法人企業統計の調査方法や用語の説明で、2026年7〜9月期の売上高・利益・設備投資などの結果が含まれていません。補足資料にも当期の結果はなく、統計ニュースとして記事化できません。",
-      "skipped": true,
-      "url": "https://www.mof.go.jp/insideLink/20261130174018.html"
     },
     "b8737c3c7b0e39ec": {
       "at": "2026-12-05T15:42:16.292968+00:00",
