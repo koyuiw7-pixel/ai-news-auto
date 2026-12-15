@@ -15542,18 +15542,6 @@
       "skipped": true,
       "url": "https://www.nintendo.com/jp/topics/article/8460fc6a-8d5a-4b51-a323-0bb4ccd5b641"
     },
-    "2fc994e7477050c4": {
-      "at": "2026-12-01T02:09:27.957332+00:00",
-      "axisPass": true,
-      "costUsd": 0.0543,
-      "intent": "neutral",
-      "mix": "money",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 100,
-      "section": "public",
-      "slug": "tax-return-2026-deadlines-2fc994e7",
-      "url": "https://www.nta.go.jp/taxes/shiraberu/shinkoku/tokushu/index.htm"
-    },
     "2fd294b3394553d2": {
       "at": "2026-12-08T18:08:10.053604+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -17545,14 +17533,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://openai.com/chatgpt/pricing/#entry-2026-12-11-461a84"
-    },
-    "4ade0bc5a37651c7": {
-      "at": "2026-12-01T02:06:18.063259+00:00",
-      "costUsd": 0.0346,
-      "model": "openai-api:gpt-6.1-terra",
-      "reason": "食品安全モニターの募集が主題で、ビジネス・経済ジャンルの対象となる経済情報を実質的に扱っていないため。",
-      "skipped": true,
-      "url": "https://www.fsc.go.jp/monitor/bosyu/2027monitor-bosyu.html"
     },
     "4aec3a5c86436eef": {
       "at": "2026-12-08T18:12:19.324695+00:00",
@@ -19723,6 +19703,13 @@
       "slug": "softbank-ai-strategy-2026",
       "url": "https://www.softbank.jp/sbnews/entry/20261201_01"
     },
+    "670b24132b0f8161": {
+      "at": "2026-12-15T02:16:45.698973+00:00",
+      "model": "claude:sonnet",
+      "reason": "cap: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://www.sbintuitions.co.jp/blog/entry/2026/12/15/111146"
+    },
     "6721e0870fa74ef3": {
       "at": "2026-12-14T09:29:34.458004+00:00",
       "model": "gemini-3.7-flash",
@@ -19809,14 +19796,6 @@
       "reason": "quality: 元記事の文をそのまま書き写している（2文。例「https://www.meti.go.jp/press/2026/12/20261208005.h」）。自分の言葉で要約する",
       "skipped": true,
       "url": "https://www.meti.go.jp/press/2026/12/20261208005.html"
-    },
-    "681264e436d2c17c": {
-      "at": "2026-12-01T02:05:53.098978+00:00",
-      "costUsd": 0.0357,
-      "model": "openai-api:gpt-6.1-terra",
-      "reason": "住宅ローン申込者向けのドリップバッグ贈呈を主題とする、小規模なプレゼント企画のため。",
-      "skipped": true,
-      "url": "https://www.netbk.co.jp/contents/company/press/2026/1201_006671.html"
     },
     "682a3d6aa5bd15c7": {
       "at": "2026-12-03T17:57:50.350707+00:00",
@@ -25026,21 +25005,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://aws.amazon.com/blogs/machine-learning/how-guess-builds-shoppable-looks-with-amazon-bedrock/"
-    },
-    "b0b0b1856e81a589": {
-      "at": "2026-12-01T02:05:21.408707+00:00",
-      "axisPass": true,
-      "costUsd": 0.0092,
-      "intent": "query",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "recall",
-      "safetyLane": true,
-      "score": 100,
-      "section": "lifestyle",
-      "slug": "hokkai-koganeno-baked-potato-recall",
-      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036217"
     },
     "b0f1f01119be9634": {
       "at": "2026-12-01T02:54:08.846634+00:00",
@@ -31657,59 +31621,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-11T08:05:10.728511+00:00",
-      "attempt": 1,
-      "id": "c04d16d02ec3657b",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "本文「この不具合による影響は市川年金事務所の電話回線に限られており」→ 元記事は市川年金事務所の電話が繋がらないことのみを述べ、影響範囲が限定されているとは書いていない。後半の「発表されていません」と合わせても、影響が限られているという断定は元記事に無い。",
-        "よくある質問「いつから起きているのですか？」→ 元記事の公表日は2026年12月11日（更新日）だが、不具合の開始日は書かれていない。発表日を開始時期のように答えており、質問に対応していない。",
-        "本文「年金の一般的な相談や請求手続きに関するお問い合わせは「ねんきんダイヤル」」→ 元記事は「年金に関する一般的なお問い合わせ」としており、請求手続きへの言及は付け足しだが、市川事務所の公式ページでは請求・受け取りもねんきんダイヤルとされているので大きな誤りではない。",
-        "仕事・お金欄「市川年金事務所の管轄地域にお住まいで」→ 元記事は管轄区域を示していない（確認済み文脈では千葉県内の管轄区域）。ただし個人の相談は全国どこの年金事務所でも受けられるとの記載は省かれており、読者の対象の説明が不正確になっている。"
-      ],
-      "readability": {
-        "avg_paragraph": 113.4,
-        "avg_sentence": 63.0,
-        "long_share": 0.667,
-        "max_paragraph": 165,
-        "paragraphs": 5,
-        "sentences": 9
-      },
-      "score": 82,
-      "source": "nenkin",
-      "title": "市川年金事務所（千葉県市川市）における電話不具合について",
-      "warnings": [
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 63.0字・60字超の文が 67% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T08:05:33.544907+00:00",
-      "attempt": 1,
-      "id": "c04d16d02ec3657b",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 99.0,
-        "avg_sentence": 61.9,
-        "long_share": 0.625,
-        "max_paragraph": 165,
-        "paragraphs": 5,
-        "sentences": 8
-      },
-      "score": 92,
-      "source": "nenkin",
-      "title": "市川年金事務所（千葉県市川市）における電話不具合について",
-      "warnings": [
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 61.9字・60字超の文が 62% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T08:05:50.821475+00:00",
@@ -39186,6 +39097,58 @@
       "warnings": [
         "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（ICID）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-15T02:13:46.310505+00:00",
+      "attempt": 1,
+      "id": "670b24132b0f8161",
+      "kind": "ai",
+      "model": "claude:sonnet",
+      "problems": [
+        "元記事の文をそのまま書き写している（3文。例「検索される側のタイトルにはRETRIEVAL_DOCUMENT、検索する側の研究内容にはRETRIE」）。自分の言葉で要約する"
+      ],
+      "readability": {
+        "avg_paragraph": 94.3,
+        "avg_sentence": 39.0,
+        "long_share": 0.138,
+        "max_paragraph": 157,
+        "paragraphs": 24,
+        "sentences": 58
+      },
+      "score": null,
+      "source": "sbintuitions-blog",
+      "title": "WISS2026 参加報告と、Sarashinaで「自分が見るべき発表」を選ぶアプリを作ってみた",
+      "warnings": [
+        "見出しが48字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SB・DOOM・FPS）",
+        "同じ数字が多い（「20件」が6回）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T02:16:45.683331+00:00",
+      "attempt": 1,
+      "id": "670b24132b0f8161",
+      "kind": "ai",
+      "model": "strike:本文 1 文",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 94.4,
+        "avg_sentence": 39.1,
+        "long_share": 0.138,
+        "max_paragraph": 157,
+        "paragraphs": 24,
+        "sentences": 58
+      },
+      "score": 100,
+      "source": "sbintuitions-blog",
+      "title": "WISS2026 参加報告と、Sarashinaで「自分が見るべき発表」を選ぶアプリを作ってみた",
+      "warnings": [
+        "見出しが48字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SB・DOOM・FPS）",
+        "同じ数字が多い（「20件」が5回）"
       ]
     }
   ],
