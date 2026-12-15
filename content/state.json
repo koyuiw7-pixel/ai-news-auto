@@ -4772,6 +4772,7 @@
     "8cda39a1b032cf4554c9cbd27a9f8682c0f9e91f": 2,
     "8ce7416a0ace75a22f7f577637c69dafbbbc9894": 2,
     "8cf74649c9dad5c7c63757be3f8b9ca6be603eb4": 2,
+    "8cfa121419884e450d49d3ed697256f0d3800a67": 1,
     "8d0ed4fd2bd06976a750291b7a0212cf27a3a448": 2,
     "8d128e25f12647fad62fbc4941c5845febaf5725": 2,
     "8d12993bc2ce46cd913aee03ea56242d587b3c39": 2,
@@ -8576,6 +8577,14 @@
       "title": "「車両制限令の一部を改正する政令」を閣議決定～車両登録の更新にかかる手数料の額を改定～",
       "tries": 1,
       "url": "http://www.mlit.go.jp/report/press/road01_hh_002183.html"
+    },
+    "5d43d1c5b0e59c38": {
+      "first": "2026-12-15T01:05:04.606767+00:00",
+      "next": "2026-12-15T04:05:04.606767+00:00",
+      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（対象かどうかの確かめ方（型番・ロット・期間・確認のページ）が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "title": "アンケート ITサービス・システム障害に関する企業アンケート （2026年12月） システム障害への対応、 電話やFAXなど 一時的に「アナログ回帰」の動き ～セキュリティ見直し進むも、サービス分散は低水準～",
+      "tries": 1,
+      "url": "https://www.tdb.co.jp/report/economic/20261215-system-outage/"
     },
     "78e7911d2eac18c7": {
       "first": "2026-12-14T15:18:25.183233+00:00",
@@ -26393,6 +26402,12 @@
       "skipped": true,
       "url": "https://topics.smt.docomo.ne.jp/article/tvasahinews/nation/tvasahinews-900205627?page=1"
     },
+    "c2d41a2656ba81a4": {
+      "at": "2026-12-15T01:05:05.200358+00:00",
+      "reason": "prefilter: 価値の薄いお知らせ（抽選）",
+      "skipped": true,
+      "url": "https://www.au.com/information/topic/pontapass/2026-005/"
+    },
     "c2f05f552f88cc5c": {
       "at": "2026-12-08T20:03:48.564549+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -31651,56 +31666,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T08:02:02.503337+00:00",
-      "attempt": 1,
-      "id": "9132822b4b0e4c9e",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 158.2,
-        "avg_sentence": 67.8,
-        "long_share": 0.714,
-        "max_paragraph": 227,
-        "paragraphs": 6,
-        "sentences": 14
-      },
-      "score": 90,
-      "source": "radar-official",
-      "title": "ETC時間帯別料金の社会実験",
-      "warnings": [
-        "見出しが48字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（ETC・NEXCO）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T08:02:25.839913+00:00",
-      "attempt": 0,
-      "id": "9132822b4b0e4c9e",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 71.3,
-        "avg_sentence": 41.3,
-        "long_share": 0.105,
-        "max_paragraph": 103,
-        "paragraphs": 11,
-        "sentences": 19
-      },
-      "score": 88,
-      "source": "radar-official",
-      "title": "ETC時間帯別料金の社会実験",
-      "warnings": [
-        "見出しが48字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（ETC・NEXCO）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-11T08:03:57.163713+00:00",
@@ -39181,6 +39146,58 @@
       "title": "「車両制限令の一部を改正する政令」を閣議決定～車両登録の更新にかかる手数料の額を改定～",
       "warnings": [
         "読みやすさ: 文が長い（1文の平均 54.0字・60字超の文が 30% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T01:04:56.540380+00:00",
+      "attempt": 1,
+      "id": "5d43d1c5b0e59c38",
+      "kind": "broad",
+      "model": "gemini-3.5-flash",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 101.2,
+        "avg_sentence": 59.8,
+        "long_share": 0.409,
+        "max_paragraph": 182,
+        "paragraphs": 13,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "tdb",
+      "title": "アンケート ITサービス・システム障害に関する企業アンケート （2026年12月） システム障害への対応、 電話やFAXなど 一時的に「アナログ回帰」の動き ～",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（FAX）",
+        "読みやすさ: 文が長い（1文の平均 59.8字・60字超の文が 41% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T01:05:04.599090+00:00",
+      "attempt": 0,
+      "id": "5d43d1c5b0e59c38",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 元に無い数字が増えた（60.1）"
+      ],
+      "readability": {
+        "avg_paragraph": 101.2,
+        "avg_sentence": 59.8,
+        "long_share": 0.409,
+        "max_paragraph": 182,
+        "paragraphs": 13,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "tdb",
+      "title": "アンケート ITサービス・システム障害に関する企業アンケート （2026年12月） システム障害への対応、 電話やFAXなど 一時的に「アナログ回帰」の動き ～",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（FAX）",
+        "読みやすさ: 文が長い（1文の平均 59.8字・60字超の文が 41% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
