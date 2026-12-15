@@ -19678,6 +19678,20 @@
       "skipped": true,
       "url": "https://www.ipa.go.jp/shiken/2026/r08zenki_schedule.html"
     },
+    "6670393a14abb58a": {
+      "at": "2026-12-15T09:00:58.566140+00:00",
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "nagano-miraihaken-data-leak",
+      "url": "https://www.city.nagano.nagano.jp/documents/26245/1214-4.pdf"
+    },
     "6690b20eedb55890": {
       "at": "2026-12-04T22:35:55.579090+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（を掲載しました）",
@@ -19769,12 +19783,6 @@
       "reason": "prefilter: 価値の薄いお知らせ（会議）",
       "skipped": true,
       "url": "https://www.kantei.go.jp/jp/pages/20261207choukan_aidigital.html"
-    },
-    "67c3f02f42fe3f0a44bc6fcfd8cb7a2fefb03f34": {
-      "at": "2026-12-01T08:53:41.291366+00:00",
-      "reason": "trend: 公式の発表で記事にした（satellite-bear-drone-trial）",
-      "skipped": true,
-      "url": "https://www.bbc.com/news/articles/cwp836l8n1jgo"
     },
     "67c7302fca87cc82": {
       "at": "2026-12-03T11:52:43.946956+00:00",
@@ -28696,20 +28704,6 @@
       "skipped": true,
       "url": "https://www.suntory.co.jp/news/article/2026/15181.html?rss=0000000029"
     },
-    "ded0598e05cd7f31": {
-      "at": "2026-12-01T08:53:41.291066+00:00",
-      "costUsd": 0.0099,
-      "intent": "neutral",
-      "kind": "trend",
-      "mix": "",
-      "model": "openai-api:gpt-6-luna",
-      "score": 100,
-      "section": "tech-gadget",
-      "slug": "satellite-bear-drone-trial",
-      "trendKeyword": "衛星",
-      "trendLane": true,
-      "url": "https://newsroom.kddi.com/news/detail/kddi_nr-1260_4846.html"
-    },
     "deep-39211b2b6e": {
       "angleOf": "tokyo-underpass-flood-prevention-2026",
       "at": "2026-12-02T09:20:05.123979+00:00",
@@ -31502,59 +31496,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T10:09:56.551314+00:00",
-      "attempt": 0,
-      "id": "9cc0e1417cdb9ffa",
-      "kind": "ai",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 65.0,
-        "avg_sentence": 38.2,
-        "long_share": 0.088,
-        "max_paragraph": 101,
-        "paragraphs": 20,
-        "sentences": 34
-      },
-      "score": 90,
-      "source": "cyberagent-developers",
-      "title": "「配って終わり」にしない。データで回すサイバーエージェントの全社AI運用",
-      "warnings": [
-        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T10:20:18.013939+00:00",
-      "attempt": 1,
-      "id": "354c63c9b561fe51",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "「今日やること」の「申請フォームから企業単位で申し込みを行い」→ 元記事は応募が終了していると明記しており（「※本公募の応募は終了しました」）、本文も「応募はすでに終了しています」と書いているため、現在の応募を促す記述は元記事と矛盾する。",
-        "タイトルと導入の「公募を開始」「公募を公開しました」→ 元ページの見出しは【終了】で、公募が終わった後の構成員決定の発表であることが伝わらず、読者が応募可能と誤解しやすい。",
-        "「次の募集時期は元の資料に示されていない」「待つ場合は…資料を先に揃えておく判断になるとみられる」→ 応募終了の事実と合わず、現在の応募準備を前提とした助言になっている。",
-        "「今年度（2026年度）の活動と、2027年度以降の運用方針として整理されるとみられます」→ 元資料に書かれていない今後の時期の見通しを推測で書いている。"
-      ],
-      "readability": {
-        "avg_paragraph": 143.3,
-        "avg_sentence": 55.5,
-        "long_share": 0.355,
-        "max_paragraph": 253,
-        "paragraphs": 12,
-        "sentences": 31
-      },
-      "score": 72,
-      "source": "digital-agency",
-      "title": "【終了】令和8年度「病院情報システム等の刷新に向けた協議会」の構成員の追加募集（分科会C）を開始しました",
-      "warnings": [
-        "見出しが47字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（FIXER）",
-        "読みやすさ: 文が長い（1文の平均 55.5字・60字超の文が 36% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T10:20:49.156486+00:00",
@@ -38989,6 +38930,54 @@
       "title": "改善対策の届出について（いすゞ エルフ 他）",
       "warnings": [
         "読みやすさ: 文が長い（1文の平均 50.0字・60字超の文が 25% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-15T08:57:48.797976+00:00",
+      "attempt": 1,
+      "id": "6670393a14abb58a",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "元記事の文をそのまま書き写している（2文。例「| 登録事業者情報 | 約1,400件 | 事業者名、代表者・担当者の氏名、住所、電話番号、メールア」）。自分の言葉で要約する"
+      ],
+      "readability": {
+        "avg_paragraph": 89.1,
+        "avg_sentence": 40.5,
+        "long_share": 0.136,
+        "max_paragraph": 174,
+        "paragraphs": 10,
+        "sentences": 22
+      },
+      "score": null,
+      "source": "fast",
+      "title": "長野市 PRESS RELEASE",
+      "warnings": [
+        "本文の最初の文がリードのくり返し。本文はリードに無い新しい事実から始める"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T09:00:55.191621+00:00",
+      "attempt": 1,
+      "id": "6670393a14abb58a",
+      "kind": "broad",
+      "model": "gemini-3.5-flash",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 89.1,
+        "avg_sentence": 40.5,
+        "long_share": 0.136,
+        "max_paragraph": 174,
+        "paragraphs": 10,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "長野市 PRESS RELEASE",
+      "warnings": [
+        "本文の最初の文がリードのくり返し。本文はリードに無い新しい事実から始める"
       ]
     }
   ],
