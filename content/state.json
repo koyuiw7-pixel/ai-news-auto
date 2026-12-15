@@ -12047,14 +12047,6 @@
       "skipped": true,
       "url": "https://www.apple.com/jp/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
     },
-    "0196d5a24adb6a2c": {
-      "at": "2026-12-01T04:49:03.687066+00:00",
-      "costUsd": 0.0096,
-      "model": "gemini-3.5-flash-lite",
-      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
-      "skipped": true,
-      "url": "https://www.tdb.co.jp/report/industry/20261130-supermarket25fy/"
-    },
     "01b3e58f52b9449e": {
       "at": "2026-12-05T16:02:29.673018+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（委員会）",
@@ -16804,14 +16796,6 @@
       "skipped": true,
       "url": "https://www.caa.go.jp/notice/entry/048453/"
     },
-    "40ac352a1c6a6834": {
-      "at": "2026-12-01T04:47:39.231224+00:00",
-      "costUsd": 0.0086,
-      "model": "gemini-3.5-flash-lite",
-      "reason": "quality: 「価格=エントリー無料」→ 元記事にエントリー費用の記載はなく、無料と断定できません。; 「すでに口座を持っている人は対象外」→ 対象判定は2026年11月30日時点の未開設・解約済みかどうかであり、その後に再開設した人も条件を満たせば対象になり得ます。; 「対象となるのは、…未開設または解約済みだった人です」→ 2027年3月31日時点で18歳以上という条件が抜けており、対象者",
-      "skipped": true,
-      "url": "https://www.netbk.co.jp/contents/company/press/2026/1201_006703.html"
-    },
     "40b7b92b68f85887": {
       "at": "2026-12-14T15:29:39.870431+00:00",
       "model": "gemini-3.5-flash-lite",
@@ -17141,12 +17125,6 @@
       "reason": "prefilter: 価値の薄いお知らせ（会議）",
       "skipped": true,
       "url": "https://www.mhlw.go.jp/stf/newpage_78020.html"
-    },
-    "4593ad9013aa715e4ba0192c5c11b926fca0d389": {
-      "at": "2026-12-01T04:46:14.921982+00:00",
-      "reason": "trend: 公式の発表を既存の記事（donbei-dashi-can-ice）に続報として足した",
-      "skipped": true,
-      "url": "https://www.nissin.com/jp/company/news/14005/"
     },
     "45cc18fb71971899": {
       "at": "2026-12-10T15:53:42.977777+00:00",
@@ -19395,14 +19373,6 @@
       "reason": "prefilter: 価値の薄いお知らせ（を掲載しました）",
       "skipped": true,
       "url": "https://www.cfa.go.jp/policies/platform"
-    },
-    "632b50fdce4beecf": {
-      "at": "2026-12-01T04:50:32.057947+00:00",
-      "costUsd": 0.0109,
-      "model": "gemini-3.5-flash-lite",
-      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（対象かどうかの確かめ方（型番・ロット・期間・確認のページ）が無い） / c.窓口・手続きと公式の URL（窓口・手続き（どこで・どうやって）が無い）",
-      "skipped": true,
-      "url": "https://group.ntt/jp/newsrelease/2026/12/01/261201a.html"
     },
     "632e32b9a0df4a2d": {
       "at": "2026-12-03T17:26:03.494328+00:00",
@@ -21786,14 +21756,6 @@
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121113"
     },
-    "85e54bbf9183b42c": {
-      "at": "2026-12-01T04:46:14.921730+00:00",
-      "kind": "update",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 100,
-      "updated": "donbei-dashi-can-ice",
-      "url": "https://cdn.nissin.com/gr-documents/attachments/news_posts/14005/bbd849bf97fbc104/original/20261130-4.pdf?1795698852"
-    },
     "85e79a418cd89081": {
       "at": "2026-12-03T16:25:08.294408+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
@@ -23282,6 +23244,13 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://blog.github.com/changelog/2026-12-10-issue-statuses-and-repository-boards-public-preview-improvements-public-preview/"
+    },
+    "993214f2d402d4d8": {
+      "at": "2026-12-15T04:54:04.392137+00:00",
+      "model": "gemini-flash-latest",
+      "reason": "cap: 今日の30本に達したあとは、軸の記事で中身の門を全部通ったものだけ出す（軸の外・門の足りない記事は出さない）",
+      "skipped": true,
+      "url": "https://www.tsr-net.co.jp/data/detail/1203613_1527.html"
     },
     "9947a9156dcda336": {
       "at": "2026-12-09T05:35:01.123008+00:00",
@@ -31562,58 +31531,6 @@
   },
   "quality_log": [
     {
-      "accepted": false,
-      "at": "2026-12-11T08:39:04.104474+00:00",
-      "attempt": 1,
-      "id": "0afa8c4c014617ed",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「 1,960円 | **360円」、「 1,200円 | **200円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 66.2,
-        "avg_sentence": 49.7,
-        "long_share": 0.125,
-        "max_paragraph": 120,
-        "paragraphs": 12,
-        "sentences": 16
-      },
-      "score": null,
-      "source": "mlit-press",
-      "title": "東京湾アクアラインにおけるＥＴＣ時間帯別料金の社会実験内容を令和９年４月から変更します～社会実験を継続のうえ、料金を見直し～",
-      "warnings": [
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（ETC・NEXCO・IC）",
-        "同じ数字が多い（「400円」が6回）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T08:39:29.067898+00:00",
-      "attempt": 1,
-      "id": "0afa8c4c014617ed",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 66.2,
-        "avg_sentence": 49.7,
-        "long_share": 0.125,
-        "max_paragraph": 120,
-        "paragraphs": 12,
-        "sentences": 16
-      },
-      "score": 93,
-      "source": "mlit-press",
-      "title": "東京湾アクアラインにおけるＥＴＣ時間帯別料金の社会実験内容を令和９年４月から変更します～社会実験を継続のうえ、料金を見直し～",
-      "warnings": [
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（ETC・NEXCO・IC）",
-        "同じ数字が多い（「400円」が6回）"
-      ]
-    },
-    {
       "accepted": true,
       "at": "2026-12-11T08:39:56.394095+00:00",
       "attempt": 0,
@@ -39092,6 +39009,58 @@
         "初めて出たところで言い換えていない略語（WEB）",
         "読みやすさ: 文が長い（1文の平均 70.1字・60字超の文が 70% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 140.2字・最長 161字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T04:53:46.250154+00:00",
+      "attempt": 1,
+      "id": "993214f2d402d4d8",
+      "kind": "broad",
+      "model": "gemini-flash-latest",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 124.8,
+        "avg_sentence": 62.4,
+        "long_share": 0.5,
+        "max_paragraph": 278,
+        "paragraphs": 14,
+        "sentences": 28
+      },
+      "score": 100,
+      "source": "tsr",
+      "title": "「2027年の年賀状」 企業の約7割が「出さない」 個人情報の取り扱いで''年賀状じまい''が加速か",
+      "warnings": [
+        "同じ数字が多い（「32.6％」が5回）",
+        "読みやすさ: 文が長い（1文の平均 62.4字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 124.8字・最長 278字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T04:54:04.372885+00:00",
+      "attempt": 0,
+      "id": "993214f2d402d4d8",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 読みやすさが改善しなかった（62.4→62.4字）"
+      ],
+      "readability": {
+        "avg_paragraph": 124.8,
+        "avg_sentence": 62.4,
+        "long_share": 0.5,
+        "max_paragraph": 278,
+        "paragraphs": 14,
+        "sentences": 28
+      },
+      "score": 100,
+      "source": "tsr",
+      "title": "「2027年の年賀状」 企業の約7割が「出さない」 個人情報の取り扱いで''年賀状じまい''が加速か",
+      "warnings": [
+        "同じ数字が多い（「32.6％」が5回）",
+        "読みやすさ: 文が長い（1文の平均 62.4字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 124.8字・最長 278字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
       ]
     }
   ],
