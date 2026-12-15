@@ -19132,6 +19132,14 @@
       "skipped": true,
       "url": "https://www.nli-research.co.jp/topics_detail1/id=87466?site=nli"
     },
+    "5f23b0e0d8fbafd1": {
+      "at": "2026-12-15T05:59:17.274067+00:00",
+      "kind": "update",
+      "model": "gemini-3.8-flash",
+      "score": 100,
+      "updated": "tokyu-power-supply-unauthorized-access",
+      "url": "https://www.tokyu-ps.co.jp/home/denkigas/information/2026/12142000/"
+    },
     "5f3356fb9a851055": {
       "at": "2026-12-05T16:02:29.685764+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（議事）",
@@ -20837,6 +20845,20 @@
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
       "skipped": true,
       "url": "https://www.soumu.go.jp/main_sosiki/kenkyu/ICT_services/02kiban18_02000530.html"
+    },
+    "7728dde447f8b004": {
+      "at": "2026-12-15T05:58:48.951993+00:00",
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "palcloset-password-reset-1215",
+      "url": "https://www.palcloset.jp/display/article/detail/?acd=261214all_001&ak=NEWS&b=&bg=casual&cpvcd=sex-type%7C001"
     },
     "77589b9b62b72f36": {
       "at": "2026-12-02T18:11:44.780285+00:00",
@@ -31512,53 +31534,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-12-11T09:06:47.563401+00:00",
-      "attempt": 1,
-      "id": "f78b7d8d409bdf79",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 99.5,
-        "avg_sentence": 54.3,
-        "long_share": 0.273,
-        "max_paragraph": 143,
-        "paragraphs": 6,
-        "sentences": 11
-      },
-      "score": 88,
-      "source": "e-nexco",
-      "title": "本社 高速道路の「千葉県湾岸地域における料金水準の見直し（案）」に関する意見募集について",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（IC・NEXCO・WG）",
-        "読みやすさ: 文が長い（1文の平均 54.3字・60字超の文が 27% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T09:07:12.715594+00:00",
-      "attempt": 0,
-      "id": "f78b7d8d409bdf79",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 102.7,
-        "avg_sentence": 44.0,
-        "long_share": 0.071,
-        "max_paragraph": 148,
-        "paragraphs": 6,
-        "sentences": 14
-      },
-      "score": 92,
-      "source": "e-nexco",
-      "title": "本社 高速道路の「千葉県湾岸地域における料金水準の見直し（案）」に関する意見募集について",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（IC・NEXCO・WG）"
-      ]
-    },
-    {
       "accepted": false,
       "at": "2026-12-11T09:21:32.908126+00:00",
       "attempt": 1,
@@ -39020,6 +38995,42 @@
       "score": 100,
       "source": "softbank-news",
       "title": "デジタルツインを活用し、建物の危険度を遠隔で確認。和歌山県すさみ町で南海トラフ巨大地震を想定したICT防災訓練"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T05:58:48.921023+00:00",
+      "attempt": 1,
+      "id": "7728dde447f8b004",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 80.6,
+        "avg_sentence": 37.6,
+        "long_share": 0.067,
+        "max_paragraph": 138,
+        "paragraphs": 7,
+        "sentences": 15
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "【重要】ルール厳格化に伴うパスワード再設定のお願い | PAL CLOSET(パルクローゼット)のニュース | PAL CLOSET(パルクローゼット) - パ",
+      "warnings": [
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（PAL・CLOSET・COINS）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T05:59:17.263178+00:00",
+      "attempt": 1,
+      "id": "5f23b0e0d8fbafd1",
+      "kind": "update",
+      "model": "gemini-3.8-flash",
+      "problems": [],
+      "score": 100,
+      "source": "fast",
+      "title": "【重要】料金計算システムへの不正アクセス発生に伴うお客さま情報漏えいの可能性について - お知らせ - 東急でんき＆ガス"
     }
   ],
   "short_text_retry": {},
