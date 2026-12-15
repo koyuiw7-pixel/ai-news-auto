@@ -14945,17 +14945,6 @@
       "skipped": true,
       "url": "https://www.morinagamilk.co.jp/release/newsentry-4770.html"
     },
-    "287090ebc5d8dd05": {
-      "at": "2026-12-01T03:04:12.912368+00:00",
-      "costUsd": 0.0119,
-      "intent": "neutral",
-      "mix": "quirky",
-      "model": "gemini-3.1-flash-lite",
-      "score": 99,
-      "section": "science",
-      "slug": "machine-learning-quantum-state-estimation",
-      "url": "https://www.jst.go.jp/pr/announce/20261201/index.html"
-    },
     "28753ff4bce21789": {
       "at": "2026-12-09T17:24:32.779934+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -26682,6 +26671,21 @@
       "slug": "mhlw-medical-staffing-study",
       "url": "https://www.mhlw.go.jp/stf/newpage_77937.html"
     },
+    "c73ea66650e35274": {
+      "at": "2026-12-15T03:04:32.033068+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "wantedly-unauthorized-access-suspension",
+      "url": "https://wantedlyinc.com/notice/1.html"
+    },
     "c741a9edbf3f147f": {
       "at": "2026-12-09T16:50:18.235785+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -31604,54 +31608,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T08:09:18.445383+00:00",
-      "attempt": 1,
-      "id": "30358478fc2833e5",
-      "kind": "ai",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 88.9,
-        "avg_sentence": 49.4,
-        "long_share": 0.259,
-        "max_paragraph": 147,
-        "paragraphs": 15,
-        "sentences": 27
-      },
-      "score": 85,
-      "source": "google-cloud-blog-ja",
-      "title": "Google Cloud パートナーが Gemini のライブデモを 15 分未満で構築している方法",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（CDW・CRO・ADK）",
-        "読みやすさ: 文が長い（1文の平均 49.4字・60字超の文が 26% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T08:09:49.323958+00:00",
-      "attempt": 0,
-      "id": "30358478fc2833e5",
-      "kind": "ai",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 85.7,
-        "avg_sentence": 39.2,
-        "long_share": 0.086,
-        "max_paragraph": 148,
-        "paragraphs": 16,
-        "sentences": 35
-      },
-      "score": 88,
-      "source": "google-cloud-blog-ja",
-      "title": "Google Cloud パートナーが Gemini のライブデモを 15 分未満で構築している方法",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（CDW・CRO・ADK）",
-        "同じ数字が多い（「5社」が5回）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-11T08:20:16.115521+00:00",
@@ -39129,6 +39085,58 @@
         "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（FG・WEB）",
         "読みやすさ: 文が長い（1文の平均 62.1字・60字超の文が 60% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T03:04:14.641492+00:00",
+      "attempt": 1,
+      "id": "c73ea66650e35274",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 77.8,
+        "avg_sentence": 40.6,
+        "long_share": 0.217,
+        "max_paragraph": 183,
+        "paragraphs": 12,
+        "sentences": 23
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "弊社サービスへの不正アクセスに関するお知らせとお詫び（第1報）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（IPA）",
+        "決まった型の見出し（「何が起きたか」）。その記事でしか使えない中身の言葉にするか、見出しを消す",
+        "読みやすさ: 文が長い（1文の平均 40.6字・60字超の文が 22% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T03:04:20.812999+00:00",
+      "attempt": 0,
+      "id": "c73ea66650e35274",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 読みやすさが改善しなかった（40.6→40.6字）"
+      ],
+      "readability": {
+        "avg_paragraph": 77.8,
+        "avg_sentence": 40.6,
+        "long_share": 0.217,
+        "max_paragraph": 183,
+        "paragraphs": 12,
+        "sentences": 23
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "弊社サービスへの不正アクセスに関するお知らせとお詫び（第1報）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（IPA）",
+        "決まった型の見出し（「何が起きたか」）。その記事でしか使えない中身の言葉にするか、見出しを消す",
+        "読みやすさ: 文が長い（1文の平均 40.6字・60字超の文が 22% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
