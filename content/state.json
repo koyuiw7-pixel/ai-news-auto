@@ -4543,7 +4543,7 @@
     "8553ebd146b259a618eba582ede900993f2aa4a0": 2,
     "85604d2e0a669e8b95c2dffad6aab482be3c4af5": 2,
     "85619279bc7e66de25ba969a1eaf1c4ebac4ca6e": 2,
-    "858384803f2dbf0c1e9a7fc0fc1c30246669a1df": 1,
+    "858384803f2dbf0c1e9a7fc0fc1c30246669a1df": 2,
     "85866e6e97a32d6b204bc5823b2b5d657a2a82b0": 2,
     "8588d75f31fd96eb2e9c5e93ca00dc5262a07a07": 2,
     "858bc3ef94e2574c1481ed46a24921257e5b9cb9": 2,
@@ -8568,6 +8568,14 @@
       "title": "周波数再編アクションプラン（令和8年度版）の公表",
       "tries": 1,
       "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000607.html"
+    },
+    "324f05b3b9e95d86": {
+      "first": "2026-12-15T06:14:23.377551+00:00",
+      "next": "2026-12-15T09:14:23.377551+00:00",
+      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "title": "検索で上に表示されたから安心！？政府公式サイトだと思ったのに…！ESTA等の申請代行サイトに注意！",
+      "tries": 1,
+      "url": "https://www.kokusen.go.jp/news/data/n-20261215_1.html"
     },
     "55e88072027e7074": {
       "first": "2026-12-14T06:44:44.364752+00:00",
@@ -16014,18 +16022,6 @@
       "skipped": true,
       "url": "https://www.cfa.go.jp/press/b2ae8ed2-37d4-4678-b6c9-94c973b58691"
     },
-    "3611e466d1cc8f89": {
-      "at": "2026-12-01T06:06:51.870437+00:00",
-      "axisPass": true,
-      "costUsd": 0.017,
-      "intent": "query",
-      "mix": "life",
-      "model": "gemini-3.6-flash",
-      "score": 95,
-      "section": "public",
-      "slug": "digital-agency-bank-account-numbering-exceptions",
-      "url": "https://www.digital.go.jp/policies/numbering-on-accounts/designate"
-    },
     "3651690740444bb0": {
       "at": "2026-12-11T20:31:47.741686+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -17010,6 +17006,12 @@
       "section": "ai",
       "slug": "cyberagent-development-automation-token-to-value",
       "url": "https://developers.cyberagent.co.jp/blog/archives/67605/"
+    },
+    "42f382cdb89fc01b": {
+      "at": "2026-12-15T06:13:40.202588+00:00",
+      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
+      "skipped": true,
+      "url": "https://www.cfa.go.jp/kyuyusei-hoshokin"
     },
     "4334397236649c74": {
       "at": "2026-12-10T00:02:15.279884+00:00",
@@ -22452,6 +22454,12 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://cloud.google.com/blog/topics/public-sector/google-achieves-approval-for-nato-restricted-workloads-across-cloud-and-ai-services/"
+    },
+    "8ef5a12fc3ff9cd3": {
+      "at": "2026-12-15T06:13:40.218147+00:00",
+      "reason": "prefilter: 価値の薄いお知らせ（データベース届出情報の更新）",
+      "skipped": true,
+      "url": "https://www.caa.go.jp/notice/entry/048502/"
     },
     "8f0c0077b1ad0c5a": {
       "at": "2026-12-01T08:20:36.286982+00:00",
@@ -31534,63 +31542,6 @@
   },
   "quality_log": [
     {
-      "accepted": false,
-      "at": "2026-12-11T09:21:32.908126+00:00",
-      "attempt": 1,
-      "id": "514956cc289e7d4e",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "リード「意見では令和7年10月からのインターネット配信業務の必須化に向けた適切な対応や、事業者向け受信契約の丁寧な説明などが求められています」→ 元記事の別紙は令和6年度業務報告書に付した大臣意見であり、令和7年度の意見の内容として確認できない。",
-        "本文「国会報告に添えられた総務大臣意見の主な内容」の3項目（ネット配信必須化への対応、事業所の契約漏れを踏まえた説明、随意契約比率の引き下げ等）→ いずれも令和6年度の大臣意見の内容で、令和7年度の意見として書かれている。取り違え。",
-        "要点・本文「事業所等の受信契約漏れを踏まえ」→ 元記事の令和7年度報告には該当記述がなく、令和6年度意見からの引用を令和7年度のものとして扱っている。",
-        "サイソクの見方「令和6年度の大臣意見は必須化を『踏まえ』た対応を求める…今回は必須化後の実態が報告書でどう扱われたか」「令和7年度の業務報告で…初めて含まれるとみられます」→ 令和7年度報告の中身を確認していない推測を事実のように書いている。",
-        "本文「既存の契約はそのまま維持されます」「毎月の手続きが今すぐ変わることはありません」、よくある質問「特別な手続きも不要です」→ 元記事・確認済みの文脈に、契約や手続きに変更がないと書かれた根拠がない。",
-        "まだ分からないことの「今後NHKから順次発表される見込み」、見方の「NHKが発表するまで待つ」→ NHKが発表する予定を示す根拠が元資料にない。"
-      ],
-      "readability": {
-        "avg_paragraph": 90.0,
-        "avg_sentence": 51.4,
-        "long_share": 0.286,
-        "max_paragraph": 144,
-        "paragraphs": 4,
-        "sentences": 7
-      },
-      "score": 25,
-      "source": "soumu",
-      "title": "日本放送協会令和7年度業務報告書等の国会への報告等",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 51.4字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T09:23:03.436626+00:00",
-      "attempt": 1,
-      "id": "cc65acc463fd0782",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「工場に総額14億ドル(約2,100億円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 90.9,
-        "avg_sentence": 54.5,
-        "long_share": 0.467,
-        "max_paragraph": 158,
-        "paragraphs": 9,
-        "sentences": 15
-      },
-      "score": null,
-      "source": "nissan",
-      "title": "日産自動車、次世代SUV、ピックアップトラック、ハイブリッド車の生産に向け、米国の生産拠点に14億ドルを投資",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（ICE・POWER・SUV）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 54.5字・60字超の文が 47% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
       "accepted": true,
       "at": "2026-12-11T09:23:22.047967+00:00",
       "attempt": 1,
@@ -39031,6 +38982,56 @@
       "score": 100,
       "source": "fast",
       "title": "【重要】料金計算システムへの不正アクセス発生に伴うお客さま情報漏えいの可能性について - お知らせ - 東急でんき＆ガス"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T06:14:19.316575+00:00",
+      "attempt": 1,
+      "id": "324f05b3b9e95d86",
+      "kind": "broad",
+      "model": "gemini-3.5-flash",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 92.6,
+        "avg_sentence": 58.9,
+        "long_share": 0.318,
+        "max_paragraph": 154,
+        "paragraphs": 14,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "kokusen",
+      "title": "検索で上に表示されたから安心！？政府公式サイトだと思ったのに…！ESTA等の申請代行サイトに注意！",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（ESTA・ETA・GUAM）",
+        "読みやすさ: 文が長い（1文の平均 58.9字・60字超の文が 32% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T06:14:23.371922+00:00",
+      "attempt": 0,
+      "id": "324f05b3b9e95d86",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 読みやすさが改善しなかった（58.9→58.9字）"
+      ],
+      "readability": {
+        "avg_paragraph": 92.6,
+        "avg_sentence": 58.9,
+        "long_share": 0.318,
+        "max_paragraph": 154,
+        "paragraphs": 14,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "kokusen",
+      "title": "検索で上に表示されたから安心！？政府公式サイトだと思ったのに…！ESTA等の申請代行サイトに注意！",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（ESTA・ETA・GUAM）",
+        "読みやすさ: 文が長い（1文の平均 58.9字・60字超の文が 32% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
     }
   ],
   "short_text_retry": {},
