@@ -355,7 +355,7 @@
     "079e3ebb57a63b82c25a3471dc7a19873cbb8407": 2,
     "07a372b93eeb397c9a706c5edd1e432eaa203812": 2,
     "07ad2e9a6734927c04b867aff6cde12c241f70c0": 2,
-    "07b0e46533707dbc9f2f47a42ae4cdbbe003b3b2": 1,
+    "07b0e46533707dbc9f2f47a42ae4cdbbe003b3b2": 2,
     "07c02573132dbe5dc01eaa285bc8ec0362a53bd8": 2,
     "07c7cdbcc3c596bf21b7a55befb24d1f8d484de9": 2,
     "07cc6e92008434fd23c0fc83d1474651fd42cee0": 2,
@@ -733,7 +733,7 @@
     "12e8d22ff24616e4234ae890e6ff85aa5161d80f": 2,
     "12eeb93f4b21767caafb60038be84e1d3dab022f": 2,
     "12f7a0e33d457b8b4edfe70b801e84e021c9ea0a": 2,
-    "12f7e877825defaaa41ee064fb2748c178c0ed6d": 1,
+    "12f7e877825defaaa41ee064fb2748c178c0ed6d": 2,
     "12fadd287759b3cbfe89d4300c3bf36f39c55826": 2,
     "12fbc49d7478811f6848e157611d50cebf8513e1": 2,
     "12ffc939bd1ce21f9eb66b64287c52e16aa6df03": 2,
@@ -4543,6 +4543,7 @@
     "8553ebd146b259a618eba582ede900993f2aa4a0": 2,
     "85604d2e0a669e8b95c2dffad6aab482be3c4af5": 2,
     "85619279bc7e66de25ba969a1eaf1c4ebac4ca6e": 2,
+    "858384803f2dbf0c1e9a7fc0fc1c30246669a1df": 1,
     "85866e6e97a32d6b204bc5823b2b5d657a2a82b0": 2,
     "8588d75f31fd96eb2e9c5e93ca00dc5262a07a07": 2,
     "858bc3ef94e2574c1481ed46a24921257e5b9cb9": 2,
@@ -8591,6 +8592,14 @@
       "title": "[トヨタイムズ記事] ロボティクスを新たな事業の柱に トヨタが描く人とロボットの未来",
       "tries": 1,
       "url": "https://toyotatimes.jp/business/010.html?padid=ag478_from_newsroom"
+    },
+    "7fdb4684955a7e16": {
+      "first": "2026-12-15T05:56:38.024972+00:00",
+      "next": "2026-12-15T08:56:38.024972+00:00",
+      "reason": "記事の基準に足りない（自動で手直ししても残った）: 3.自分の場合（早見の表・計算・判断の目安）（早見の表・式つきの計算・「〜の人は〜」の判断の目安が無い）",
+      "title": "デジタルツインを活用し、建物の危険度を遠隔で確認。和歌山県すさみ町で南海トラフ巨大地震を想定したICT防災訓練",
+      "tries": 1,
+      "url": "https://www.softbank.jp/sbnews/entry/20261215_02"
     },
     "93eb4064b0b855fb": {
       "first": "2026-12-14T04:26:07.636542+00:00",
@@ -17082,12 +17091,6 @@
       "skipped": true,
       "url": "https://www.caa.go.jp/notice/entry/048428/"
     },
-    "43fec6c7caa9d46076d29859d41948b80a0bede7": {
-      "at": "2026-12-01T05:49:43.671111+00:00",
-      "reason": "trend: 公式の発表で記事にした（nihon-falcom-gamespark-20th）",
-      "skipped": true,
-      "url": "https://www.gamespark.jp/article/2026/12/01/175500.html"
-    },
     "4432fde983deedbe": {
       "at": "2026-12-05T17:02:36.603641+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
@@ -24235,20 +24238,6 @@
       "skipped": true,
       "url": "https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001600.html"
     },
-    "a652f8e8f163c6c2": {
-      "at": "2026-12-01T05:49:43.670878+00:00",
-      "costUsd": 0.0088,
-      "intent": "neutral",
-      "kind": "trend",
-      "mix": "",
-      "model": "gemini-3.5-flash-lite",
-      "score": 96,
-      "section": "entertainment",
-      "slug": "nihon-falcom-gamespark-20th",
-      "trendKeyword": "日本ファルコム",
-      "trendLane": true,
-      "url": "https://itunes.apple.com/jp/podcast/id1391532381"
-    },
     "a654ed785d714792": {
       "at": "2026-12-02T01:39:59.100583+00:00",
       "breaking": true,
@@ -27698,12 +27687,6 @@
       "reason": "quality: 題名で料金・価格を約束しているのに、本文に金額（円・ドル・無料など）が無い。元記事の金額を書くか、題名から料金の話を外す",
       "skipped": true,
       "url": "https://www.nissin.com/jp/news/14010/"
-    },
-    "d23a041ffe088714": {
-      "at": "2026-12-01T05:52:50.939294+00:00",
-      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
-      "skipped": true,
-      "url": "https://www.hiroshima-u.ac.jp/news/101680"
     },
     "d23ff785053e8ae8": {
       "at": "2026-12-08T20:31:32.754901+00:00",
@@ -31528,57 +31511,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T09:04:57.811640+00:00",
-      "attempt": 0,
-      "id": "941a85997698b99e",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 66.4,
-        "avg_sentence": 37.5,
-        "long_share": 0.087,
-        "max_paragraph": 124,
-        "paragraphs": 13,
-        "sentences": 23
-      },
-      "score": 90,
-      "source": "tokyo-metro",
-      "title": "交通局の水力発電所で発電した電気の売却先を決定しました"
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T09:06:16.220678+00:00",
-      "attempt": 1,
-      "id": "f78b7d8d409bdf79",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "仕事・お金の欄「東関東自動車道との料金差が縮まるため、走行ルートの選択を見直して移動時間短縮を検討できます」→ 元記事に移動時間の短縮効果や東関道の料金の記載はなく、短縮が見込めるかは不明なのに示唆している",
-        "本文「この料金格差により、多くの車が京葉道路に集中して渋滞が発生していました」→ 元記事は「交通偏在による渋滞が生じています」とのみ述べており、「多くの車が集中」は言い過ぎ",
-        "かんたん版「普通車は区間によって50円の値上げ」→ 元記事の表では普通車の一般料金は全区間で+50円であり、「区間によって」という書き方は誤解を招く",
-        "かんたん版「地域内利用のETC車には割引的な料金が残ります」→ 元記事で地域内利用の料金が示されているのは篠崎IC〜船橋ICのみで、対象区間の限定が書かれていない",
-        "本文「並行する東関東自動車道（E51）よりも料金が安く設定されていました」→ 元記事は料金水準の差異とだけ述べ、どちらが安いかを明記していない（推測の域）",
-        "かんたん版「集まった財源は北千葉道路などの整備に使われます」→ 元記事は「活用します」「活用に提案がなされ」と計画段階であり、使途が確定したように読める"
-      ],
-      "readability": {
-        "avg_paragraph": 100.8,
-        "avg_sentence": 55.0,
-        "long_share": 0.273,
-        "max_paragraph": 143,
-        "paragraphs": 6,
-        "sentences": 11
-      },
-      "score": 78,
-      "source": "e-nexco",
-      "title": "本社 高速道路の「千葉県湾岸地域における料金水準の見直し（案）」に関する意見募集について",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（IC・NEXCO・WG）",
-        "読みやすさ: 文が長い（1文の平均 55.0字・60字超の文が 27% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T09:06:47.563401+00:00",
@@ -39045,6 +38977,49 @@
       "warnings": [
         "かんたん版に決まった型の見出し（「自分に関係ある？」）。中身の言葉にするか見出しを消す"
       ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T05:56:14.628466+00:00",
+      "attempt": 1,
+      "id": "7fdb4684955a7e16",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 99.6,
+        "avg_sentence": 54.0,
+        "long_share": 0.292,
+        "max_paragraph": 151,
+        "paragraphs": 13,
+        "sentences": 24
+      },
+      "score": 100,
+      "source": "softbank-news",
+      "title": "デジタルツインを活用し、建物の危険度を遠隔で確認。和歌山県すさみ町で南海トラフ巨大地震を想定したICT防災訓練",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 54.0字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T05:56:38.020333+00:00",
+      "attempt": 0,
+      "id": "7fdb4684955a7e16",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 101.4,
+        "avg_sentence": 37.7,
+        "long_share": 0.057,
+        "max_paragraph": 157,
+        "paragraphs": 13,
+        "sentences": 35
+      },
+      "score": 100,
+      "source": "softbank-news",
+      "title": "デジタルツインを活用し、建物の危険度を遠隔で確認。和歌山県すさみ町で南海トラフ巨大地震を想定したICT防災訓練"
     }
   ],
   "short_text_retry": {},
