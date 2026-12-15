@@ -19292,14 +19292,6 @@
       "skipped": true,
       "url": "https://developer.nvidia.com/blog/serve-more-shoppers-at-once-scale-your-retail-ai-assistant-with-nvidia-nemotron/"
     },
-    "612ab60528d11dc9": {
-      "at": "2026-12-01T06:45:44.670688+00:00",
-      "costUsd": 0.0127,
-      "model": "gemini-3.5-flash-lite",
-      "reason": "quality: 「救急車で病院へ搬送」→ 元記事は救急車で搬送されたとしていますが、搬送先が病院とは記していません。; 「雨のレースを走り抜けた」「最終戦まで諦めずに走り抜けた軌跡」→ 元記事で確認できるのは雨の中でレースが始まったことと最終戦の予選に鬼門があったことまでで、レースを走り切ったことや最終戦まで走り抜けたことは確認できません。",
-      "skipped": true,
-      "url": "https://toyotatimes.jp/newscast/220.html?padid=ag478_from_newsroom"
-    },
     "613a390922a5a071": {
       "at": "2026-12-14T15:20:17.244162+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -21623,6 +21615,20 @@
       "section": "lifestyle",
       "slug": "kyoshin-bokujo-yogurt-recall",
       "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036225"
+    },
+    "8205ce34d0f6dca3": {
+      "at": "2026-12-15T06:47:27.702803+00:00",
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "valor-holdings-employee-data-leak",
+      "url": "https://valorholdings.co.jp/wp-content/uploads/2026/12/news20261214hd.pdf"
     },
     "8227b3d75f9880e3bf5d78fd3eda03619aa30a90": {
       "at": "2026-12-10T00:31:41.936785+00:00",
@@ -31555,32 +31561,6 @@
   },
   "quality_log": [
     {
-      "accepted": false,
-      "at": "2026-12-11T09:52:25.255751+00:00",
-      "attempt": 1,
-      "id": "7f78eaffc70872a0",
-      "kind": "broad",
-      "model": "gemini-flash-latest",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「部科学省の有識者会議は、10兆円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 159.3,
-        "avg_sentence": 57.4,
-        "long_share": 0.48,
-        "max_paragraph": 254,
-        "paragraphs": 9,
-        "sentences": 25
-      },
-      "score": null,
-      "source": "mext",
-      "title": "国際卓越研究大学の認定等に関する有識者会議（アドバイザリーボード）（第10回）",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 57.4字・60字超の文が 48% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 159.3字・最長 254字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
       "accepted": true,
       "at": "2026-12-11T09:53:20.980629+00:00",
       "attempt": 1,
@@ -39041,6 +39021,29 @@
       "warnings": [
         "見出しが57字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（MMMU・SWE）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T06:47:23.301641+00:00",
+      "attempt": 1,
+      "id": "8205ce34d0f6dca3",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 79.4,
+        "avg_sentence": 44.1,
+        "long_share": 0.148,
+        "max_paragraph": 125,
+        "paragraphs": 15,
+        "sentences": 27
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "当社クラウド環境への不正アクセスによる個人情報漏えいに関するお詫びとお知らせ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（SMS）"
       ]
     }
   ],
