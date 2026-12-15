@@ -8630,14 +8630,6 @@
       "tries": 1,
       "url": "https://www.tsr-net.co.jp/data/detail/1203599_1527.html"
     },
-    "b1e7143fae1775d4": {
-      "first": "2026-12-15T07:44:21.608717+00:00",
-      "next": "2026-12-15T10:44:21.608717+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
-      "title": "楽天銀行、預金口座数が1,900万口座を突破",
-      "tries": 1,
-      "url": "https://corp.rakuten.co.jp/news/press/2026/1215_02.html"
-    },
     "b23290a9d59a980c": {
       "first": "2026-12-14T15:24:49.482500+00:00",
       "next": "2026-12-14T18:24:49.482500+00:00",
@@ -24976,6 +24968,18 @@
       "skipped": true,
       "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/01/ai-adoption-takes-a-culture-of-change-not-just-training/"
     },
+    "b1e7143fae1775d4": {
+      "at": "2026-12-15T10:47:09.008503+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "neutral",
+      "mix": "other",
+      "model": "gemini-3.6-flash",
+      "score": 100,
+      "section": "business",
+      "slug": "rakuten-bank-19-million-accounts",
+      "url": "https://corp.rakuten.co.jp/news/press/2026/1215_02.html"
+    },
     "b21d6ac6780b2822": {
       "at": "2026-12-10T00:18:37.855826+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -31473,83 +31477,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T10:56:59.091284+00:00",
-      "attempt": 1,
-      "id": "a0e4dfcb23d0afd9",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 118.3,
-        "avg_sentence": 78.9,
-        "long_share": 0.733,
-        "max_paragraph": 218,
-        "paragraphs": 10,
-        "sentences": 15
-      },
-      "score": 85,
-      "source": "mext",
-      "title": "高等専門学校の機能強化について",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "読みやすさ: 文が長い（1文の平均 78.9字・60字超の文が 73% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T10:57:24.666574+00:00",
-      "attempt": 0,
-      "id": "a0e4dfcb23d0afd9",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 113.3,
-        "avg_sentence": 54.2,
-        "long_share": 0.217,
-        "max_paragraph": 163,
-        "paragraphs": 11,
-        "sentences": 23
-      },
-      "score": 92,
-      "source": "mext",
-      "title": "高等専門学校の機能強化について",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "読みやすさ: 文が長い（1文の平均 54.2字・60字超の文が 22% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T10:58:56.016466+00:00",
-      "attempt": 1,
-      "id": "5e09821f22f46e47",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "本文「現在の契約や料金プランが自動で切り替わることはありません」→ 元記事・確認済みの文脈に、契約や料金プランが変わらないという記述はなく、根拠のない断定である。",
-        "本文「店舗で使用される電力の環境性能が変わります」→ 元記事は供給開始を述べるのみで、利用者側の電力の環境性能が変わるとは書かれていない。推測として扱うべき部分である。",
-        "本文「中部電力ミライズの2025年度の排出係数を基に算出」→ 元記事は「2025年度CO2排出実績（調整後排出係数）を基に算出」としており、表現がずれている。"
-      ],
-      "readability": {
-        "avg_paragraph": 81.2,
-        "avg_sentence": 54.2,
-        "long_share": 0.333,
-        "max_paragraph": 113,
-        "paragraphs": 8,
-        "sentences": 12
-      },
-      "score": 82,
-      "source": "miraiz-chuden",
-      "title": "中部電力グループによる大垣共立銀行への太陽光発電による電力供給の開始",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（PPA・CO）",
-        "読みやすさ: 文が長い（1文の平均 54.2字・60字超の文が 33% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T10:59:30.679358+00:00",
@@ -38974,6 +38901,82 @@
       "title": "二酸化炭素排出抑制対策事業費等補助金 （プラスチック資源・金属資源等のバリューチェーン脱炭素化のための高度化設備導入等促進事業）の令和８年度４次公募について",
       "warnings": [
         "読みやすさ: 文が長い（1文の平均 46.6字・60字超の文が 22% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-15T10:47:02.086187+00:00",
+      "attempt": 1,
+      "id": "b1e7143fae1775d4",
+      "kind": "broad",
+      "model": "gemini-3.6-flash",
+      "problems": [
+        "計算の式が合っていない（「0.414%×30日/365日=4,477円」）。式の答えを正しく直すか、その文を削る"
+      ],
+      "readability": {
+        "avg_paragraph": 81.1,
+        "avg_sentence": 46.8,
+        "long_share": 0.269,
+        "max_paragraph": 194,
+        "paragraphs": 15,
+        "sentences": 26
+      },
+      "score": null,
+      "source": "rakuten",
+      "title": "楽天銀行、預金口座数が1,900万口座を突破",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（CP・ATM）",
+        "読みやすさ: 文が長い（1文の平均 46.8字・60字超の文が 27% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T10:47:06.061454+00:00",
+      "attempt": 1,
+      "id": "b1e7143fae1775d4",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 76.7,
+        "avg_sentence": 46.0,
+        "long_share": 0.24,
+        "max_paragraph": 194,
+        "paragraphs": 15,
+        "sentences": 25
+      },
+      "score": 100,
+      "source": "rakuten",
+      "title": "楽天銀行、預金口座数が1,900万口座を突破",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（CP・ATM）",
+        "読みやすさ: 文が長い（1文の平均 46.0字・60字超の文が 24% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T10:47:08.945219+00:00",
+      "attempt": 0,
+      "id": "b1e7143fae1775d4",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 読みやすさが改善しなかった（46.0→46.0字）"
+      ],
+      "readability": {
+        "avg_paragraph": 76.7,
+        "avg_sentence": 46.0,
+        "long_share": 0.24,
+        "max_paragraph": 194,
+        "paragraphs": 15,
+        "sentences": 25
+      },
+      "score": 100,
+      "source": "rakuten",
+      "title": "楽天銀行、預金口座数が1,900万口座を突破",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（CP・ATM）",
+        "読みやすさ: 文が長い（1文の平均 46.0字・60字超の文が 24% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
