@@ -6122,6 +6122,7 @@
     "b5073e77700e4703d399d86b5c5520b538bf5f4b": 2,
     "b51f77230cf60a64a5215e4eccce529f60f2382b": 2,
     "b5272f3ae0f11fc488134cbb6ac69b8e0963c580": 2,
+    "b5414352d0da816dccdac44af5bc37ab32b72ce8": 1,
     "b5592076cfe61ab4f13be840fa5b42031efb1c49": 2,
     "b55a00e58bb0cc23c67f4d64df01a585ecf41154": 2,
     "b55b947e6e2437c0044e6cbd5fe1efffbf49bbbd": 2,
@@ -8641,14 +8642,6 @@
       "title": "EVモーターズ、予想破産配当率は「0.00％」＝清算価値保障を巡り検討重ねる",
       "tries": 1,
       "url": "https://www.tsr-net.co.jp/data/detail/1203599_1527.html"
-    },
-    "a84b3eb7215a5629": {
-      "first": "2026-12-15T05:26:02.714010+00:00",
-      "next": "2026-12-15T08:26:02.714010+00:00",
-      "reason": "「サイソクの見方」の章が無い・足りない（自動で足しても事実確認で残らなかった）: 「## サイソクの見方：…」の章が無い（公式の発表の言い換えだけになっている）。本文の事実を根拠に、なぜ今か・誰にどのくらい影響するか・読者の判断の目安（〜ならA、〜ならB）を2〜4文で書く",
-      "title": "排出ガス規制に粒子数（PN：Particle Number）の規制を導入します～道路運送車両の保安基準の細目を定める告示等の一部改正について～",
-      "tries": 1,
-      "url": "http://www.mlit.go.jp/report/press/jidosha10_hh_000365.html"
     },
     "b1e7143fae1775d4": {
       "first": "2026-12-15T07:44:21.608717+00:00",
@@ -20461,6 +20454,12 @@
       "skipped": true,
       "url": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00990.html"
     },
+    "6fde49b9b85a4f82": {
+      "at": "2026-12-15T09:05:20.127520+00:00",
+      "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://vercel.com/changelog/deepseek-v4-1-flash-1214-now-available-on-ai-gateway"
+    },
     "6fe33eee458e9f24": {
       "at": "2026-12-08T22:53:43.604396+00:00",
       "axisPass": true,
@@ -24385,6 +24384,13 @@
       "reason": "prefilter: 価値の薄いお知らせ（アワード）",
       "skipped": true,
       "url": "https://housefoods-group.com/newsrelease/pdf/newsrelease_20261203.pdf"
+    },
+    "a84b3eb7215a5629": {
+      "at": "2026-12-15T09:07:39.365745+00:00",
+      "model": "gemini-3.6-flash",
+      "reason": "quality: 記事の基準に足りない（自動で手直ししても残った）: 5.読者がすること（何を・どこで・期限）（することは書いてあるが、どこで（窓口・ページ）・いつまでが無い）",
+      "skipped": true,
+      "url": "http://www.mlit.go.jp/report/press/jidosha10_hh_000365.html"
     },
     "a86c3e51ed8d397a": {
       "at": "2026-12-03T16:25:09.215816+00:00",
@@ -31496,58 +31502,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T10:20:49.156486+00:00",
-      "attempt": 1,
-      "id": "354c63c9b561fe51",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 144.0,
-        "avg_sentence": 55.7,
-        "long_share": 0.355,
-        "max_paragraph": 253,
-        "paragraphs": 12,
-        "sentences": 31
-      },
-      "score": 88,
-      "source": "digital-agency",
-      "title": "【終了】令和8年度「病院情報システム等の刷新に向けた協議会」の構成員の追加募集（分科会C）を開始しました",
-      "warnings": [
-        "見出しが54字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（FIXER）",
-        "読みやすさ: 文が長い（1文の平均 55.7字・60字超の文が 36% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T10:21:31.864968+00:00",
-      "attempt": 0,
-      "id": "354c63c9b561fe51",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 「経営管理やPHR関連など今年度から広がった領域では、「業務効率化効果が定量的に分かる資料」が申請段階で必須とされていました」→ 元資料では、この資料は全応募者に共通の申請段階の必須提出資料として挙げられており、経営管理やPHR領域に限った要件ではない。領域を限"
-      ],
-      "readability": {
-        "avg_paragraph": 144.0,
-        "avg_sentence": 55.7,
-        "long_share": 0.355,
-        "max_paragraph": 253,
-        "paragraphs": 12,
-        "sentences": 31
-      },
-      "score": 88,
-      "source": "digital-agency",
-      "title": "【終了】令和8年度「病院情報システム等の刷新に向けた協議会」の構成員の追加募集（分科会C）を開始しました",
-      "warnings": [
-        "見出しが54字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（FIXER）",
-        "読みやすさ: 文が長い（1文の平均 55.7字・60字超の文が 36% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T10:23:24.102004+00:00",
@@ -38978,6 +38932,55 @@
       "title": "長野市 PRESS RELEASE",
       "warnings": [
         "本文の最初の文がリードのくり返し。本文はリードに無い新しい事実から始める"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T09:07:35.415007+00:00",
+      "attempt": 1,
+      "id": "a84b3eb7215a5629",
+      "kind": "broad",
+      "model": "gemini-3.6-flash",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 84.4,
+        "avg_sentence": 58.5,
+        "long_share": 0.538,
+        "max_paragraph": 189,
+        "paragraphs": 9,
+        "sentences": 13
+      },
+      "score": 100,
+      "source": "mlit-press",
+      "title": "排出ガス規制に粒子数（PN：Particle Number）の規制を導入します～道路運送車両の保安基準の細目を定める告示等の一部改正について～",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（PN・PM）",
+        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
+        "読みやすさ: 文が長い（1文の平均 58.5字・60字超の文が 54% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-15T09:07:39.364337+00:00",
+      "attempt": 0,
+      "id": "a84b3eb7215a5629",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 74.8,
+        "avg_sentence": 37.4,
+        "long_share": 0.0,
+        "max_paragraph": 133,
+        "paragraphs": 10,
+        "sentences": 20
+      },
+      "score": 100,
+      "source": "mlit-press",
+      "title": "排出ガス規制に粒子数（PN：Particle Number）の規制を導入します～道路運送車両の保安基準の細目を定める告示等の一部改正について～",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（PN・PM）",
+        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
       ]
     }
   ],

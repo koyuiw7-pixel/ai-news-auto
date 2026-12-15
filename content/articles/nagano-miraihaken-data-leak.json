@@ -75,9 +75,8 @@
     }
   ],
   "todayActions": [
-    "12月11日に届いた「みらいハッ!ケン」のお詫びメールを読み、停止期間中の対応を確認する",
-    "登録事業者は、口座情報や連絡先に関わる不審な連絡がないか注意する",
-    "問い合わせは、こども・若者政策課（026-224-9717）か運営事務局へ連絡する"
+    "11月28日にアクセスされた形跡がある「みらいハッ!ケン」の専用サイトについて、11日に届いたメールや今後の市の案内を確認する。",
+    "登録事業者は、口座情報や連絡先に関わる不審な連絡がないか十分に注意する。"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -113,7 +112,8 @@
       1
     ],
     "repaired": false,
-    "repairLater": true
+    "repairLater": true,
+    "laterTriedAt": "2026-12-15T09:07:51+00:00"
   },
   "qualityScore": 100,
   "sourcePublishedAt": "2026-12-13T15:00:00+00:00",
@@ -150,5 +150,87 @@
     "relevant": true,
     "at": "2026-12-15T09:01:48+00:00",
     "reused": true
-  }
+  },
+  "insight": [
+    {
+      "text": "アクセスされた形跡がある登録事業者情報約1,400件には、事業者名や住所のほか、口座情報やハッシュ化されたパスワードなどが含まれています。",
+      "source": "https://www.city.nagano.nagano.jp/documents/26245/1214-4.pdf"
+    },
+    {
+      "text": "約17万件のプログラム予約情報の中身は利用者コード、支払日、金額であり、利用者コード単体では個人を特定できないと市は説明しています。",
+      "source": "https://www.city.nagano.nagano.jp/documents/26245/1214-4.pdf"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "こども・若者政策課",
+      "url": "https://www.city.nagano.nagano.jp/documents/26245/1214-4.pdf",
+      "source": "https://www.city.nagano.nagano.jp/documents/26245/1214-4.pdf",
+      "phone": "026-224-9717"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "11月28日にアクセスされた形跡がある「みらいハッ!ケン」の専用サイトについて、11日に届いたメールや今後の市の案内を確認する。",
+      "source": "https://www.city.nagano.nagano.jp/documents/26245/1214-4.pdf",
+      "steps": [
+        "12月11日に届いたお詫びメールを読む",
+        "停止期間中の対応を確認する"
+      ],
+      "url": "https://www.city.nagano.nagano.jp/documents/26245/1214-4.pdf"
+    },
+    {
+      "action": "登録事業者は、口座情報や連絡先に関わる不審な連絡がないか十分に注意する。",
+      "source": "https://www.city.nagano.nagano.jp/documents/26245/1214-4.pdf",
+      "steps": [
+        "登録事業者情報が含まれていたことを把握する",
+        "不審な連絡に注意する"
+      ],
+      "url": "https://www.city.nagano.nagano.jp/documents/26245/1214-4.pdf"
+    }
+  ],
+  "cause": {
+    "text": "専用サイトにおいて、外部システムへの侵入などを可能にするプログラムが設置されていたことや、不正なアクセスがあったことが確認されています。市が12月11日に不正アクセスを把握し、サイトを停止して受託事業者とともに調査を進めています。",
+    "status": "stated",
+    "source": "https://www.city.nagano.nagano.jp/documents/26245/1214-4.pdf"
+  },
+  "worries": [
+    {
+      "q": "利用者コードから個人情報は特定されますか？",
+      "a": "プログラム予約情報に含まれる利用者コードはランダムに割り振られたものであり、コード単体で利用者個人を特定することはできないと説明されています。",
+      "source": "https://www.city.nagano.nagano.jp/documents/26245/1214-4.pdf",
+      "action": "市の案内や今後の発表を確認し、最新の情報を待ちましょう。"
+    },
+    {
+      "q": "パスワードはそのまま使っても大丈夫？",
+      "a": "フィッシングサイト等に普段から利用しているＩＤやパスワード等を入力してしまった場合は、そのＩＤやパスワード等を利用している全てのサービスにおいて、パスワード等を速やかに変更してください。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "普段使っているIDやパスワードを他のサービスと使い回さないように見直しましょう。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "口座情報や連絡先が含まれる登録事業者の場合どうする？",
+      "situation": "登録事業者で口座情報や連絡先がアクセスされた可能性がある",
+      "recommend": "不審な連絡に注意する",
+      "reason": "登録事業者情報には口座情報や連絡先が含まれているため、口座や連絡先に関わる不審な連絡がないか注意する必要があります。",
+      "source": "https://www.city.nagano.nagano.jp/documents/26245/1214-4.pdf"
+    },
+    {
+      "question": "予約情報のみの保護者の場合どうする？",
+      "situation": "利用者コードや支払日などの予約情報のみが含まれている",
+      "recommend": "市の案内を待つ",
+      "reason": "予約情報の利用者コードは単体では個人を特定できないとされており、保護者は市の案内で再開時の手続きを待つ段階とみられます。",
+      "source": "https://www.city.nagano.nagano.jp/documents/26245/1214-4.pdf"
+    }
+  ],
+  "depthHeadings": {
+    "cause": "不正アクセスと外部侵入プログラムが確認された経緯",
+    "steps": "届いたメールの確認と不審な連絡への注意",
+    "desk": "長野市こども若者政策課の連絡先",
+    "worries": "個人特定の可能性やサイト再開時期の疑問",
+    "guide": "事業者と保護者の状況に応じた対応の選び方"
+  },
+  "depthAt": "2026-12-15T09:07:51+00:00"
 }

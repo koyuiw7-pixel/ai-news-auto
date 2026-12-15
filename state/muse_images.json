@@ -2223,7 +2223,7 @@
     },
     "medical-expense-burden-70-74": {
       "day": "2026-12-12",
-      "status": "requested",
+      "status": "skipped",
       "priority": 4,
       "urgent": false,
       "title": "70〜74歳の医療費3割負担案が浮上、見直し後70歳から順次拡大の案 共同通信報道",
@@ -2235,7 +2235,9 @@
       ],
       "angle": "60代後半の人は、老後の医療費支出を原則2割だけでなく3割負担として資金計画を再試算しておくと安心です。",
       "had": "none",
-      "requestedAt": "2026-12-12T09:06:32+00:00"
+      "requestedAt": "2026-12-12T09:06:32+00:00",
+      "reason": "先に Workers AI の表紙が付いた（優先が高くない記事は替えない）",
+      "at": "2026-12-15T09:07:59+00:00"
     },
     "ana-system-outage-mileage-booking-guide": {
       "day": "2026-12-12",
@@ -2257,7 +2259,7 @@
     },
     "us-potato-import-negotiations": {
       "day": "2026-12-13",
-      "status": "requested",
+      "status": "skipped",
       "priority": 4,
       "urgent": false,
       "title": "米国産の生じゃがいもはいつ届く？ 解禁は未定、病害虫21種の協議続く",
@@ -2269,7 +2271,9 @@
       ],
       "angle": "国内生産者への影響が議論されており、今後の供給体制や流通動向を確認することが大切です。",
       "had": "none",
-      "requestedAt": "2026-12-12T22:00:08+00:00"
+      "requestedAt": "2026-12-12T22:00:08+00:00",
+      "reason": "先に Workers AI の表紙が付いた（優先が高くない記事は替えない）",
+      "at": "2026-12-15T09:07:59+00:00"
     },
     "goldwin-ec-unauthorized-access-suspension": {
       "day": "2026-12-13",
@@ -2735,8 +2739,24 @@
       "requestedAt": "2026-12-15T06:58:46+00:00",
       "reason": "先に Workers AI の表紙が付いた（優先が高くない記事は替えない）",
       "at": "2026-12-15T08:39:27+00:00"
+    },
+    "nagano-miraihaken-data-leak": {
+      "day": "2026-12-15",
+      "status": "requested",
+      "priority": 2,
+      "urgent": false,
+      "title": "「みらいハッケン」サイトから事業者情報約1,400件が漏えい 長野市",
+      "url": "https://ai-tech-express.jp/articles/nagano-miraihaken-data-leak",
+      "points": [
+        "「みらいハッ!ケン」専用サイトで、登録事業者約1,400件の口座情報などにアクセスされた形跡が確認されました",
+        "アクセスされたのは11月28日で、外部システムへの侵入を可能にするプログラムも設置されていました",
+        "市が不正を把握したのは12月11日で、サイトは停止中。調査結果と再開予定は市のホームページで案内されます"
+      ],
+      "angle": "「みらいハッ!ケン」に登録している事業者は、口座情報を含む約1,400件が対象です。市と事務局からの連絡を確認してください。",
+      "had": "ai",
+      "requestedAt": "2026-12-15T09:07:59+00:00"
     }
   },
   "dailyCap": 200,
-  "updatedAt": "2026-12-15T08:39:27+00:00"
+  "updatedAt": "2026-12-15T09:07:59+00:00"
 }
