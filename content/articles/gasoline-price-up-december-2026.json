@@ -59,7 +59,7 @@
   "videoTitle": "レギュラー173.5円、1.7円上がって3週連続の値上がり",
   "publishedAt": "2026-12-16T22:06:51.206492+00:00",
   "generatedAt": "2026-12-16T22:07:13.235719+00:00",
-  "thumbnail": "",
+  "thumbnail": "https://ai-tech-express.jp/img/gasoline-price-up-december-2026-figure-1c4ebe8e.jpg",
   "model": "gemini-3.5-flash-lite",
   "affiliates": [],
   "newsType": "policy",
@@ -74,7 +74,7 @@
     }
   ],
   "todayActions": [
-    "資源エネルギー庁の石油製品価格調査ページで、お住まいの都道府県の最新価格を確認する。",
+    "資源エネルギー庁の石油製品価格調査ページでお住まいの地域の最新価格を確認する。",
     "車の燃料残量と今後の予定を確認し、今週中に給油するか次回公表を待つか判断する。"
   ],
   "writer": "muse",
@@ -124,5 +124,86 @@
   "detectedAt": "2026-12-16T22:08:28+00:00",
   "searchTitle": "レギュラーガソリンの全国平均は173.5円　3週連続の値上がり",
   "layout": "noir",
-  "summaryLine": "レギュラーガソリンの全国平均価格は1リットル**173.5円**となり、前週から1.7円のプラスで3週連続の値上がりを記録した。"
+  "summaryLine": "レギュラーガソリンの全国平均価格は1リットル**173.5円**となり、前週から1.7円のプラスで3週連続の値上がりを記録した。",
+  "officialDesk": [
+    {
+      "name": "石油情報センター",
+      "url": "https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/results.html",
+      "source": "https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/results.html",
+      "howTo": [
+        "統計・各種データ",
+        "石油・LPガス関連",
+        "石油製品価格調査",
+        "石油製品価格調査 調査の結果"
+      ],
+      "phone": "0120-938-356",
+      "hours": "10時～12時、13時～17時（土日祝日、年末年始等は除く）",
+      "note": "調査結果等に関するお問合せ先です。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "資源エネルギー庁の石油製品価格調査ページでお住まいの地域の最新価格を確認する。",
+      "source": "https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/results.html",
+      "steps": [
+        "資源エネルギー庁の石油製品価格調査 調査の結果ページを開く",
+        "結果詳細版や結果概要版のファイルから最新の価格を確かめる"
+      ],
+      "url": "https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/results.html"
+    },
+    {
+      "action": "車の燃料残量と今後の予定を確認し、今週中に給油するか次回公表を待つか判断する。",
+      "source": "https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/results.html",
+      "steps": [
+        "車の燃料の残量を確認する",
+        "残量が少ない場合は今週中に給油し、余裕がある場合は次回公表を待つ"
+      ],
+      "url": "https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/results.html"
+    }
+  ],
+  "cause": {
+    "text": "制度の案内や定期的な価格調査の公表であり、価格変動自体の直接的な原因や背景についての特定の理由は公式ページに記載されていません。",
+    "status": "background",
+    "source": "https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/results.html"
+  },
+  "decisionGuide": [
+    {
+      "question": "今週すぐ給油するか次回公表を待つか",
+      "situation": "車の燃料の残量に余裕がある",
+      "recommend": "次回公表を待つことも検討する",
+      "reason": "残量に余裕がある場合は、12月23日14時の次回公表を見てから判断しても遅くはありません。",
+      "source": "https://www.enecho.meti.go.jp/statistics/petroleum_and_lpgas/pl007/results.html"
+    }
+  ],
+  "depthHeadings": {
+    "cause": "石油製品価格調査の公表背景について",
+    "steps": "最新の価格を確認して給油のタイミングを判断する",
+    "desk": "石油情報センターの問い合わせ窓口",
+    "guide": "燃料の残量に応じた給油タイミングの選び方"
+  },
+  "depthAt": "2026-12-16T22:22:32+00:00",
+  "imageCredit": {
+    "kind": "figure",
+    "imageKind": "cover",
+    "number": "173.5円",
+    "label": "レギュラーガソリン",
+    "provider": "サイソクニュース",
+    "width": 1200,
+    "height": 630,
+    "aiCapped": true,
+    "at": "2026-12-16T22:22:58+00:00"
+  },
+  "imageFocus": {
+    "x": 0.453,
+    "y": 0.515,
+    "box": [
+      0.025,
+      0.048,
+      0.881,
+      0.982
+    ],
+    "ar": 1.9048,
+    "src": "https://ai-tech-express.jp/img/gasoline-price-up-december-2026-figure-1c4ebe8e.jpg"
+  },
+  "discoverCandidate": true
 }
