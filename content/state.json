@@ -3542,6 +3542,7 @@
     "6799f0f298739e31d13fd05fef5b7e3db2d025fe": 2,
     "679d0347d81ee5e9560fb480a9271817721f90dd": 2,
     "67a9b39034ca6a122a2f6758e01bfaba49b0c571": 2,
+    "67ae2cb4a8ca866b54b541a3c1bdf0940f471099": 1,
     "67b221913a00506fd92783eb97771f8c8dd06ecc": 2,
     "67b22ca05ccea010b9dd64220335ea6f8411d962": 2,
     "67b61fe84008f2c041d7f63d7b17f27a74c8ad0c": 2,
@@ -8598,6 +8599,14 @@
       "title": "「東京都若者応援空き家活用支援事業」の選定事業を決定しました",
       "tries": 1,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121410"
+    },
+    "1ec319035d1d71ae": {
+      "first": "2026-12-16T06:24:22.107564+00:00",
+      "next": "2026-12-16T09:24:22.107564+00:00",
+      "reason": "確かなことと、まだ分かっていないこと（調査中・現時点では公表されていない など）を分けて書く",
+      "title": "「商店街にぎわい創出事業」の1次公募2次締切の補助事業者を採択しました",
+      "tries": 1,
+      "url": "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/261216001.html"
     },
     "23ac914e0e3febaf": {
       "first": "2026-12-16T06:10:01.038315+00:00",
@@ -25866,20 +25875,6 @@
       "skipped": true,
       "url": "https://blog.jetbrains.com/mps/2026/12/the-mps-2026-3-eap-has-started/"
     },
-    "c2f7ab6245b9c30e": {
-      "at": "2026-12-02T06:21:43.621556+00:00",
-      "costUsd": 0.0134,
-      "intent": "neutral",
-      "kind": "trend",
-      "mix": "",
-      "model": "gemini-3.5-flash-lite",
-      "score": 100,
-      "section": "public",
-      "slug": "inami-mone-stats-analysis",
-      "trendKeyword": "稲見萌寧",
-      "trendLane": true,
-      "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/1145bf1855c42ebd4a34b8d5e153f96e2dd9fc678811bf53a593a293eaa905c5"
-    },
     "c2fa99d693ba2e3b6becf6f7ba4dfb033b45cecf": {
       "at": "2026-12-04T16:47:52.793022+00:00",
       "reason": "trend: 公式の発表で記事にした（yonshinto-m1-video-views）",
@@ -26540,12 +26535,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
-    },
-    "cb51aa8db0e5dad9c13cbb39d1c819d39f394ee9": {
-      "at": "2026-12-02T06:21:43.621783+00:00",
-      "reason": "trend: 公式の発表で記事にした（inami-mone-stats-analysis）",
-      "skipped": true,
-      "url": "https://news.yahoo.co.jp/articles/e6f4e4c11ba607ae533270e7a36f6e2f79984613"
     },
     "cb57e4a4794cd721": {
       "at": "2026-12-05T03:28:24.663190+00:00",
@@ -30824,31 +30813,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T16:05:35.481819+00:00",
-      "attempt": 1,
-      "id": "85e3abd52adb15c0",
-      "kind": "broad",
-      "model": "gemini-flash-lite-latest",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 159.4,
-        "avg_sentence": 83.5,
-        "long_share": 0.762,
-        "max_paragraph": 432,
-        "paragraphs": 11,
-        "sentences": 21
-      },
-      "score": 90,
-      "source": "tokyo-metro",
-      "title": "「東京都民生・児童委員活動企業等協力推進事業」を開始します！働く民生委員・児童委員を応援しませんか",
-      "warnings": [
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 83.5字・60字超の文が 76% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 159.4字・最長 432字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T16:06:03.177531+00:00",
@@ -38270,6 +38234,32 @@
         "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
         "読みやすさ: 文が長い（1文の平均 72.5字・60字超の文が 67% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 135.9字・最長 290字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-16T06:24:17.663700+00:00",
+      "attempt": 1,
+      "id": "1ec319035d1d71ae",
+      "kind": "broad",
+      "model": "gemini-3.7-flash",
+      "problems": [
+        "確かなことと、まだ分かっていないこと（調査中・現時点では公表されていない など）を分けて書く"
+      ],
+      "readability": {
+        "avg_paragraph": 66.8,
+        "avg_sentence": 57.3,
+        "long_share": 0.429,
+        "max_paragraph": 98,
+        "paragraphs": 12,
+        "sentences": 14
+      },
+      "score": null,
+      "source": "chusho",
+      "title": "「商店街にぎわい創出事業」の1次公募2次締切の補助事業者を採択しました",
+      "warnings": [
+        "同じ数字が多い（「8件」が6回）",
+        "読みやすさ: 文が長い（1文の平均 57.3字・60字超の文が 43% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
