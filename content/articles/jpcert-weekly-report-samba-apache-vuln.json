@@ -18,9 +18,9 @@
     }
   ],
   "threadsStyle": 3,
-  "writingVoice": "honest",
-  "lede": "JPCERT/CCは12月16日、SambaやApache HTTP Server、Fortinet製品などに複数の脆弱性が確認されたと発表しました。対象となった製品や機器では、任意のコマンド実行や悪用の事例も報告されています。利用中のシステムを確認し、修正済みのバージョンへ早急に更新することが求められます。",
-  "description": "JPCERT/CCが公表したWeekly Report（12月6日〜12日）の情報を解説。SambaやApache HTTP Server、Fortinet製品などの複数の脆弱性と、修正版へのアップデートなどの対策を整理します。",
+  "writingVoice": "explainer",
+  "lede": "JPCERT/CCは12月16日、SambaやGoogle Chrome、Fortinet製品など、主要なソフトウェアや機器に複数の脆弱性が確認されたと発表しました。対象製品では任意のOSコマンド実行やリモートコード実行のリスクが指摘されており、早急な修正版への更新が必要です。影響を受ける製品を確認し、速やかにアップデートやパッチの適用を実施してください。",
+  "description": "JPCERT/CCが2026年12月16日に公開したウィークリーレポートを解説。Samba、Chrome、Fortinet製品などの複数の脆弱性と対処法をまとめました。",
   "keywords": [
     "JPCERT",
     "Samba",
@@ -38,22 +38,21 @@
     "ITインフラ"
   ],
   "highlights": [
-    "SambaやApache HTTP Serverなど、複数の主要なソフトウェアや機器に複数の脆弱性が確認されました。",
-    "Fortinet製品やCisco Secure Email Gatewayなどでは、脆弱性を悪用した攻撃の発生が確認されています。",
-    "対象となる製品を使用している組織や管理者は、開発者が提供する修正済みのバージョンへの更新が必要です。"
+    "JPCERT/CCが12月16日に公開したレポートで、SambaやGoogle Chrome、Fortinet製品などに複数の脆弱性が報告されました。",
+    "Fortinet製品やCisco Secure Email Gatewayなどでは、すでに悪用が確認されている脆弱性が含まれています。",
+    "対象となる製品を利用している組織や管理者は、開発者が提供する修正済みのバージョンへのアップデートやパッチの適用が必要です。"
   ],
   "timetable": [],
-  "verdict": null,
   "workMoney": {
     "relevance": "high",
     "points": [
-      "システム管理者やITエンジニア、企業のセキュリティ担当者は、管理する製品のバージョンと更新状況を早急に確認する必要があります。",
-      "FortinetやCiscoなどの機器では実際の悪用が確認されているため、優先的なパッチ適用の検討が求められます。",
-      "公式サイトの情報を参照し、修正済みのバージョンへのアップデートやホットフィックスの適用を実施します。"
+      "システム管理者やITインフラを担当する人は、自社で利用している対象製品のバージョンを早急に確認してください。",
+      "Fortinet製品やCisco製品など、悪用が確認されている機器を運用している場合は、優先的に修正プログラムを適用する必要があります。",
+      "開発者が公開している最新のセキュリティ情報や修正手順に従い、計画的なアップデートを実施してください。"
     ]
   },
-  "body": "対象製品を利用している場合は、悪用を防ぐために修正済みのバージョンへの速やかな更新が必要です。\n\nSambaやApache HTTP Server、MongoDBをはじめとする多くのミドルウェアやサーバー向けソフトウェアで、複数の脆弱性が報告されています。これらの問題は、各開発者が提供している修正済みのバージョンにアップデートすることで解決します。\n\nネットワーク機器やセキュリティ製品においても、深刻な脆弱性が確認されています。Fortinet製品やCisco Secure Email Gatewayでは、すでに脆弱性を悪用した攻撃の発生が確認されており、迅速な対応が求められます。\n\nまた、F5 BIG-IP Access Policy ManagerやCitrix NetScaler ADC（アプリケーション配信コントローラー）、Gateway、SVMなどでも複数の脆弱性が見つかりました。それぞれ修正プログラムやホットフィックスの適用が必要です。\n\nクライアント向けソフトウェアやCMSでも注意が必要です。MozillaのFirefoxやThunderbird、Google Chrome、複数のアドビ製品およびマイクロソフト製品で脆弱性が確認されています。\n\nさらに、アルファサード株式会社が提供するPowerCMSでは、OSコマンドインジェクションの脆弱性が公表されました。これらについても、それぞれの開発元が提供するセキュリティ更新プログラムを適用することが求められます。\n\n## 修正プログラムの適用方法と確認先\n\n- 対象製品: Samba、Apache HTTP Server、MongoDB、Fortinet製品、Cisco Secure Email Gateway、F5 BIG-IP Access Policy Manager、Citrix NetScaler ADC、Gateway、SVM、Mozilla製品、Google Chrome、アドビ製品、マイクロソフト製品、PowerCMSなど\n- 手続き・窓口: 各開発元が提供する公式サイトやサポートページ、修正済みのバージョン、セキュリティ更新プログラム、ホットフィックスの適用（詳細はJPCERT/CCのWeekly Report（https://www.jpcert.or.jp/wr/2026/wr261216.html#1）および各情報源のURLを参照）\n- 期限: 悪用が確認されている製品もあるため、早急な更新が必要です\n\n## まだ分からないこと\n\n- 各脆弱性における具体的な影響範囲や、個別の組織における被害の有無の詳細については、それぞれの開発元やJPCERT/CCの追加情報を参照してください。",
-  "easy": "## ひとことで言うと\n\nJPCERT/CCが公開した週報によると、SambaやApache HTTP Server、Fortinet製品などの幅広いソフトウェアや機器に複数の脆弱性が見つかりました。すでに悪用が確認されている製品もあり、修正済みのバージョンへ早急に更新する必要があります。\n\n## 修正版への更新が必要\n\n今回の発表では、ファイル共有ソフトのSambaやWebサーバーのApache HTTP Serverをはじめ、ネットワーク機器やデータベースなど多くの製品で脆弱性が指摘されています。\nFortinet製品やCisco Secure Email Gatewayなどでは、すでに実際の攻撃への悪用も確認されています。\n管理しているシステムで該当する製品を使っている場合は、開発元が提供している情報を確認し、速やかに修正済みのバージョンに更新することが大切です。",
+  "body": "JPCERTコーディネーションセンター（JPCERT/CC）は12月16日、直近のセキュリティ関連情報をまとめたウィークリーレポートを公開しました。今回の発表では、SambaやGoogle Chrome、Fortinet製品、Cisco Secure Email Gatewayなど、幅広いソフトウェアやネットワーク機器に複数の脆弱性が確認されています。\n\n対象となる製品を利用している組織や個人は、それぞれの開発元が提供する修正済みのバージョンへアップデートを行ってください。または、必要なセキュリティ更新プログラムを適用する必要があります。影響を受ける製品や関連する情報は、JPCERT/CCの公式レポートおよび各開発元のセキュリティアドバイザリで確認できます。\n\n### 悪用が確認されている主な脆弱性と対象製品\n\n今回のレポートでは、すでに実際の攻撃での悪用が確認されている脆弱性や、管理者権限でのコマンド実行につながる深刻な問題が含まれています。\n\n複数のFortinet製品では複数の脆弱性が報告されています。Fortinetはこのうち一部の脆弱性（CVE-2026-147577）の悪用を確認しています。また、Cisco Secure Email Gatewayには、root権限で任意のOSコマンドが実行されるおそれのある脆弱性があり、Cisco側でも悪用を確認しています。\n\nF5が提供するBIG-IP Access Policy Managerにもリモートコード実行につながる脆弱性があり、すでに悪用が確認されているため、修正用ホットフィックスの適用が必要です。さらに、Microsoftの.NET Frameworkでは、ASP.NETが有効な環境で認証なしにリモートコード実行が可能になる脆弱性（CVE-2026-142748）が報告されています。実証コードの公開後に悪用が急拡大しています。\n\n### その他の影響を受ける主なソフトウェアとサービス\n\n悪用確認の報告以外にも、多くの主要な製品で脆弱性が発見されており、同様にアップデートが推奨されています。\n\nサーバー向けソフトウェアやデータベースでは、以下の製品で複数の脆弱性が確認されています。\n- Samba\n- MongoDB\n- PaperCut NG/MF\n- Citrix NetScaler ADC・Gateway・SVM\n- Apache HTTP Server\n- Unbound\n- 複数のAtlassian製品\n- ManageEngine Applications Manager\n- Shibboleth Service Provider\n\n一般利用者や企業環境で広く使われている製品では、以下の製品が影響を受けます。\n- MozillaのFirefox・Firefox ESR・Thunderbird\n- 複数のWatchGuard製品\n- Google Chrome\n- 複数のIvanti製品\n- 複数のSAP製品\n- PowerCMS\n- 複数のアドビ製品\n- 複数のマイクロソフト製品\n\n### AI悪用攻撃や標的型攻撃に関する最新の動向\n\nソフトウェアの脆弱性情報に加え、JPCERT/CCはAIリソースや攻撃グループに関する調査レポートも公開しています。\n\n「AI悪用攻撃インフラの追跡から見えた長期的対処の課題について」および「攻撃者によるAIリソースの悪用」では、AIペンテストツール（Agentic Offensive Framework、AOF）のサーバーやLLMサービスへのアクセス手段がどのように調達されているか、調査事例をもとに解説されています。\n\nまた、「2026年に観測した攻撃グループKimsukyによる攻撃活動」では、10月に日本国内の組織を狙った標的型攻撃の詳細が明かされています。標的型攻撃メールからクラウドストレージ上の圧縮ファイルをダウンロードさせます。PDFアイコンを使ったリンクファイルの実行やPowerShell、AnyDeskを用いて端末が遠隔操作されるまでの流れが紹介されており、注意が呼びかけられています。\n\n## サイソクの見方：主要製品の早急なバージョン確認とアップデートが不可欠\n\n今回のJPCERT/CCの発表では、サーバーやメールゲートウェイ、ネットワーク機器から一般的なブラウザや開発フレームワークに至るまで、極めて広範囲な製品群で脆弱性が一度に確認されています。特にFortinet製品やCisco Secure Email Gateway、F5 BIG-IP、.NET Frameworkのように、すでに悪用が確認されているものやリモートコード実行につながる深刻な問題については、被害を防ぐために一刻も早い修正版への更新が必要です。\n\nシステム管理者は、自社で運用している機器やソフトウェアが対象に含まれていないかを直ちに確認してください。そして、開発元が提供するセキュリティアドバイザリに従ってパッチの適用やアップデートを実施することが求められます。",
+  "easy": "## ひとことで言うと\n\nJPCERT/CCが12月16日に公開したレポートで、SambaやGoogle Chrome、Fortinet製品など多くのソフトウェアや機器に複数の脆弱性が見つかったと発表されました。\n\n対象となった製品では、修正済みのバージョンへのアップデートやパッチの適用が求められています。特にFortinet製品やCisco製品などでは悪用が確認されているものもあり、早急な確認と対応が必要です。\n\nシステムを管理している方は、開発元が提供する情報を参照し、速やかな更新作業を進めることが大切です。",
   "channel": "JPCERT/CC",
   "channelId": "",
   "channelSlug": "jpcert",
@@ -68,20 +67,17 @@
   "thumbnail": "https://ai-tech-express.jp/img/jpcert-weekly-report-samba-apache-vuln-30654abf.jpg",
   "model": "gemini-3.5-flash-lite",
   "affiliates": [],
-  "newsType": "security",
+  "newsType": "research",
   "faq": [
     {
-      "q": "Sambaの脆弱性はどのバージョンで修正されますか？",
-      "a": "Samba 4.25.3、4.24.10、4.23.14などのセキュリティリリースが公開されており、修正済みのバージョンへ更新することで解決します。"
-    },
-    {
-      "q": "すでに悪用が確認されている製品は何ですか？",
-      "a": "Fortinet製品の一部脆弱性（CVE-2026-147577）やCisco Secure Email Gateway、F5 BIG-IP Access Policy Managerなどで悪用が確認されています。"
+      "q": "JPCERT/CCの12月16日週のレポートで、すでに悪用が確認されている脆弱性にはどのようなものがありますか？",
+      "a": "複数のFortinet製品の脆弱性（CVE-2026-147577）、Cisco Secure Email Gatewayの任意のOSコマンド実行につながる脆弱性、F5 BIG-IP Access Policy Managerのリモートコード実行につながる脆弱性などで悪用が確認されています。"
     }
   ],
   "todayActions": [
-    "管理しているサーバーやネットワーク機器でSambaやApache、Fortinet製品などの対象ソフトが稼働していないか確認する。",
-    "開発元が公開しているセキュリティ情報を参照し、修正済みのバージョンや更新プログラムを適用する。"
+    "自社のネットワークやサーバーで運用しているSamba、Fortinet、Cisco、F5などの製品が対象に含まれていないか確認する。",
+    "Google ChromeやMozilla製品など、利用しているクライアントソフトやブラウザのアップデート状況を確認し、最新版に更新する。",
+    "JPCERT/CCの公式サイトおよび各開発元のセキュリティアドバイザリを参照し、必要な修正プログラムやパッチを適用する。"
   ],
   "relatedSlugs": [
     "jpcert-security-advisory-wordpress-edge-chrome-updates"
@@ -94,15 +90,13 @@
     ],
     "notes": {
       "3": "早見の表・式つきの計算・「〜の人は〜」の判断の目安が無い",
-      "6": "言い換えの無い略語（HTTP・BIG・SVM）"
+      "6": "言い換えの無い略語（BIG・NET・ASP）"
     },
-    "checkedAt": "2026-12-16T00:42:06+00:00",
+    "checkedAt": "2026-12-16T04:37:49+00:00",
     "before": [
       3,
-      5,
       6
-    ],
-    "repaired": true
+    ]
   },
   "qualityScore": 100,
   "sourcePublishedAt": "2026-12-16T00:09:00+00:00",
@@ -146,5 +140,22 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/jpcert-weekly-report-samba-apache-vuln-30654abf.jpg"
+  },
+  "sectionsPolishedAt": "2026-12-16T04:37:49+00:00",
+  "typesRewrittenAt": "2026-12-16T04:37:49+00:00",
+  "updatedAt": "2026-12-16T04:32:04+00:00",
+  "updates": [
+    {
+      "at": "2026-12-16T04:32:04+00:00",
+      "kind": "refresh",
+      "title": "公式の資料を読み直し、対象・数字・手続きを書き足しました",
+      "sourceUrl": "https://www.jpcert.or.jp/wr/2026/wr261216.html#1",
+      "sourceName": "JPCERT/CC"
+    }
+  ],
+  "thickenedAt": "2026-12-16T04:32:04+00:00",
+  "thicken": {
+    "before": 1098,
+    "after": 2015
   }
 }
