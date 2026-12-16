@@ -1,0 +1,150 @@
+{
+  "slug": "jpcert-weekly-report-samba-apache-vuln",
+  "sourceType": "web",
+  "sourceUrl": "https://www.jpcert.or.jp/wr/2026/wr261216.html#1",
+  "sourceName": "JPCERT/CC",
+  "title": "SambaやApacheなどに複数の脆弱性　JPCERT/CCが今週の注意喚起を公開",
+  "seoTitle": "SambaやApacheに複数脆弱性　JPCERT/CCが注意喚起",
+  "threadsPost": "システム管理者や開発者の人に、知っておいてほしい話です。\n\nSambaやApache HTTP Server、Fortinet製品など複数の主要なソフトや機器に、複数の脆弱性が確認されました。\n対象製品は修正済みのバージョンへの更新が呼びかけられています。\n\nお使いのシステムのバージョンや更新状況を、公式ページで確認しましたか？",
+  "threadsHook": "callout",
+  "threadsQuestions": [
+    {
+      "pattern": "plain",
+      "question": "お使いのシステムのバージョンや更新状況を、公式ページで確認しましたか？"
+    },
+    {
+      "pattern": "count",
+      "question": "管理しているサーバーやネットワーク機器は、社内にいくつありますか？"
+    }
+  ],
+  "threadsStyle": 3,
+  "writingVoice": "honest",
+  "lede": "JPCERT/CCは12月16日、SambaやApache HTTP Server、Fortinet製品などに複数の脆弱性が確認されたと発表しました。対象となった製品や機器では、任意のコマンド実行や悪用の事例も報告されています。利用中のシステムを確認し、修正済みのバージョンへ早急に更新することが求められます。",
+  "description": "JPCERT/CCが公表したWeekly Report（12月6日〜12日）の情報を解説。SambaやApache HTTP Server、Fortinet製品などの複数の脆弱性と、修正版へのアップデートなどの対策を整理します。",
+  "keywords": [
+    "JPCERT",
+    "Samba",
+    "Apache HTTP Server",
+    "脆弱性",
+    "アップデート",
+    "セキュリティ",
+    ".NET Framework",
+    "Fortinet"
+  ],
+  "tags": [
+    "セキュリティ",
+    "ソフトウェア",
+    "サーバー",
+    "ITインフラ"
+  ],
+  "highlights": [
+    "SambaやApache HTTP Serverなど、複数の主要なソフトウェアや機器に複数の脆弱性が確認されました。",
+    "Fortinet製品やCisco Secure Email Gatewayなどでは、脆弱性を悪用した攻撃の発生が確認されています。",
+    "対象となる製品を使用している組織や管理者は、開発者が提供する修正済みのバージョンへの更新が必要です。"
+  ],
+  "timetable": [],
+  "verdict": null,
+  "workMoney": {
+    "relevance": "high",
+    "points": [
+      "システム管理者やITエンジニア、企業のセキュリティ担当者は、管理する製品のバージョンと更新状況を早急に確認する必要があります。",
+      "FortinetやCiscoなどの機器では実際の悪用が確認されているため、優先的なパッチ適用の検討が求められます。",
+      "公式サイトの情報を参照し、修正済みのバージョンへのアップデートやホットフィックスの適用を実施します。"
+    ]
+  },
+  "body": "対象製品を利用している場合は、悪用を防ぐために修正済みのバージョンへの速やかな更新が必要です。\n\nSambaやApache HTTP Server、MongoDBをはじめとする多くのミドルウェアやサーバー向けソフトウェアで、複数の脆弱性が報告されています。これらの問題は、各開発者が提供している修正済みのバージョンにアップデートすることで解決します。\n\nネットワーク機器やセキュリティ製品においても、深刻な脆弱性が確認されています。Fortinet製品やCisco Secure Email Gatewayでは、すでに脆弱性を悪用した攻撃の発生が確認されており、迅速な対応が求められます。\n\nまた、F5 BIG-IP Access Policy ManagerやCitrix NetScaler ADC（アプリケーション配信コントローラー）、Gateway、SVMなどでも複数の脆弱性が見つかりました。それぞれ修正プログラムやホットフィックスの適用が必要です。\n\nクライアント向けソフトウェアやCMSでも注意が必要です。MozillaのFirefoxやThunderbird、Google Chrome、複数のアドビ製品およびマイクロソフト製品で脆弱性が確認されています。\n\nさらに、アルファサード株式会社が提供するPowerCMSでは、OSコマンドインジェクションの脆弱性が公表されました。これらについても、それぞれの開発元が提供するセキュリティ更新プログラムを適用することが求められます。\n\n## 修正プログラムの適用方法と確認先\n\n- 対象製品: Samba、Apache HTTP Server、MongoDB、Fortinet製品、Cisco Secure Email Gateway、F5 BIG-IP Access Policy Manager、Citrix NetScaler ADC、Gateway、SVM、Mozilla製品、Google Chrome、アドビ製品、マイクロソフト製品、PowerCMSなど\n- 手続き・窓口: 各開発元が提供する公式サイトやサポートページ、修正済みのバージョン、セキュリティ更新プログラム、ホットフィックスの適用（詳細はJPCERT/CCのWeekly Report（https://www.jpcert.or.jp/wr/2026/wr261216.html#1）および各情報源のURLを参照）\n- 期限: 悪用が確認されている製品もあるため、早急な更新が必要です\n\n## まだ分からないこと\n\n- 各脆弱性における具体的な影響範囲や、個別の組織における被害の有無の詳細については、それぞれの開発元やJPCERT/CCの追加情報を参照してください。",
+  "easy": "## ひとことで言うと\n\nJPCERT/CCが公開した週報によると、SambaやApache HTTP Server、Fortinet製品などの幅広いソフトウェアや機器に複数の脆弱性が見つかりました。すでに悪用が確認されている製品もあり、修正済みのバージョンへ早急に更新する必要があります。\n\n## 修正版への更新が必要\n\n今回の発表では、ファイル共有ソフトのSambaやWebサーバーのApache HTTP Serverをはじめ、ネットワーク機器やデータベースなど多くの製品で脆弱性が指摘されています。\nFortinet製品やCisco Secure Email Gatewayなどでは、すでに実際の攻撃への悪用も確認されています。\n管理しているシステムで該当する製品を使っている場合は、開発元が提供している情報を確認し、速やかに修正済みのバージョンに更新することが大切です。",
+  "channel": "JPCERT/CC",
+  "channelId": "",
+  "channelSlug": "jpcert",
+  "genre": "テクノロジー・ガジェット",
+  "genreSlug": "tech-gadget",
+  "disclaimer": "本記事は公式発表の文章をもとにAIが要約・解説して自動生成したものです。価格・仕様・提供時期は変更される場合があるため、購入・利用の前に発表元の一次情報をご確認ください。",
+  "videoId": "",
+  "videoUrl": "",
+  "videoTitle": "Weekly Report: Sambaに複数の脆弱性",
+  "publishedAt": "2026-12-16T00:09:00+00:00",
+  "generatedAt": "2026-12-16T00:41:54.056555+00:00",
+  "thumbnail": "https://ai-tech-express.jp/img/jpcert-weekly-report-samba-apache-vuln-30654abf.jpg",
+  "model": "gemini-3.5-flash-lite",
+  "affiliates": [],
+  "newsType": "security",
+  "faq": [
+    {
+      "q": "Sambaの脆弱性はどのバージョンで修正されますか？",
+      "a": "Samba 4.25.3、4.24.10、4.23.14などのセキュリティリリースが公開されており、修正済みのバージョンへ更新することで解決します。"
+    },
+    {
+      "q": "すでに悪用が確認されている製品は何ですか？",
+      "a": "Fortinet製品の一部脆弱性（CVE-2026-147577）やCisco Secure Email Gateway、F5 BIG-IP Access Policy Managerなどで悪用が確認されています。"
+    }
+  ],
+  "todayActions": [
+    "管理しているサーバーやネットワーク機器でSambaやApache、Fortinet製品などの対象ソフトが稼働していないか確認する。",
+    "開発元が公開しているセキュリティ情報を参照し、修正済みのバージョンや更新プログラムを適用する。"
+  ],
+  "relatedSlugs": [
+    "jpcert-security-advisory-wordpress-edge-chrome-updates"
+  ],
+  "qualityBar": {
+    "score": 6,
+    "missing": [
+      3,
+      6
+    ],
+    "notes": {
+      "3": "早見の表・式つきの計算・「〜の人は〜」の判断の目安が無い",
+      "6": "言い換えの無い略語（HTTP・BIG・SVM）"
+    },
+    "checkedAt": "2026-12-16T00:42:06+00:00",
+    "before": [
+      3,
+      5,
+      6
+    ],
+    "repaired": true
+  },
+  "qualityScore": 100,
+  "sourcePublishedAt": "2026-12-16T00:09:00+00:00",
+  "detectedAt": "2026-12-16T00:40:58+00:00",
+  "speedMinutes": 37,
+  "layout": "noir",
+  "summaryLine": "SambaやApache HTTP Serverなど、複数の主要なソフトウェアや機器に複数の脆弱性が確認されました。",
+  "insight": [
+    {
+      "text": "Microsoftが提供する.NET Frameworkの脆弱性（CVE-2026-142748）は、実証コードの公開後、悪用が急速に拡大しています。",
+      "source": "https://www.jpcert.or.jp/wr/2026/wr261216.html#1"
+    }
+  ],
+  "cause": {
+    "text": "SambaやApache HTTP Serverなどのソフトウェアやネットワーク機器、セキュリティ製品などに複数の脆弱性が存在しているためです。",
+    "status": "stated",
+    "source": "https://www.jpcert.or.jp/wr/2026/wr261216.html#1"
+  },
+  "depthHeadings": {
+    "insight": "すでに悪用が確認されている製品がある",
+    "cause": "なぜ複数の脆弱性が注意喚起されているのか"
+  },
+  "depthAt": "2026-12-16T00:42:21+00:00",
+  "imageCredit": {
+    "kind": "ai",
+    "model": "flux-2-klein-4b",
+    "prompt": "A technician's hands from behind are plugging a network cable into a port on a server rack, the cable and port filling the frame.",
+    "provider": "Cloudflare Workers AI",
+    "relevant": true,
+    "original": "https://www.jpcert.or.jp/common/image/ogp_image.jpg",
+    "at": "2026-12-16T00:42:46+00:00"
+  },
+  "imageFocus": {
+    "x": 0.533,
+    "y": 0.462,
+    "box": [
+      0.066,
+      0.0,
+      1.0,
+      0.923
+    ],
+    "ar": 1.9048,
+    "src": "https://ai-tech-express.jp/img/jpcert-weekly-report-samba-apache-vuln-30654abf.jpg"
+  }
+}

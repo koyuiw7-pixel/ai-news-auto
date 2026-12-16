@@ -3705,6 +3705,7 @@
     "6d50899b3b30e208cd2f221819eb067dc1425fc6": 2,
     "6d509dcafaeef8d3bee4b2b09a04814f7e8215b6": 2,
     "6d545ca1d98374749414da532cb252b4ddebbbdf": 2,
+    "6d573e8bdb5c1e7a64b441858c8ab95c0f19ce6e": 1,
     "6d5c0bc26816571226124392bc6e21d22b252d1c": 2,
     "6d6500d4907583c311b639e8f5311cb47475f60b": 2,
     "6d6b13457e825108c222ff66ed83565d8f1d9683": 2,
@@ -7145,7 +7146,7 @@
     "d4d563119eec9d52cd2403d7cc491cb2aa0a13df": 2,
     "d4d70cac0de5b70c58ea69a2f24ca889c30e7281": 2,
     "d5020f77ed774b8bc62f60edb6c4059287868736": 2,
-    "d506cd3c329ce62b19c02ce4081559770588d87c": 1,
+    "d506cd3c329ce62b19c02ce4081559770588d87c": 2,
     "d51a272cfc66ce8e50faf528a5503881849de8ed": 2,
     "d51b33ce19ff1f9cce2c3f8c5cb1ee26c653f7bb": 2,
     "d51e3f8e677ac188da5552c7bbcab33ca4d0bda0": 2,
@@ -21950,20 +21951,6 @@
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120903"
     },
-    "8a5bba4bbde359a8": {
-      "at": "2026-12-02T00:41:20.426298+00:00",
-      "costUsd": 0.0101,
-      "intent": "neutral",
-      "kind": "trend",
-      "mix": "",
-      "model": "openai-api:gpt-6-luna",
-      "score": 98,
-      "section": "public",
-      "slug": "keiyo-road-ichikawa-pa",
-      "trendKeyword": "京葉道路",
-      "trendLane": true,
-      "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/0a4d1e81604e0652a0a92ef65d32fcc264ecc67cf58d55d95e8dc54045b23f23"
-    },
     "8ab028df403dd3c6": {
       "at": "2026-12-09T16:53:04.104200+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -27429,12 +27416,6 @@
       "trendLane": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/abadd06eea1e892807f7fc0067423386f9da78a7c0d4dfd0a511a2f8d7f26643"
     },
-    "d379c0f812b7f18a029d2a8377bc15e93e4189c4": {
-      "at": "2026-12-02T00:41:20.426507+00:00",
-      "reason": "trend: 公式の発表で記事にした（keiyo-road-ichikawa-pa）",
-      "skipped": true,
-      "url": "https://news.yahoo.co.jp/articles/22189c595eeff16154b75a8180b15d0c85dcdd97"
-    },
     "d37f29b05923b197": {
       "at": "2026-12-11T07:57:22.832773+00:00",
       "costUsd": 0.0101,
@@ -30368,6 +30349,18 @@
       "skipped": true,
       "url": "https://www.flat35.com/files/topics/8801_ext_20_0.pdf"
     },
+    "fa2a1d72252fd8ec": {
+      "at": "2026-12-16T00:42:06.469914+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "neutral",
+      "mix": "other",
+      "model": "gemini-3.5-flash-lite",
+      "score": 100,
+      "section": "tech-gadget",
+      "slug": "jpcert-weekly-report-samba-apache-vuln",
+      "url": "https://www.jpcert.or.jp/wr/2026/wr261216.html#1"
+    },
     "fa387d51b8261754": {
       "at": "2026-12-10T16:37:30.289569+00:00",
       "reason": "prefilter: タイトルが短すぎる（一覧リンク等）",
@@ -31032,55 +31025,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T15:17:44.152682+00:00",
-      "attempt": 1,
-      "id": "674879dba06b0f68",
-      "kind": "broad",
-      "model": "gemini-3.1-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 60.2,
-        "avg_sentence": 43.0,
-        "long_share": 0.143,
-        "max_paragraph": 107,
-        "paragraphs": 5,
-        "sentences": 7
-      },
-      "score": 95,
-      "source": "tokyo-metro",
-      "title": "令和8年熊本地震への都の対応（第45報）（令和8年熊本地震に対する義援金の送付について）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（ATM）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T15:18:43.127480+00:00",
-      "attempt": 1,
-      "id": "57a0887a4cb0e711",
-      "kind": "ai",
-      "model": "gemini-3.1-flash-lite",
-      "problems": [
-        "題名で料金・価格を約束しているのに、本文に金額（円・ドル・無料など）が無い。元記事の金額を書くか、題名から料金の話を外す"
-      ],
-      "readability": {
-        "avg_paragraph": 111.2,
-        "avg_sentence": 53.6,
-        "long_share": 0.407,
-        "max_paragraph": 173,
-        "paragraphs": 13,
-        "sentences": 27
-      },
-      "score": null,
-      "source": "ntt-news-ai",
-      "title": "共同利用型生成AIサービス「LITRON(R) Generative Assistant on finposs(R)」を信用金庫業界に提供",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（LITRON・FISC）",
-        "読みやすさ: 文が長い（1文の平均 53.6字・60字超の文が 41% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-11T15:33:06.700415+00:00",
@@ -38498,6 +38442,56 @@
       "score": 100,
       "source": "mof",
       "title": "貿易統計(令和8年11月分速報)【税関ホームページ】"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T00:42:03.675739+00:00",
+      "attempt": 1,
+      "id": "fa2a1d72252fd8ec",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 156.2,
+        "avg_sentence": 62.5,
+        "long_share": 0.4,
+        "max_paragraph": 242,
+        "paragraphs": 4,
+        "sentences": 10
+      },
+      "score": 100,
+      "source": "jpcert",
+      "title": "Weekly Report: Sambaに複数の脆弱性",
+      "warnings": [
+        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（HTTP・BIG・IP）",
+        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T00:42:06.418289+00:00",
+      "attempt": 0,
+      "id": "fa2a1d72252fd8ec",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 104.0,
+        "avg_sentence": 56.7,
+        "long_share": 0.364,
+        "max_paragraph": 128,
+        "paragraphs": 6,
+        "sentences": 11
+      },
+      "score": 100,
+      "source": "jpcert",
+      "title": "Weekly Report: Sambaに複数の脆弱性",
+      "warnings": [
+        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（HTTP・BIG・IP）",
+        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
+      ]
     }
   ],
   "short_text_retry": {},
