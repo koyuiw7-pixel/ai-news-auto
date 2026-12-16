@@ -64,7 +64,7 @@
   "videoTitle": "名鉄観光サービスの漏えい、自分は対象？調査対象は最大約400万件、パスポート番号も含む可能性",
   "publishedAt": "2026-12-16T00:17:39.192778+00:00",
   "generatedAt": "2026-12-16T00:18:02.846717+00:00",
-  "thumbnail": "",
+  "thumbnail": "https://ai-tech-express.jp/img/meitetsu-kanko-data-leak-investigation-d3d0d66d.jpg",
   "model": "gemini-flash-latest",
   "affiliates": [],
   "newsType": "research",
@@ -79,15 +79,13 @@
     }
   ],
   "todayActions": [
-    "名鉄観光サービスと同じパスワードを使い回している他のWEBサービスがないか確認し、あれば変更する。",
-    "名鉄観光サービスで直近の予約や変更がある場合は、名古屋メディア予約センター（052-582-8686）へ電話する。",
-    "同社や金融機関を名乗り、カード番号や暗証番号を聞き出そうとする不審な連絡には応じないよう注意する。"
+    "名鉄観光サービスと同じパスワードを他のWEBサービスでも使っている場合は変更する",
+    "航空券やJRとのセット商品、宿泊プランの予約内容の変更や取消は電話窓口へ連絡する"
   ],
   "writer": "muse",
   "refreshMode": "editorial",
   "museFile": "20261216-速報解説-名鉄観光漏えい可能性対象確認.md",
   "sectionsPolishedAt": "2026-12-16T00:18:02+00:00",
-  "museDepthNotes": "なるほど: 最大約400万件は漏えいが確定した件数ではなく、調査対象としているデータの総件数（https://www.mwt.co.jp/press/2026/press_20261215.pdf）\n窓口: 個人情報はお客さま窓口 052-307-0750 平日9時30分〜17時30分、予約は名古屋メディア予約センター 052-582-8686 平日9時30分〜17時30分・土曜日9時30分〜16時30分（https://www.mwt.co.jp/press/2026/press_20261215.pdf）\n原因: 外部からの不正アクセス。外部専門機関による調査中（https://www.mwt.co.jp/press/2026/press_20261215.pdf）",
   "yourNumber": {
     "kind": "alert",
     "missing": [],
@@ -110,5 +108,102 @@
   "detectedAt": "2026-12-16T00:18:16+00:00",
   "searchTitle": "名鉄観光サービスの漏えい、対象は？　最大約400万件の個人情報",
   "layout": "noir",
-  "summaryLine": "名鉄観光サービスのWEBサーバーへの不正アクセスで、最大約**400万件**の個人情報が流出した可能性があります。"
+  "summaryLine": "名鉄観光サービスのWEBサーバーへの不正アクセスで、最大約**400万件**の個人情報が流出した可能性があります。",
+  "insight": [
+    {
+      "text": "調査対象としているデータの総件数は最大約400万件ですが、これは漏えいが確定した件数ではなく現在調査中です。",
+      "source": "https://www.mwt.co.jp/press/2026/press_20261215.pdf"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "名鉄観光サービス名古屋メディア予約センター",
+      "url": "https://www.mwt.co.jp/press/2026/press_20261215.pdf",
+      "source": "https://www.mwt.co.jp/press/2026/press_20261215.pdf",
+      "phone": "052-582-8686",
+      "hours": "平日9時30分〜17時30分・土曜日9時30分〜16時30分",
+      "note": "12月20日については土曜日の営業時間で営業いたします。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "名鉄観光サービスと同じパスワードを他のWEBサービスでも使っている場合は変更する",
+      "source": "https://www.mwt.co.jp/press/2026/press_20261215.pdf",
+      "steps": [
+        "他のWEBサービスで名鉄観光サービスと同一のパスワードを利用しているか確認する",
+        "該当する場合は速やかにパスワードの変更を行う"
+      ],
+      "url": "https://www.mwt.co.jp/press/2026/press_20261215.pdf"
+    },
+    {
+      "action": "航空券やJRとのセット商品、宿泊プランの予約内容の変更や取消は電話窓口へ連絡する",
+      "source": "https://www.mwt.co.jp/press/2026/press_20261215.pdf",
+      "steps": [
+        "名古屋メディア予約センター（052-582-8686）に電話をかける"
+      ],
+      "url": "https://www.mwt.co.jp/press/2026/press_20261215.pdf"
+    }
+  ],
+  "cause": {
+    "text": "2026年12月10日に会社のWEBサーバーに対して外部からの不正アクセスがあり、外部専門機関による調査が進められています。この調査の過程で、個人情報を含むデータが外部へ流出した可能性が判明しました。",
+    "status": "stated",
+    "source": "https://www.mwt.co.jp/press/2026/press_20261215.pdf"
+  },
+  "worries": [
+    {
+      "q": "クレジットカード番号や暗証番号も漏れてしまったのでしょうか？",
+      "a": "現時点で二次被害や不正利用などは確認されていません。また、会社からクレジットカード番号や口座情報、暗証番号、パスワード等を尋ねることは一切ありません。",
+      "source": "https://www.mwt.co.jp/press/2026/press_20261215.pdf",
+      "action": "身に覚えのない連絡があった場合は不審なURLへのアクセスや個人情報の入力を行わないように注意する。"
+    },
+    {
+      "q": "同じパスワードを使っている他のサービスも危ないですか？",
+      "a": "複数のサイトで同じIDやパスワードを登録していると、一つ盗まれたときにすべてのサービスが乗っ取られる被害に遭うおそれがあります。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "action": "同じパスワードを利用している全てのサービスにおいて、パスワードを速やかに変更する。",
+      "general": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "予約の変更や取消をしたいときはどうすればよいですか？",
+      "situation": "旅行の予約や変更をしたい",
+      "recommend": "名古屋メディア予約センターへ電話する",
+      "reason": "WEBでの予約や変更サービスは停止中のため、個別に対応している専用の電話番号へ連絡する必要があります。",
+      "source": "https://www.mwt.co.jp/press/2026/press_20261215.pdf"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "最大400万件は漏えい確定の数字ではなく調査対象の総件数",
+    "cause": "外部からの不正アクセスにより情報流出した可能性",
+    "steps": "予約の変更やパスワードの確認など今行うこと",
+    "desk": "個人情報や予約に関する問い合わせ窓口",
+    "worries": "カード番号やパスワードの使い回しは大丈夫か",
+    "guide": "予約変更や取消をしたいときの連絡方法"
+  },
+  "depthAt": "2026-12-16T00:27:07+00:00",
+  "imageCredit": {
+    "kind": "stock",
+    "title": "Data Security Breach (29723649810)",
+    "creator": "Blogtrepreneur",
+    "creatorUrl": "",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "provider": "Wikimedia Commons",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Data_Security_Breach_(29723649810).jpg",
+    "query": "情報セキュリティ",
+    "at": "2026-12-16T00:27:58+00:00"
+  },
+  "imageFocus": {
+    "x": 0.458,
+    "y": 0.5,
+    "box": [
+      0.097,
+      0.0,
+      0.819,
+      1.0
+    ],
+    "ar": 1.9048,
+    "src": "https://ai-tech-express.jp/img/meitetsu-kanko-data-leak-investigation-d3d0d66d.jpg"
+  }
 }
