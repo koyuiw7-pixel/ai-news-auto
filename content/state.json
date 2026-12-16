@@ -2805,7 +2805,7 @@
     "513c5e67a3ef0b1ba08591cca03ce27b3b2ae60f": 2,
     "513d90edd77a85bffea9ae7d53d4bf5a885455e8": 2,
     "513f5397005b301736d9924ec5dc05fd876ba764": 2,
-    "5145e2a4da2b04a7d791c5b1873c3fa49814f115": 1,
+    "5145e2a4da2b04a7d791c5b1873c3fa49814f115": 2,
     "5145e2c6bb5a906bacdda67edf9b307075d3eb49": 2,
     "515c5cd0d6053f54726372b6eb1af439efc70806": 2,
     "515cafb385540767b6a5cc8dd0472c7b6364ab94": 2,
@@ -8127,6 +8127,7 @@
     "f1de6af706029d11016272ad6e1057198a35b9dc": 2,
     "f1dea0f995ed6e93ac1397f11bf1204f6438a6cf": 2,
     "f1e5201af48ae8cf37ba74f1a0facf26b3685e27": 2,
+    "f1eaffd8442a797642d6d4a000d509e8e4bd5cec": 1,
     "f1ec55d698bf3f56d9a6cf2e9ce693da862ba1da": 2,
     "f1f1c22669d3cde7d3608ffcbab52008d0cb388b": 2,
     "f1f2981755af3819f381c1143837782ba7fc0315": 2,
@@ -8692,6 +8693,14 @@
       "title": "EVモーターズ、予想破産配当率は「0.00％」＝清算価値保障を巡り検討重ねる",
       "tries": 1,
       "url": "https://www.tsr-net.co.jp/data/detail/1203599_1527.html"
+    },
+    "b1b240c81cc57835": {
+      "first": "2026-12-16T10:25:37.740689+00:00",
+      "next": "2026-12-16T13:25:37.740689+00:00",
+      "reason": "「サイソクの見方」の章が無い・足りない（自動で足しても事実確認で残らなかった）: 「## サイソクの見方：…」の章が無い（公式の発表の言い換えだけになっている）。本文の事実を根拠に、なぜ今か・誰にどのくらい影響するか・読者の判断の目安（〜ならA、〜ならB）を2〜4文で書く",
+      "title": "損害保険会社等の合併について公表しました。（AIG損害保険株式会社、アメリカンホーム医療・損害保険株式会社及びAIGジャパン・ホールディングス株式会社）",
+      "tries": 1,
+      "url": "https://www.fsa.go.jp/news/r8/hoken/20261215/20261215.html"
     },
     "b23290a9d59a980c": {
       "first": "2026-12-14T15:24:49.482500+00:00",
@@ -21298,21 +21307,6 @@
       "skipped": true,
       "url": "https://blog.cloudflare.com/project-quantum-leap/"
     },
-    "81b9232e509e84cc": {
-      "at": "2026-12-02T10:11:13.424554+00:00",
-      "axisPass": true,
-      "costUsd": 0.0065,
-      "intent": "query",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "recall",
-      "safetyLane": true,
-      "score": 100,
-      "section": "lifestyle",
-      "slug": "kyoshin-bokujo-yogurt-recall",
-      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036225"
-    },
     "81c9b7d5c2742d81": {
       "at": "2026-12-16T03:55:29.388002+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -26144,21 +26138,6 @@
       "skipped": true,
       "url": "https://www.mext.go.jp/b_menu/shingi/chousa/shinkou/077/001/gijiroku/1418998_230726_00001.html"
     },
-    "c6f5ce4fcfcc50c4": {
-      "at": "2026-12-02T10:12:26.967531+00:00",
-      "axisPass": true,
-      "costUsd": 0.0053,
-      "intent": "query",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "recall",
-      "safetyLane": true,
-      "score": 99,
-      "section": "lifestyle",
-      "slug": "frandore-jiwaman-recall",
-      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036226"
-    },
     "c701ba04f2ae1184": {
       "at": "2026-12-06T23:49:30.279374+00:00",
       "axisPass": true,
@@ -30816,58 +30795,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-11T19:42:38.218730+00:00",
-      "attempt": 1,
-      "id": "85e3abd52adb15c0",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「雇用する委員が3人なら30万円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 95.9,
-        "avg_sentence": 48.0,
-        "long_share": 0.286,
-        "max_paragraph": 147,
-        "paragraphs": 14,
-        "sentences": 28
-      },
-      "score": null,
-      "source": "tokyo-metro",
-      "title": "「東京都民生・児童委員活動企業等協力推進事業」を開始します！働く民生委員・児童委員を応援しませんか",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 48.0字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T19:43:20.393782+00:00",
-      "attempt": 1,
-      "id": "85e3abd52adb15c0",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 95.0,
-        "avg_sentence": 47.5,
-        "long_share": 0.286,
-        "max_paragraph": 147,
-        "paragraphs": 14,
-        "sentences": 28
-      },
-      "score": 90,
-      "source": "tokyo-metro",
-      "title": "「東京都民生・児童委員活動企業等協力推進事業」を開始します！働く民生委員・児童委員を応援しませんか",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 47.5字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T19:43:59.490010+00:00",
@@ -38213,6 +38140,58 @@
       "title": "「商店街にぎわい創出事業」の1次公募2次締切の補助事業者を採択しました",
       "warnings": [
         "読みやすさ: 文が長い（1文の平均 45.1字・60字超の文が 24% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T10:25:35.588559+00:00",
+      "attempt": 1,
+      "id": "b1b240c81cc57835",
+      "kind": "broad",
+      "model": "gemini-flash-latest",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 1009.0,
+        "avg_sentence": 63.1,
+        "long_share": 0.5,
+        "max_paragraph": 1009,
+        "paragraphs": 1,
+        "sentences": 16
+      },
+      "score": 100,
+      "source": "fsa",
+      "title": "損害保険会社等の合併について公表しました。（AIG損害保険株式会社、アメリカンホーム医療・損害保険株式会社及びAIGジャパン・ホールディングス株式会社）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（AIG・IP）",
+        "読みやすさ: 文が長い（1文の平均 63.1字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 1009.0字・最長 1009字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T10:25:37.740348+00:00",
+      "attempt": 0,
+      "id": "b1b240c81cc57835",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 見出しの数・階層が変わった（0→3個）"
+      ],
+      "readability": {
+        "avg_paragraph": 1009.0,
+        "avg_sentence": 63.1,
+        "long_share": 0.5,
+        "max_paragraph": 1009,
+        "paragraphs": 1,
+        "sentences": 16
+      },
+      "score": 100,
+      "source": "fsa",
+      "title": "損害保険会社等の合併について公表しました。（AIG損害保険株式会社、アメリカンホーム医療・損害保険株式会社及びAIGジャパン・ホールディングス株式会社）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（AIG・IP）",
+        "読みやすさ: 文が長い（1文の平均 63.1字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 1009.0字・最長 1009字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
       ]
     }
   ],
