@@ -79,9 +79,8 @@
     }
   ],
   "todayActions": [
-    "管理組合の役員は、停止中の支払手続の代替手段を管理会社に確認する",
-    "りそな銀行や管理会社を名乗る見慣れない電話・SMS・メールは、リンクを開かず内容を伝えない",
-    "不安があれば専用窓口0120-001-067へ。1月15日まで平日9時から17時に受け付ける"
+    "管理組合の役員は停止中の支払手続について管理会社に代替手段を確認する",
+    "不審な連絡が来た場合はリンクを開かず手元の連絡先から確認する"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -110,7 +109,8 @@
       1
     ],
     "repaired": false,
-    "repairLater": true
+    "repairLater": true,
+    "laterTriedAt": "2026-12-16T21:51:51+00:00"
   },
   "qualityScore": 100,
   "sourcePublishedAt": "2026-12-15T15:00:00+00:00",
@@ -142,5 +142,79 @@
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/resona-furikomi-shonin-unauthorized-access-figure-fcad66f5.jpg"
   },
-  "discoverCandidate": true
+  "discoverCandidate": true,
+  "insight": [
+    {
+      "text": "りそな銀行の「りそな振込承認サービス」で閲覧されたおそれがある支払先情報は約30,000件で、金融機関名や口座番号、支払金額が含まれています。",
+      "source": "https://www.resona-gr.co.jp/holdings/news/newsrelease_c/2026/files/20261216_1t.pdf"
+    },
+    {
+      "text": "専用窓口「0120-001-067」の受付期間は2027年1月15日までで、時間は平日の9時から17時ですが、12月16日のみ19時まで受け付けます。",
+      "source": "https://www.resona-gr.co.jp/holdings/news/newsrelease_c/2026/files/20261216_1t.pdf"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "りそなグループ お客さま専用のお問合せ先",
+      "url": "https://www.resona-gr.co.jp/holdings/news/newsrelease_c/2026/files/20261216_1t.pdf",
+      "source": "https://www.resona-gr.co.jp/holdings/news/newsrelease_c/2026/files/20261216_1t.pdf",
+      "phone": "0120-001-067",
+      "hours": "月曜日から金曜日（祝日・12月31日・1月1日を除く）の9時から17時まで（ただし12月16日のみ19時まで）",
+      "note": "2026年12月16日から2027年1月15日までの受付期間となります。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "管理組合の役員は停止中の支払手続について管理会社に代替手段を確認する",
+      "source": "https://www.resona-gr.co.jp/holdings/news/newsrelease_c/2026/files/20261216_1t.pdf",
+      "steps": [
+        "支払の予定がある管理組合は管理会社に連絡する",
+        "代替手段の手順を確認して対応を進める"
+      ],
+      "url": "https://www.resona-gr.co.jp/holdings/news/newsrelease_c/2026/files/20261216_1t.pdf"
+    },
+    {
+      "action": "不審な連絡が来た場合はリンクを開かず手元の連絡先から確認する",
+      "source": "https://www.resona-gr.co.jp/holdings/news/newsrelease_c/2026/files/20261216_1t.pdf",
+      "steps": [
+        "メールやSMSのリンクは絶対に開かない",
+        "身に覚えのない電話で個人情報を伝えない",
+        "公式発表と食い違う内容は専用窓口に問い合わせる"
+      ],
+      "url": "https://www.resona-gr.co.jp/holdings/news/newsrelease_c/2026/files/20261216_1t.pdf"
+    }
+  ],
+  "cause": {
+    "text": "りそな銀行のマンション管理会社・管理組合向け専用サービス「りそな振込承認サービス」において、第三者による不正アクセスが発生したため、情報の漏えいのおそれが生じました。",
+    "status": "stated",
+    "source": "https://www.resona-gr.co.jp/holdings/news/newsrelease_c/2026/files/20261216_1t.pdf"
+  },
+  "worries": [
+    {
+      "q": "りそな銀行を装った不審な連絡が来たらどうする？",
+      "a": "りそな銀行がメールや電話等でパスワードやクレジットカード情報をお伺いすることはありません。不審なメールやSMSのリンクを開いたり、身に覚えのない電話で個人情報を伝えたりしないでください。",
+      "source": "https://www.resona-gr.co.jp/holdings/news/newsrelease_c/2026/files/20261216_1t.pdf",
+      "action": "不審なメールやSMSのリンクは開かず、身に覚えのない電話で個人情報を絶対に伝えないように注意します。"
+    },
+    {
+      "q": "偽サイトにパスワードやカード情報を入力したときは？",
+      "a": "万が一、銀行などを騙った偽サイト等にパスワードやクレジットカード情報等を入力された場合は、銀行の公式ホームページ等でご案内しているご相談窓口にご連絡ください。",
+      "source": "https://www.resona-gr.co.jp/holdings/news/newsrelease_c/2026/files/20261216_1t.pdf",
+      "action": "公式サイトで案内されているセキュリティに関する相談窓口を確認してすみやかに連絡します。"
+    },
+    {
+      "q": "他の銀行サービスや本体システムへの影響はある？",
+      "a": "「りそな振込承認サービス」は銀行の本体システムから独立しており、りそなビジネスダイレクトやマイゲート等の他の銀行サービスには本不正アクセスの影響はありません。",
+      "source": "https://www.resona-gr.co.jp/holdings/news/newsrelease_c/2026/files/20261216_1t.pdf",
+      "action": "他のサービスは影響がないとされているため、通常通り利用して問題ありません。"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "閲覧された支払先情報は約30,000件にのぼる",
+    "cause": "第三者による不正アクセスの発生と経緯",
+    "steps": "役員が確認すべき代替手段と不審連絡への対応",
+    "desk": "お客さま専用のお問合せ窓口案内",
+    "worries": "不審な連絡や偽サイトへの入力で不安なときは"
+  },
+  "depthAt": "2026-12-16T21:51:51+00:00"
 }
