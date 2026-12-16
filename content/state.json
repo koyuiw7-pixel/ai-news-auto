@@ -8282,6 +8282,7 @@
     "f60cf46c485aac45ac1d1d1a5127c41af13151b1": 2,
     "f610eeb1f9efb1fead36bbb26e66272330959847": 2,
     "f615f4305539ff27a65055c7da6312b55374d6d2": 2,
+    "f6160936d9c7b9d61e372852a12d31ee2cbb1d36": 1,
     "f61659830a402e6a44a18a999bbe29e140605c18": 2,
     "f6188a2d4b71f1f557d1c5f1a6824d2dd12ceba8": 2,
     "f6199028066f8057e7579a9bf64e905200443c23": 1,
@@ -8626,14 +8627,6 @@
       "tries": 1,
       "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000607.html"
     },
-    "42460966ac8aaaaa": {
-      "first": "2026-12-16T05:53:17.483461+00:00",
-      "next": "2026-12-16T08:53:17.483461+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
-      "title": "「令和７年度 石綿による疾病に関する労災保険給付などの請求・決定状況まとめ（確定値）」を公表します",
-      "tries": 1,
-      "url": "https://www.mhlw.go.jp/stf/newpage_77981.html"
-    },
     "55e88072027e7074": {
       "first": "2026-12-14T06:44:44.364752+00:00",
       "next": "2026-12-14T09:44:44.364752+00:00",
@@ -8673,6 +8666,14 @@
       "title": "城内大臣記者会見(令和8年12月15日)",
       "tries": 1,
       "url": "https://www.gov-online.go.jp/press_conferences/minister_of_state/202612/video-328377.html"
+    },
+    "8c6541e4e3fc94b2": {
+      "first": "2026-12-16T09:02:41.846196+00:00",
+      "next": "2026-12-16T12:02:41.846196+00:00",
+      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "title": "サイバーセキュリティ緊急対策促進助成金募集のお知らせ",
+      "tries": 1,
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121604"
     },
     "93eb4064b0b855fb": {
       "first": "2026-12-14T04:26:07.636542+00:00",
@@ -16796,6 +16797,18 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://news.xbox.com/ja-jp/2026/12/11/forza-horizon-6-dlc-racers-paradise/"
+    },
+    "42460966ac8aaaaa": {
+      "at": "2026-12-16T09:03:55.508595+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "query",
+      "mix": "money",
+      "model": "gemini-3.5-flash",
+      "score": 100,
+      "section": "public",
+      "slug": "mhlw-asbestos-worker-compensation-r7-final-data",
+      "url": "https://www.mhlw.go.jp/stf/newpage_77981.html"
     },
     "4266785e4dfed98a": {
       "at": "2026-12-08T20:34:02.957445+00:00",
@@ -30828,134 +30841,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-11T18:03:23.868272+00:00",
-      "attempt": 1,
-      "id": "0e8f69187cb70a18",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 90.4,
-        "avg_sentence": 39.6,
-        "long_share": 0.062,
-        "max_paragraph": 184,
-        "paragraphs": 7,
-        "sentences": 16
-      },
-      "score": 93,
-      "source": "tepco",
-      "title": "東京電力ホールディングス株式会社 柏崎刈羽原子力発電所の保安規定変更認可について",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T18:23:00.996619+00:00",
-      "attempt": 1,
-      "id": "194d9cdea06dc60e",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「ンション掲載価格は前月比0.9%」、「リー向け掲載価格は前月比5.4%」、「3,653万円 | **0.5%」、「1,502万円 | **10.7%」、「5,737万円 | **0.3%」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算"
-      ],
-      "readability": {
-        "avg_paragraph": 122.2,
-        "avg_sentence": 61.1,
-        "long_share": 0.5,
-        "max_paragraph": 218,
-        "paragraphs": 10,
-        "sentences": 20
-      },
-      "score": null,
-      "source": "lifull",
-      "title": "【中古価格動向】ファミリータイプの中古マンション掲載価格は東京23区で3ヵ月連続下落、都心3区では2025年12月をピークに11ヵ月連続下落（LIFULL HO",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（LIFULL・HOME）",
-        "読みやすさ: 文が長い（1文の平均 61.1字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T18:24:03.173267+00:00",
-      "attempt": 1,
-      "id": "194d9cdea06dc60e",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 96.5,
-        "avg_sentence": 64.3,
-        "long_share": 0.667,
-        "max_paragraph": 220,
-        "paragraphs": 10,
-        "sentences": 15
-      },
-      "score": 92,
-      "source": "lifull",
-      "title": "【中古価格動向】ファミリータイプの中古マンション掲載価格は東京23区で3ヵ月連続下落、都心3区では2025年12月をピークに11ヵ月連続下落（LIFULL HO",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（LIFULL・HOME）",
-        "読みやすさ: 文が長い（1文の平均 64.3字・60字超の文が 67% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T18:24:33.465178+00:00",
-      "attempt": 0,
-      "id": "194d9cdea06dc60e",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「- 差:4,220万円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 96.5,
-        "avg_sentence": 64.3,
-        "long_share": 0.667,
-        "max_paragraph": 220,
-        "paragraphs": 10,
-        "sentences": 15
-      },
-      "score": 92,
-      "source": "lifull",
-      "title": "【中古価格動向】ファミリータイプの中古マンション掲載価格は東京23区で3ヵ月連続下落、都心3区では2025年12月をピークに11ヵ月連続下落（LIFULL HO",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（LIFULL・HOME）",
-        "読みやすさ: 文が長い（1文の平均 64.3字・60字超の文が 67% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T18:25:38.557056+00:00",
-      "attempt": 1,
-      "id": "6ace8fa7f85f543b",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "元記事・確認済みの資料に無い画面の手順・メニュー名・ボタン名がある（「公式ページの見出しに書かれた項目」）。資料にある道順だけを書くか、「公式ヘルプの手順を確認してください」と書く"
-      ],
-      "readability": {
-        "avg_paragraph": 93.1,
-        "avg_sentence": 40.8,
-        "long_share": 0.125,
-        "max_paragraph": 173,
-        "paragraphs": 7,
-        "sentences": 16
-      },
-      "score": null,
-      "source": "gov-online",
-      "title": "中司大臣記者会見(令和8年12月11日)",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-11T18:26:05.435553+00:00",
       "attempt": 1,
       "id": "6ace8fa7f85f543b",
@@ -38231,6 +38116,132 @@
       "score": 100,
       "source": "tokyo-metro",
       "title": "緊急強化BCP実践促進助成金の募集を開始します 助成率、対象経費を拡充して実施"
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-16T09:02:33.313247+00:00",
+      "attempt": 1,
+      "id": "8c6541e4e3fc94b2",
+      "kind": "broad",
+      "model": "gemini-3.5-flash",
+      "problems": [
+        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「・導入経費が900万円」、「0万円 × 2/3 = 600万円」、「・導入経費が1,200万円」、「0万円の場合:3分の2は800万円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式"
+      ],
+      "readability": {
+        "avg_paragraph": 110.2,
+        "avg_sentence": 57.1,
+        "long_share": 0.259,
+        "max_paragraph": 272,
+        "paragraphs": 14,
+        "sentences": 27
+      },
+      "score": null,
+      "source": "tokyo-metro",
+      "title": "サイバーセキュリティ緊急対策促進助成金募集のお知らせ",
+      "warnings": [
+        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（UTM・EDR・VPN）",
+        "読みやすさ: 文が長い（1文の平均 57.1字・60字超の文が 26% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T09:02:38.651557+00:00",
+      "attempt": 1,
+      "id": "8c6541e4e3fc94b2",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 96.1,
+        "avg_sentence": 53.8,
+        "long_share": 0.16,
+        "max_paragraph": 272,
+        "paragraphs": 14,
+        "sentences": 25
+      },
+      "score": 100,
+      "source": "tokyo-metro",
+      "title": "サイバーセキュリティ緊急対策促進助成金募集のお知らせ",
+      "warnings": [
+        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（UTM・EDR・VPN）",
+        "読みやすさ: 文が長い（1文の平均 53.8字・60字超の文が 16% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T09:02:41.840977+00:00",
+      "attempt": 0,
+      "id": "8c6541e4e3fc94b2",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 読みやすさが改善しなかった（53.8→53.8字）"
+      ],
+      "readability": {
+        "avg_paragraph": 96.1,
+        "avg_sentence": 53.8,
+        "long_share": 0.16,
+        "max_paragraph": 272,
+        "paragraphs": 14,
+        "sentences": 25
+      },
+      "score": 100,
+      "source": "tokyo-metro",
+      "title": "サイバーセキュリティ緊急対策促進助成金募集のお知らせ",
+      "warnings": [
+        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（UTM・EDR・VPN）",
+        "読みやすさ: 文が長い（1文の平均 53.8字・60字超の文が 16% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T09:03:41.937127+00:00",
+      "attempt": 1,
+      "id": "42460966ac8aaaaa",
+      "kind": "broad",
+      "model": "gemini-3.5-flash",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 86.1,
+        "avg_sentence": 48.7,
+        "long_share": 0.261,
+        "max_paragraph": 146,
+        "paragraphs": 13,
+        "sentences": 23
+      },
+      "score": 100,
+      "source": "mhlw",
+      "title": "「令和７年度 石綿による疾病に関する労災保険給付などの請求・決定状況まとめ（確定値）」を公表します",
+      "warnings": [
+        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
+        "読みやすさ: 文が長い（1文の平均 48.7字・60字超の文が 26% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T09:03:54.585957+00:00",
+      "attempt": 0,
+      "id": "42460966ac8aaaaa",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 72.5,
+        "avg_sentence": 35.1,
+        "long_share": 0.097,
+        "max_paragraph": 151,
+        "paragraphs": 15,
+        "sentences": 31
+      },
+      "score": 100,
+      "source": "mhlw",
+      "title": "「令和７年度 石綿による疾病に関する労災保険給付などの請求・決定状況まとめ（確定値）」を公表します",
+      "warnings": [
+        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く"
+      ]
     }
   ],
   "short_text_retry": {},
