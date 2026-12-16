@@ -8599,6 +8599,14 @@
       "tries": 1,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121410"
     },
+    "23ac914e0e3febaf": {
+      "first": "2026-12-16T06:10:01.038315+00:00",
+      "next": "2026-12-16T09:10:01.038315+00:00",
+      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "title": "自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub：PMH）に係る「医療費助成オンライン資格確認の導入済み医療機関・薬局リスト」「システム利用規約（医療機関等向け）」を更新しました",
+      "tries": 1,
+      "url": "https://www.digital.go.jp/policies/health/public-medical-hub"
+    },
     "286f74eb31abacf2": {
       "first": "2026-12-14T15:19:14.977343+00:00",
       "next": "2026-12-14T18:19:14.977343+00:00",
@@ -8606,14 +8614,6 @@
       "title": "周波数再編アクションプラン（令和8年度版）の公表",
       "tries": 1,
       "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000607.html"
-    },
-    "3c9c2ab4bd0d54ed": {
-      "first": "2026-12-16T02:52:28.346229+00:00",
-      "next": "2026-12-16T05:52:28.346229+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続き（どこで・どうやって）が無い）",
-      "title": "出生数の回復が続く韓国、児童手当はどう変わったのか－地域加算の導入と日本への示唆－",
-      "tries": 1,
-      "url": "https://www.nli-research.co.jp/topics_detail1/id=87679?site=nli"
     },
     "42460966ac8aaaaa": {
       "first": "2026-12-16T05:53:17.483461+00:00",
@@ -16332,6 +16332,13 @@
       "skipped": true,
       "url": "https://news.yahoo.co.jp/articles/0fc8542abb61854f16c21e6d607acc4e66f85e41"
     },
+    "3c9c2ab4bd0d54ed": {
+      "at": "2026-12-16T06:09:23.154611+00:00",
+      "model": "gemini-3.5-flash",
+      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "skipped": true,
+      "url": "https://www.nli-research.co.jp/topics_detail1/id=87679?site=nli"
+    },
     "3ccd46cac7f245c6": {
       "at": "2026-12-09T19:24:24.875003+00:00",
       "costUsd": 0.0487,
@@ -21859,12 +21866,6 @@
       "trendKeyword": "ローソン ラーメン",
       "trendLane": true,
       "url": "https://www.lawson.co.jp/company/news/detail/1535165_2504.html"
-    },
-    "8999ce0f78b78125": {
-      "at": "2026-12-02T06:03:12.418808+00:00",
-      "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
-      "skipped": true,
-      "url": "https://blog.google/products-and-platforms/products/search/discovery-updates-insights/"
     },
     "89aa0163d5b5df84": {
       "at": "2026-12-09T16:25:24.770741+00:00",
@@ -30056,6 +30057,20 @@
       "skipped": true,
       "url": "https://www.jpx.co.jp/corporate/news/news-releases/0063/20261204-11.html"
     },
+    "f90fa7f9403d4518": {
+      "at": "2026-12-16T06:08:14.609681+00:00",
+      "costUsd": 0.0,
+      "intent": "neutral",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "business",
+      "slug": "mitsubishi-miyazaki-unauthorized-access",
+      "url": "https://www.mitsubishi-motors.com/jp/newsroom/notice/notice20261202/index.html"
+    },
     "f93d19b358713c47": {
       "at": "2026-12-05T00:41:33.492483+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
@@ -30801,154 +30816,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T15:51:56.724591+00:00",
-      "attempt": 1,
-      "id": "9fdf2915f0e45d33",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 88.2,
-        "avg_sentence": 32.5,
-        "long_share": 0.0,
-        "max_paragraph": 148,
-        "paragraphs": 14,
-        "sentences": 38
-      },
-      "score": 93,
-      "source": "jrwest",
-      "title": "2027年春のダイヤ改正について",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（JR）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T15:54:59.577200+00:00",
-      "attempt": 1,
-      "id": "f3097e6f4f6e89ec",
-      "kind": "broad",
-      "model": "gemini-flash-lite-latest",
-      "problems": [
-        "「ポータルサイトの利用に特別な申請手続きは不要です。スマートフォンやパソコンから公式のページにアクセスして利用します。」→ 元記事に利用手続きやパソコンからの利用について記載がなく、根拠のない記述です。",
-        "「手続きの手間を軽減します」（仕事・お金にどう活かせる）→ 元記事にない効果の断定です。",
-        "「相談先をスムーズに見つけることができます」（仕事・お金にどう活かせる）→ 元記事にない効果の断定で、言い過ぎです。",
-        "「費用の目安（サイソク編集部の計算）」の行 → 計算が示されておらず、表記と中身が噛み合っていません。ただし具体的な数字は書かれていません。"
-      ],
-      "readability": {
-        "avg_paragraph": 109.7,
-        "avg_sentence": 54.8,
-        "long_share": 0.333,
-        "max_paragraph": 178,
-        "paragraphs": 9,
-        "sentences": 18
-      },
-      "score": 82,
-      "source": "tokyo-metro",
-      "title": "ワーキングケアラーを支援するポータルサイト「つながる介護Navi Tokyo」の運用開始について",
-      "warnings": [
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 54.8字・60字超の文が 33% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T15:55:43.632697+00:00",
-      "attempt": 1,
-      "id": "f3097e6f4f6e89ec",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 116.1,
-        "avg_sentence": 58.1,
-        "long_share": 0.375,
-        "max_paragraph": 178,
-        "paragraphs": 8,
-        "sentences": 16
-      },
-      "score": 88,
-      "source": "tokyo-metro",
-      "title": "ワーキングケアラーを支援するポータルサイト「つながる介護Navi Tokyo」の運用開始について",
-      "warnings": [
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 58.1字・60字超の文が 38% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T15:56:17.735047+00:00",
-      "attempt": 0,
-      "id": "f3097e6f4f6e89ec",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 83.8,
-        "avg_sentence": 39.9,
-        "long_share": 0.095,
-        "max_paragraph": 162,
-        "paragraphs": 10,
-        "sentences": 21
-      },
-      "score": 88,
-      "source": "tokyo-metro",
-      "title": "ワーキングケアラーを支援するポータルサイト「つながる介護Navi Tokyo」の運用開始について",
-      "warnings": [
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T16:03:28.458299+00:00",
-      "attempt": 1,
-      "id": "c87519138cd08dc2",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 92.0,
-        "avg_sentence": 55.2,
-        "long_share": 0.2,
-        "max_paragraph": 130,
-        "paragraphs": 3,
-        "sentences": 5
-      },
-      "score": 93,
-      "source": "radar-official",
-      "title": "リセマム 最新教育情報",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 55.2字・60字超の文が 20% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T16:03:46.623874+00:00",
-      "attempt": 0,
-      "id": "c87519138cd08dc2",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 97.0,
-        "avg_sentence": 41.6,
-        "long_share": 0.0,
-        "max_paragraph": 145,
-        "paragraphs": 3,
-        "sentences": 7
-      },
-      "score": 88,
-      "source": "radar-official",
-      "title": "リセマム 最新教育情報",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T16:05:35.481819+00:00",
@@ -38241,6 +38108,160 @@
         "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
         "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
         "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T06:08:06.097245+00:00",
+      "attempt": 1,
+      "id": "f90fa7f9403d4518",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 93.2,
+        "avg_sentence": 38.8,
+        "long_share": 0.042,
+        "max_paragraph": 129,
+        "paragraphs": 10,
+        "sentences": 24
+      },
+      "score": 100,
+      "source": "mitsubishi-motors",
+      "title": "当社販売会社における個人情報漏えいの可能性について（12月2日更新）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（SMS）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T06:09:17.256438+00:00",
+      "attempt": 1,
+      "id": "3c9c2ab4bd0d54ed",
+      "kind": "broad",
+      "model": "gemini-3.5-flash",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 147.6,
+        "avg_sentence": 54.4,
+        "long_share": 0.474,
+        "max_paragraph": 224,
+        "paragraphs": 7,
+        "sentences": 19
+      },
+      "score": 100,
+      "source": "nli-research",
+      "title": "出生数の回復が続く韓国、児童手当はどう変わったのか－地域加算の導入と日本への示唆－",
+      "warnings": [
+        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "読みやすさ: 文が長い（1文の平均 54.4字・60字超の文が 47% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 147.6字・最長 224字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T06:09:23.148964+00:00",
+      "attempt": 0,
+      "id": "3c9c2ab4bd0d54ed",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 読みやすさが改善しなかった（54.4→54.4字）"
+      ],
+      "readability": {
+        "avg_paragraph": 147.6,
+        "avg_sentence": 54.4,
+        "long_share": 0.474,
+        "max_paragraph": 224,
+        "paragraphs": 7,
+        "sentences": 19
+      },
+      "score": 100,
+      "source": "nli-research",
+      "title": "出生数の回復が続く韓国、児童手当はどう変わったのか－地域加算の導入と日本への示唆－",
+      "warnings": [
+        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "読みやすさ: 文が長い（1文の平均 54.4字・60字超の文が 47% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 147.6字・最長 224字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-16T06:09:48.462240+00:00",
+      "attempt": 1,
+      "id": "23ac914e0e3febaf",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [
+        "元記事・確認済みの資料に無い画面の手順・メニュー名・ボタン名がある（「システム設定画面」）。資料にある道順だけを書くか、「公式ヘルプの手順を確認してください」と書く"
+      ],
+      "readability": {
+        "avg_paragraph": 148.6,
+        "avg_sentence": 74.3,
+        "long_share": 0.688,
+        "max_paragraph": 290,
+        "paragraphs": 8,
+        "sentences": 16
+      },
+      "score": null,
+      "source": "digital-agency",
+      "title": "自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub：PMH）に係る「医療費助成オンライン資格確認の導入済み医療機関・薬局リスト」「",
+      "warnings": [
+        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "読みやすさ: 文が長い（1文の平均 74.3字・60字超の文が 69% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 148.6字・最長 290字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T06:09:55.883862+00:00",
+      "attempt": 1,
+      "id": "23ac914e0e3febaf",
+      "kind": "broad",
+      "model": "strike:本文 1 文・よくある質問",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 135.9,
+        "avg_sentence": 72.5,
+        "long_share": 0.667,
+        "max_paragraph": 290,
+        "paragraphs": 8,
+        "sentences": 15
+      },
+      "score": 100,
+      "source": "digital-agency",
+      "title": "自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub：PMH）に係る「医療費助成オンライン資格確認の導入済み医療機関・薬局リスト」「",
+      "warnings": [
+        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "読みやすさ: 文が長い（1文の平均 72.5字・60字超の文が 67% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 135.9字・最長 290字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T06:10:01.032703+00:00",
+      "attempt": 0,
+      "id": "23ac914e0e3febaf",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 読みやすさが改善しなかった（72.5→72.5字）"
+      ],
+      "readability": {
+        "avg_paragraph": 135.9,
+        "avg_sentence": 72.5,
+        "long_share": 0.667,
+        "max_paragraph": 290,
+        "paragraphs": 8,
+        "sentences": 15
+      },
+      "score": 100,
+      "source": "digital-agency",
+      "title": "自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub：PMH）に係る「医療費助成オンライン資格確認の導入済み医療機関・薬局リスト」「",
+      "warnings": [
+        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "読みやすさ: 文が長い（1文の平均 72.5字・60字超の文が 67% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 135.9字・最長 290字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
       ]
     }
   ],
