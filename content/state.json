@@ -17452,20 +17452,6 @@
       "skipped": true,
       "url": "https://www.ipa.go.jp/news/2026/announce_20261130.html"
     },
-    "4cb79c8a7134d870": {
-      "at": "2026-12-02T06:40:47.947946+00:00",
-      "costUsd": 0.0077,
-      "intent": "breaking",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "breach",
-      "safetyLane": true,
-      "score": 98,
-      "section": "public",
-      "slug": "mics-network-hosting-data-deletion",
-      "url": "https://www.catvmics.ne.jp/info/incident_hosting/"
-    },
     "4cc5bcde4ab93d9d": {
       "at": "2026-12-11T02:10:31.221581+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（を掲載しました）",
@@ -23454,6 +23440,21 @@
       "reason": "prefilter: 価値の薄いお知らせ（審議会）",
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121010"
+    },
+    "9fb27919efb58380": {
+      "at": "2026-12-16T06:42:25.084460+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "pizzahut-japan-data-leak-second-report",
+      "url": "https://corp.pizzahut.jp/info/5652"
     },
     "9fdf2915f0e45d33": {
       "at": "2026-12-11T15:51:56.730569+00:00",
@@ -30799,65 +30800,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T16:06:03.177531+00:00",
-      "attempt": 0,
-      "id": "85e3abd52adb15c0",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 今日やること「12月16日以降に開設される専用ホームページやコールセンターで申請手順を確かめる」→ 元記事では12月16日開設はコールセンターのみで、専用ホームページは既に公開されている。ホームページの開設日を12月16日以降とするのは元記事に無い日付の取り違え"
-      ],
-      "readability": {
-        "avg_paragraph": 159.4,
-        "avg_sentence": 83.5,
-        "long_share": 0.762,
-        "max_paragraph": 432,
-        "paragraphs": 11,
-        "sentences": 21
-      },
-      "score": 90,
-      "source": "tokyo-metro",
-      "title": "「東京都民生・児童委員活動企業等協力推進事業」を開始します！働く民生委員・児童委員を応援しませんか",
-      "warnings": [
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 83.5字・60字超の文が 76% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 159.4字・最長 432字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T16:07:26.516050+00:00",
-      "attempt": 1,
-      "id": "cfb962049d3e105d",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "本文「令和9年1月31日土曜日まで」→ 元記事は「令和9年1月31日（日曜日）」。曜日が元記事と矛盾している。",
-        "本文「入場料はかかりません」「かんたん版：入場は無料です」→ 元記事・確認済みの文脈に入場料・無料に関する記述がなく、創作された価格情報。",
-        "リード「一般の方が対象です」→ 元記事に対象者（一般の方）の記載がなく、創作された対象者情報。",
-        "「判定: 提供状況=soon 価格=入場無料」→ 元記事に無い価格情報（入場無料）を前提にした記述。",
-        "「撮影の時間を取れる人ほど有利になるとみられます」→ 入選基準は元記事に無く、有利・不利の見通しは根拠のない推測。",
-        "「選ばれた10作品には東京ポイント500ポイントが贈られます」→ 元記事は入選1作品につき500ポイントで、10作品全体への贈与と読める書き方は不正確。"
-      ],
-      "readability": {
-        "avg_paragraph": 122.8,
-        "avg_sentence": 40.9,
-        "long_share": 0.167,
-        "max_paragraph": 175,
-        "paragraphs": 4,
-        "sentences": 12
-      },
-      "score": 40,
-      "source": "tokyo-metro",
-      "title": "冬の都庁が、昼も夜もきらめく空間に！「TOKYO PRISM」＆「＃わたしの推し都庁 フォトコン」開催",
-      "warnings": [
-        "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 段落が長い（平均 122.8字・最長 175字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T16:08:17.737264+00:00",
@@ -38246,6 +38188,53 @@
       "warnings": [
         "同じ数字が多い（「8件」が6回）",
         "読みやすさ: 文が長い（1文の平均 57.3字・60字超の文が 43% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T06:42:12.946255+00:00",
+      "attempt": 1,
+      "id": "9fb27919efb58380",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 76.0,
+        "avg_sentence": 47.5,
+        "long_share": 0.25,
+        "max_paragraph": 123,
+        "paragraphs": 10,
+        "sentences": 16
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "個人データ漏えいにつながる不正アクセスに関するお詫びとお知らせ（第２報） - Pizzahut Japan 公式ウェブサイト",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（IP・SMS）",
+        "読みやすさ: 文が長い（1文の平均 47.5字・60字超の文が 25% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T06:42:19.101719+00:00",
+      "attempt": 0,
+      "id": "9fb27919efb58380",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 78.4,
+        "avg_sentence": 39.2,
+        "long_share": 0.1,
+        "max_paragraph": 129,
+        "paragraphs": 10,
+        "sentences": 20
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "個人データ漏えいにつながる不正アクセスに関するお詫びとお知らせ（第２報） - Pizzahut Japan 公式ウェブサイト",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（IP・SMS）"
       ]
     }
   ],
