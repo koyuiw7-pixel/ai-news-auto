@@ -21871,6 +21871,20 @@
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120903"
     },
+    "8aa11a7a830b7bdd": {
+      "at": "2026-12-16T11:24:01.206894+00:00",
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "meitetsu-muse-point-data-leak",
+      "url": "https://www.meitetsu.co.jp/profile/news/2026/__icsFiles/afieldfile/2026/12/16/26-12-16pointservice_3.pdf"
+    },
     "8ab028df403dd3c6": {
       "at": "2026-12-09T16:53:04.104200+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -30754,30 +30768,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-12-11T19:46:32.260232+00:00",
-      "attempt": 0,
-      "id": "cfb962049d3e105d",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 61.2,
-        "avg_sentence": 43.2,
-        "long_share": 0.118,
-        "max_paragraph": 177,
-        "paragraphs": 12,
-        "sentences": 17
-      },
-      "score": 92,
-      "source": "tokyo-metro",
-      "title": "冬の都庁が、昼も夜もきらめく空間に！「TOKYO PRISM」＆「＃わたしの推し都庁 フォトコン」開催",
-      "warnings": [
-        "見出しが51字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（TOKYO・PRISM）"
-      ]
-    },
-    {
       "accepted": false,
       "at": "2026-12-11T20:11:33.485139+00:00",
       "attempt": 1,
@@ -38143,6 +38133,30 @@
       "title": "日米利上げ競争の影響は？～マーケット・カルテ１月号",
       "warnings": [
         "読みやすさ: 文が長い（1文の平均 57.2字・60字超の文が 34% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T11:23:53.394528+00:00",
+      "attempt": 1,
+      "id": "8aa11a7a830b7bdd",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 70.6,
+        "avg_sentence": 37.4,
+        "long_share": 0.0,
+        "max_paragraph": 148,
+        "paragraphs": 9,
+        "sentences": 17
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "外部からの不正アクセスによるお客さまの個人情報の漏えいの可能性について(お詫び)",
+      "warnings": [
+        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SMS）"
       ]
     }
   ],
