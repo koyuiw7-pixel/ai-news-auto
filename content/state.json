@@ -22272,6 +22272,20 @@
       "skipped": true,
       "url": "https://www.mof.go.jp/insideLink/20261207134304.html"
     },
+    "902de4d7e507c8e8": {
+      "at": "2026-12-16T07:00:43.039369+00:00",
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "myscue-info-site-data-leak-203",
+      "url": "https://mall.myscue.com/client_info/MYSCUE0907/infoimage/20261216R_myscue.pdf"
+    },
     "9055c60c59180a0b": {
       "at": "2026-12-04T22:35:55.608291+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（委員会）",
@@ -30802,31 +30816,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-11T16:08:17.737264+00:00",
-      "attempt": 1,
-      "id": "cfb962049d3e105d",
-      "kind": "broad",
-      "model": "strike:判定カード",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 123.2,
-        "avg_sentence": 41.1,
-        "long_share": 0.083,
-        "max_paragraph": 179,
-        "paragraphs": 4,
-        "sentences": 12
-      },
-      "score": 93,
-      "source": "tokyo-metro",
-      "title": "冬の都庁が、昼も夜もきらめく空間に！「TOKYO PRISM」＆「＃わたしの推し都庁 フォトコン」開催",
-      "warnings": [
-        "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 段落が長い（平均 123.2字・最長 179字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-11T16:08:36.221372+00:00",
       "attempt": 0,
       "id": "cfb962049d3e105d",
@@ -38236,6 +38225,26 @@
       "warnings": [
         "初めて出たところで言い換えていない略語（IP・SMS）"
       ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T07:00:37.760822+00:00",
+      "attempt": 1,
+      "id": "902de4d7e507c8e8",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 83.0,
+        "avg_sentence": 39.3,
+        "long_share": 0.105,
+        "max_paragraph": 140,
+        "paragraphs": 9,
+        "sentences": 19
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "MySCUE情報サイトへの不正アクセスに伴う個人情報の漏えいについて"
     }
   ],
   "short_text_retry": {},
