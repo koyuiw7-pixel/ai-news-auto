@@ -13626,17 +13626,6 @@
       "skipped": true,
       "url": "https://www.nli-research.co.jp/topics_detail1/id=87447?site=nli"
     },
-    "170e7be5d10a7792": {
-      "at": "2026-12-02T08:32:56.355201+00:00",
-      "costUsd": 0.0404,
-      "intent": "neutral",
-      "mix": "brand",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 98,
-      "section": "business",
-      "slug": "rakuten-glamping-review-ranking",
-      "url": "https://corp.rakuten.co.jp/news/press/2026/1202_02.html"
-    },
     "171d4446f5453eb9": {
       "at": "2026-12-08T21:59:13.146172+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
@@ -17943,6 +17932,20 @@
       "slug": "afb-unauthorized-access-data-leak",
       "url": "https://www.for-it.co.jp/pressroom/news/20261210/"
     },
+    "541ec8094f77257e": {
+      "at": "2026-12-16T08:34:06.815447+00:00",
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "kurashi-labo-store-data-leak-second-report",
+      "url": "https://kurashi-labo.jp/shop/information/261210_01"
+    },
     "54257e88cbc0c8a4": {
       "at": "2026-12-06T17:23:19.522728+00:00",
       "costUsd": 0.0127,
@@ -19415,14 +19418,6 @@
       "reason": "prefilter: 価値の薄いお知らせ（を掲載しました）",
       "skipped": true,
       "url": "https://www.digital.go.jp/speech/minister-261201-01"
-    },
-    "66940fcc8ff4fac7": {
-      "at": "2026-12-02T08:31:30.362509+00:00",
-      "costUsd": 0.0464,
-      "model": "openai-api:gpt-6.1-terra",
-      "reason": "quality: 記事の基準に足りない（自動で手直ししても残った）: 5.読者がすること（何を・どこで・期限）（することは書いてあるが、どこで（窓口・ページ）・いつまでが無い）",
-      "skipped": true,
-      "url": "https://j-net21.smrj.go.jp/news/bt5puv0000013gqc.html"
     },
     "66a22631f3539625": {
       "at": "2026-12-03T19:25:36.376085+00:00",
@@ -30821,30 +30816,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-11T17:47:04.763877+00:00",
-      "attempt": 1,
-      "id": "82d65bcf8ca1b26a",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 103.9,
-        "avg_sentence": 58.4,
-        "long_share": 0.625,
-        "max_paragraph": 173,
-        "paragraphs": 9,
-        "sentences": 16
-      },
-      "score": 88,
-      "source": "jrkyushu",
-      "title": "運輸サービス 2027年3月13日にダイヤ改正を実施します",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（JR）",
-        "読みやすさ: 文が長い（1文の平均 58.4字・60字超の文が 62% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-11T17:47:40.706563+00:00",
       "attempt": 0,
       "id": "82d65bcf8ca1b26a",
@@ -38231,6 +38202,30 @@
       "title": "乃木坂４６が軽貨物事業の新たな安全規制を分かりやすく紹介！～国土交通省×乃木坂４６「黒ナンバールール改正中！」～",
       "warnings": [
         "読みやすさ: 文が長い（1文の平均 52.2字・60字超の文が 25% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T08:33:56.345459+00:00",
+      "attempt": 1,
+      "id": "541ec8094f77257e",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 65.2,
+        "avg_sentence": 40.8,
+        "long_share": 0.083,
+        "max_paragraph": 123,
+        "paragraphs": 15,
+        "sentences": 24
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "ニュース │ スマイル・ストア 不正アクセスによるお客様情報漏えいのおそれに関するお詫びとお知らせ(第二報)",
+      "warnings": [
+        "見出しが51字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SMS）"
       ]
     }
   ],
