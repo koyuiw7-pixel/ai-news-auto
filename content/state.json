@@ -3321,7 +3321,7 @@
     "60e6c98e700300b554726371b827773595b2d459": 2,
     "60f0979e24bf14977d556ca2e6a62ceebe4fb1f5": 2,
     "60fb3b9eea27b701bb7565129fb2afd9a56424fb": 2,
-    "60fd3b8fde12ddbdaa7f5c351fb4412ce103dec2": 1,
+    "60fd3b8fde12ddbdaa7f5c351fb4412ce103dec2": 2,
     "60ff156c6d27513b340cf2f2adcf6a45ae5636dc": 2,
     "61083cf3dde6560fea20554fc9b82074b6e6ad8f": 2,
     "6108a9a9acf4a1ac854f629badc1835f166215f6": 1,
@@ -14110,6 +14110,13 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/"
+    },
+    "1ec319035d1d71ae": {
+      "at": "2026-12-16T09:35:00.391981+00:00",
+      "model": "gemini-3.5-flash",
+      "reason": "cap: 今日の30本に達したあとは、軸の記事で中身の門を全部通ったものだけ出す（軸の外・門の足りない記事は出さない）",
+      "skipped": true,
+      "url": "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/261216001.html"
     },
     "1ecc2277ecb144c9": {
       "at": "2026-12-09T16:53:04.084973+00:00",
@@ -30817,58 +30824,6 @@
   "quality_log": [
     {
       "accepted": false,
-      "at": "2026-12-11T18:28:23.383005+00:00",
-      "attempt": 1,
-      "id": "57a0887a4cb0e711",
-      "kind": "ai",
-      "model": "gemini-3.1-flash-lite",
-      "problems": [
-        "題名で料金・価格を約束しているのに、本文に金額（円・ドル・無料など）が無い。元記事の金額を書くか、題名から料金の話を外す"
-      ],
-      "readability": {
-        "avg_paragraph": 178.4,
-        "avg_sentence": 63.7,
-        "long_share": 0.643,
-        "max_paragraph": 271,
-        "paragraphs": 5,
-        "sentences": 14
-      },
-      "score": null,
-      "source": "ntt-news-ai",
-      "title": "共同利用型生成AIサービス「LITRON(R) Generative Assistant on finposs(R)」を信用金庫業界に提供",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（LITRON）",
-        "読みやすさ: 文が長い（1文の平均 63.7字・60字超の文が 64% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 178.4字・最長 271字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T19:03:02.045520+00:00",
-      "attempt": 1,
-      "id": "93658a7e43f813dd",
-      "kind": "broad",
-      "model": "gemini-3.6-flash",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「取扱店は第1弾の全国288店舗」、「品企画で1月上旬までに約500店舗」、「## 1食あたり195円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」"
-      ],
-      "readability": {
-        "avg_paragraph": 47.9,
-        "avg_sentence": 42.9,
-        "long_share": 0.158,
-        "max_paragraph": 76,
-        "paragraphs": 17,
-        "sentences": 19
-      },
-      "score": null,
-      "source": "nitori",
-      "title": "ニトリグループからラーメンが新登場！札幌の人気行列店「けやき」監修のラーメン3種類を発売",
-      "warnings": [
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す"
-      ]
-    },
-    {
-      "accepted": false,
       "at": "2026-12-11T19:42:38.218730+00:00",
       "attempt": 1,
       "id": "85e3abd52adb15c0",
@@ -38218,6 +38173,52 @@
         "初めて出たところで言い換えていない略語（PMH・PIA）",
         "読みやすさ: 文が長い（1文の平均 60.8字・60字超の文が 56% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 121.7字・最長 203字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T09:34:48.877180+00:00",
+      "attempt": 1,
+      "id": "1ec319035d1d71ae",
+      "kind": "broad",
+      "model": "gemini-3.5-flash",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 114.9,
+        "avg_sentence": 64.6,
+        "long_share": 0.5,
+        "max_paragraph": 202,
+        "paragraphs": 9,
+        "sentences": 16
+      },
+      "score": 100,
+      "source": "chusho",
+      "title": "「商店街にぎわい創出事業」の1次公募2次締切の補助事業者を採択しました",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 64.6字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T09:35:00.366986+00:00",
+      "attempt": 0,
+      "id": "1ec319035d1d71ae",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 94.7,
+        "avg_sentence": 45.1,
+        "long_share": 0.238,
+        "max_paragraph": 201,
+        "paragraphs": 10,
+        "sentences": 21
+      },
+      "score": 100,
+      "source": "chusho",
+      "title": "「商店街にぎわい創出事業」の1次公募2次締切の補助事業者を採択しました",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 45.1字・60字超の文が 24% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
