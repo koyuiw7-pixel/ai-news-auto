@@ -3321,6 +3321,7 @@
     "60e6c98e700300b554726371b827773595b2d459": 2,
     "60f0979e24bf14977d556ca2e6a62ceebe4fb1f5": 2,
     "60fb3b9eea27b701bb7565129fb2afd9a56424fb": 2,
+    "60fd3b8fde12ddbdaa7f5c351fb4412ce103dec2": 1,
     "60ff156c6d27513b340cf2f2adcf6a45ae5636dc": 2,
     "61083cf3dde6560fea20554fc9b82074b6e6ad8f": 2,
     "6108a9a9acf4a1ac854f629badc1835f166215f6": 1,
@@ -8282,7 +8283,7 @@
     "f60cf46c485aac45ac1d1d1a5127c41af13151b1": 2,
     "f610eeb1f9efb1fead36bbb26e66272330959847": 2,
     "f615f4305539ff27a65055c7da6312b55374d6d2": 2,
-    "f6160936d9c7b9d61e372852a12d31ee2cbb1d36": 1,
+    "f6160936d9c7b9d61e372852a12d31ee2cbb1d36": 2,
     "f61659830a402e6a44a18a999bbe29e140605c18": 2,
     "f6188a2d4b71f1f557d1c5f1a6824d2dd12ceba8": 2,
     "f6199028066f8057e7579a9bf64e905200443c23": 1,
@@ -8610,14 +8611,6 @@
       "title": "「商店街にぎわい創出事業」の1次公募2次締切の補助事業者を採択しました",
       "tries": 1,
       "url": "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/261216001.html"
-    },
-    "23ac914e0e3febaf": {
-      "first": "2026-12-16T06:10:01.038315+00:00",
-      "next": "2026-12-16T09:10:01.038315+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
-      "title": "自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub：PMH）に係る「医療費助成オンライン資格確認の導入済み医療機関・薬局リスト」「システム利用規約（医療機関等向け）」を更新しました",
-      "tries": 1,
-      "url": "https://www.digital.go.jp/policies/health/public-medical-hub"
     },
     "286f74eb31abacf2": {
       "first": "2026-12-14T15:19:14.977343+00:00",
@@ -14516,6 +14509,13 @@
       "slug": "zozo-karte-second-report-1524",
       "url": "https://corp.zozo.com/information/20261209-08200122/"
     },
+    "23ac914e0e3febaf": {
+      "at": "2026-12-16T09:25:46.932004+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "skipped": true,
+      "url": "https://www.digital.go.jp/policies/health/public-medical-hub"
+    },
     "23b3b27c4c557011": {
       "at": "2026-12-06T07:47:17.484718+00:00",
       "reason": "dedupe: 見出しが類似（0.71）: M＆A関連ニュース｜dメニューニュース（NTTドコモ）",
@@ -16946,20 +16946,6 @@
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
       "skipped": true,
       "url": "https://www.jfa.maff.go.jp/j/press/kenkyu/261202.html"
-    },
-    "444b38662ac94403": {
-      "at": "2026-12-02T09:14:48.728649+00:00",
-      "costUsd": 0.0033,
-      "intent": "breaking",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "breach",
-      "safetyLane": true,
-      "score": 98,
-      "section": "public",
-      "slug": "fukoku-life-mypage-unauthorized-access",
-      "url": "https://www.fukoku-life.co.jp/about/news/upload/20261202.pdf"
     },
     "44630347482ecfa6": {
       "at": "2026-12-07T16:12:32.428539+00:00",
@@ -28096,16 +28082,6 @@
       "skipped": true,
       "url": "https://www.suntory.co.jp/news/article/2026/15181.html?rss=0000000029"
     },
-    "deep-39211b2b6e": {
-      "angleOf": "tokyo-underpass-flood-prevention-2026",
-      "at": "2026-12-02T09:20:05.123979+00:00",
-      "deepDive": "check",
-      "mix": "other",
-      "score": 100,
-      "slug": "tokyo-underpass-flood-check",
-      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/11/2026111320",
-      "writer": "deep_dive"
-    },
     "df372f86f53a2015": {
       "at": "2026-12-05T00:41:33.456696+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
@@ -30839,57 +30815,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T18:26:05.435553+00:00",
-      "attempt": 1,
-      "id": "6ace8fa7f85f543b",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 93.7,
-        "avg_sentence": 41.0,
-        "long_share": 0.125,
-        "max_paragraph": 173,
-        "paragraphs": 7,
-        "sentences": 16
-      },
-      "score": 92,
-      "source": "gov-online",
-      "title": "中司大臣記者会見(令和8年12月11日)",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T18:27:11.663354+00:00",
-      "attempt": 1,
-      "id": "946316c26d847fe2",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "threads_post が「書き出し／事実2文／問いかけ」の3つのかたまりになっていない"
-      ],
-      "readability": {
-        "avg_paragraph": 134.2,
-        "avg_sentence": 53.7,
-        "long_share": 0.333,
-        "max_paragraph": 268,
-        "paragraphs": 6,
-        "sentences": 15
-      },
-      "score": null,
-      "source": "gov-online",
-      "title": "「安保関連三文書策定」に向けた今後の対応についての会見-令和8年12月11日",
-      "warnings": [
-        "中身のない章「今後のスケジュールと確認方法」（答えになっていない）。章ごと消し、大事な未定事項は「## まだ分からないこと」に1行で書く",
-        "読みやすさ: 文が長い（1文の平均 53.7字・60字超の文が 33% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 134.2字・最長 268字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-11T18:28:23.383005+00:00",
@@ -38241,6 +38166,58 @@
       "title": "「令和７年度 石綿による疾病に関する労災保険給付などの請求・決定状況まとめ（確定値）」を公表します",
       "warnings": [
         "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T09:25:43.546908+00:00",
+      "attempt": 1,
+      "id": "23ac914e0e3febaf",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 121.7,
+        "avg_sentence": 60.8,
+        "long_share": 0.556,
+        "max_paragraph": 203,
+        "paragraphs": 9,
+        "sentences": 18
+      },
+      "score": 100,
+      "source": "digital-agency",
+      "title": "自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub：PMH）に係る「医療費助成オンライン資格確認の導入済み医療機関・薬局リスト」「",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（PMH・PIA）",
+        "読みやすさ: 文が長い（1文の平均 60.8字・60字超の文が 56% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 121.7字・最長 203字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T09:25:46.925713+00:00",
+      "attempt": 0,
+      "id": "23ac914e0e3febaf",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 読みやすさが改善しなかった（60.8→60.8字）"
+      ],
+      "readability": {
+        "avg_paragraph": 121.7,
+        "avg_sentence": 60.8,
+        "long_share": 0.556,
+        "max_paragraph": 203,
+        "paragraphs": 9,
+        "sentences": 18
+      },
+      "score": 100,
+      "source": "digital-agency",
+      "title": "自治体・医療機関等をつなぐ情報連携システム（Public Medical Hub：PMH）に係る「医療費助成オンライン資格確認の導入済み医療機関・薬局リスト」「",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（PMH・PIA）",
+        "読みやすさ: 文が長い（1文の平均 60.8字・60字超の文が 56% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 121.7字・最長 203字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
       ]
     }
   ],
