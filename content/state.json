@@ -17916,6 +17916,20 @@
       "skipped": true,
       "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/"
     },
+    "5361ac1e039067e2": {
+      "at": "2026-12-16T00:45:35.943712+00:00",
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "aena-ec-app-unauthorized-access-final",
+      "url": "https://www.aena.co.jp/news/detail/8169/"
+    },
     "538a3b2fac1fa26f": {
       "at": "2026-12-08T20:13:08.689402+00:00",
       "costUsd": 0.0121,
@@ -31026,56 +31040,6 @@
   },
   "quality_log": [
     {
-      "accepted": false,
-      "at": "2026-12-11T15:33:06.700415+00:00",
-      "attempt": 1,
-      "id": "63405a690e273684",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "サイソクが自分で試したように読める書き方がある（「筆者」）。サイソクは試していない。元記事の書き手が試した結果なら「〇〇（媒体名）の記者が試したところ」と誰が試したかを書く"
-      ],
-      "readability": {
-        "avg_paragraph": 114.3,
-        "avg_sentence": 71.4,
-        "long_share": 0.708,
-        "max_paragraph": 164,
-        "paragraphs": 15,
-        "sentences": 24
-      },
-      "score": null,
-      "source": "nli-research",
-      "title": "マンションは「立体長屋」か－リストラやサービス残業に見る言葉の力",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（TIME）",
-        "読みやすさ: 文が長い（1文の平均 71.4字・60字超の文が 71% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T15:33:54.299709+00:00",
-      "attempt": 1,
-      "id": "63405a690e273684",
-      "kind": "broad",
-      "model": "strike:本文 3 文・かんたん版 1 文",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 100.3,
-        "avg_sentence": 71.7,
-        "long_share": 0.714,
-        "max_paragraph": 164,
-        "paragraphs": 15,
-        "sentences": 21
-      },
-      "score": 85,
-      "source": "nli-research",
-      "title": "マンションは「立体長屋」か－リストラやサービス残業に見る言葉の力",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（TIME）",
-        "読みやすさ: 文が長い（1文の平均 71.7字・60字超の文が 71% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
       "accepted": true,
       "at": "2026-12-11T15:34:26.197280+00:00",
       "attempt": 0,
@@ -38491,6 +38455,55 @@
         "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（HTTP・BIG・IP）",
         "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T00:45:21.535658+00:00",
+      "attempt": 1,
+      "id": "5361ac1e039067e2",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 79.3,
+        "avg_sentence": 45.3,
+        "long_share": 0.25,
+        "max_paragraph": 131,
+        "paragraphs": 16,
+        "sentences": 28
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "最終報告：「外部からの不正アクセスによるお客様情報流出の可能性」に関する調査結果と対応完了のご報告 | ニュース | 株式会社アエナ",
+      "warnings": [
+        "見出しが48字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（EC・SMS・NICT）",
+        "読みやすさ: 文が長い（1文の平均 45.3字・60字超の文が 25% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T00:45:35.911198+00:00",
+      "attempt": 0,
+      "id": "5361ac1e039067e2",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 53.6,
+        "avg_sentence": 31.7,
+        "long_share": 0.0,
+        "max_paragraph": 93,
+        "paragraphs": 16,
+        "sentences": 27
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "最終報告：「外部からの不正アクセスによるお客様情報流出の可能性」に関する調査結果と対応完了のご報告 | ニュース | 株式会社アエナ",
+      "warnings": [
+        "見出しが48字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（EC・SMS）"
       ]
     }
   ],
