@@ -4542,7 +4542,7 @@
     "84c57568a7cd22334abda3ac55dd91bc2e9dc224": 2,
     "84cda8125373712f3d28f523a11e493064c6c19f": 2,
     "84e1cedfa6d876a77285910451b1dd7f86ac5e59": 2,
-    "84e42d8e855a0f6bbea84bb43d220fbb4a2a98b6": 1,
+    "84e42d8e855a0f6bbea84bb43d220fbb4a2a98b6": 2,
     "84e91c2fe8979ba08e8539ed8bbf90a1136a437a": 2,
     "84f4affaa3f32fac0b8951d6f6b8009fb24e5301": 2,
     "84fcec2a36ec5f6a524740e255032bcb91847f44": 2,
@@ -8601,6 +8601,14 @@
       "title": "周波数再編アクションプラン（令和8年度版）の公表",
       "tries": 1,
       "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000607.html"
+    },
+    "32d9d7dacbce35e4": {
+      "first": "2026-12-16T02:23:15.139199+00:00",
+      "next": "2026-12-16T05:23:15.139199+00:00",
+      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "title": "「防衛費の増額」 企業の72.6％が「賛成」 積極的「賛成」は約2割、財政悪化の懸念も",
+      "tries": 1,
+      "url": "https://www.tsr-net.co.jp/data/detail/1203616_1527.html"
     },
     "55e88072027e7074": {
       "first": "2026-12-14T06:44:44.364752+00:00",
@@ -19253,6 +19261,20 @@
       "skipped": true,
       "url": "http://www.mlit.go.jp/report/press/mizukokudo03_hh_001375.html"
     },
+    "63a8e6ae00c22406": {
+      "at": "2026-12-16T02:22:05.484110+00:00",
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "yagi-shoyu-mogumogu-tare-recall",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036301"
+    },
     "63c34682e95eb4ae": {
       "at": "2026-12-15T06:44:16.058609+00:00",
       "costUsd": 0.0,
@@ -28964,21 +28986,6 @@
       "skipped": true,
       "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#entry-2026-12-14"
     },
-    "e91249c5037bdb9f": {
-      "at": "2026-12-02T02:07:57.404613+00:00",
-      "axisPass": true,
-      "costUsd": 0.0022,
-      "intent": "neutral",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "breach",
-      "safetyLane": true,
-      "score": 98,
-      "section": "sports",
-      "slug": "jfa-crowdfunding-karte-unauthorized-access",
-      "url": "https://www.jfa.jp/news/00037100/"
-    },
     "e9285329b935d447": {
       "at": "2026-12-11T16:21:56.868099+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（を開催）",
@@ -30979,79 +30986,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T15:37:17.211648+00:00",
-      "attempt": 1,
-      "id": "941a85997698b99e",
-      "kind": "broad",
-      "model": "gemini-3.1-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 113.3,
-        "avg_sentence": 47.2,
-        "long_share": 0.25,
-        "max_paragraph": 251,
-        "paragraphs": 10,
-        "sentences": 24
-      },
-      "score": 90,
-      "source": "tokyo-metro",
-      "title": "交通局の水力発電所で発電した電気の売却先を決定しました",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（FIT）",
-        "読みやすさ: 文が長い（1文の平均 47.2字・60字超の文が 25% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 113.3字・最長 251字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T15:37:42.154163+00:00",
-      "attempt": 0,
-      "id": "941a85997698b99e",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 61.4,
-        "avg_sentence": 36.0,
-        "long_share": 0.034,
-        "max_paragraph": 128,
-        "paragraphs": 17,
-        "sentences": 29
-      },
-      "score": 93,
-      "source": "tokyo-metro",
-      "title": "交通局の水力発電所で発電した電気の売却先を決定しました",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（FIT）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T15:39:51.504382+00:00",
-      "attempt": 1,
-      "id": "f00fd1e7d9ecaa11",
-      "kind": "broad",
-      "model": "gemini-3.1-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 80.9,
-        "avg_sentence": 50.6,
-        "long_share": 0.375,
-        "max_paragraph": 112,
-        "paragraphs": 10,
-        "sentences": 16
-      },
-      "score": 92,
-      "source": "e-nexco",
-      "title": "本社 【CA】東京湾アクアラインにおけるETC時間帯別料金の社会実験内容を令和9年4月から変更します",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（NEXCO）",
-        "同じ数字が多い（「400円」が6回）",
-        "読みやすさ: 文が長い（1文の平均 50.6字・60字超の文が 38% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T15:40:17.495577+00:00",
@@ -38446,6 +38380,75 @@
         "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（JAN）"
       ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T02:22:00.924969+00:00",
+      "attempt": 1,
+      "id": "63a8e6ae00c22406",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 71.0,
+        "avg_sentence": 30.0,
+        "long_share": 0.038,
+        "max_paragraph": 134,
+        "paragraphs": 11,
+        "sentences": 26
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "矢木醬油株式会社「しょうたくんのお肉と野菜のモグモグうまいたれ」のリコール（交換／返金）",
+      "warnings": [
+        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（JAN・PET）",
+        "決まった型の見出し（「何が起きたか」）。その記事でしか使えない中身の言葉にするか、見出しを消す"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T02:23:03.095750+00:00",
+      "attempt": 1,
+      "id": "32d9d7dacbce35e4",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 178.5,
+        "avg_sentence": 66.9,
+        "long_share": 0.625,
+        "max_paragraph": 266,
+        "paragraphs": 6,
+        "sentences": 16
+      },
+      "score": 100,
+      "source": "tsr",
+      "title": "「防衛費の増額」 企業の72.6％が「賛成」 積極的「賛成」は約2割、財政悪化の懸念も",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 66.9字・60字超の文が 62% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 178.5字・最長 266字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T02:23:15.133895+00:00",
+      "attempt": 0,
+      "id": "32d9d7dacbce35e4",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 66.3,
+        "avg_sentence": 34.3,
+        "long_share": 0.103,
+        "max_paragraph": 115,
+        "paragraphs": 15,
+        "sentences": 29
+      },
+      "score": 100,
+      "source": "tsr",
+      "title": "「防衛費の増額」 企業の72.6％が「賛成」 積極的「賛成」は約2割、財政悪化の懸念も"
     }
   ],
   "short_text_retry": {},
