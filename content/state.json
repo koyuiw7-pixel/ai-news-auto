@@ -8736,6 +8736,14 @@
       "tries": 1,
       "url": "https://www.kantei.ne.jp/report/rent/9786/"
     },
+    "d9faebdf6461eee0": {
+      "first": "2026-12-16T07:26:00.905088+00:00",
+      "next": "2026-12-16T10:26:00.905088+00:00",
+      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / b.期限・日付（期限・日付（いつから・いつまで）も「期限は無い」も書いていない） / c.窓口・手続きと公式の URL（窓口・手続き（どこで・どうやって）が無い）",
+      "title": "日米利上げ競争の影響は？～マーケット・カルテ１月号",
+      "tries": 1,
+      "url": "https://www.nli-research.co.jp/topics_detail1/id=87685?site=nli"
+    },
     "e5b1872d4c7fa8d3": {
       "first": "2026-12-15T05:26:48.096918+00:00",
       "next": "2026-12-15T08:26:48.096918+00:00",
@@ -18175,6 +18183,21 @@
       "slug": "november-government-cash-flow",
       "url": "https://www.mof.go.jp/policy/exchequer/reference/receipts_payments/202611gaiyo.htm"
     },
+    "56d681b005572316": {
+      "at": "2026-12-16T07:24:23.515957+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "yasusaki-jouboshi-chirimen-recall",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036302"
+    },
     "56d9efe3923f5626": {
       "at": "2026-12-05T04:57:47.320367+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -25084,6 +25107,21 @@
       "skipped": true,
       "url": "https://www.mhlw.go.jp/stf/newpage_77744.html"
     },
+    "b7998d55a09204ca": {
+      "at": "2026-12-16T07:25:01.952893+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "hakata-kaori-wiener-recall",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036303"
+    },
     "b7c979de756dbd42": {
       "at": "2026-12-10T03:57:12.639113+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -29772,12 +29810,6 @@
       "slug": "mof-business-outlook-survey-2026-q4",
       "url": "https://www.mof.go.jp/insideLink/20261209114117.html"
     },
-    "f6e4ef47a7e91448": {
-      "at": "2026-12-02T07:10:09.199314+00:00",
-      "reason": "prefilter: 価値の薄いお知らせ（を掲載しました）",
-      "skipped": true,
-      "url": "https://www.pmda.go.jp/safety/info-services/drugs/0371.html"
-    },
     "f6e684ea67ecbb44": {
       "at": "2026-12-08T20:03:48.561938+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -30820,109 +30852,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T16:08:36.221372+00:00",
-      "attempt": 0,
-      "id": "cfb962049d3e105d",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 61.4,
-        "avg_sentence": 40.9,
-        "long_share": 0.083,
-        "max_paragraph": 96,
-        "paragraphs": 8,
-        "sentences": 12
-      },
-      "score": 95,
-      "source": "tokyo-metro",
-      "title": "冬の都庁が、昼も夜もきらめく空間に！「TOKYO PRISM」＆「＃わたしの推し都庁 フォトコン」開催",
-      "warnings": [
-        "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T16:09:48.537231+00:00",
-      "attempt": 1,
-      "id": "33c7c41f9cb61150",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "リード「すべての公立学校への導入が進む」→ 元資料の最終まとめは「全ての公立学校へのコミュニティ・スクールの導入を迅速かつ着実に進める」ことが必要としており、全校導入済みとは読めないため、現状を言い過ぎている",
-        "今日やること「事前に通知されるYouTubeの配信URL」→ 元資料は傍聴用URL等を登録メールアドレスに連絡するとのみ記載しており、YouTubeのURLが事前通知されるとは書かれていないため、配信方法を言い換えて補っている",
-        "本文「YouTubeでライブ配信」→ 元資料は「YouTubeにて配信」とのみ記載で、ライブ配信とは明記されていないため、軽微な言い過ぎ"
-      ],
-      "readability": {
-        "avg_paragraph": 147.0,
-        "avg_sentence": 56.5,
-        "long_share": 0.423,
-        "max_paragraph": 243,
-        "paragraphs": 10,
-        "sentences": 26
-      },
-      "score": 80,
-      "source": "mext",
-      "title": "コミュニティ・スクールの今後の在り方等に関する検討会（第3回）を 開催します",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（TEL）",
-        "読みやすさ: 文が長い（1文の平均 56.5字・60字超の文が 42% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 147.0字・最長 243字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T16:10:06.027189+00:00",
-      "attempt": 1,
-      "id": "33c7c41f9cb61150",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 146.7,
-        "avg_sentence": 56.4,
-        "long_share": 0.423,
-        "max_paragraph": 243,
-        "paragraphs": 10,
-        "sentences": 26
-      },
-      "score": 88,
-      "source": "mext",
-      "title": "コミュニティ・スクールの今後の在り方等に関する検討会（第3回）を 開催します",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（TEL）",
-        "work_money（「仕事・お金にどう活かせる？」欄）が無い",
-        "読みやすさ: 文が長い（1文の平均 56.4字・60字超の文が 42% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T16:10:31.205044+00:00",
-      "attempt": 0,
-      "id": "33c7c41f9cb61150",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 95.2,
-        "avg_sentence": 44.8,
-        "long_share": 0.206,
-        "max_paragraph": 194,
-        "paragraphs": 16,
-        "sentences": 34
-      },
-      "score": 88,
-      "source": "mext",
-      "title": "コミュニティ・スクールの今後の在り方等に関する検討会（第3回）を 開催します",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（TEL）",
-        "work_money（「仕事・お金にどう活かせる？」欄）が無い",
-        "読みやすさ: 文が長い（1文の平均 44.8字・60字超の文が 21% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-11T16:44:03.576536+00:00",
@@ -38251,6 +38180,105 @@
       "score": 100,
       "source": "fast",
       "title": "MySCUE情報サイトへの不正アクセスに伴う個人情報の漏えいについて"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T07:24:16.079070+00:00",
+      "attempt": 1,
+      "id": "56d681b005572316",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 66.1,
+        "avg_sentence": 35.3,
+        "long_share": 0.133,
+        "max_paragraph": 126,
+        "paragraphs": 8,
+        "sentences": 15
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "ヤスサキ「国産 上乾ちりめん 80g」（福井県、石川県のグルメ館で販売）のリコール（返金／回収）",
+      "warnings": [
+        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（POP）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T07:24:56.033532+00:00",
+      "attempt": 1,
+      "id": "b7998d55a09204ca",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 78.3,
+        "avg_sentence": 36.2,
+        "long_share": 0.115,
+        "max_paragraph": 138,
+        "paragraphs": 12,
+        "sentences": 26
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "日本食品「博多の薫りあらびきウィンナー216g、577g」（九州で販売）のリコール（返金／回収）",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（JAN）",
+        "faq の質問が疑問文になっていない（「博多の薫りあらびきウィンナーの回収は、消」）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T07:25:33.643733+00:00",
+      "attempt": 1,
+      "id": "d9faebdf6461eee0",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 133.9,
+        "avg_sentence": 66.9,
+        "long_share": 0.556,
+        "max_paragraph": 174,
+        "paragraphs": 9,
+        "sentences": 18
+      },
+      "score": 100,
+      "source": "nli-research",
+      "title": "日米利上げ競争の影響は？～マーケット・カルテ１月号",
+      "warnings": [
+        "要点の1つ目（「日米の利上げペースの差が円安ドル高の圧力となり、…」）が一番のニュースになっていない。題名・リードの1文目と同じ中心の事実（162・円付近・推移）を、リードとは違う言い方で1つ目に書く",
+        "読みやすさ: 文が長い（1文の平均 66.9字・60字超の文が 56% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 133.9字・最長 174字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T07:26:00.898327+00:00",
+      "attempt": 0,
+      "id": "d9faebdf6461eee0",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 132.4,
+        "avg_sentence": 51.8,
+        "long_share": 0.174,
+        "max_paragraph": 157,
+        "paragraphs": 9,
+        "sentences": 23
+      },
+      "score": 100,
+      "source": "nli-research",
+      "title": "日米利上げ競争の影響は？～マーケット・カルテ１月号",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（FOMC・FRB）",
+        "要点の1つ目（「日米の利上げペースの差が円安ドル高の圧力となり、…」）が一番のニュースになっていない。題名・リードの1文目と同じ中心の事実（162・円付近・推移）を、リードとは違う言い方で1つ目に書く",
+        "読みやすさ: 文が長い（1文の平均 51.8字・60字超の文が 17% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
     }
   ],
   "short_text_retry": {},
