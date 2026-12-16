@@ -87,9 +87,8 @@
     }
   ],
   "todayActions": [
-    "受信箱で、件名「個人データ漏えいに関するお詫びとお知らせ」のメールが届いていないか探す",
-    "送信元が pizzahut.online@mail.pizzahut.jp か確かめ、メール内でカード番号の入力を求められても応じない",
-    "ピザハットで使ったカードの明細を見て、心当たりのない請求がないか確かめる"
+    "受信箱で通知メールが届いていないか確認する",
+    "ピザハットで使ったクレジットカードの利用明細を確かめる"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -142,5 +141,103 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/pizzahut-japan-data-leak-second-report-figure-7ce8046b.jpg"
-  }
+  },
+  "insight": [
+    {
+      "text": "決済APIのシステム上の弱点である脆弱性が悪用され、2026年10月19日に不正アクセスが発生し、データベースから一部の情報が取得されました。",
+      "source": "https://corp.pizzahut.jp/info/5652"
+    },
+    {
+      "text": "クレジットカード情報の漏えい対象件数は14,570件で、その中身は番号の下4桁と有効期限です。全桁の番号とセキュリティコードは含まれていません。",
+      "source": "https://corp.pizzahut.jp/info/5652"
+    },
+    {
+      "text": "漏えい対象の総数は4,074,382件ですが、この件数は延べの数であり、対象になったお客様の実人数とは異なる場合があります。",
+      "source": "https://corp.pizzahut.jp/info/5652"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "日本ピザハット株式会社【お問い合わせ窓口】",
+      "url": "https://www.pizzahut.jp/faq",
+      "source": "https://corp.pizzahut.jp/info/5652",
+      "phone": "0120-679-023",
+      "hours": "10:00～19:00",
+      "note": "お問い合わせの内容は、「個人情報の取り扱いについて」をご選択ください。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "受信箱で通知メールが届いていないか確認する",
+      "source": "https://corp.pizzahut.jp/info/5652",
+      "steps": [
+        "受信箱を開く",
+        "件名「個人データ漏えいに関するお詫びとお知らせ」を探す",
+        "送信元が pizzahut.online@mail.pizzahut.jp か確かめる"
+      ],
+      "url": "https://corp.pizzahut.jp/info/5652"
+    },
+    {
+      "action": "ピザハットで使ったクレジットカードの利用明細を確かめる",
+      "source": "https://corp.pizzahut.jp/info/5652",
+      "steps": [
+        "カードの利用明細を開く",
+        "心当たりのない請求がないか確かめる"
+      ],
+      "url": "https://corp.pizzahut.jp/info/5652"
+    }
+  ],
+  "cause": {
+    "text": "決済APIに存在していたシステム上の弱点である脆弱性を、第三者に悪用されたことにより発生したと判明しております。",
+    "status": "stated",
+    "source": "https://corp.pizzahut.jp/info/5652"
+  },
+  "worries": [
+    {
+      "q": "クレジットカードの番号や有効期限は全部漏れたの？",
+      "a": "漏えいした取引記録の一部に含まれていたのはクレジットカード番号の下4桁とカードの有効期限であり、番号全桁およびセキュリティコードは含まれていません。",
+      "source": "https://corp.pizzahut.jp/info/5652",
+      "action": "カード情報が含まれた可能性がある人は、カードの利用明細を確かめてください。"
+    },
+    {
+      "q": "ピザハットを装った不審なメールや電話が来る？",
+      "a": "漏えいしたメールアドレスや電話番号などを利用し、ピザハットを装った第三者から連絡が届く可能性がございます。",
+      "source": "https://corp.pizzahut.jp/info/5652",
+      "action": "心当たりのない連絡を受けた場合は、記載されたリンクをクリックしたり添付ファイルを開いたりしないでください。"
+    },
+    {
+      "q": "パスワードも外部に漏れてしまったのですか？",
+      "a": "ハッシュ化（暗号化）されたパスワードの漏えいが判明しており、対象件数は2件です。",
+      "source": "https://corp.pizzahut.jp/info/5652",
+      "action": "フィッシングサイト等に普段から利用しているIDやパスワード等を入力してしまった場合は、速やかにパスワードを変更してください。",
+      "actionSource": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "actionGeneral": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "ピザハットを名乗る不審な連絡が来たらどうする？",
+      "situation": "メールやSMS、電話などで連絡が来たとき",
+      "recommend": "リンクを開かず対応しない",
+      "reason": "記載されたリンクをクリックしたり添付ファイルを開いたりせず、パスワードやクレジットカード情報などの重要な情報を入力・提供しないように注意してください。",
+      "source": "https://corp.pizzahut.jp/info/5652"
+    },
+    {
+      "question": "IDやパスワードを入力してしまったときは？",
+      "situation": "不審なサイト等に入力した場合",
+      "recommend": "速やかにパスワードを変更する",
+      "reason": "フィッシングサイト等に普段から利用しているIDやパスワード等を入力してしまった場合は、そのIDやパスワード等を利用している全てのサービスにおいて、パスワード等を速やかに変更してください。",
+      "source": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "general": true
+    }
+  ],
+  "depthHeadings": {
+    "insight": "決済APIの脆弱性で起きた不正アクセスと漏えい情報の詳細",
+    "cause": "なぜ漏えいが起きたのか、システム上の弱点と原因",
+    "steps": "今すぐ受信箱とカード明細を確認する手順",
+    "desk": "日本ピザハット株式会社のお問い合わせ窓口",
+    "worries": "カード情報やパスワード、不審な連絡の不安",
+    "guide": "不審な連絡が来たときや入力してしまったときの対応"
+  },
+  "depthAt": "2026-12-16T06:58:05+00:00"
 }
