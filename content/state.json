@@ -1096,6 +1096,7 @@
     "1d751ca62f89670db41a90eac317205271ae07b0": 2,
     "1d799c373a9b28b5bc5570d8987938b2b2b19193": 2,
     "1d82a6ef9352fbc541eb10fe41e407d0c0580472": 2,
+    "1d8e94ac83e7983c228faf80fcb854be8d5088f7": 1,
     "1d92ea408c8de852b04ba031be767f83603050f5": 2,
     "1d96bc50ce7411d89c692ec8d73b5c2cc36c946a": 2,
     "1daa6e38f3b5f52258a2a5f0efe1edc55b2714fd": 2,
@@ -1261,6 +1262,7 @@
     "229ab67ad828725097f635741341c24caf3de546": 2,
     "229dc42a4bae2035d920b1e42b9a4f0344164efe": 2,
     "22a514c1a10cab983a54ae2f52b7b077cc6693c2": 2,
+    "22a63767e02a4f57a4e1da5efb66e67f80b4f8a4": 1,
     "22a8d1a6e16c97e6bfc546ff8e825e6a1f9979ab": 2,
     "22a8f328825af84c9b5f47c70cafe0c73308247d": 2,
     "22ac95235b901ba08da5e82b866b945421929edc": 2,
@@ -3842,6 +3844,7 @@
     "70ae06d7c554d6fecf6e7c7fc83776cc5dd278f0": 2,
     "70b9c6da3c18fa446ff7a5b28add56bcccdd9e33": 2,
     "70bb5b68d1dc1eeac8f420334b5fb4c17e312ca0": 1,
+    "70c141acfbd27b058778dc9e4e5dc93f045caa14": 1,
     "70c424e3c2d0dfc931d9e7565f204ac7a8db02bc": 2,
     "70c718da384efbb21dc280380174179346de473e": 2,
     "70c995b08efc35898181f95bc32b380a7e70c490": 2,
@@ -5779,6 +5782,7 @@
     "a91e1c283e601a65bf7f7bcee4c1653f4c0e2567": 2,
     "a92c66a11207b5fc9ff6d45a51a522e9456e341c": 2,
     "a934a21137bdadd0edcb67a0a25663b4c9d611c1": 2,
+    "a9370030d61abda0e6027343f902b95844e51d1b": 1,
     "a949ea95c298c3cd9cd3aabadc6a06a89a527c01": 2,
     "a94f99e4112eaf2d00455a23da89ba6ee587e68b": 2,
     "a958d0a313b863f4ecfd707e7515e3dd27f75a2e": 2,
@@ -15849,6 +15853,12 @@
       "skipped": true,
       "url": "https://www.jfa.jp/news/00037138/"
     },
+    "354ef3cba3de547095bf17091d0d641c2345c0ed": {
+      "at": "2026-12-16T15:16:19.478857+00:00",
+      "reason": "trend: 公式の発表で記事にした（consumer-agency-order-marine-product-telemarketing）",
+      "skipped": true,
+      "url": "https://kabutan.jp/news/marketnews/?b=n202612161214"
+    },
     "35717aeeb710d1d7": {
       "at": "2026-12-10T20:32:26.708654+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -18415,6 +18425,20 @@
       "section": "ai",
       "slug": "cyberagent-decision-model-cost-reduction",
       "url": "https://developers.cyberagent.co.jp/blog/archives/67482/"
+    },
+    "59882730a72bbb3a": {
+      "at": "2026-12-16T15:13:10.292505+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "neutral",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "disaster",
+      "score": 100,
+      "section": "public",
+      "slug": "tokyo-farmland-disaster-well-inspection",
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121607"
     },
     "59b10a31fb67bce2": {
       "at": "2026-12-10T20:12:16.355404+00:00",
@@ -22355,6 +22379,20 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://cloud.google.com/blog/topics/partners/how-google-cloud-partners-cut-demo-prep-to-minutes/"
+    },
+    "915ead712b5e88a9": {
+      "at": "2026-12-16T15:16:19.478539+00:00",
+      "costUsd": 0.0,
+      "intent": "neutral",
+      "kind": "trend",
+      "mix": "",
+      "model": "gemini-3.1-flash-lite",
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "consumer-agency-order-marine-product-telemarketing",
+      "trendKeyword": "株式",
+      "trendLane": true,
+      "url": "https://www.caa.go.jp/notice/entry/048305/"
     },
     "9160bc83131bfe63": {
       "at": "2026-12-04T20:47:44.228733+00:00",
@@ -30755,109 +30793,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-11T20:33:59.831750+00:00",
-      "attempt": 0,
-      "id": "4bf7283b08c881b0",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 64.6,
-        "avg_sentence": 45.8,
-        "long_share": 0.25,
-        "max_paragraph": 127,
-        "paragraphs": 17,
-        "sentences": 24
-      },
-      "score": 85,
-      "source": "kantei",
-      "title": "高市総理は｢安保関連三文書策定｣に向けた今後の対応についての会見を行いました",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（GDP）",
-        "読みやすさ: 文が長い（1文の平均 45.8字・60字超の文が 25% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T20:53:15.671432+00:00",
-      "attempt": 1,
-      "id": "7b2543691b179801",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "リード「都心だけでなく城東・城南・城西・城北の4エリアでも過去最高値を記録」→ 元記事では都心エリア（ファミリー）の掲載賃料は前月比99.0%で、過去最高値の更新表記もない。都心も過去最高を記録したように読める",
-        "サイソクの見方「都心だけでなく周辺の4エリアへも上昇の動きが広がっています」→ 都心エリアのファミリー掲載賃料は前月比99.0%と下落しており、元記事と矛盾する",
-        "サイソクの見方「高止まりの傾向がさらに強まっています」「予算内で希望の広さを確保するのが難しくなっている」→ 元記事に無い解釈を事実のように断定している"
-      ],
-      "readability": {
-        "avg_paragraph": 135.2,
-        "avg_sentence": 76.4,
-        "long_share": 0.783,
-        "max_paragraph": 253,
-        "paragraphs": 13,
-        "sentences": 23
-      },
-      "score": 82,
-      "source": "lifull",
-      "title": "【賃料動向】ファミリータイプの掲載賃料は東京23区で2ヵ月連続で過去最高値を更新、城東・城南・城西・城北の4エリアでも過去最高値を更新（LIFULL HOME'",
-      "warnings": [
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（LIFULL・HOME・DK）",
-        "読みやすさ: 文が長い（1文の平均 76.4字・60字超の文が 78% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T20:53:44.833244+00:00",
-      "attempt": 1,
-      "id": "7b2543691b179801",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 133.5,
-        "avg_sentence": 72.3,
-        "long_share": 0.625,
-        "max_paragraph": 253,
-        "paragraphs": 13,
-        "sentences": 24
-      },
-      "score": 92,
-      "source": "lifull",
-      "title": "【賃料動向】ファミリータイプの掲載賃料は東京23区で2ヵ月連続で過去最高値を更新、城東・城南・城西・城北の4エリアでも過去最高値を更新（LIFULL HOME'",
-      "warnings": [
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（LIFULL・HOME・DK）",
-        "読みやすさ: 文が長い（1文の平均 72.3字・60字超の文が 62% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T20:54:11.482470+00:00",
-      "attempt": 0,
-      "id": "7b2543691b179801",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 50.7,
-        "avg_sentence": 50.7,
-        "long_share": 0.318,
-        "max_paragraph": 106,
-        "paragraphs": 22,
-        "sentences": 22
-      },
-      "score": 95,
-      "source": "lifull",
-      "title": "【賃料動向】ファミリータイプの掲載賃料は東京23区で2ヵ月連続で過去最高値を更新、城東・城南・城西・城北の4エリアでも過去最高値を更新（LIFULL HOME'",
-      "warnings": [
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（LIFULL・HOME・DK）",
-        "読みやすさ: 文が長い（1文の平均 50.7字・60字超の文が 32% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-11T20:55:31.552046+00:00",
       "attempt": 1,
       "id": "8719fd144af255c5",
@@ -38142,6 +38077,95 @@
       "warnings": [
         "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（UTM・VPN・EDR）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-16T15:12:16.009165+00:00",
+      "attempt": 1,
+      "id": "59882730a72bbb3a",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「が100万円なら、補助は75万円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
+      ],
+      "readability": {
+        "avg_paragraph": 74.1,
+        "avg_sentence": 37.0,
+        "long_share": 0.083,
+        "max_paragraph": 129,
+        "paragraphs": 12,
+        "sentences": 24
+      },
+      "score": null,
+      "source": "tokyo-metro",
+      "title": "補正予算 農地の防災機能強化と災害に強い農業経営を支援します"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T15:13:10.253200+00:00",
+      "attempt": 1,
+      "id": "59882730a72bbb3a",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 68.7,
+        "avg_sentence": 37.5,
+        "long_share": 0.091,
+        "max_paragraph": 118,
+        "paragraphs": 12,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "tokyo-metro",
+      "title": "補正予算 農地の防災機能強化と災害に強い農業経営を支援します"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T15:14:48.192599+00:00",
+      "attempt": 1,
+      "id": "915ead712b5e88a9",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 139.0,
+        "avg_sentence": 64.9,
+        "long_share": 0.333,
+        "max_paragraph": 249,
+        "paragraphs": 7,
+        "sentences": 15
+      },
+      "score": 100,
+      "source": "caa",
+      "title": "電話勧誘販売業者【 株式会社WinGrow及び株式会社ConnectEarth 】に対する行政処分について",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 64.9字・60字超の文が 33% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 139.0字・最長 249字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T15:16:01.004810+00:00",
+      "attempt": 0,
+      "id": "915ead712b5e88a9",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 85.3,
+        "avg_sentence": 49.4,
+        "long_share": 0.105,
+        "max_paragraph": 150,
+        "paragraphs": 11,
+        "sentences": 19
+      },
+      "score": 100,
+      "source": "caa",
+      "title": "電話勧誘販売業者【 株式会社WinGrow及び株式会社ConnectEarth 】に対する行政処分について",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 49.4字・60字超の文が 10% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
