@@ -137,5 +137,71 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/meitetsu-muse-point-data-leak-figure-3bca3d91.jpg"
+  },
+  "insight": [
+    {
+      "text": "名鉄ミューズポイントサービスの登録情報のうち、氏名や住所などは暗号化されている一方、生年月日や性別などは暗号化の記載がない情報として扱われています。",
+      "source": "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/"
+    },
+    {
+      "text": "名鉄ミューズポイントサービスの会員情報流出の可能性において、クレジットカード番号と金融機関の口座情報は含まれていないと発表されています。",
+      "source": "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/"
+    }
+  ],
+  "cause": {
+    "text": "12月15日にシステム内で不審なアクセスの痕跡を確認したため、同社はシステムを停止してネットワークを遮断しました。その後、システム管理会社から登録された個人情報が外部に漏れた可能性があるとの報告を受けています。",
+    "status": "stated",
+    "source": "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/"
+  },
+  "worries": [
+    {
+      "q": "クレジットカードや口座情報は大丈夫？",
+      "a": "対象サービスに登録された情報のうち、クレジットカード番号と金融機関の口座情報は含まれていないと発表されています。",
+      "source": "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
+      "action": "念のためクレジットカードや口座の利用明細に不審な履歴がないか確認しましょう。"
+    },
+    {
+      "q": "どんな情報が流出した可能性がありますか？",
+      "a": "氏名、住所、電話番号、メールアドレス、会員パスワードなどが暗号化されて含まれています。また、生年月日や性別なども対象です。",
+      "source": "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
+      "action": "日頃から名鉄等を名乗る不審な連絡に対して十分注意するようにしましょう。"
+    },
+    {
+      "q": "アプリや券売機はいつから使えますか？",
+      "a": "各サービスの再開時期はまだ決まっておらず、復旧の目処が立ち次第、改めて案内するとされています。",
+      "source": "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
+      "action": "公式からの新たな発表や案内を待ちましょう。"
+    },
+    {
+      "q": "名鉄を名乗る連絡が来たらどうすればいい？",
+      "a": "名鉄や公的機関、金融機関を名乗る不審な電話やメール、SMS、郵便には十分注意し、真偽を確かめる必要があります。",
+      "source": "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/",
+      "action": "名鉄お客さまサポートセンターに電話で問い合わせて真偽を確かめましょう。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "ポイントをチャージしたいときは？",
+      "situation": "アプリや券売機が停止中",
+      "recommend": "クレジットカード決済を使う",
+      "reason": "鉄道各駅の自動券売機でのポイントチャージなどは停止中ですが、クレジットカード決済による購入は利用できるとされています。",
+      "source": "https://www.ppc.go.jp/personalinfo/faq/APPI_QA/"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "流出した可能性のある情報と含まれない情報",
+    "cause": "システム停止に至った経緯と現在の状況",
+    "worries": "情報流出やサービス停止に関する不安Q&A",
+    "guide": "チャージや連絡への対応に関する判断ガイド"
+  },
+  "depthAt": "2026-12-16T11:41:28+00:00",
+  "coverImage": "https://ai-tech-express.jp/img/meitetsu-muse-point-data-leak-cover-d9316111.jpg",
+  "coverCredit": {
+    "kind": "ai",
+    "model": "flux-2-klein-4b",
+    "prompt": "A close‑up of a person’s hands holding a smartphone, scrolling through a loyalty‑points app with a concerned expression.",
+    "provider": "Cloudflare Workers AI",
+    "relevant": true,
+    "at": "2026-12-16T11:41:46+00:00"
   }
 }
