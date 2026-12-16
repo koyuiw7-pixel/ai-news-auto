@@ -1096,7 +1096,7 @@
     "1d751ca62f89670db41a90eac317205271ae07b0": 2,
     "1d799c373a9b28b5bc5570d8987938b2b2b19193": 2,
     "1d82a6ef9352fbc541eb10fe41e407d0c0580472": 2,
-    "1d8e94ac83e7983c228faf80fcb854be8d5088f7": 1,
+    "1d8e94ac83e7983c228faf80fcb854be8d5088f7": 2,
     "1d92ea408c8de852b04ba031be767f83603050f5": 2,
     "1d96bc50ce7411d89c692ec8d73b5c2cc36c946a": 2,
     "1daa6e38f3b5f52258a2a5f0efe1edc55b2714fd": 2,
@@ -12404,20 +12404,6 @@
       "skipped": true,
       "url": "https://www.mhlw.go.jp/stf/shingi/shingi-tingin_127941_00015.html"
     },
-    "066ffea119a30efa": {
-      "at": "2026-12-02T15:24:24.571444+00:00",
-      "costUsd": 0.0163,
-      "intent": "neutral",
-      "kind": "trend",
-      "mix": "",
-      "model": "openai-api:gpt-6-luna",
-      "score": 100,
-      "section": "public",
-      "slug": "mrs-green-apple-record-awards-spotify",
-      "trendKeyword": "レコ大 ミセス",
-      "trendLane": true,
-      "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/bc78cc7e4ad3d62ec3512355aa24a10c26c4e1314b1f0e3a3c9b55553917f2fa"
-    },
     "0679998d334c4caa": {
       "at": "2026-12-05T02:32:45.950054+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（会議）",
@@ -12509,12 +12495,6 @@
       "section": "lifestyle",
       "slug": "japan-eu-avian-influenza-agreement",
       "url": "https://www.maff.go.jp/j/press/syouan/douei/261209_2.html"
-    },
-    "08318298d4a1cfc7ecc6d12e946d57036e6766cf": {
-      "at": "2026-12-02T15:24:24.571738+00:00",
-      "reason": "trend: 公式の発表で記事にした（mrs-green-apple-record-awards-spotify）",
-      "skipped": true,
-      "url": "https://topics.smt.docomo.ne.jp/article/sponichi/entertainment/sponichi-spngoo-20261202-0184"
     },
     "083d3906b116600b": {
       "at": "2026-12-09T22:27:18.482467+00:00",
@@ -16742,12 +16722,6 @@
       "skipped": true,
       "url": "https://cloud.google.com/blog/ja/products/chrome-enterprise/chrome-enterprise-brings-more-protections-to-healthcare-technologies/"
     },
-    "4176369192891d01": {
-      "at": "2026-12-02T15:21:42.870585+00:00",
-      "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
-      "skipped": true,
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#entry-2026-12-02"
-    },
     "417aa3ab59fba146": {
       "at": "2026-12-11T18:01:54.401540+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（プレゼント）",
@@ -18150,17 +18124,6 @@
       "reason": "quality: 記事の基準に足りない（自動で手直ししても残った）: 5.読者がすること（何を・どこで・期限）（することは書いてあるが、どこで（窓口・ページ）・いつまでが無い）",
       "skipped": true,
       "url": "https://www.tsr-net.co.jp/data/detail/1203548_1527.html"
-    },
-    "56b65017b96a4220": {
-      "at": "2026-12-02T15:27:59.577814+00:00",
-      "costUsd": 0.0568,
-      "intent": "neutral",
-      "mix": "other",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 100,
-      "section": "business",
-      "slug": "november-government-cash-flow",
-      "url": "https://www.mof.go.jp/policy/exchequer/reference/receipts_payments/202611gaiyo.htm"
     },
     "56d681b005572316": {
       "at": "2026-12-16T07:24:23.515957+00:00",
@@ -20370,12 +20333,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://www.cyberagent.co.jp/news/detail/id=34028"
-    },
-    "73111059bd38eda5": {
-      "at": "2026-12-02T15:25:14.362313+00:00",
-      "reason": "prefilter: お知らせ・統計の転載（statistics）",
-      "skipped": true,
-      "url": "http://www.boj.or.jp/statistics/boj/other/col/col2611.xlsx"
     },
     "732e40beb0f13259": {
       "at": "2026-12-05T16:45:41.045490+00:00",
@@ -22590,12 +22547,6 @@
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121101"
     },
-    "9426d34864d5d224": {
-      "at": "2026-12-02T15:25:14.339339+00:00",
-      "reason": "prefilter: サイトの主題外（エンタメのビジネス・テックの話題ではない。料金・決算・販売本数・AI・規約などがない）",
-      "skipped": true,
-      "url": "https://www.nintendo.com/jp/topics/article/3ec8a6a9-24c5-400d-b280-27c3a92770d6"
-    },
     "942d29ab41c290b3": {
       "at": "2026-12-09T17:56:34.313545+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（審議会）",
@@ -23652,14 +23603,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://openai.com/chatgpt/pricing/#entry-2026-12-05-fd2f2b"
-    },
-    "a20a6b2fbd73d232": {
-      "at": "2026-12-02T15:25:13.772957+00:00",
-      "costUsd": 0.0367,
-      "model": "openai-api:gpt-6.1-terra",
-      "reason": "日本株の月次振り返りに加え、相場の先行き予想を主題に含むため、投資・マネー分野の掲載対象外です。",
-      "skipped": true,
-      "url": "https://www.nli-research.co.jp/topics_detail1/id=87461?site=nli"
     },
     "a239880e05abf4bb": {
       "at": "2026-12-05T06:20:39.422446+00:00",
@@ -26006,17 +25949,6 @@
       "section": "public",
       "slug": "autobacs-common-id-unauthorized-access",
       "url": "https://www.autobacs.co.jp/ja/information/info-20261210.html"
-    },
-    "c48cc42aecaffcbc": {
-      "at": "2026-12-02T15:31:46.634190+00:00",
-      "costUsd": 0.0532,
-      "intent": "query",
-      "mix": "other",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 98,
-      "section": "ai",
-      "slug": "aws-project-c2-bug-detection",
-      "url": "https://aws.amazon.com/jp/blogs/news/aws-project-c2-finds-bugs-ai-models-miss/"
     },
     "c50804125eee7c5f": {
       "at": "2026-12-07T08:05:26.807808+00:00",
@@ -29620,14 +29552,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/"
-    },
-    "f4db0a7fe89200fe": {
-      "at": "2026-12-02T15:30:12.145309+00:00",
-      "costUsd": 0.0617,
-      "model": "openai-api:gpt-6.1-terra",
-      "reason": "quality: 「買い物を手伝うAIを試した消費者は31%」→ 元記事の31%はパーソナルエージェントを試した消費者の割合で、買い物を手伝うAI全般の割合としては示されていません。; 「買い物客の73%は、AIにクレジットカード情報を預ける準備ができていない」→ 元記事が対象としているのはパーソナルAIエージェントであり、AI全般に範囲を広げています。; 「買い物客向けのAIを使った人は、1回の",
-      "skipped": true,
-      "url": "https://www.salesforce.com/jp/news/stories/cyber-week-ai-sales-2026/"
     },
     "f4f568eeb0fdcc08": {
       "at": "2026-12-04T00:59:29.266494+00:00",
