@@ -3718,6 +3718,7 @@
     "6d6c73c2cce08132237a4ae0d9620ac0edbd85c5": 2,
     "6d6e04a46c8d72d5b70da94c74e278903d571c38": 2,
     "6d748625ef1a33d5707849266312a11e4f46b537": 2,
+    "6d78324e283bfe69506498376b24fb4d021e57df": 1,
     "6d7b3ee40fb62dd902d869c55a35ea41235ed32c": 2,
     "6d7c36da8c639422860e30c4a5cf3be0ae8e3e5f": 2,
     "6d813eb4eea7a25112bf1dea21dc5f889e3b53f5": 2,
@@ -8127,7 +8128,7 @@
     "f1de6af706029d11016272ad6e1057198a35b9dc": 2,
     "f1dea0f995ed6e93ac1397f11bf1204f6438a6cf": 2,
     "f1e5201af48ae8cf37ba74f1a0facf26b3685e27": 2,
-    "f1eaffd8442a797642d6d4a000d509e8e4bd5cec": 1,
+    "f1eaffd8442a797642d6d4a000d509e8e4bd5cec": 2,
     "f1ec55d698bf3f56d9a6cf2e9ce693da862ba1da": 2,
     "f1f1c22669d3cde7d3608ffcbab52008d0cb388b": 2,
     "f1f2981755af3819f381c1143837782ba7fc0315": 2,
@@ -8741,14 +8742,6 @@
       "title": "賃料月別推移 2026年11月 東京23区は－0.1％の5,264円/㎡と僅かに反落、多くの築年帯では直近の最高値を下回る 三大都市圏・主要都市別／分譲マンション賃料月別推移 首都圏11月 前月から概ね横ばいの4,341円/㎡、東京23区で",
       "tries": 1,
       "url": "https://www.kantei.ne.jp/report/rent/9786/"
-    },
-    "d9faebdf6461eee0": {
-      "first": "2026-12-16T07:26:00.905088+00:00",
-      "next": "2026-12-16T10:26:00.905088+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / b.期限・日付（期限・日付（いつから・いつまで）も「期限は無い」も書いていない） / c.窓口・手続きと公式の URL（窓口・手続き（どこで・どうやって）が無い）",
-      "title": "日米利上げ競争の影響は？～マーケット・カルテ１月号",
-      "tries": 1,
-      "url": "https://www.nli-research.co.jp/topics_detail1/id=87685?site=nli"
     },
     "e5b1872d4c7fa8d3": {
       "first": "2026-12-15T05:26:48.096918+00:00",
@@ -27011,14 +27004,6 @@
       "skipped": true,
       "url": "https://developers.openai.com/api/docs/models/gpt-6.3-astra"
     },
-    "d0c8ad4a15f0fa76": {
-      "at": "2026-12-02T10:30:12.920736+00:00",
-      "costUsd": 0.0061,
-      "model": "gemini-3.6-flash",
-      "reason": "quality: 確かなことと、まだ分かっていないこと（調査中・現時点では公表されていない など）を分けて書く; 題名で料金・価格を約束しているのに、本文に金額（円・ドル・無料など）が無い。元記事の金額を書くか、題名から料金の話を外す",
-      "skipped": true,
-      "url": "https://miraiz.chuden.co.jp/info/press/1218787_1938.html"
-    },
     "d0e38ed19b5c60be": {
       "at": "2026-12-11T05:01:00.744622+00:00",
       "model": "gemini-3.5-flash-lite",
@@ -27735,6 +27720,18 @@
       "section": "lifestyle",
       "slug": "sb-c-s-caa-fine-2026-12",
       "url": "https://www.caa.go.jp/notice/entry/048378/"
+    },
+    "d9faebdf6461eee0": {
+      "at": "2026-12-16T10:41:50.837474+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "neutral",
+      "mix": "other",
+      "model": "gemini-flash-latest",
+      "score": 100,
+      "section": "investment",
+      "slug": "us-japan-rate-hikes-forex-forecast",
+      "url": "https://www.nli-research.co.jp/topics_detail1/id=87685?site=nli"
     },
     "da02c5de373e7133": {
       "at": "2026-12-02T19:12:24.200982+00:00",
@@ -30795,86 +30792,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T19:43:59.490010+00:00",
-      "attempt": 0,
-      "id": "85e3abd52adb15c0",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 71.6,
-        "avg_sentence": 36.9,
-        "long_share": 0.0,
-        "max_paragraph": 150,
-        "paragraphs": 17,
-        "sentences": 33
-      },
-      "score": 88,
-      "source": "tokyo-metro",
-      "title": "「東京都民生・児童委員活動企業等協力推進事業」を開始します！働く民生委員・児童委員を応援しませんか",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T19:45:18.214280+00:00",
-      "attempt": 1,
-      "id": "cfb962049d3e105d",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "かんたん版「入場は無料です」→ 元記事に入場料の記載がなく、無料と断定する根拠がない（創作）",
-        "よくある質問「入場には料金がかかりますか？A. 無料でご覧いただけます」→ 元記事・確認済みの文脈に無料の記述がなく、料金に関する創作",
-        "判定「価格=入場無料」→ 元記事にない価格情報を提示している",
-        "本文「対象となるのは都庁舎を訪れる一般の来場者」→ 元記事に対象者の記述がなく、補われた条件",
-        "「応募後にフォローを外すと対象外になりうる」→ 元記事は応募条件として『令和9年2月時点でフォローしていること』とするのみで、解釈が含まれる（軽微）"
-      ],
-      "readability": {
-        "avg_paragraph": 146.2,
-        "avg_sentence": 62.6,
-        "long_share": 0.5,
-        "max_paragraph": 177,
-        "paragraphs": 6,
-        "sentences": 14
-      },
-      "score": 40,
-      "source": "tokyo-metro",
-      "title": "冬の都庁が、昼も夜もきらめく空間に！「TOKYO PRISM」＆「＃わたしの推し都庁 フォトコン」開催",
-      "warnings": [
-        "見出しが51字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（TOKYO・PRISM）",
-        "読みやすさ: 文が長い（1文の平均 62.6字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T19:46:01.076694+00:00",
-      "attempt": 1,
-      "id": "cfb962049d3e105d",
-      "kind": "broad",
-      "model": "strike:今日やること・判定カード",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 142.5,
-        "avg_sentence": 61.1,
-        "long_share": 0.5,
-        "max_paragraph": 177,
-        "paragraphs": 6,
-        "sentences": 14
-      },
-      "score": 94,
-      "source": "tokyo-metro",
-      "title": "冬の都庁が、昼も夜もきらめく空間に！「TOKYO PRISM」＆「＃わたしの推し都庁 フォトコン」開催",
-      "warnings": [
-        "見出しが51字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（TOKYO・PRISM）",
-        "読みやすさ: 文が長い（1文の平均 61.1字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T19:46:32.260232+00:00",
@@ -38192,6 +38109,79 @@
         "初めて出たところで言い換えていない略語（AIG・IP）",
         "読みやすさ: 文が長い（1文の平均 63.1字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 1009.0字・最長 1009字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-16T10:40:51.363333+00:00",
+      "attempt": 1,
+      "id": "d9faebdf6461eee0",
+      "kind": "broad",
+      "model": "gemini-flash-latest",
+      "problems": [
+        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「えば海外ツールなどで月間1,000ドル」、「 × 159.5円 = 15万9,500円」、「 × 162.0円 = 16万2,000円」、「15万9,500円 = 2,500円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算な"
+      ],
+      "readability": {
+        "avg_paragraph": 115.1,
+        "avg_sentence": 59.4,
+        "long_share": 0.452,
+        "max_paragraph": 193,
+        "paragraphs": 16,
+        "sentences": 31
+      },
+      "score": null,
+      "source": "nli-research",
+      "title": "日米利上げ競争の影響は？～マーケット・カルテ１月号",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（FOMC・FRB）",
+        "読みやすさ: 文が長い（1文の平均 59.4字・60字超の文が 45% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T10:41:22.696021+00:00",
+      "attempt": 1,
+      "id": "d9faebdf6461eee0",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 116.3,
+        "avg_sentence": 60.2,
+        "long_share": 0.448,
+        "max_paragraph": 193,
+        "paragraphs": 15,
+        "sentences": 29
+      },
+      "score": 100,
+      "source": "nli-research",
+      "title": "日米利上げ競争の影響は？～マーケット・カルテ１月号",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（FOMC・FRB）",
+        "読みやすさ: 文が長い（1文の平均 60.2字・60字超の文が 45% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T10:41:42.129884+00:00",
+      "attempt": 0,
+      "id": "d9faebdf6461eee0",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 103.7,
+        "avg_sentence": 57.2,
+        "long_share": 0.345,
+        "max_paragraph": 194,
+        "paragraphs": 16,
+        "sentences": 29
+      },
+      "score": 100,
+      "source": "nli-research",
+      "title": "日米利上げ競争の影響は？～マーケット・カルテ１月号",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 57.2字・60字超の文が 34% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
