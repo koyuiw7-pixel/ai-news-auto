@@ -8630,6 +8630,14 @@
       "tries": 1,
       "url": "https://www.nli-research.co.jp/topics_detail1/id=87612?site=nli"
     },
+    "57cc1025084a7f81": {
+      "first": "2026-12-16T05:16:17.974376+00:00",
+      "next": "2026-12-16T08:16:17.974376+00:00",
+      "reason": "記事の基準に足りない（自動で手直ししても残った）: 3.自分の場合（早見の表・計算・判断の目安）（早見の表・式つきの計算・「〜の人は〜」の判断の目安が無い）",
+      "title": "乃木坂４６が軽貨物事業の新たな安全規制を分かりやすく紹介！～国土交通省×乃木坂４６「黒ナンバールール改正中！」～",
+      "tries": 1,
+      "url": "http://www.mlit.go.jp/report/press/jidosha02_hh_000786.html"
+    },
     "78e7911d2eac18c7": {
       "first": "2026-12-14T15:18:25.183233+00:00",
       "next": "2026-12-14T18:18:25.183233+00:00",
@@ -26877,12 +26885,6 @@
       "skipped": true,
       "url": "https://machinelearning.apple.com/research/fastframes-video-generation"
     },
-    "ce6342e306103c00": {
-      "at": "2026-12-02T05:01:44.198161+00:00",
-      "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
-      "skipped": true,
-      "url": "https://nvidianews.nvidia.com/news/nvidia-open-models-advance-frontier-for-enterprises-and-industries"
-    },
     "ce6642aaccb511ab": {
       "at": "2026-12-05T16:02:29.659859+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（会議）",
@@ -29295,12 +29297,6 @@
       "skipped": true,
       "url": "http://www.mlit.go.jp/report/press/jidosha08_hh_005923.html"
     },
-    "eea0e9105d919b91fb5eca58e4d229570fe2ba2a": {
-      "at": "2026-12-02T05:15:31.166382+00:00",
-      "reason": "trend: 重複: 固有名詞が一致（コープ・ファーマーズ）: maple-french-recall-maebashi-egg",
-      "skipped": true,
-      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036224&screenkbn=06"
-    },
     "eea3037a6e345dad": {
       "at": "2026-12-10T09:02:06.694769+00:00",
       "costUsd": 0.0545,
@@ -30874,54 +30870,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T15:42:26.436704+00:00",
-      "attempt": 1,
-      "id": "a0e4dfcb23d0afd9",
-      "kind": "broad",
-      "model": "gemini-3.1-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 111.4,
-        "avg_sentence": 59.4,
-        "long_share": 0.4,
-        "max_paragraph": 216,
-        "paragraphs": 8,
-        "sentences": 15
-      },
-      "score": 72,
-      "source": "mext",
-      "title": "高等専門学校の機能強化について",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "読みやすさ: 文が長い（1文の平均 59.4字・60字超の文が 40% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T15:42:46.314198+00:00",
-      "attempt": 0,
-      "id": "a0e4dfcb23d0afd9",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 89.2,
-        "avg_sentence": 46.9,
-        "long_share": 0.158,
-        "max_paragraph": 177,
-        "paragraphs": 10,
-        "sentences": 19
-      },
-      "score": 72,
-      "source": "mext",
-      "title": "高等専門学校の機能強化について",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "読みやすさ: 文が長い（1文の平均 46.9字・60字超の文が 16% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-11T15:44:16.920106+00:00",
@@ -38327,6 +38275,53 @@
       "warnings": [
         "見出しの書き方: 記号: かっこの直後に「、」",
         "本文が見出しで始まっている（最初の段落は見出しなしで、だれに関係するか・関係しない人はどうかを書く）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T05:16:12.121197+00:00",
+      "attempt": 1,
+      "id": "57cc1025084a7f81",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 98.6,
+        "avg_sentence": 53.1,
+        "long_share": 0.231,
+        "max_paragraph": 140,
+        "paragraphs": 7,
+        "sentences": 13
+      },
+      "score": 100,
+      "source": "mlit-press",
+      "title": "乃木坂４６が軽貨物事業の新たな安全規制を分かりやすく紹介！～国土交通省×乃木坂４６「黒ナンバールール改正中！」～",
+      "warnings": [
+        "見出しが55字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "読みやすさ: 文が長い（1文の平均 53.1字・60字超の文が 23% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-16T05:16:17.972687+00:00",
+      "attempt": 0,
+      "id": "57cc1025084a7f81",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 82.3,
+        "avg_sentence": 41.2,
+        "long_share": 0.083,
+        "max_paragraph": 132,
+        "paragraphs": 6,
+        "sentences": 12
+      },
+      "score": 100,
+      "source": "mlit-press",
+      "title": "乃木坂４６が軽貨物事業の新たな安全規制を分かりやすく紹介！～国土交通省×乃木坂４６「黒ナンバールール改正中！」～",
+      "warnings": [
+        "見出しが55字（目安40字以内）。一覧・カードでは前半だけを出す"
       ]
     }
   ],
