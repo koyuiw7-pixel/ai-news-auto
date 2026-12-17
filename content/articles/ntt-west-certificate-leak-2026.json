@@ -65,7 +65,7 @@
   "videoTitle": "NTT西日本の証明書漏えい、自分は対象？9大学・約12万人、大学名は未公表で窓口は12月18日9時から",
   "publishedAt": "2026-12-17T21:34:53.715094+00:00",
   "generatedAt": "2026-12-17T21:35:16.497809+00:00",
-  "thumbnail": "",
+  "thumbnail": "https://ai-tech-express.jp/img/ntt-west-certificate-leak-2026-figure-1c4abdff.jpg",
   "model": "gemini-3.5-flash-lite",
   "affiliates": [],
   "newsType": "security",
@@ -76,14 +76,13 @@
     }
   ],
   "todayActions": [
-    "過去に証明書発行サービスを利用した人は、対象の大学名の公表や自身の大学からの案内を待ちます。",
-    "不明な点がある場合は、2026年12月18日9:00以降に開設予定の問い合わせフォームから確認します。"
+    "過去に証明書発行サービスを利用した人は、自分の大学からの案内とNTT西日本のホームページの案内を確認する。",
+    "不明な点がある場合は、2026年12月18日9:00以降に開設予定の問い合わせフォームから確認する。"
   ],
   "writer": "muse",
   "refreshMode": "editorial",
   "museFile": "20261218-速報解説-NTT西日本証明書漏えい対象確認.md",
   "sectionsPolishedAt": "2026-12-17T21:35:16+00:00",
-  "museDepthNotes": "なるほど: 対象の大学名はまだ公表されておらず、準備が整い次第公表される。問い合わせフォームは2026年12月18日9:00開設予定で、開設後に発表資料のページでURLが案内される（https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf）\n窓口: 漏えい対象かどうかなどの問い合わせ窓口は、対象大学との準備が整い次第ホームページなどで案内される。それまでの問い合わせフォームは2026年12月18日9:00開設予定（同じ発表資料）\n原因: サイバー攻撃により、サービスのシステムの脆弱性をついて不正なアクセスが行われたと発表されている（同じ発表資料）",
   "yourNumber": {
     "kind": "alert",
     "missing": [
@@ -110,5 +109,109 @@
   "detectedAt": "2026-12-17T21:35:33+00:00",
   "searchTitle": "NTT西日本の証明書漏えい、対象は？窓口は12月18日9時",
   "layout": "noir",
-  "summaryLine": "NTT西日本は9大学・**約12万人**の各種証明書が外部に漏えいしたことを確認したと発表しました。"
+  "summaryLine": "NTT西日本は9大学・**約12万人**の各種証明書が外部に漏えいしたことを確認したと発表しました。",
+  "insight": [
+    {
+      "text": "NTT西日本の証明書発行サービスに対する不正アクセスにより、9大学・約12万人の在学証明書などのPDFファイルの一部が外部に漏えいしました。",
+      "source": "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf"
+    },
+    {
+      "text": "対象の大学名はまだ公表されておらず、対象大学との間で必要な準備が整い次第、ホームページなどで公表されます。",
+      "source": "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "本件に関するお問い合わせ",
+      "url": "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf",
+      "source": "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf",
+      "note": "2026年12月18日9:00開設予定です。フォームを開設したら、発表資料のページでURLがお知らせされます。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "過去に証明書発行サービスを利用した人は、自分の大学からの案内とNTT西日本のホームページの案内を確認する。",
+      "source": "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf",
+      "steps": [
+        "大学名が公表されるまで自分の大学からの案内を待つ",
+        "NTT西日本のホームページの案内を確かめる"
+      ],
+      "url": "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf"
+    },
+    {
+      "action": "不明な点がある場合は、2026年12月18日9:00以降に開設予定の問い合わせフォームから確認する。",
+      "source": "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf",
+      "steps": [
+        "発表資料のページを開く",
+        "開設された問い合わせフォームのURLを確認する"
+      ],
+      "url": "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf"
+    }
+  ],
+  "cause": {
+    "text": "サイバー攻撃により、サービスのシステムの脆弱性をついて不正なアクセスが行われたと発表されています。",
+    "status": "stated",
+    "source": "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf"
+  },
+  "worries": [
+    {
+      "q": "自分が漏えいの対象かどうかはいつ分かりますか",
+      "a": "対象となった大学との間で必要な準備が整い次第、ホームページなどで公表されます。",
+      "source": "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf",
+      "action": "大学名が公表されるまで待ち、準備が整い次第案内を確認しましょう。"
+    },
+    {
+      "q": "漏れてしまったのは証明書の全部ですか",
+      "a": "各大学が当該サービスを通じて発行した各種証明書のPDFファイルの一部（在学証明書、卒業証明書、成績証明書など）とされています。",
+      "source": "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf",
+      "action": "自分の利用した証明書の種類を確認し、大学からの通知を待ちましょう。"
+    },
+    {
+      "q": "サービスはいつ再開されますか",
+      "a": "必要なセキュリティ対策の実施と有効性の確認を進め、安全性を確認した上で再開するとされています。具体的な再開時期はホームページで案内されます。",
+      "source": "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf",
+      "action": "具体的な再開時期の案内をホームページで確認しましょう。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "対象の大学名が出る前に、自分で何かできることはありますか",
+      "situation": "大学名がまだ公表されていない",
+      "recommend": "大学からの案内を待つ",
+      "reason": "対象となった大学との間で必要な準備が整い次第公表されるため、公式の発表や大学からの案内を確かめる必要があります。",
+      "source": "https://www.ntt-west.co.jp/newscms/news/15635/2_20261217.pdf"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "対象大学や約12万人の証明書漏えいの詳細",
+    "cause": "なぜ不正アクセスが起きたのか",
+    "steps": "いま確認しておきたいこと",
+    "desk": "問い合わせの窓口と予定",
+    "worries": "大学名や漏えい内容についての疑問",
+    "guide": "大学名が発表されるまでの対応"
+  },
+  "depthAt": "2026-12-17T21:40:26+00:00",
+  "imageCredit": {
+    "kind": "figure",
+    "imageKind": "cover",
+    "number": "約12万人",
+    "label": "9大学・",
+    "provider": "サイソクニュース",
+    "width": 1200,
+    "height": 630,
+    "aiCapped": true,
+    "at": "2026-12-17T21:40:48+00:00"
+  },
+  "imageFocus": {
+    "x": 0.464,
+    "y": 0.506,
+    "box": [
+      0.022,
+      0.036,
+      0.906,
+      0.976
+    ],
+    "ar": 1.9048,
+    "src": "https://ai-tech-express.jp/img/ntt-west-certificate-leak-2026-figure-1c4abdff.jpg"
+  }
 }
