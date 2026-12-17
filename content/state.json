@@ -13804,6 +13804,20 @@
       "skipped": true,
       "url": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/material/zaitoa20261208.html"
     },
+    "1e321d75a61d8d10": {
+      "at": "2026-12-17T23:15:06.841904+00:00",
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "athome-moving-estimate-breach",
+      "url": "https://www.athome.co.jp/corporate/news/topics/oshirase-202602/"
+    },
     "1e58328718192d36": {
       "at": "2026-12-08T04:31:17.236734+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -15507,6 +15521,21 @@
       "reason": "prefilter: 価値の薄いお知らせ（開催について）",
       "skipped": true,
       "url": "https://www.env.go.jp/press/press_05891.html"
+    },
+    "39e652137f8de556": {
+      "at": "2026-12-17T23:14:29.704409+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "konami-style-data-leak-2026",
+      "url": "https://www.konami.com/games/corporate/ja/news/notice/20261217/"
     },
     "3a04b5313595becb": {
       "at": "2026-12-11T16:10:31.953680+00:00",
@@ -20500,6 +20529,21 @@
       "reason": "prefilter: 価値の薄いお知らせ（審議会）",
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120903"
+    },
+    "8a962f4aaa2196b5": {
+      "at": "2026-12-17T23:16:03.432456+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "kanken-3rd-exam-2027-application",
+      "url": "https://www.kanken.or.jp/kanken/"
     },
     "8aa11a7a830b7bdd": {
       "at": "2026-12-16T11:24:01.206894+00:00",
@@ -28172,98 +28216,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-14T09:50:31.545112+00:00",
-      "attempt": 1,
-      "id": "55e88072027e7074",
-      "kind": "broad",
-      "model": "gemini-3.1-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 80.4,
-        "avg_sentence": 44.9,
-        "long_share": 0.118,
-        "max_paragraph": 129,
-        "paragraphs": 19,
-        "sentences": 34
-      },
-      "score": 100,
-      "source": "nli-research",
-      "title": "日銀短観（12月調査）～景況感や設備投資計画は堅調、緩和的な金融環境の継続を示唆"
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T12:26:40.071423+00:00",
-      "attempt": 1,
-      "id": "2faa215f3a03c46f",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 93.8,
-        "avg_sentence": 48.3,
-        "long_share": 0.242,
-        "max_paragraph": 161,
-        "paragraphs": 17,
-        "sentences": 33
-      },
-      "score": 100,
-      "source": "fast",
-      "title": "カクヤスの情報流出に関するお知らせ",
-      "warnings": [
-        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（EC・SMS）",
-        "読みやすさ: 文が長い（1文の平均 48.3字・60字超の文が 24% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T12:27:44.621366+00:00",
-      "attempt": 0,
-      "id": "2faa215f3a03c46f",
-      "kind": "broad",
-      "model": "gemini-3.7-flash",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 67.2,
-        "avg_sentence": 38.4,
-        "long_share": 0.048,
-        "max_paragraph": 114,
-        "paragraphs": 24,
-        "sentences": 42
-      },
-      "score": 100,
-      "source": "fast",
-      "title": "カクヤスの情報流出に関するお知らせ",
-      "warnings": [
-        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（EC・SMS）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T14:07:28.423053+00:00",
-      "attempt": 1,
-      "id": "911618299a935bae",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 82.0,
-        "avg_sentence": 42.5,
-        "long_share": 0.148,
-        "max_paragraph": 220,
-        "paragraphs": 14,
-        "sentences": 27
-      },
-      "score": 100,
-      "source": "fast",
-      "title": "AI 自律型攻撃ツール「ARTEX」による大規模サイバー攻撃が発生、CyCraft が実際の攻撃検知事例を発生当日に公開 ｜CyCraft",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（IIS・CVE・CVSS）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-14T15:12:10.594008+00:00",
       "attempt": 1,
       "id": "fe02709280f117d6",
@@ -35449,6 +35401,101 @@
         "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
         "読みやすさ: 文が長い（1文の平均 45.8字・60字超の文が 12% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T23:14:27.475797+00:00",
+      "attempt": 1,
+      "id": "39e652137f8de556",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 66.9,
+        "avg_sentence": 34.5,
+        "long_share": 0.097,
+        "max_paragraph": 143,
+        "paragraphs": 16,
+        "sentences": 31
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "コナミスタイルの情報流出に関するお知らせ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（KONAMI・SMS）",
+        "「可能性があります」が多い（3か所以上）。根拠のある事実だけを書く",
+        "要点の1つ目がリードの文の写し。一番のニュースを、リードとは違う言い方で書く"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-17T23:14:58.785339+00:00",
+      "attempt": 1,
+      "id": "1e321d75a61d8d10",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [
+        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「頼した人 加盟不動産会社5,773件」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
+      ],
+      "readability": {
+        "avg_paragraph": 71.6,
+        "avg_sentence": 39.0,
+        "long_share": 0.091,
+        "max_paragraph": 122,
+        "paragraphs": 12,
+        "sentences": 22
+      },
+      "score": null,
+      "source": "fast",
+      "title": "不正アクセスによる個人情報漏えいの可能性に関するお詫びとご報告｜お知らせ｜アットホーム株式会社",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（JIPDEC・JUAS）",
+        "決まった型の見出し（「何が起きたか」）。その記事でしか使えない中身の言葉にするか、見出しを消す"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T23:15:03.293556+00:00",
+      "attempt": 1,
+      "id": "1e321d75a61d8d10",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 71.6,
+        "avg_sentence": 39.0,
+        "long_share": 0.091,
+        "max_paragraph": 122,
+        "paragraphs": 12,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "不正アクセスによる個人情報漏えいの可能性に関するお詫びとご報告｜お知らせ｜アットホーム株式会社",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（JIPDEC・JUAS）",
+        "決まった型の見出し（「何が起きたか」）。その記事でしか使えない中身の言葉にするか、見出しを消す"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T23:15:59.810751+00:00",
+      "attempt": 1,
+      "id": "8a962f4aaa2196b5",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 91.6,
+        "avg_sentence": 41.4,
+        "long_share": 0.194,
+        "max_paragraph": 196,
+        "paragraphs": 14,
+        "sentences": 31
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "漢検（日本漢字能力検定）"
     }
   ],
   "short_text_retry": {},
