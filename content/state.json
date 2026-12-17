@@ -6588,6 +6588,7 @@
     "c2c2d4eef7a9dc7ac69fcef8498003101c6c2319": 2,
     "c2c2f69411180e119f0a8875c2cea59d9ef87f4a": 2,
     "c2d48b3f4fd645bbd061d0f104697573a0bfb3eb": 2,
+    "c2d5d60247e6f19c739940feb0dc77e3ab45615e": 1,
     "c2d92f7b0e0ab7dfc58b243346372b187e487daa": 2,
     "c2dca86eb17c214dd9d1e620dd930c86c73e241b": 2,
     "c2ec880649677a54a81d7c89709cfbd0ff11a4f3": 2,
@@ -8515,6 +8516,7 @@
     "fc64f3f1cc28e12441412e9692340fd4ef067b3d": 2,
     "fc72aab757c72ba34c8b88ec3c4af8553e1e027d": 2,
     "fc77f3450152529a0eaaceb4b54a816581e5965b": 2,
+    "fc7b2d86f93dc7cf6cb2c88a181c5e3af3273816": 1,
     "fc7c1e0ddf6bff85ca8867af0df430310cfe489b": 2,
     "fc87cc65c2fec90af47bfe8bf00495a5d4b48996": 2,
     "fc930f1a05aae66c753441691f0e1bfaecb4648b": 2,
@@ -8717,6 +8719,14 @@
       "tries": 1,
       "url": "https://www.gov-online.go.jp/press_conferences/minister_of_state/202612/video-328377.html"
     },
+    "8d628a0b6031f599": {
+      "first": "2026-12-17T09:47:13.382026+00:00",
+      "next": "2026-12-17T12:47:13.382026+00:00",
+      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（対象かどうかの確かめ方（型番・ロット・期間・確認のページ）が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "title": "受託事業者が利用する研修プラットフォームへの不正アクセスによる個人情報の漏えいの可能性について",
+      "tries": 1,
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121741"
+    },
     "9bc14b148e8032a7": {
       "first": "2026-12-14T15:21:55.509498+00:00",
       "next": "2026-12-14T18:21:55.509498+00:00",
@@ -8814,9 +8824,7 @@
       "url": "https://www.nli-research.co.jp/topics_detail1/id=87613?site=nli"
     }
   },
-  "major_tries": {
-    "3ee25c5c958c040d": 1
-  },
+  "major_tries": {},
   "pi_reopened": {
     "1f5dad7aebc48f4f": "2026-12-14T08:26:58.077581+00:00",
     "25d126f469e81252": "2026-12-14T15:40:52.716172+00:00",
@@ -14057,6 +14065,12 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
+    },
+    "1dc1f9b0eb077e1a1f4d0cbdbadebe5488f31a7f": {
+      "at": "2026-12-17T09:40:03.518294+00:00",
+      "reason": "trend: 重複: 固有名詞が一致（ntt・ドコモ）: umemiya-anna-breast-cancer-rehab",
+      "skipped": true,
+      "url": "https://www.nikkei.com/article/DGXZQOUC163680W6A211C2000000/"
     },
     "1de1129371549ceb": {
       "at": "2026-12-10T05:33:03.438055+00:00",
@@ -21719,17 +21733,6 @@
       "reason": "大臣の定例記者会見における発言の概要（冒頭発言・質疑応答のテーマ）のみが掲載されており、新たな制度や金額、具体的なスケジュールなどの確定した行政情報がまだ公開されていないため。",
       "skipped": true,
       "url": "https://www.gov-online.go.jp/press_conferences/minister_of_state/202612/video-328377.html"
-    },
-    "8b218d61d2752a3c": {
-      "at": "2026-12-03T09:31:50.440255+00:00",
-      "costUsd": 0.0407,
-      "intent": "neutral",
-      "mix": "other",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 98,
-      "section": "business",
-      "slug": "good-company-award-2026-winners",
-      "url": "https://j-net21.smrj.go.jp/news/bt5puv0000013mzu.html"
     },
     "8b5c671d2ff05c64": {
       "at": "2026-12-03T16:30:50.244447+00:00",
@@ -30274,56 +30277,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-12-14T05:12:40.894216+00:00",
-      "attempt": 1,
-      "id": "411c15b5adea149a",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 107.3,
-        "avg_sentence": 47.3,
-        "long_share": 0.294,
-        "max_paragraph": 225,
-        "paragraphs": 15,
-        "sentences": 34
-      },
-      "score": 100,
-      "source": "mlit-press",
-      "title": "リコールの届出について（ポルシェ 911 Carrera 他）",
-      "warnings": [
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（GTS・AA・SM）",
-        "読みやすさ: 文が長い（1文の平均 47.3字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T05:12:44.940023+00:00",
-      "attempt": 0,
-      "id": "411c15b5adea149a",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 103.8,
-        "avg_sentence": 44.5,
-        "long_share": 0.229,
-        "max_paragraph": 218,
-        "paragraphs": 15,
-        "sentences": 35
-      },
-      "score": 100,
-      "source": "mlit-press",
-      "title": "リコールの届出について（ポルシェ 911 Carrera 他）",
-      "warnings": [
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（GTS・AA・SM）",
-        "読みやすさ: 文が長い（1文の平均 44.5字・60字超の文が 23% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
       "accepted": false,
       "at": "2026-12-14T05:13:23.367544+00:00",
       "attempt": 1,
@@ -37530,6 +37483,53 @@
       "warnings": [
         "初めて出たところで言い換えていない略語（KARTE・SMS）",
         "読みやすさ: 文が長い（1文の平均 48.7字・60字超の文が 32% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T09:46:48.426092+00:00",
+      "attempt": 1,
+      "id": "8d628a0b6031f599",
+      "kind": "broad",
+      "model": "gemini-3.8-flash",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 86.7,
+        "avg_sentence": 56.1,
+        "long_share": 0.471,
+        "max_paragraph": 202,
+        "paragraphs": 11,
+        "sentences": 17
+      },
+      "score": 100,
+      "source": "tokyo-metro",
+      "title": "受託事業者が利用する研修プラットフォームへの不正アクセスによる個人情報の漏えいの可能性について",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（SMS）",
+        "読みやすさ: 文が長い（1文の平均 56.1字・60字超の文が 47% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T09:47:13.376804+00:00",
+      "attempt": 0,
+      "id": "8d628a0b6031f599",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 92.8,
+        "avg_sentence": 35.2,
+        "long_share": 0.034,
+        "max_paragraph": 219,
+        "paragraphs": 11,
+        "sentences": 29
+      },
+      "score": 100,
+      "source": "tokyo-metro",
+      "title": "受託事業者が利用する研修プラットフォームへの不正アクセスによる個人情報の漏えいの可能性について",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（SMS）"
       ]
     }
   ],
