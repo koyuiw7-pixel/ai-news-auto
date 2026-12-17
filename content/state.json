@@ -13984,6 +13984,20 @@
       "skipped": true,
       "url": "https://blogs.nvidia.co.jp/blog/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs/"
     },
+    "1c8e35463beef834": {
+      "at": "2026-12-17T09:21:58.559663+00:00",
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "marublanche-chef-cookie-recall",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036313"
+    },
     "1ca1d7dbebb400e3": {
       "at": "2026-12-08T19:50:17.315513+00:00",
       "costUsd": 0.0072,
@@ -28540,6 +28554,13 @@
       "skipped": true,
       "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app/"
     },
+    "ec2af32f60967574": {
+      "at": "2026-12-17T09:23:48.868246+00:00",
+      "model": "gemini-flash-latest",
+      "reason": "quality: 「サイソクの見方」の章が無い・足りない（自動で足しても事実確認で残らなかった）: 「サイソクの見方」の章に読者の判断の目安が無い（「〜ならA、〜ならB」の形で、確かめる・申し込む・待つ・見送るを書く）",
+      "skipped": true,
+      "url": "https://www.lycorp.co.jp/ja/privacy-security/announcement/021076/"
+    },
     "ec45af51734cda0c": {
       "at": "2026-12-08T18:08:10.060829+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -30264,108 +30285,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-14T04:26:05.419163+00:00",
-      "attempt": 1,
-      "id": "93eb4064b0b855fb",
-      "kind": "broad",
-      "model": "gemini-flash-latest",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 73.1,
-        "avg_sentence": 50.2,
-        "long_share": 0.25,
-        "max_paragraph": 138,
-        "paragraphs": 11,
-        "sentences": 16
-      },
-      "score": 100,
-      "source": "caa",
-      "title": "CSF(豚熱)に関する情報(2026年12月14日更新)",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（CSF・ASF）",
-        "読みやすさ: 文が長い（1文の平均 50.2字・60字超の文が 25% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T04:26:07.633511+00:00",
-      "attempt": 0,
-      "id": "93eb4064b0b855fb",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 読みやすさが改善しなかった（50.2→50.2字）"
-      ],
-      "readability": {
-        "avg_paragraph": 73.1,
-        "avg_sentence": 50.2,
-        "long_share": 0.25,
-        "max_paragraph": 138,
-        "paragraphs": 11,
-        "sentences": 16
-      },
-      "score": 100,
-      "source": "caa",
-      "title": "CSF(豚熱)に関する情報(2026年12月14日更新)",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（CSF・ASF）",
-        "読みやすさ: 文が長い（1文の平均 50.2字・60字超の文が 25% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T04:41:14.828522+00:00",
-      "attempt": 1,
-      "id": "165eaa9ce0b2c10e",
-      "kind": "broad",
-      "model": "gemini-3.6-flash",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 74.3,
-        "avg_sentence": 48.5,
-        "long_share": 0.348,
-        "max_paragraph": 145,
-        "paragraphs": 15,
-        "sentences": 23
-      },
-      "score": 100,
-      "source": "pref-aichi",
-      "title": "【知事会見】「産業競争力強化減税基金」に基づく立地補助金の2026年度第2回補助対象案件の決定について",
-      "warnings": [
-        "同じ数字が多い（「20件」が6回）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 48.5字・60字超の文が 35% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T04:41:17.847923+00:00",
-      "attempt": 0,
-      "id": "165eaa9ce0b2c10e",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 読みやすさが改善しなかった（48.5→48.5字）"
-      ],
-      "readability": {
-        "avg_paragraph": 74.3,
-        "avg_sentence": 48.5,
-        "long_share": 0.348,
-        "max_paragraph": 145,
-        "paragraphs": 15,
-        "sentences": 23
-      },
-      "score": 100,
-      "source": "pref-aichi",
-      "title": "【知事会見】「産業競争力強化減税基金」に基づく立地補助金の2026年度第2回補助対象案件の決定について",
-      "warnings": [
-        "同じ数字が多い（「20件」が6回）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 48.5字・60字超の文が 35% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-14T05:12:40.894216+00:00",
@@ -37526,6 +37445,104 @@
       "score": 100,
       "source": "tokyo-metro",
       "title": "宇宙産業に特化した助成制度「宇宙製品等開発経費助成」の支援対象事業7件が決定"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T09:21:57.080214+00:00",
+      "attempt": 1,
+      "id": "1c8e35463beef834",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 88.8,
+        "avg_sentence": 38.0,
+        "long_share": 0.095,
+        "max_paragraph": 140,
+        "paragraphs": 9,
+        "sentences": 21
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "ロマンライフ（マールブランシュ各店舗）「北山本店シェフクッキーマロンミックス15枚入」のリコール（交換／返金）",
+      "warnings": [
+        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（POP）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-17T09:23:40.964474+00:00",
+      "attempt": 1,
+      "id": "ec2af32f60967574",
+      "kind": "broad",
+      "model": "gemini-flash-latest",
+      "problems": [
+        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「の不正アクセスにより、約6万4,000件」、「合計で6万4,191件」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
+      ],
+      "readability": {
+        "avg_paragraph": 102.8,
+        "avg_sentence": 53.2,
+        "long_share": 0.448,
+        "max_paragraph": 169,
+        "paragraphs": 15,
+        "sentences": 29
+      },
+      "score": null,
+      "source": "radar-official",
+      "title": "外部サービス「KARTE」への不正アクセスに伴う「LINEスキマニ」ご利用情報の漏えいに関するお知らせとお詫び｜LINEヤフー株式会社",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（KARTE・SMS）",
+        "読みやすさ: 文が長い（1文の平均 53.2字・60字超の文が 45% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T09:23:45.452569+00:00",
+      "attempt": 1,
+      "id": "ec2af32f60967574",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 100.5,
+        "avg_sentence": 53.9,
+        "long_share": 0.464,
+        "max_paragraph": 169,
+        "paragraphs": 15,
+        "sentences": 28
+      },
+      "score": 100,
+      "source": "radar-official",
+      "title": "外部サービス「KARTE」への不正アクセスに伴う「LINEスキマニ」ご利用情報の漏えいに関するお知らせとお詫び｜LINEヤフー株式会社",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（KARTE・SMS）",
+        "読みやすさ: 文が長い（1文の平均 53.9字・60字超の文が 46% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T09:23:48.867772+00:00",
+      "attempt": 0,
+      "id": "ec2af32f60967574",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 100.6,
+        "avg_sentence": 48.7,
+        "long_share": 0.323,
+        "max_paragraph": 169,
+        "paragraphs": 15,
+        "sentences": 31
+      },
+      "score": 100,
+      "source": "radar-official",
+      "title": "外部サービス「KARTE」への不正アクセスに伴う「LINEスキマニ」ご利用情報の漏えいに関するお知らせとお詫び｜LINEヤフー株式会社",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（KARTE・SMS）",
+        "読みやすさ: 文が長い（1文の平均 48.7字・60字超の文が 32% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
     }
   ],
   "short_text_retry": {},
