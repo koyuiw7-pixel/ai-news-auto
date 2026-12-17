@@ -1516,7 +1516,7 @@
     "2b21fb35a9a80c8f0a7f54e8793f90c307d1d163": 2,
     "2b221fbee340623689365d287ac4dc23a9566ab6": 2,
     "2b22b553bf5b8715a03586c51e9c5ccc4ea26a45": 2,
-    "2b25eea0189dc7875ebb959a88d77f6d8e2cb41f": 1,
+    "2b25eea0189dc7875ebb959a88d77f6d8e2cb41f": 2,
     "2b30f743a5e8d2c10b7b8a9c7253a67c703e4c52": 2,
     "2b44ea8b4470ccf904e066e67645eb1418da73e2": 2,
     "2b5611abf1c0d4f0b0ec376a429b1fd17c1ac433": 2,
@@ -5189,7 +5189,7 @@
     "97f286d546ea6ea40ea678c96c2819f256c80563": 2,
     "97f38e6fa39e09cf91618626b7bee047b3c5e5cd": 2,
     "97f95ebd5991c87c43a658dba8c40a84738bbdf1": 2,
-    "97f9603518b9670062422c311535d121871c4720": 1,
+    "97f9603518b9670062422c311535d121871c4720": 2,
     "97fad2353acbf48339056b2e7ba9edadfa9a5ef7": 2,
     "97fc37a6196d9cad259a1b348911208c0dfe1975": 2,
     "9808dea8f2c617745364cb76afa2c7b1e0fb8517": 2,
@@ -8652,14 +8652,6 @@
       "tries": 1,
       "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000607.html"
     },
-    "3d0f6a0915c239bd": {
-      "first": "2026-12-17T05:16:36.268365+00:00",
-      "next": "2026-12-17T08:16:36.268365+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
-      "title": "「障害年金の認定状況について」ページを更新しました",
-      "tries": 1,
-      "url": "https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202612/1217.html"
-    },
     "57cc1025084a7f81": {
       "first": "2026-12-16T05:16:17.974376+00:00",
       "next": "2026-12-16T08:16:17.974376+00:00",
@@ -8675,6 +8667,14 @@
       "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開)",
       "tries": 1,
       "url": "https://www.jpcert.or.jp/at/2026/at260040.html"
+    },
+    "64edd52892490d42": {
+      "first": "2026-12-17T08:23:28.218940+00:00",
+      "next": "2026-12-17T11:23:28.218940+00:00",
+      "reason": "「サイソクの見方」の章が無い・足りない（自動で足しても事実確認で残らなかった）: 「サイソクの見方」の章に読者の判断の目安が無い（「〜ならA、〜ならB」の形で、確かめる・申し込む・待つ・見送るを書く）",
+      "title": "「特別支援教育就学奨励事業、高等学校等就学支援金制度、東京都立高等学校等学び直し支援金事業及び東京都立学校等給付型奨学金事業に関する事務に係る特定個人情報保護評価書（案）」に関する意見募集について",
+      "tries": 1,
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121717"
     },
     "7308d9e2a8d47037": {
       "first": "2026-12-17T06:43:12.002787+00:00",
@@ -16316,6 +16316,18 @@
       "skipped": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/5d6d6d4785febb3c2635c8ad22834b0ff387940faba87e85334748c56bb87388"
     },
+    "3d0f6a0915c239bd": {
+      "at": "2026-12-17T08:24:34.858970+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "neutral",
+      "mix": "alert",
+      "model": "gemini-3.5-flash",
+      "score": 100,
+      "section": "public",
+      "slug": "disability-pension-reinspection-update-2026",
+      "url": "https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202612/1217.html"
+    },
     "3d45409f554493c7": {
       "at": "2026-12-08T02:00:06.317040+00:00",
       "model": "openai-api:gpt-6.1-terra",
@@ -16973,12 +16985,6 @@
       "reason": "prefilter: 価値の薄いお知らせ（委員会）",
       "skipped": true,
       "url": "https://www.mext.go.jp/a_menu/shinkou/nankyoku/detail/1422006_00073.htm"
-    },
-    "455200b7cba916e6": {
-      "at": "2026-12-03T08:24:09.844749+00:00",
-      "reason": "prefilter: タイトルが短すぎる（一覧リンク等）",
-      "skipped": true,
-      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120303"
     },
     "455f8851ac562774": {
       "at": "2026-12-11T16:08:37.127899+00:00",
@@ -18830,12 +18836,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://aws.amazon.com/blogs/machine-learning/enable-safe-agentic-payments-through-your-agent-with-agentcore-payments/"
-    },
-    "5f59c963a37eb973f253c1742b022444e67f2089": {
-      "at": "2026-12-03T08:21:01.450636+00:00",
-      "reason": "trend: 公式の発表で記事にした（kamiyama-hamada-fanclub-open-december）",
-      "skipped": true,
-      "url": "https://news.yahoo.co.jp/articles/2c881c68741861a849d33b51bfaf5f2c68e4a318"
     },
     "5f7fdc10bd0b2d13": {
       "at": "2026-12-03T17:05:18.512877+00:00",
@@ -22565,12 +22565,6 @@
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121008"
     },
-    "966bba9573983494": {
-      "at": "2026-12-03T08:24:09.844823+00:00",
-      "reason": "prefilter: タイトルが短すぎる（一覧リンク等）",
-      "skipped": true,
-      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120304"
-    },
     "9670c5327bcff901": {
       "at": "2026-12-07T16:31:59.574677+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -23295,6 +23289,12 @@
       "slug": "nitori-lightweight-cordless-vacuum-2026",
       "url": "https://www.nitorihd.co.jp/news/items/3f0accc24fce5136d1634c74d4daece3.pdf"
     },
+    "a0b7980fd914d314": {
+      "at": "2026-12-17T08:23:28.732488+00:00",
+      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
+      "skipped": true,
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121730"
+    },
     "a0beaac744c1327e": {
       "at": "2026-12-11T19:59:48.940545+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -23535,12 +23535,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://openai.com/chatgpt/pricing/#entry-2026-12-12-b140ea"
-    },
-    "a3747b45f01a09f3": {
-      "at": "2026-12-03T08:24:09.844863+00:00",
-      "reason": "prefilter: タイトルが短すぎる（一覧リンク等）",
-      "skipped": true,
-      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120305"
     },
     "a385e88691a95518dcf5805d5d9416ec5118704b": {
       "at": "2026-12-10T09:17:28.192029+00:00",
@@ -25788,12 +25782,6 @@
       "skipped": true,
       "url": "https://www.mhlw.go.jp/stf/newpage_77694.html"
     },
-    "c65d6604eb646971": {
-      "at": "2026-12-03T08:24:09.844945+00:00",
-      "reason": "prefilter: タイトルが短すぎる（一覧リンク等）",
-      "skipped": true,
-      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120306"
-    },
     "c665c68f6ec10f90": {
       "at": "2026-12-11T18:28:48.358669+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -27757,12 +27745,6 @@
       "skipped": true,
       "url": "https://www.salesforce.com/news/stories/27-years-1-1-1-model/"
     },
-    "e0691fe43d9f2727": {
-      "at": "2026-12-03T08:24:09.844997+00:00",
-      "reason": "prefilter: タイトルが短すぎる（一覧リンク等）",
-      "skipped": true,
-      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120307"
-    },
     "e093bb0035b60f22": {
       "at": "2026-12-03T19:06:26.775660+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -27946,20 +27928,6 @@
       "skipped": true,
       "url": "https://support.claude.com/en/articles/12138966-release-notes#entry-2026-12-02"
     },
-    "e2bb1e74b925f7a2": {
-      "at": "2026-12-03T08:21:01.450309+00:00",
-      "costUsd": 0.0149,
-      "intent": "neutral",
-      "kind": "trend",
-      "mix": "",
-      "model": "gemini-3.5-flash",
-      "score": 100,
-      "section": "public",
-      "slug": "kamiyama-hamada-fanclub-open-december",
-      "trendKeyword": "神山 智洋 ファン クラブ",
-      "trendLane": true,
-      "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/765017d69e962e2f4063c73e3aeac74fa8c876a1bf1561087b6c5e5d3ef93463"
-    },
     "e2e4c1f1e6344863": {
       "at": "2026-12-03T19:25:36.367336+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -28059,6 +28027,13 @@
       "section": "public",
       "slug": "aichi-pachinko-disaster-agreement",
       "url": "https://www.pref.aichi.jp/press-release/tohokitakushasien20261216.html"
+    },
+    "e4d446c948ad9746": {
+      "at": "2026-12-17T08:21:39.340210+00:00",
+      "model": "gemini-3.5-flash",
+      "reason": "cap: 今日の30本に達したあとは、軸の記事で中身の門を全部通ったものだけ出す（軸の外・門の足りない記事は出さない）",
+      "skipped": true,
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121728"
     },
     "e4f1e22826e8c2e7": {
       "at": "2026-12-08T20:21:55.569696+00:00",
@@ -30297,161 +30272,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-14T01:06:21.683705+00:00",
-      "attempt": 1,
-      "id": "83b658a43e679124",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "元記事・確認済みの資料に無い画面の手順・メニュー名・ボタン名がある（「「更新プログラムのチェック」を押」）。資料にある道順だけを書くか、「公式ヘルプの手順を確認してください」と書く"
-      ],
-      "readability": {
-        "avg_paragraph": 110.5,
-        "avg_sentence": 75.9,
-        "long_share": 0.5,
-        "max_paragraph": 193,
-        "paragraphs": 11,
-        "sentences": 16
-      },
-      "score": null,
-      "source": "radar-official",
-      "title": "Microsoft 製品の脆弱性対策について(2026年12月) | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（IPA・CVE・NET）",
-        "読みやすさ: 文が長い（1文の平均 75.9字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T01:06:31.209094+00:00",
-      "attempt": 1,
-      "id": "83b658a43e679124",
-      "kind": "broad",
-      "model": "strike:本文 3 文・かんたん版 1 文・よくある質問・今日やること",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 101.5,
-        "avg_sentence": 79.7,
-        "long_share": 0.571,
-        "max_paragraph": 193,
-        "paragraphs": 11,
-        "sentences": 14
-      },
-      "score": 100,
-      "source": "radar-official",
-      "title": "Microsoft 製品の脆弱性対策について(2026年12月) | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（IPA・CVE・NET）",
-        "読みやすさ: 文が長い（1文の平均 79.7字・60字超の文が 57% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T01:06:35.419997+00:00",
-      "attempt": 0,
-      "id": "83b658a43e679124",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 読みやすさが改善しなかった（79.7→79.7字）"
-      ],
-      "readability": {
-        "avg_paragraph": 101.5,
-        "avg_sentence": 79.7,
-        "long_share": 0.571,
-        "max_paragraph": 193,
-        "paragraphs": 11,
-        "sentences": 14
-      },
-      "score": 100,
-      "source": "radar-official",
-      "title": "Microsoft 製品の脆弱性対策について(2026年12月) | 情報セキュリティ | IPA 独立行政法人 情報処理推進機構",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（IPA・CVE・NET）",
-        "読みやすさ: 文が長い（1文の平均 79.7字・60字超の文が 57% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T01:22:07.036301+00:00",
-      "attempt": 1,
-      "id": "f35555b7dfbb9566",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 84.4,
-        "avg_sentence": 42.2,
-        "long_share": 0.227,
-        "max_paragraph": 155,
-        "paragraphs": 11,
-        "sentences": 22
-      },
-      "score": 100,
-      "source": "caa-recall",
-      "title": "ナンバースリー「染毛剤：プロアクション リクロマ 13／N、リクロマG 6／04」のリコール（回収）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（CW・FAX）",
-        "決まった型の見出し（「何が起きたか」）。その記事でしか使えない中身の言葉にするか、見出しを消す",
-        "読みやすさ: 文が長い（1文の平均 42.2字・60字超の文が 23% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T01:22:09.881125+00:00",
-      "attempt": 0,
-      "id": "f35555b7dfbb9566",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 83.5,
-        "avg_sentence": 31.7,
-        "long_share": 0.069,
-        "max_paragraph": 148,
-        "paragraphs": 11,
-        "sentences": 29
-      },
-      "score": 100,
-      "source": "caa-recall",
-      "title": "ナンバースリー「染毛剤：プロアクション リクロマ 13／N、リクロマG 6／04」のリコール（回収）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（CW・FAX）",
-        "決まった型の見出し（「何が起きたか」）。その記事でしか使えない中身の言葉にするか、見出しを消す"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-14T01:23:28.255723+00:00",
-      "attempt": 1,
-      "id": "b76321b7d0d855b5",
-      "kind": "broad",
-      "model": "gemini-flash-latest",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「れ年額プランに加入 | 11,800円」、「れ月額プランに加入 | 14,400円」、「| 14,400円 | 7,200円」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（",
-        "元記事・確認済みの資料に無い画面の手順・メニュー名・ボタン名がある（「専用ページ」）。資料にある道順だけを書くか、「公式ヘルプの手順を確認してください」と書く"
-      ],
-      "readability": {
-        "avg_paragraph": 86.0,
-        "avg_sentence": 51.0,
-        "long_share": 0.296,
-        "max_paragraph": 157,
-        "paragraphs": 16,
-        "sentences": 27
-      },
-      "score": null,
-      "source": "about-amazon-jp",
-      "title": "Amazon、一部のプライム特典を家族と共有できる「Amazonファミリー」を日本でも提供開始",
-      "warnings": [
-        "見出しが53字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 51.0字・60字超の文が 30% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-14T01:24:23.072585+00:00",
@@ -37582,6 +37402,142 @@
       "score": 100,
       "source": "fast",
       "title": "当社ECシステムへの不正アクセスによるお客さま情報漏えいの可能性に関するお詫びとお知らせ（第三報：12月16日午後5時00分時点） ｜ News お知らせ ｜ "
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T08:21:35.381421+00:00",
+      "attempt": 1,
+      "id": "e4d446c948ad9746",
+      "kind": "broad",
+      "model": "gemini-3.5-flash",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 88.4,
+        "avg_sentence": 51.6,
+        "long_share": 0.333,
+        "max_paragraph": 152,
+        "paragraphs": 7,
+        "sentences": 12
+      },
+      "score": 100,
+      "source": "tokyo-metro",
+      "title": "起業家による空き家活用事業 令和8年度の採択事業プランが決定しました",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 51.6字・60字超の文が 33% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T08:21:39.326701+00:00",
+      "attempt": 0,
+      "id": "e4d446c948ad9746",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 83.4,
+        "avg_sentence": 32.4,
+        "long_share": 0.0,
+        "max_paragraph": 139,
+        "paragraphs": 7,
+        "sentences": 18
+      },
+      "score": 100,
+      "source": "tokyo-metro",
+      "title": "起業家による空き家活用事業 令和8年度の採択事業プランが決定しました"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T08:23:24.777651+00:00",
+      "attempt": 1,
+      "id": "64edd52892490d42",
+      "kind": "broad",
+      "model": "gemini-3.5-flash",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 116.1,
+        "avg_sentence": 55.0,
+        "long_share": 0.368,
+        "max_paragraph": 229,
+        "paragraphs": 9,
+        "sentences": 19
+      },
+      "score": 100,
+      "source": "tokyo-metro",
+      "title": "「特別支援教育就学奨励事業、高等学校等就学支援金制度、東京都立高等学校等学び直し支援金事業及び東京都立学校等給付型奨学金事業に関する事務に係る特定個人情報保護評",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 55.0字・60字超の文が 37% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 116.1字・最長 229字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T08:23:28.218619+00:00",
+      "attempt": 0,
+      "id": "64edd52892490d42",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 51.5,
+        "avg_sentence": 49.0,
+        "long_share": 0.25,
+        "max_paragraph": 81,
+        "paragraphs": 19,
+        "sentences": 20
+      },
+      "score": 100,
+      "source": "tokyo-metro",
+      "title": "「特別支援教育就学奨励事業、高等学校等就学支援金制度、東京都立高等学校等学び直し支援金事業及び東京都立学校等給付型奨学金事業に関する事務に係る特定個人情報保護評",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 49.0字・60字超の文が 25% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T08:24:21.938870+00:00",
+      "attempt": 1,
+      "id": "3d0f6a0915c239bd",
+      "kind": "broad",
+      "model": "gemini-3.5-flash",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 88.2,
+        "avg_sentence": 51.9,
+        "long_share": 0.353,
+        "max_paragraph": 170,
+        "paragraphs": 10,
+        "sentences": 17
+      },
+      "score": 100,
+      "source": "nenkin",
+      "title": "「障害年金の認定状況について」ページを更新しました",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 51.9字・60字超の文が 35% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T08:24:31.825397+00:00",
+      "attempt": 0,
+      "id": "3d0f6a0915c239bd",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 80.5,
+        "avg_sentence": 47.4,
+        "long_share": 0.176,
+        "max_paragraph": 143,
+        "paragraphs": 10,
+        "sentences": 17
+      },
+      "score": 100,
+      "source": "nenkin",
+      "title": "「障害年金の認定状況について」ページを更新しました",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 47.4字・60字超の文が 18% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
     }
   ],
   "short_text_retry": {},
