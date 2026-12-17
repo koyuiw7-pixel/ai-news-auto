@@ -1719,6 +1719,7 @@
     "30bf42f668b291befe099d48a8364d7f7d500267": 2,
     "30ceb00db109807ddf901c2528dd7b05ad9b9448": 2,
     "30d0e29e04579cade4605224b733da650024cc58": 2,
+    "30d5a1a66ca18182c4a13566d41e89dede28cca4": 1,
     "30d60dd230bf983e893ccf44d2179b5d80a232ee": 2,
     "30df6943619ca4605ef480cd10b0ba98adc74b19": 2,
     "30e0e8971a1ffd3457a1628dcf68e3403f681fbf": 2,
@@ -3681,7 +3682,7 @@
     "6c0d6f1270cc419b086eff839baee8de28c1aad7": 2,
     "6c306bf3fb03e5bb4fa63ac5b63e97ecaa2a28db": 2,
     "6c3e8e22256ed8b61c2acde6473c175ef317cfc2": 2,
-    "6c484445419d44392846e3b866d9b299a7a8040a": 1,
+    "6c484445419d44392846e3b866d9b299a7a8040a": 2,
     "6c4ab56dfc38e75499c45e44a8a9dff39c70cff3": 2,
     "6c6245f45464f7e71e9c2cefa9d2f2992802a02a": 2,
     "6c633f92da3e13c30a37811adc6a49c0dc789464": 2,
@@ -4773,6 +4774,7 @@
     "8bcee3d40df2523f5bba5d10891df289a9f9e681": 2,
     "8bd50306e3b2ea3c9c98b7d867915b6bc91951c1": 1,
     "8bd78728ff3c348543e113360fc8bfae1c2edf7d": 2,
+    "8bdcb0ccc81f9395711c8ac44d243f0f7d268c9f": 1,
     "8be6ad23d770c23347cdd777599f1feb98109719": 2,
     "8beacb8810f03df4d62b9b7c02a62d8bead4fb06": 2,
     "8bef84868e2559f5d4e4283b372805d7fe6c7e0f": 2,
@@ -8616,6 +8618,7 @@
     "ffc31f4200cbce11860a19beba7306bbafad8093": 2,
     "ffc34b95b0d2b168fcb27855978fcdb28498b315": 2,
     "ffc92dbb8ee1d6233302e4c69e070bb5308512e5": 2,
+    "ffd0c6aa4d4898fa9c4460aa36a463d579f9a173": 1,
     "ffdea4c6bcb92f85a12aa2701d50928093bbecf5": 1,
     "ffe364ba12167eb73df46861f52b4ffa12580e1c": 2,
     "ffe75dc6667b06688100f003238bd17503ee4832": 2,
@@ -8646,14 +8649,6 @@
       "title": "周波数再編アクションプラン（令和8年度版）の公表",
       "tries": 1,
       "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000607.html"
-    },
-    "3a13430d12cb5210": {
-      "first": "2026-12-17T04:14:17.492270+00:00",
-      "next": "2026-12-17T07:14:17.492270+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（対象かどうかの確かめ方（型番・ロット・期間・確認のページ）が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
-      "title": "2026年11月に発生した3件の「5G SA」サービスの障害に関する報告書を提出",
-      "tries": 1,
-      "url": "https://www.docomo.ne.jp/info/news_release/2026/12/17_00.html?cid=CRP_INF_news_release_2026_12_17_00_from_RSS_news_release"
     },
     "3d0f6a0915c239bd": {
       "first": "2026-12-17T05:16:36.268365+00:00",
@@ -16066,6 +16061,12 @@
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
       "skipped": true,
       "url": "https://www.fsa.go.jp/news/r8/ginkou/20261210.html"
+    },
+    "3a13430d12cb5210": {
+      "at": "2026-12-17T07:48:30.353962+00:00",
+      "reason": "dedupe: 同じ出典URL",
+      "skipped": true,
+      "url": "https://www.docomo.ne.jp/info/news_release/2026/12/17_00.html?cid=CRP_INF_news_release_2026_12_17_00_from_RSS_news_release"
     },
     "3a45bd27d1751efd": {
       "at": "2026-12-03T19:06:26.829656+00:00",
@@ -30288,41 +30289,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-13T23:29:51.190122+00:00",
-      "attempt": 0,
-      "id": "13707220a51a59c3",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 88.5,
-        "avg_sentence": 44.3,
-        "long_share": 0.136,
-        "max_paragraph": 148,
-        "paragraphs": 11,
-        "sentences": 22
-      },
-      "score": 100,
-      "source": "radar-official",
-      "title": "三井住友信託銀行関連ニュース｜dメニューニュース（NTTドコモ）",
-      "warnings": [
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-13T23:32:51.673526+00:00",
-      "attempt": 1,
-      "id": "655c2f064cdac8e8",
-      "kind": "update",
-      "model": "gemini-flash-latest",
-      "problems": [],
-      "score": 100,
-      "source": "fast",
-      "title": "第三者による不正アクセスに伴うお客様情報の漏えいに関するお詫びとお知らせ（第二報） | ホームセンターのCAINZ 公式企業サイト"
-    },
-    {
-      "accepted": true,
       "at": "2026-12-14T00:01:42.724167+00:00",
       "attempt": 1,
       "id": "15ca86ee30072856",
@@ -37556,6 +37522,55 @@
       "title": "2026年11月に発生した3件の「5G SA」サービスの障害に関する報告書を提出",
       "warnings": [
         "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T07:48:25.143701+00:00",
+      "attempt": 1,
+      "id": "3a13430d12cb5210",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 136.8,
+        "avg_sentence": 68.4,
+        "long_share": 0.5,
+        "max_paragraph": 158,
+        "paragraphs": 4,
+        "sentences": 8
+      },
+      "score": 100,
+      "source": "docomo-news-release",
+      "title": "2026年11月に発生した3件の「5G SA」サービスの障害に関する報告書を提出",
+      "warnings": [
+        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "読みやすさ: 文が長い（1文の平均 68.4字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 136.8字・最長 158字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T07:48:27.420027+00:00",
+      "attempt": 0,
+      "id": "3a13430d12cb5210",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 104.0,
+        "avg_sentence": 57.8,
+        "long_share": 0.222,
+        "max_paragraph": 153,
+        "paragraphs": 5,
+        "sentences": 9
+      },
+      "score": 100,
+      "source": "docomo-news-release",
+      "title": "2026年11月に発生した3件の「5G SA」サービスの障害に関する報告書を提出",
+      "warnings": [
+        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "読みやすさ: 文が長い（1文の平均 57.8字・60字超の文が 22% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
