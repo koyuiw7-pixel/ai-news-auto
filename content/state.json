@@ -1171,6 +1171,7 @@
     "1fafd5b9ff73e74f89cb33df828709601b5f1da1": 2,
     "1fb4b939d5867d6763b647d74433f18c8e4c5ef3": 2,
     "1fb607db1d77995092d56ce80c79ab3f8296a85f": 2,
+    "1fc559d4baefa5c528bd2b0646a6faf4b4d2eb78": 1,
     "1fd17346a528ab4ecfc9c8b6b7cf04452563a0fa": 2,
     "1fd508cd9881b9294ba58e00b628bcbdb3dde0ee": 2,
     "1ff5afc78e740e8ac0ad608a53963c7ff945b59c": 2,
@@ -8684,6 +8685,14 @@
       "title": "乃木坂４６が軽貨物事業の新たな安全規制を分かりやすく紹介！～国土交通省×乃木坂４６「黒ナンバールール改正中！」～",
       "tries": 1,
       "url": "http://www.mlit.go.jp/report/press/jidosha02_hh_000786.html"
+    },
+    "5d6efcc635f03694": {
+      "first": "2026-12-17T07:14:58.672233+00:00",
+      "next": "2026-12-17T10:14:58.672233+00:00",
+      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（対象かどうかの確かめ方（型番・ロット・期間・確認のページ）が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開)",
+      "tries": 1,
+      "url": "https://www.jpcert.or.jp/at/2026/at260040.html"
     },
     "7308d9e2a8d47037": {
       "first": "2026-12-17T06:43:12.002787+00:00",
@@ -16930,6 +16939,20 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://aws.amazon.com/blogs/machine-learning/migrate-your-microsoft-copilot-agents-to-aws-quick/"
+    },
+    "45309dc8ee8ae25b": {
+      "at": "2026-12-17T07:14:02.374761+00:00",
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "tepco-pg-mtalk-unauthorized-access",
+      "url": "https://www.tepco.co.jp/pg/company/press-information/press/2026/pdf/26x6101.pdf"
     },
     "453280ca50b3df43": {
       "at": "2026-12-15T05:41:11.973963+00:00",
@@ -25642,21 +25665,6 @@
       "skipped": true,
       "url": "https://www.jst.go.jp/pr/announce/20261211/index.html"
     },
-    "c4722029b7290623": {
-      "at": "2026-12-03T07:14:48.910194+00:00",
-      "axisPass": true,
-      "costUsd": 0.0043,
-      "intent": "query",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "recall",
-      "safetyLane": true,
-      "score": 95,
-      "section": "lifestyle",
-      "slug": "pigeon-first-dryer-recall",
-      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036233"
-    },
     "c484f44808e5d0da": {
       "at": "2026-12-10T06:24:08.750693+00:00",
       "costUsd": 0.0057,
@@ -30279,114 +30287,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-13T17:43:21.081025+00:00",
-      "attempt": 1,
-      "id": "43bbd8684f7d32bd",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [
-        "本文「全国約5,000か所の定点医療機関」→ 元記事に定点医療機関の総数は無く、この数値は創作。",
-        "サイソクの見方「気密性が高まり換気が減る冬場の環境変化が影響しているとみられます」→ 元資料に原因の記載がなく、根拠の無い推測を事実寄りに書いている。",
-        "サイソクの見方「学校や保育施設などを起点とした感染にも気を配る必要があります」→ 施設での感染を示す元データは無く、10歳未満の割合から飛躍した推測。",
-        "サイソクの見方「今後全国的な広がりに注意が必要です」→ 将来の見通しを元資料の根拠なしに述べている。",
-        "本文「10代前半・20代・30代・70代がそれぞれ0.08人」「50代が0.09人」→ 年代別表の列対応が判読しにくく、元資料で確実に確認できない。",
-        "本文「前週からは増加に転じています」→ 前週までは0.84→0.81と減少していたため、「転じ」は表現として不正確とは言い切れないが、やや誇張。"
-      ],
-      "readability": {
-        "avg_paragraph": 80.2,
-        "avg_sentence": 44.6,
-        "long_share": 0.278,
-        "max_paragraph": 124,
-        "paragraphs": 10,
-        "sentences": 18
-      },
-      "score": 62,
-      "source": "mhlw",
-      "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 44.6字・60字超の文が 28% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-13T17:44:14.513447+00:00",
-      "attempt": 1,
-      "id": "43bbd8684f7d32bd",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 58.9,
-        "avg_sentence": 42.1,
-        "long_share": 0.143,
-        "max_paragraph": 117,
-        "paragraphs": 10,
-        "sentences": 14
-      },
-      "score": 88,
-      "source": "mhlw",
-      "title": "新型コロナウイルス感染症に関する報道発表資料を更新しました"
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-13T21:52:00.718110+00:00",
-      "attempt": 1,
-      "id": "9e7d7d73fd76e9f7",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [
-        "本文「これはeventosの全利用企業の合計で、直島の36万2,004件はその一部です（bravesoft公式発表、12/14確認）」→ bravesoftの発表は約198万件を「現時点で確認できた件数」とするだけで、全利用企業の合計とは書いていない。直島の件数が198万件の一部だという関係も元記事に無く、創作にあたる",
-        "「サイソクの見方」の「直島の36万2,004件は、bravesoftが示す約198万件の一部です」→ 上の創作の関係を前提にした断定で、元記事で確認できない。",
-        "リード「2026年12月12日の発表時点で二次被害の報告はなく」→ 元記事は二次被害の報告が無いのを「2026年12月11日時点」（18:00時点）としており、日付の書き方が本文と食い違う。",
-        "「メールアドレス、氏名、電話番号、生年月日がセットで漏れているため、本人らしく見せた連絡が来ることも考えられます」→ 項目が漏れたのは事実だが、「セット」で全員から漏れたとの根拠は元記事に無く、推測の度合いが強い。",
-        "「eventosは、イベントやチケットの予約を受け付ける運営サービスです」→ 元記事はイベント運営サービスとし、チケット予約とは書いていない。軽い言い換えの域を超えている。"
-      ],
-      "readability": {
-        "avg_paragraph": 83.8,
-        "avg_sentence": 43.3,
-        "long_share": 0.161,
-        "max_paragraph": 155,
-        "paragraphs": 16,
-        "sentences": 31
-      },
-      "score": 62,
-      "source": "fast",
-      "title": "【重要】外部サービス「eventos」への不正アクセスに伴う個人情報漏えいについて | ニュース | ベネッセアートサイト直島",
-      "warnings": [
-        "見出しが48字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（SMS）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-13T21:52:26.783494+00:00",
-      "attempt": 1,
-      "id": "9e7d7d73fd76e9f7",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [
-        "見出し「直島の件数は全体の一部」→ 元記事では直島の36万2,004件がbravesoftの198万件に含まれるかは示されておらず、本文も「対応するかは分からない」としているため、見出しの断定は根拠がない",
-        "「同じeventosを使う他の企業のイベントにも登録している人は、別の通知が届く可能性があります」→ 元記事に無い推測で、別の通知が届くという見通しを事実のように書いている",
-        "「直島に登録した覚えがある人は、予約や決済を装うメールやSMSが来ても、公式サイトから確認するのが安全です」→ 一般的な助言の範囲内だが、公式サイトの確認先が元記事に示されていない点は補足が必要"
-      ],
-      "readability": {
-        "avg_paragraph": 80.7,
-        "avg_sentence": 43.0,
-        "long_share": 0.167,
-        "max_paragraph": 155,
-        "paragraphs": 16,
-        "sentences": 30
-      },
-      "score": 85,
-      "source": "fast",
-      "title": "【重要】外部サービス「eventos」への不正アクセスに伴う個人情報漏えいについて | ニュース | ベネッセアートサイト直島",
-      "warnings": [
-        "見出しが48字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（SMS）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-13T22:08:57.384075+00:00",
@@ -37560,6 +37460,106 @@
       "title": "令和9年度畜産物価格の決定について",
       "warnings": [
         "読みやすさ: 文が長い（1文の平均 46.0字・60字超の文が 18% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T07:14:01.001067+00:00",
+      "attempt": 1,
+      "id": "45309dc8ee8ae25b",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 72.8,
+        "avg_sentence": 37.9,
+        "long_share": 0.08,
+        "max_paragraph": 119,
+        "paragraphs": 13,
+        "sentences": 25
+      },
+      "score": 100,
+      "source": "tepco-pg",
+      "title": "外部チャットサービスへの不正アクセスによるお客さま情報の漏えいの可能性に関するお詫び",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（FAX）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-17T07:14:35.733271+00:00",
+      "attempt": 1,
+      "id": "5d6efcc635f03694",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [
+        "元記事の文をそのまま書き写している（3文。例「*   **Cisco Secure Firewall ASA Software**: 9.16、9」）。自分の言葉で要約する"
+      ],
+      "readability": {
+        "avg_paragraph": 111.9,
+        "avg_sentence": 52.2,
+        "long_share": 0.333,
+        "max_paragraph": 185,
+        "paragraphs": 7,
+        "sentences": 15
+      },
+      "score": null,
+      "source": "jpcert",
+      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026",
+      "warnings": [
+        "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
+        "初めて出たところで言い換えていない略語（VPN・CVE・JPCERT）",
+        "読みやすさ: 文が長い（1文の平均 52.2字・60字超の文が 33% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T07:14:51.521554+00:00",
+      "attempt": 1,
+      "id": "5d6efcc635f03694",
+      "kind": "broad",
+      "model": "strike:本文 1 文",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 105.6,
+        "avg_sentence": 52.8,
+        "long_share": 0.357,
+        "max_paragraph": 185,
+        "paragraphs": 7,
+        "sentences": 14
+      },
+      "score": 100,
+      "source": "jpcert",
+      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026",
+      "warnings": [
+        "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
+        "初めて出たところで言い換えていない略語（VPN・CVE・JPCERT）",
+        "読みやすさ: 文が長い（1文の平均 52.8字・60字超の文が 36% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T07:14:58.666958+00:00",
+      "attempt": 0,
+      "id": "5d6efcc635f03694",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 105.3,
+        "avg_sentence": 43.4,
+        "long_share": 0.294,
+        "max_paragraph": 180,
+        "paragraphs": 7,
+        "sentences": 17
+      },
+      "score": 100,
+      "source": "jpcert",
+      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026",
+      "warnings": [
+        "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
+        "初めて出たところで言い換えていない略語（VPN・CVE・JPCERT）",
+        "読みやすさ: 文が長い（1文の平均 43.4字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
