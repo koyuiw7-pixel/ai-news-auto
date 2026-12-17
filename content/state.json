@@ -13624,6 +13624,20 @@
       "skipped": true,
       "url": "https://www.nli-research.co.jp/topics_detail1/id=87447?site=nli"
     },
+    "16f6c59c6aad9644": {
+      "at": "2026-12-17T10:02:32.022283+00:00",
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "ginnosara-data-leak-scope-revised",
+      "url": "https://www.rideonexpresshd.co.jp/news/2026/10/3-33.html"
+    },
     "171d4446f5453eb9": {
       "at": "2026-12-08T21:59:13.146172+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
@@ -15989,17 +16003,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://elevenlabs.io/blog/connect-an-ai-phone-agent"
-    },
-    "395b37ab8839506f": {
-      "at": "2026-12-03T10:02:15.840447+00:00",
-      "costUsd": 0.0585,
-      "intent": "neutral",
-      "mix": "other",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 97,
-      "section": "business",
-      "slug": "india-economic-growth-interest-rate-outlook",
-      "url": "https://www.nli-research.co.jp/topics_detail1/id=87440?site=nli"
     },
     "39677ebb302038eb": {
       "at": "2026-12-11T16:21:56.856927+00:00",
@@ -30273,56 +30276,6 @@
   },
   "quality_log": [
     {
-      "accepted": false,
-      "at": "2026-12-14T05:28:21.031838+00:00",
-      "attempt": 1,
-      "id": "20cee0bc3c3c9b85",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「台、2の警告灯の誤点灯は4,266台」、「266台で、不具合は2が1,414件」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 81.7,
-        "avg_sentence": 37.3,
-        "long_share": 0.171,
-        "max_paragraph": 152,
-        "paragraphs": 16,
-        "sentences": 35
-      },
-      "score": null,
-      "source": "mlit-press",
-      "title": "リコールの届出について（日野 日野プロフィア）",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（SCR・DG・SH）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T05:28:30.436511+00:00",
-      "attempt": 1,
-      "id": "20cee0bc3c3c9b85",
-      "kind": "broad",
-      "model": "strike:よくある質問",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 78.9,
-        "avg_sentence": 36.1,
-        "long_share": 0.143,
-        "max_paragraph": 152,
-        "paragraphs": 16,
-        "sentences": 35
-      },
-      "score": 100,
-      "source": "mlit-press",
-      "title": "リコールの届出について（日野 日野プロフィア）",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（SCR・DG・SH）"
-      ]
-    },
-    {
       "accepted": true,
       "at": "2026-12-14T05:55:59.472472+00:00",
       "attempt": 1,
@@ -37526,6 +37479,56 @@
         "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
         "見出しが56字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（ATM）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T10:02:26.749419+00:00",
+      "attempt": 1,
+      "id": "16f6c59c6aad9644",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 83.5,
+        "avg_sentence": 47.2,
+        "long_share": 0.217,
+        "max_paragraph": 140,
+        "paragraphs": 13,
+        "sentences": 23
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "サイバー攻撃による個人情報漏えいの可能性に関するお詫びとお知らせ 『銀のさら・釜寅・すし上等』公式サイト・公式アプリ停止のお知らせとお詫び（第3報）｜ニュースリ",
+      "warnings": [
+        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "読みやすさ: 文が長い（1文の平均 47.2字・60字超の文が 22% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T10:02:30.411644+00:00",
+      "attempt": 0,
+      "id": "16f6c59c6aad9644",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 読みやすさが改善しなかった（47.2→47.2字）"
+      ],
+      "readability": {
+        "avg_paragraph": 83.5,
+        "avg_sentence": 47.2,
+        "long_share": 0.217,
+        "max_paragraph": 140,
+        "paragraphs": 13,
+        "sentences": 23
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "サイバー攻撃による個人情報漏えいの可能性に関するお詫びとお知らせ 『銀のさら・釜寅・すし上等』公式サイト・公式アプリ停止のお知らせとお詫び（第3報）｜ニュースリ",
+      "warnings": [
+        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "読みやすさ: 文が長い（1文の平均 47.2字・60字超の文が 22% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
