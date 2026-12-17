@@ -6041,7 +6041,7 @@
     "b096fd1091dc038bed1177176275e1953fb9923a": 2,
     "b0ad19c706a911993805ff049dfc2fe4da723221": 2,
     "b0b1413bc5fa1fad4dd5ab1dd33d479671f27697": 2,
-    "b0b65d497e3101920cef93259fc1456ca8343391": 1,
+    "b0b65d497e3101920cef93259fc1456ca8343391": 2,
     "b0b931b4cde5db7e1ed72debab6b869a4b02c905": 2,
     "b0bc256225d4ca5c17ee504ee4fe6a52eba9b237": 2,
     "b0be3ba65d49d61882f7bfc7a6714fea541d2cc0": 2,
@@ -8664,14 +8664,6 @@
       "tries": 1,
       "url": "http://www.mlit.go.jp/report/press/jidosha02_hh_000786.html"
     },
-    "5d6efcc635f03694": {
-      "first": "2026-12-17T07:14:58.672233+00:00",
-      "next": "2026-12-17T10:14:58.672233+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（対象かどうかの確かめ方（型番・ロット・期間・確認のページ）が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
-      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026-131524）に関する注意喚起 (公開)",
-      "tries": 1,
-      "url": "https://www.jpcert.or.jp/at/2026/at260040.html"
-    },
     "64edd52892490d42": {
       "first": "2026-12-17T08:23:28.218940+00:00",
       "next": "2026-12-17T11:23:28.218940+00:00",
@@ -8800,6 +8792,14 @@
       "tries": 1,
       "url": "https://www.env.go.jp/press/press_05940.html"
     },
+    "e921b2600722dab1": {
+      "first": "2026-12-17T10:35:27.698075+00:00",
+      "next": "2026-12-17T13:35:27.698075+00:00",
+      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（対象かどうかの確かめ方（型番・ロット・期間・確認のページ）が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "title": "PHPの脆弱性対応に伴う国税庁等ホームページの一時停止のお知らせ",
+      "tries": 1,
+      "url": "https://www.mof.go.jp/public_relations/ohter/20261217.html"
+    },
     "ee8fbbe034680419": {
       "first": "2026-12-14T15:23:34.523529+00:00",
       "next": "2026-12-14T18:23:34.523529+00:00",
@@ -8809,9 +8809,7 @@
       "url": "https://www.nli-research.co.jp/topics_detail1/id=87613?site=nli"
     }
   },
-  "major_tries": {
-    "3ee25c5c958c040d": 1
-  },
+  "major_tries": {},
   "pi_reopened": {
     "1f5dad7aebc48f4f": "2026-12-14T08:26:58.077581+00:00",
     "25d126f469e81252": "2026-12-14T15:40:52.716172+00:00",
@@ -18680,6 +18678,13 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://gemini.google/us/subscriptions/?hl=en#entry-2026-12-09-98b4d9"
+    },
+    "5d6efcc635f03694": {
+      "at": "2026-12-17T10:36:43.903278+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（対象かどうかの確かめ方（型番・ロット・期間・確認のページ）が無い） / c.窓口・手続きと公式の URL（窓口・手続き（どこで・どうやって）が無い）",
+      "skipped": true,
+      "url": "https://www.jpcert.or.jp/at/2026/at260040.html"
     },
     "5d7a6d9e10b2c41e": {
       "at": "2026-12-09T02:01:21.358205+00:00",
@@ -29886,17 +29891,6 @@
       "skipped": true,
       "url": "https://www.maff.go.jp/j/press/syouan/douei/261207.html"
     },
-    "fd8f32a4ff83951f": {
-      "at": "2026-12-03T10:34:17.059775+00:00",
-      "costUsd": 0.049,
-      "intent": "neutral",
-      "mix": "other",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 100,
-      "section": "business",
-      "slug": "mof-disaster-food-donations",
-      "url": "https://www.mof.go.jp/application-contact/procurement/20211005180654.html"
-    },
     "fdab0ec34597593f": {
       "at": "2026-12-03T16:30:50.263910+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -30283,128 +30277,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-14T06:14:10.336523+00:00",
-      "attempt": 1,
-      "id": "6f39573d63aa0f7b",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 91.1,
-        "avg_sentence": 45.5,
-        "long_share": 0.231,
-        "max_paragraph": 161,
-        "paragraphs": 13,
-        "sentences": 26
-      },
-      "score": 100,
-      "source": "fsa",
-      "title": "「インターネット取引サービスへの不正アクセス・不正取引にご注意ください」のページを更新しました。",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（SMS・IP）",
-        "読みやすさ: 文が長い（1文の平均 45.5字・60字超の文が 23% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T06:14:14.965716+00:00",
-      "attempt": 0,
-      "id": "6f39573d63aa0f7b",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 69.1,
-        "avg_sentence": 33.5,
-        "long_share": 0.0,
-        "max_paragraph": 124,
-        "paragraphs": 16,
-        "sentences": 33
-      },
-      "score": 100,
-      "source": "fsa",
-      "title": "「インターネット取引サービスへの不正アクセス・不正取引にご注意ください」のページを更新しました。",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（SMS・IP）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T06:14:41.229399+00:00",
-      "attempt": 1,
-      "id": "f5c2a155d164873f",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 74.0,
-        "avg_sentence": 33.6,
-        "long_share": 0.091,
-        "max_paragraph": 158,
-        "paragraphs": 10,
-        "sentences": 22
-      },
-      "score": 100,
-      "source": "caa-recall",
-      "title": "HERITAGE JAPAN「ターノック キャラメルウエハース 30gx4個」のリコール（交換／返金）",
-      "warnings": [
-        "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
-        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（JAPAN・QUO・POP）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-14T06:16:36.890329+00:00",
-      "attempt": 1,
-      "id": "6721e0870fa74ef3",
-      "kind": "broad",
-      "model": "gemini-3.7-flash",
-      "problems": [
-        "確かなことと、まだ分かっていないこと（調査中・現時点では公表されていない など）を分けて書く",
-        "題名で料金・価格を約束しているのに、本文に金額（円・ドル・無料など）が無い。元記事の金額を書くか、題名から料金の話を外す"
-      ],
-      "readability": {
-        "avg_paragraph": 99.7,
-        "avg_sentence": 46.0,
-        "long_share": 0.154,
-        "max_paragraph": 170,
-        "paragraphs": 6,
-        "sentences": 13
-      },
-      "score": null,
-      "source": "kyuden",
-      "title": "令和八年五月二十三日から九月三十日までの間の豪雨及び暴風雨により被災されたお客さまに対する電気料金等の特別措置を実施します－電気料金の支払期日の延長、不使用月ま",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 46.0字・60字超の文が 15% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T06:21:25.515649+00:00",
-      "attempt": 1,
-      "id": "90245f4544de92ee",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 92.4,
-        "avg_sentence": 43.5,
-        "long_share": 0.118,
-        "max_paragraph": 223,
-        "paragraphs": 8,
-        "sentences": 17
-      },
-      "score": 100,
-      "source": "fast",
-      "title": "L.L.Beanの情報流出に関するお知らせ",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 段落が長い（平均 92.4字・最長 223字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-14T06:21:28.053285+00:00",
@@ -37531,6 +37403,135 @@
       "title": "当社ウェブサイトの一部アプリケーションへの不正アクセスによるお客さま情報の漏えいについて（漢字氏名、住所、店番、口座番号：121名）｜ソニー銀行からのお知らせ｜",
       "warnings": [
         "初めて出たところで言い換えていない略語（IPA）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T10:35:25.726266+00:00",
+      "attempt": 1,
+      "id": "e921b2600722dab1",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 124.4,
+        "avg_sentence": 56.5,
+        "long_share": 0.273,
+        "max_paragraph": 176,
+        "paragraphs": 5,
+        "sentences": 11
+      },
+      "score": 100,
+      "source": "mof",
+      "title": "PHPの脆弱性対応に伴う国税庁等ホームページの一時停止のお知らせ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（PHP・WEB）",
+        "読みやすさ: 文が長い（1文の平均 56.5字・60字超の文が 27% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 124.4字・最長 176字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T10:35:27.691219+00:00",
+      "attempt": 0,
+      "id": "e921b2600722dab1",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 読みやすさが改善しなかった（56.5→56.5字）"
+      ],
+      "readability": {
+        "avg_paragraph": 124.4,
+        "avg_sentence": 56.5,
+        "long_share": 0.273,
+        "max_paragraph": 176,
+        "paragraphs": 5,
+        "sentences": 11
+      },
+      "score": 100,
+      "source": "mof",
+      "title": "PHPの脆弱性対応に伴う国税庁等ホームページの一時停止のお知らせ",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（PHP・WEB）",
+        "読みやすさ: 文が長い（1文の平均 56.5字・60字超の文が 27% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 124.4字・最長 176字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-17T10:36:25.934183+00:00",
+      "attempt": 1,
+      "id": "5d6efcc635f03694",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [
+        "元記事の文をそのまま書き写している（2文。例「本脆弱性は、2026年9月16日に公開されたセキュリティ強化リリースで修正されています。」）。自分の言葉で要約する"
+      ],
+      "readability": {
+        "avg_paragraph": 124.2,
+        "avg_sentence": 74.5,
+        "long_share": 0.533,
+        "max_paragraph": 208,
+        "paragraphs": 9,
+        "sentences": 15
+      },
+      "score": null,
+      "source": "jpcert",
+      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（ASA・FTD・CVE）",
+        "読みやすさ: 文が長い（1文の平均 74.5字・60字超の文が 53% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T10:36:38.284044+00:00",
+      "attempt": 1,
+      "id": "5d6efcc635f03694",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 122.6,
+        "avg_sentence": 73.5,
+        "long_share": 0.533,
+        "max_paragraph": 208,
+        "paragraphs": 9,
+        "sentences": 15
+      },
+      "score": 100,
+      "source": "jpcert",
+      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（ASA・FTD・CVE）",
+        "読みやすさ: 文が長い（1文の平均 73.5字・60字超の文が 53% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T10:36:43.892775+00:00",
+      "attempt": 0,
+      "id": "5d6efcc635f03694",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 125.3,
+        "avg_sentence": 56.4,
+        "long_share": 0.3,
+        "max_paragraph": 225,
+        "paragraphs": 9,
+        "sentences": 20
+      },
+      "score": 100,
+      "source": "jpcert",
+      "title": "注意喚起: Cisco Secure Firewall ASAおよびSecure FTDにおけるヒープベースのバッファーオーバーフローの脆弱性（CVE-2026",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（ASA・FTD・CVE）",
+        "読みやすさ: 文が長い（1文の平均 56.4字・60字超の文が 30% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
