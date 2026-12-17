@@ -8819,6 +8819,7 @@
     "25d126f469e81252": "2026-12-14T15:40:52.716172+00:00",
     "42f382cdb89fc01b": "2026-12-15T06:30:52.798145+00:00",
     "49c4672da10b9730": "2026-12-14T15:40:52.716172+00:00",
+    "a0b7980fd914d314": "2026-12-17T08:35:10.074723+00:00",
     "d3b0ca5a199faeb0": "2026-12-14T15:40:52.716172+00:00",
     "f1e254a1a1d543d3": "2026-12-15T08:37:02.422120+00:00",
     "f5c5202f493e8782": "2026-12-14T06:41:02.741826+00:00"
@@ -14040,12 +14041,6 @@
       "skipped": true,
       "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/american-farm-bureau-federation-partnership/"
     },
-    "1dbc2172fa4ab57d": {
-      "at": "2026-12-03T08:35:36.575390+00:00",
-      "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
-      "skipped": true,
-      "url": "https://www.anthropic.com/research/wellbeing-ai-use"
-    },
     "1de1129371549ceb": {
       "at": "2026-12-10T05:33:03.438055+00:00",
       "axisPass": true,
@@ -14787,12 +14782,6 @@
       "reason": "prefilter: 価値の薄いお知らせ（アワード）",
       "skipped": true,
       "url": "https://www.mhlw.go.jp/career-award/"
-    },
-    "2728588e21c10239": {
-      "at": "2026-12-03T08:31:50.749002+00:00",
-      "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
-      "skipped": true,
-      "url": "https://blogs.nvidia.co.jp/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/"
     },
     "2731c76b0ae52218": {
       "at": "2026-12-04T04:34:56.241831+00:00",
@@ -21562,6 +21551,18 @@
       "skipped": true,
       "url": "https://www.jfa.jp/news/00037120/"
     },
+    "88b0b1c3b1e0e628": {
+      "at": "2026-12-17T08:42:33.303551+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "query",
+      "mix": "money",
+      "model": "gemini-flash-latest",
+      "score": 100,
+      "section": "public",
+      "slug": "tokyo-space-product-grant-selected",
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121712"
+    },
     "88d217b5b7eba189": {
       "at": "2026-12-07T06:52:40.709567+00:00",
       "costUsd": 0.0338,
@@ -23289,12 +23290,6 @@
       "slug": "nitori-lightweight-cordless-vacuum-2026",
       "url": "https://www.nitorihd.co.jp/news/items/3f0accc24fce5136d1634c74d4daece3.pdf"
     },
-    "a0b7980fd914d314": {
-      "at": "2026-12-17T08:23:28.732488+00:00",
-      "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
-      "skipped": true,
-      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121730"
-    },
     "a0beaac744c1327e": {
       "at": "2026-12-11T19:59:48.940545+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -23577,6 +23572,21 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/"
+    },
+    "a469baa97ac8edaa": {
+      "at": "2026-12-17T08:36:21.677199+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "kurashi-ryoko-sweetcorn-recall-metal",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036312"
     },
     "a4b364bba295b73c": {
       "at": "2026-12-07T04:18:42.931143+00:00",
@@ -30272,102 +30282,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-14T01:24:23.072585+00:00",
-      "attempt": 1,
-      "id": "165eaa9ce0b2c10e",
-      "kind": "broad",
-      "model": "gemini-flash-latest",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「績は598件、雇用効果は10万人」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 101.8,
-        "avg_sentence": 55.2,
-        "long_share": 0.292,
-        "max_paragraph": 202,
-        "paragraphs": 13,
-        "sentences": 24
-      },
-      "score": null,
-      "source": "pref-aichi",
-      "title": "【知事会見】「産業競争力強化減税基金」に基づく立地補助金の2026年度第2回補助対象案件の決定について",
-      "warnings": [
-        "同じ数字が多い（「20件」が6回）",
-        "読みやすさ: 文が長い（1文の平均 55.2字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T01:54:42.015221+00:00",
-      "attempt": 1,
-      "id": "b905f4446b81bf52",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 75.4,
-        "avg_sentence": 40.8,
-        "long_share": 0.167,
-        "max_paragraph": 133,
-        "paragraphs": 13,
-        "sentences": 24
-      },
-      "score": 100,
-      "source": "caa-recall",
-      "title": "イワタニ理化「アララ薬用泡ハンドソープ 4Lボトル、ほか6商品」のリコール（回収）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（FAX）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T02:10:01.605857+00:00",
-      "attempt": 1,
-      "id": "6ced6d7fd5bd5502",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 72.7,
-        "avg_sentence": 39.6,
-        "long_share": 0.136,
-        "max_paragraph": 120,
-        "paragraphs": 12,
-        "sentences": 22
-      },
-      "score": 100,
-      "source": "caa-recall",
-      "title": "ドゥ・ベスト「口紅、頬紅：KM チェーン付きリップ&チーク 01c、ほか2商品」のリコール（回収）",
-      "warnings": [
-        "見出しが49字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（KM・CG・FAX）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T04:24:41.814104+00:00",
-      "attempt": 1,
-      "id": "b76321b7d0d855b5",
-      "kind": "broad",
-      "model": "gemini-flash-latest",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 88.5,
-        "avg_sentence": 44.2,
-        "long_share": 0.125,
-        "max_paragraph": 160,
-        "paragraphs": 8,
-        "sentences": 16
-      },
-      "score": 100,
-      "source": "about-amazon-jp",
-      "title": "Amazon、一部のプライム特典を家族と共有できる「Amazonファミリー」を日本でも提供開始",
-      "warnings": [
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-14T04:26:05.419163+00:00",
@@ -37538,6 +37452,98 @@
       "warnings": [
         "読みやすさ: 文が長い（1文の平均 47.4字・60字超の文が 18% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T08:36:14.510906+00:00",
+      "attempt": 1,
+      "id": "a469baa97ac8edaa",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 95.4,
+        "avg_sentence": 36.3,
+        "long_share": 0.048,
+        "max_paragraph": 147,
+        "paragraphs": 8,
+        "sentences": 21
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "ヤマサン食品工業「くらし良好 カットスイートコーン 4個」のリコール（返金／回収）",
+      "warnings": [
+        "見出しが49字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（JAN・POP）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-17T08:42:02.627954+00:00",
+      "attempt": 1,
+      "id": "88b0b1c3b1e0e628",
+      "kind": "broad",
+      "model": "gemini-flash-latest",
+      "problems": [
+        "元記事の文をそのまま書き写している（3文。例「- 株式会社アークエッジ・スペース: C1帯・L6帯対応低軌道測位衛星搭載用測位信号送信機の開発」）。自分の言葉で要約する"
+      ],
+      "readability": {
+        "avg_paragraph": 77.5,
+        "avg_sentence": 61.2,
+        "long_share": 0.474,
+        "max_paragraph": 176,
+        "paragraphs": 15,
+        "sentences": 19
+      },
+      "score": null,
+      "source": "tokyo-metro",
+      "title": "宇宙産業に特化した助成制度「宇宙製品等開発経費助成」の支援対象事業7件が決定",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 61.2字・60字超の文が 47% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T08:42:16.561303+00:00",
+      "attempt": 1,
+      "id": "88b0b1c3b1e0e628",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 77.5,
+        "avg_sentence": 61.2,
+        "long_share": 0.474,
+        "max_paragraph": 176,
+        "paragraphs": 15,
+        "sentences": 19
+      },
+      "score": 100,
+      "source": "tokyo-metro",
+      "title": "宇宙産業に特化した助成制度「宇宙製品等開発経費助成」の支援対象事業7件が決定",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 61.2字・60字超の文が 47% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T08:42:31.971699+00:00",
+      "attempt": 0,
+      "id": "88b0b1c3b1e0e628",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 79.9,
+        "avg_sentence": 38.7,
+        "long_share": 0.065,
+        "max_paragraph": 189,
+        "paragraphs": 15,
+        "sentences": 31
+      },
+      "score": 100,
+      "source": "tokyo-metro",
+      "title": "宇宙産業に特化した助成制度「宇宙製品等開発経費助成」の支援対象事業7件が決定"
     }
   ],
   "short_text_retry": {},
