@@ -6588,7 +6588,7 @@
     "c2c2d4eef7a9dc7ac69fcef8498003101c6c2319": 2,
     "c2c2f69411180e119f0a8875c2cea59d9ef87f4a": 2,
     "c2d48b3f4fd645bbd061d0f104697573a0bfb3eb": 2,
-    "c2d5d60247e6f19c739940feb0dc77e3ab45615e": 1,
+    "c2d5d60247e6f19c739940feb0dc77e3ab45615e": 2,
     "c2d92f7b0e0ab7dfc58b243346372b187e487daa": 2,
     "c2dca86eb17c214dd9d1e620dd930c86c73e241b": 2,
     "c2ec880649677a54a81d7c89709cfbd0ff11a4f3": 2,
@@ -8516,7 +8516,7 @@
     "fc64f3f1cc28e12441412e9692340fd4ef067b3d": 2,
     "fc72aab757c72ba34c8b88ec3c4af8553e1e027d": 2,
     "fc77f3450152529a0eaaceb4b54a816581e5965b": 2,
-    "fc7b2d86f93dc7cf6cb2c88a181c5e3af3273816": 1,
+    "fc7b2d86f93dc7cf6cb2c88a181c5e3af3273816": 2,
     "fc7c1e0ddf6bff85ca8867af0df430310cfe489b": 2,
     "fc87cc65c2fec90af47bfe8bf00495a5d4b48996": 2,
     "fc930f1a05aae66c753441691f0e1bfaecb4648b": 2,
@@ -8686,14 +8686,6 @@
       "title": "令和9年度畜産物価格の決定について",
       "tries": 1,
       "url": "https://www.maff.go.jp/j/press/chikusan/suisin/261217.html"
-    },
-    "75ceab696d978596": {
-      "first": "2026-12-17T06:42:15.480708+00:00",
-      "next": "2026-12-17T09:42:15.480708+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
-      "title": "直近1年間で100万円以上の預貯金を預け替えしたのは17.8％ 金利を理由に預け替えた人の44.5％は「0.5％未満」の金利差で行動 預け替え検討時、18～49歳は「手数料の安さ」、50歳以上は「預金金利の高さ」を重視する傾向に",
-      "tries": 1,
-      "url": "https://www.nttdata-strategy.com/knowledge/ncom-survey/261217/"
     },
     "78e7911d2eac18c7": {
       "first": "2026-12-14T15:18:25.183233+00:00",
@@ -20398,6 +20390,18 @@
       "slug": "montoile-fuwafuwa-baum-recall",
       "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036293"
     },
+    "75ceab696d978596": {
+      "at": "2026-12-17T09:56:17.661607+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "query",
+      "mix": "money",
+      "model": "gemini-3.5-flash-lite",
+      "score": 100,
+      "section": "business",
+      "slug": "nttdata-savings-transfer-survey",
+      "url": "https://www.nttdata-strategy.com/knowledge/ncom-survey/261217/"
+    },
     "75d52237b1187df6": {
       "at": "2026-12-07T06:52:40.762469+00:00",
       "reason": "prefilter: お知らせ・統計の転載（statistics）",
@@ -26543,14 +26547,6 @@
       "skipped": true,
       "url": "https://huggingface.co/blog/allenai/google-cloud-neurips"
     },
-    "cf1b74ae80df8fb6": {
-      "at": "2026-12-03T09:50:28.515018+00:00",
-      "costUsd": 0.0088,
-      "model": "gemini-3.5-flash-lite",
-      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続き（どこで・どうやって）が無い）",
-      "skipped": true,
-      "url": "https://www.kantei.go.jp/jp/105/actions/202612/03teigen2.html"
-    },
     "cf49ea9947451447": {
       "at": "2026-12-04T19:04:32.077966+00:00",
       "costUsd": 0.0085,
@@ -30276,56 +30272,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-14T05:13:23.367544+00:00",
-      "attempt": 1,
-      "id": "20cee0bc3c3c9b85",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「41台、警告灯の誤点灯は4,266台」、「具合件数は1が0件、2が1,414件」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 75.2,
-        "avg_sentence": 31.2,
-        "long_share": 0.0,
-        "max_paragraph": 155,
-        "paragraphs": 17,
-        "sentences": 41
-      },
-      "score": null,
-      "source": "mlit-press",
-      "title": "リコールの届出について（日野 日野プロフィア）",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（SCR）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T05:14:14.135428+00:00",
-      "attempt": 1,
-      "id": "dffb502889e5dafb",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 86.7,
-        "avg_sentence": 36.7,
-        "long_share": 0.154,
-        "max_paragraph": 149,
-        "paragraphs": 11,
-        "sentences": 26
-      },
-      "score": 100,
-      "source": "caa-recall",
-      "title": "トライアルカンパニー「なめらかティラミス、ほか4商品」（九州、山口県で販売）のリコール（返金／回収）",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（JAN・POP）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-14T05:28:21.031838+00:00",
@@ -37530,6 +37476,56 @@
       "title": "受託事業者が利用する研修プラットフォームへの不正アクセスによる個人情報の漏えいの可能性について",
       "warnings": [
         "初めて出たところで言い換えていない略語（SMS）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T09:56:00.656513+00:00",
+      "attempt": 1,
+      "id": "75ceab696d978596",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 132.8,
+        "avg_sentence": 69.0,
+        "long_share": 0.56,
+        "max_paragraph": 216,
+        "paragraphs": 13,
+        "sentences": 25
+      },
+      "score": 100,
+      "source": "ntt-news",
+      "title": "直近1年間で100万円以上の預貯金を預け替えしたのは17.8％ 金利を理由に預け替えた人の44.5％は「0.5％未満」の金利差で行動 預け替え検討時、18～49",
+      "warnings": [
+        "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
+        "見出しが56字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（ATM）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T09:56:08.991702+00:00",
+      "attempt": 0,
+      "id": "75ceab696d978596",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 111.7,
+        "avg_sentence": 46.5,
+        "long_share": 0.167,
+        "max_paragraph": 216,
+        "paragraphs": 15,
+        "sentences": 36
+      },
+      "score": 100,
+      "source": "ntt-news",
+      "title": "直近1年間で100万円以上の預貯金を預け替えしたのは17.8％ 金利を理由に預け替えた人の44.5％は「0.5％未満」の金利差で行動 預け替え検討時、18～49",
+      "warnings": [
+        "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
+        "見出しが56字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（ATM）"
       ]
     }
   ],
