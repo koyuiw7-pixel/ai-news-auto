@@ -25502,6 +25502,21 @@
       "skipped": true,
       "url": "https://www.nii.ac.jp/news/2026/1201-2.html"
     },
+    "c11490cfccdaf960": {
+      "at": "2026-12-17T02:27:49.214092+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "obu-kyushu-kikurage-recall",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036306"
+    },
     "c12cfb8e31fad3a1": {
       "at": "2026-12-11T09:04:58.594455+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -30383,31 +30398,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-12T00:21:45.084908+00:00",
-      "attempt": 1,
-      "id": "68e60a0ef2df36ec",
-      "kind": "broad",
-      "model": "strike:判定カード",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 169.5,
-        "avg_sentence": 61.6,
-        "long_share": 0.273,
-        "max_paragraph": 260,
-        "paragraphs": 4,
-        "sentences": 11
-      },
-      "score": 93,
-      "source": "radar-official",
-      "title": "docomo presents THE MUSIC STADIUM 2027",
-      "warnings": [
-        "見出しが68字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（MAX・FC・PARTY）",
-        "title の長さ（68字 / 目安 18〜64字）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-12T00:22:01.106818+00:00",
@@ -37732,6 +37722,26 @@
         "見出しが51字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（LG）"
       ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T02:27:39.321691+00:00",
+      "attempt": 1,
+      "id": "c11490cfccdaf960",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 71.5,
+        "avg_sentence": 34.2,
+        "long_share": 0.043,
+        "max_paragraph": 122,
+        "paragraphs": 11,
+        "sentences": 23
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "尾武「九州産きくらげ 15g」のリコール（交換／回収）"
     }
   ],
   "short_text_retry": {},
