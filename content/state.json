@@ -8710,6 +8710,14 @@
       "tries": 1,
       "url": "https://www.city.yokohama.lg.jp/city-info/koho-kocho/press/shobo/2026/1217.html"
     },
+    "95fd112f2907fa63": {
+      "first": "2026-12-17T02:04:49.406735+00:00",
+      "next": "2026-12-17T05:04:49.406735+00:00",
+      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続き（どこで・どうやって）が無い）",
+      "title": "ターミナルレート「1.5％」と考える企業が約3割 金利上昇と原材料高のジレンマに悩む業種も",
+      "tries": 1,
+      "url": "https://www.tsr-net.co.jp/data/detail/1203657_1527.html"
+    },
     "9bc14b148e8032a7": {
       "first": "2026-12-14T15:21:55.509498+00:00",
       "next": "2026-12-14T18:21:55.509498+00:00",
@@ -15004,13 +15012,6 @@
       "skipped": true,
       "url": "https://www.mhlw.go.jp/stf/newpage_77997.html"
     },
-    "2ab51adfc8ce6b71": {
-      "at": "2026-12-03T01:54:04.671054+00:00",
-      "model": "gemini-3.5-flash-lite",
-      "reason": "複数の個別ニュースの見出しを羅列しただけのまとめページであり、単一の具体的なニュースや新しい制度・製品の発表ではないため",
-      "skipped": true,
-      "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/d055c3998f13e70ea26810e935dbb4bb44aa7edaeb42eea0ff5abbc2b9aa75f7"
-    },
     "2ac26339420d003d": {
       "at": "2026-12-08T05:24:27.180505+00:00",
       "model": "openai-api:gpt-6.1-terra",
@@ -15127,12 +15128,6 @@
       "section": "lifestyle",
       "slug": "nakamuraya-russian-cake-recall-walnut",
       "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036289"
-    },
-    "2c11ea4a49d0f90a": {
-      "at": "2026-12-03T01:54:05.030112+00:00",
-      "reason": "dedupe: 見出しが類似（0.68）: 英国関連ニュース｜dメニューニュース（NTTドコモ）",
-      "skipped": true,
-      "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/e595cd2fa2c4d14ccdeca04d01f5dc1e1626205ff0452b1b5160e0801f0d8166"
     },
     "2c1d9708a0ac444c": {
       "at": "2026-12-04T15:46:11.486621+00:00",
@@ -23783,6 +23778,18 @@
       "skipped": true,
       "url": "http://www.mlit.go.jp/report/press/jidosha10_hh_000365.html"
     },
+    "a85ebbdee4edc37e": {
+      "at": "2026-12-17T02:05:18.040055+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "query",
+      "mix": "money",
+      "model": "gemini-3.5-flash-lite",
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "chuden-miraiz-fee-refund-2026",
+      "url": "https://miraiz.chuden.co.jp/info/press/1218846_1938.html"
+    },
     "a86c3e51ed8d397a": {
       "at": "2026-12-03T16:25:09.215816+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -30374,110 +30381,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T23:34:05.270306+00:00",
-      "attempt": 1,
-      "id": "2851af510dc9fd1c",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 144.9,
-        "avg_sentence": 77.3,
-        "long_share": 0.6,
-        "max_paragraph": 232,
-        "paragraphs": 8,
-        "sentences": 15
-      },
-      "score": 88,
-      "source": "radar-official",
-      "title": "Catastrophic-Risk",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T23:34:32.028986+00:00",
-      "attempt": 0,
-      "id": "2851af510dc9fd1c",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 107.2,
-        "avg_sentence": 46.6,
-        "long_share": 0.174,
-        "max_paragraph": 175,
-        "paragraphs": 10,
-        "sentences": 23
-      },
-      "score": 86,
-      "source": "radar-official",
-      "title": "Catastrophic-Risk",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-11T23:49:20.152631+00:00",
-      "attempt": 1,
-      "id": "4bf7283b08c881b0",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "タイトル「防衛力の計画規模は5年で90兆円に」→ 元記事では防衛力整備計画の対象経費は5年66.3兆円程度で、90兆円は経済安保などを含む安全保障関連経費全体。タイトルが数字の対象を取り違えている",
-        "リード・本文は66.3兆円と90兆円の範囲の違いを区別しているため、タイトルと本文の内容が食い違う",
-        "「よくある質問」のGDP比の答えは元記事の「現在のGDPの見込み比で約3%」と一致し問題なし"
-      ],
-      "readability": {
-        "avg_paragraph": 123.5,
-        "avg_sentence": 61.8,
-        "long_share": 0.55,
-        "max_paragraph": 225,
-        "paragraphs": 10,
-        "sentences": 20
-      },
-      "score": 72,
-      "source": "kantei",
-      "title": "高市総理は｢安保関連三文書策定｣に向けた今後の対応についての会見を行いました",
-      "warnings": [
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 61.8字・60字超の文が 55% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 123.5字・最長 225字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T23:49:44.483040+00:00",
-      "attempt": 1,
-      "id": "4bf7283b08c881b0",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 123.5,
-        "avg_sentence": 61.8,
-        "long_share": 0.55,
-        "max_paragraph": 225,
-        "paragraphs": 10,
-        "sentences": 20
-      },
-      "score": 93,
-      "source": "kantei",
-      "title": "高市総理は｢安保関連三文書策定｣に向けた今後の対応についての会見を行いました",
-      "warnings": [
-        "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
-        "見出しが55字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T23:50:18.742758+00:00",
@@ -37734,6 +37637,103 @@
       "title": "基幹インフラ制度における手続きについて更新しました。",
       "warnings": [
         "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T02:04:45.961960+00:00",
+      "attempt": 1,
+      "id": "95fd112f2907fa63",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 93.9,
+        "avg_sentence": 60.8,
+        "long_share": 0.588,
+        "max_paragraph": 154,
+        "paragraphs": 11,
+        "sentences": 17
+      },
+      "score": 100,
+      "source": "tsr",
+      "title": "ターミナルレート「1.5％」と考える企業が約3割 金利上昇と原材料高のジレンマに悩む業種も",
+      "warnings": [
+        "同じ数字のくり返し（「1.50％」が8回）。本文では2〜3回までにする",
+        "読みやすさ: 文が長い（1文の平均 60.8字・60字超の文が 59% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T02:04:49.399666+00:00",
+      "attempt": 0,
+      "id": "95fd112f2907fa63",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 96.5,
+        "avg_sentence": 36.6,
+        "long_share": 0.0,
+        "max_paragraph": 163,
+        "paragraphs": 11,
+        "sentences": 29
+      },
+      "score": 100,
+      "source": "tsr",
+      "title": "ターミナルレート「1.5％」と考える企業が約3割 金利上昇と原材料高のジレンマに悩む業種も",
+      "warnings": [
+        "同じ数字のくり返し（「1.50％」が8回）。本文では2〜3回までにする"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T02:05:12.187168+00:00",
+      "attempt": 1,
+      "id": "a85ebbdee4edc37e",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 88.2,
+        "avg_sentence": 56.7,
+        "long_share": 0.357,
+        "max_paragraph": 193,
+        "paragraphs": 9,
+        "sentences": 14
+      },
+      "score": 100,
+      "source": "miraiz-chuden",
+      "title": "特定小売供給約款の原価算定誤りに伴う契約廃止済みのお客さまへの電気料金の返還方法などについて",
+      "warnings": [
+        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T02:05:15.281401+00:00",
+      "attempt": 0,
+      "id": "a85ebbdee4edc37e",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 89.3,
+        "avg_sentence": 38.3,
+        "long_share": 0.048,
+        "max_paragraph": 186,
+        "paragraphs": 9,
+        "sentences": 21
+      },
+      "score": 100,
+      "source": "miraiz-chuden",
+      "title": "特定小売供給約款の原価算定誤りに伴う契約廃止済みのお客さまへの電気料金の返還方法などについて",
+      "warnings": [
+        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
       ]
     }
   ],
