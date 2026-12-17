@@ -8809,7 +8809,9 @@
       "url": "https://www.nli-research.co.jp/topics_detail1/id=87613?site=nli"
     }
   },
-  "major_tries": {},
+  "major_tries": {
+    "3ee25c5c958c040d": 1
+  },
   "pi_reopened": {
     "1f5dad7aebc48f4f": "2026-12-14T08:26:58.077581+00:00",
     "25d126f469e81252": "2026-12-14T15:40:52.716172+00:00",
@@ -18542,14 +18544,6 @@
       "trendLane": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/53c8ccea118b6e7f5cc1d3f62f445ac2c467631d36cb5e3ede3447f88468ede2"
     },
-    "5c87bdddece10696": {
-      "at": "2026-12-03T10:17:08.442644+00:00",
-      "costUsd": 0.0004,
-      "model": "gemini-3.5-flash-lite",
-      "reason": "公開前の門: お知らせ・告知・統計の転載（認可・受章者・議事要旨・決算発表日の予告・啓発月間・出荷量など）は公開しません",
-      "skipped": true,
-      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120321"
-    },
     "5c993425e192d185": {
       "at": "2026-12-07T09:22:17.099988+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -26181,6 +26175,20 @@
       "skipped": true,
       "url": "https://aws.amazon.com/jp/blogs/news/phoenix-aws-quick-user-group-gets-hands-on-with-agentic-ai/"
     },
+    "cb1526510706546c": {
+      "at": "2026-12-17T10:22:50.958296+00:00",
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "sony-bank-unauthorized-access-121",
+      "url": "https://sonybank.jp/info/2026/1217-02.html"
+    },
     "cb277d8816f7a984": {
       "at": "2026-12-05T00:43:58.880054+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -30275,32 +30283,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-14T06:14:01.155878+00:00",
-      "attempt": 1,
-      "id": "6f39573d63aa0f7b",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [
-        "元記事・確認済みの事実の束・計算済みの数字のどれにも無い数字がある（「、2025年1月から累計1万件」）。元記事か束の数字に直すか、その文を削る。簡単な計算（かけ算・足し算など）をするなら、確かめた数字だけを使って式を書き「（サイソク編集部の計算）」と添える"
-      ],
-      "readability": {
-        "avg_paragraph": 91.1,
-        "avg_sentence": 45.5,
-        "long_share": 0.231,
-        "max_paragraph": 161,
-        "paragraphs": 13,
-        "sentences": 26
-      },
-      "score": null,
-      "source": "fsa",
-      "title": "「インターネット取引サービスへの不正アクセス・不正取引にご注意ください」のページを更新しました。",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（SMS・IP）",
-        "読みやすさ: 文が長い（1文の平均 45.5字・60字超の文が 23% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-14T06:14:10.336523+00:00",
@@ -37527,6 +37509,29 @@
       "score": 100,
       "source": "maff",
       "title": "令和9年度畜産物価格の決定について"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T10:22:41.298222+00:00",
+      "attempt": 1,
+      "id": "cb1526510706546c",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 74.9,
+        "avg_sentence": 36.0,
+        "long_share": 0.08,
+        "max_paragraph": 162,
+        "paragraphs": 12,
+        "sentences": 25
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "当社ウェブサイトの一部アプリケーションへの不正アクセスによるお客さま情報の漏えいについて（漢字氏名、住所、店番、口座番号：121名）｜ソニー銀行からのお知らせ｜",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（IPA）"
+      ]
     }
   ],
   "short_text_retry": {},
