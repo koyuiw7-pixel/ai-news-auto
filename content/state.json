@@ -3013,6 +3013,7 @@
     "5793702d7b7912dc9dc4bc6ecc71ec33af19e07f": 2,
     "579f792e6159ba10d00f565ce31b9ccd683000ca": 2,
     "57a352c1e44b68f8211cc8b5068f63dd9f9acca3": 2,
+    "57aa83eeff1859abb417725c57ea98a62bc1394b": 1,
     "57ab4c9b551c1fd6b06f84f56db2c3e20560be2d": 2,
     "57b444e6fb01be9b2172ec9ea79de67c5e410c13": 2,
     "57bcfeafff76122194f836e82b07be626a502c47": 2,
@@ -7060,7 +7061,7 @@
     "d1b06905a0a4c4d494f4c0911028f4ceb8061a55": 2,
     "d1b346fdaba57fcb0f123698f5d79fa96d0c2080": 2,
     "d1b67805bce2e757c62825cef225b365ae1785d3": 2,
-    "d1b7d9c119a2a8ad96a4ce50d40af376580cea36": 1,
+    "d1b7d9c119a2a8ad96a4ce50d40af376580cea36": 2,
     "d1b8dcc233dae0ae811a7b8d019862e9bf7ea8de": 2,
     "d1be0347c27ec4061309e72784414369f2f9f11b": 2,
     "d1d32212bd94f113c7bcc2a3d4ac653054cc0d30": 2,
@@ -19202,6 +19203,13 @@
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121116"
     },
+    "64edd52892490d42": {
+      "at": "2026-12-17T11:41:53.919413+00:00",
+      "model": "gemini-3.1-flash-lite",
+      "reason": "cap: 今日の30本に達したあとは、軸の記事で中身の門を全部通ったものだけ出す（軸の外・門の足りない記事は出さない）",
+      "skipped": true,
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121717"
+    },
     "64f68747b0ba3582": {
       "at": "2026-12-05T16:02:29.662040+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（を開催）",
@@ -20493,14 +20501,6 @@
       "reason": "trend: 公式の発表で記事にした（ryukyu-golden-kings-bleague-sanction）",
       "skipped": true,
       "url": "https://goldenkings.jp/news/detail/id=26654"
-    },
-    "785cbd1a85b0243e": {
-      "at": "2026-12-03T11:36:58.719495+00:00",
-      "costUsd": 0.0115,
-      "model": "gemini-3.5-flash-lite",
-      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続き（どこで・どうやって）が無い）",
-      "skipped": true,
-      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120301"
     },
     "786bcb96dc31a06e": {
       "at": "2026-12-04T16:55:50.130679+00:00",
@@ -24194,14 +24194,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://blog.github.com/changelog/2026-11-30-deprecating-redirect-uri-fragments-for-oauth-and-github-apps/"
-    },
-    "ae9c87c266b92fdc": {
-      "at": "2026-12-03T11:39:12.560296+00:00",
-      "costUsd": 0.0192,
-      "model": "gemini-3.5-flash-lite",
-      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / b.期限・日付（期限・日付（いつから・いつまで）も「期限は無い」も書いていない） / c.窓口・手続きと公式の URL（窓口・手続き（どこで・どうやって）が無い）",
-      "skipped": true,
-      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120308"
     },
     "aea9799226c0bac7": {
       "at": "2026-12-07T08:50:26.663328+00:00",
@@ -30260,29 +30252,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-14T06:21:28.053285+00:00",
-      "attempt": 0,
-      "id": "90245f4544de92ee",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 79.7,
-        "avg_sentence": 36.5,
-        "long_share": 0.083,
-        "max_paragraph": 127,
-        "paragraphs": 11,
-        "sentences": 24
-      },
-      "score": 100,
-      "source": "fast",
-      "title": "L.L.Beanの情報流出に関するお知らせ",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-14T06:42:06.683420+00:00",
@@ -37516,6 +37485,26 @@
         "初めて出たところで言い換えていない略語（ASA・FTD・CVE）",
         "読みやすさ: 文が長い（1文の平均 56.4字・60字超の文が 30% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T11:41:53.895219+00:00",
+      "attempt": 1,
+      "id": "64edd52892490d42",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 88.2,
+        "avg_sentence": 41.5,
+        "long_share": 0.118,
+        "max_paragraph": 180,
+        "paragraphs": 8,
+        "sentences": 17
+      },
+      "score": 100,
+      "source": "tokyo-metro",
+      "title": "「特別支援教育就学奨励事業、高等学校等就学支援金制度、東京都立高等学校等学び直し支援金事業及び東京都立学校等給付型奨学金事業に関する事務に係る特定個人情報保護評"
     }
   ],
   "short_text_retry": {},
