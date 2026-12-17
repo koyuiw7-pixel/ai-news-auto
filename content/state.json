@@ -1171,7 +1171,7 @@
     "1fafd5b9ff73e74f89cb33df828709601b5f1da1": 2,
     "1fb4b939d5867d6763b647d74433f18c8e4c5ef3": 2,
     "1fb607db1d77995092d56ce80c79ab3f8296a85f": 2,
-    "1fc559d4baefa5c528bd2b0646a6faf4b4d2eb78": 1,
+    "1fc559d4baefa5c528bd2b0646a6faf4b4d2eb78": 2,
     "1fd17346a528ab4ecfc9c8b6b7cf04452563a0fa": 2,
     "1fd508cd9881b9294ba58e00b628bcbdb3dde0ee": 2,
     "1ff5afc78e740e8ac0ad608a53963c7ff945b59c": 2,
@@ -3681,6 +3681,7 @@
     "6c0d6f1270cc419b086eff839baee8de28c1aad7": 2,
     "6c306bf3fb03e5bb4fa63ac5b63e97ecaa2a28db": 2,
     "6c3e8e22256ed8b61c2acde6473c175ef317cfc2": 2,
+    "6c484445419d44392846e3b866d9b299a7a8040a": 1,
     "6c4ab56dfc38e75499c45e44a8a9dff39c70cff3": 2,
     "6c6245f45464f7e71e9c2cefa9d2f2992802a02a": 2,
     "6c633f92da3e13c30a37811adc6a49c0dc789464": 2,
@@ -8622,14 +8623,6 @@
     "ffeaa4ae154344117bb76197e0bfd70e7fd4896a": 2
   },
   "gate_retry": {
-    "017295c4391752c8": {
-      "first": "2026-12-17T04:28:45.753178+00:00",
-      "next": "2026-12-17T07:28:45.753178+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（対象かどうかの確かめ方（型番・ロット・期間・確認のページ）が無い）",
-      "title": "2026年11月に発生した3件の「5G SA」サービスの障害に関する報告書を提出",
-      "tries": 1,
-      "url": "https://www.docomo.ne.jp/info/news_release/2026/12/17_00.html"
-    },
     "1353fdfa016fe13f": {
       "first": "2026-12-14T15:31:52.962963+00:00",
       "next": "2026-12-14T18:31:52.962963+00:00",
@@ -8653,14 +8646,6 @@
       "title": "周波数再編アクションプラン（令和8年度版）の公表",
       "tries": 1,
       "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000607.html"
-    },
-    "2b52ba468ece5b06": {
-      "first": "2026-12-17T04:13:51.028495+00:00",
-      "next": "2026-12-17T07:13:51.028495+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
-      "title": "資金循環統計（26年7-9月期）～個人金融資産は2522兆円と過去最高を更新、流動性預金の純流出は過去最大に",
-      "tries": 1,
-      "url": "https://www.nli-research.co.jp/topics_detail1/id=87687?site=nli"
     },
     "3a13430d12cb5210": {
       "first": "2026-12-17T04:14:17.492270+00:00",
@@ -12201,6 +12186,13 @@
       "skipped": true,
       "url": "https://www.apple.com/jp/newsroom/2026/12/apple-expands-siri-ai-to-be-even-more-helpful-with-27-3-software-updates/"
     },
+    "017295c4391752c8": {
+      "at": "2026-12-17T07:31:04.769385+00:00",
+      "model": "gemini-3.1-flash-lite",
+      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（対象かどうかの確かめ方（型番・ロット・期間・確認のページ）が無い）",
+      "skipped": true,
+      "url": "https://www.docomo.ne.jp/info/news_release/2026/12/17_00.html"
+    },
     "01b3e58f52b9449e": {
       "at": "2026-12-05T16:02:29.673018+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（委員会）",
@@ -15055,6 +15047,13 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://aws.amazon.com/blogs/machine-learning/optimize-biomedical-database-agents-on-agentcore-with-reinforcement-learning/"
+    },
+    "2b52ba468ece5b06": {
+      "at": "2026-12-17T07:30:23.506705+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（対象かどうかの確かめ方（型番・ロット・期間・確認のページ）が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "skipped": true,
+      "url": "https://www.nli-research.co.jp/topics_detail1/id=87687?site=nli"
     },
     "2b5dd42b0e9d3b38": {
       "at": "2026-12-04T19:31:50.377005+00:00",
@@ -30289,79 +30288,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-13T22:08:57.384075+00:00",
-      "attempt": 1,
-      "id": "44ac1f640fbcb2fc",
-      "kind": "broad",
-      "model": "gemini-flash-latest",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 84.0,
-        "avg_sentence": 47.0,
-        "long_share": 0.28,
-        "max_paragraph": 140,
-        "paragraphs": 14,
-        "sentences": 25
-      },
-      "score": 88,
-      "source": "radar-official",
-      "title": "株主優待制度｜楽天グループ株式会社",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（SMS・SIM）",
-        "読みやすさ: 文が長い（1文の平均 47.0字・60字超の文が 28% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-13T22:09:30.577812+00:00",
-      "attempt": 0,
-      "id": "44ac1f640fbcb2fc",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 68.8,
-        "avg_sentence": 39.0,
-        "long_share": 0.067,
-        "max_paragraph": 146,
-        "paragraphs": 17,
-        "sentences": 30
-      },
-      "score": 88,
-      "source": "radar-official",
-      "title": "株主優待制度｜楽天グループ株式会社",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（SMS・SIM）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-13T23:29:48.368137+00:00",
-      "attempt": 1,
-      "id": "13707220a51a59c3",
-      "kind": "broad",
-      "model": "gemini-3.5-flash",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 95.8,
-        "avg_sentence": 50.2,
-        "long_share": 0.286,
-        "max_paragraph": 157,
-        "paragraphs": 11,
-        "sentences": 21
-      },
-      "score": 100,
-      "source": "radar-official",
-      "title": "三井住友信託銀行関連ニュース｜dメニューニュース（NTTドコモ）",
-      "warnings": [
-        "見出しが46字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 50.2字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-13T23:29:51.190122+00:00",
       "attempt": 0,
       "id": "13707220a51a59c3",
@@ -37560,6 +37486,76 @@
         "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
         "初めて出たところで言い換えていない略語（VPN・CVE・JPCERT）",
         "読みやすさ: 文が長い（1文の平均 43.4字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T07:30:16.154492+00:00",
+      "attempt": 1,
+      "id": "2b52ba468ece5b06",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 162.5,
+        "avg_sentence": 59.1,
+        "long_share": 0.455,
+        "max_paragraph": 251,
+        "paragraphs": 4,
+        "sentences": 11
+      },
+      "score": 100,
+      "source": "nli-research",
+      "title": "資金循環統計（26年7-9月期）～個人金融資産は2522兆円と過去最高を更新、流動性預金の純流出は過去最大に",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 59.1字・60字超の文が 46% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 162.5字・最長 251字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T07:30:23.498802+00:00",
+      "attempt": 0,
+      "id": "2b52ba468ece5b06",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 81.4,
+        "avg_sentence": 40.7,
+        "long_share": 0.214,
+        "max_paragraph": 131,
+        "paragraphs": 7,
+        "sentences": 14
+      },
+      "score": 100,
+      "source": "nli-research",
+      "title": "資金循環統計（26年7-9月期）～個人金融資産は2522兆円と過去最高を更新、流動性預金の純流出は過去最大に",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 40.7字・60字超の文が 21% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T07:31:04.763014+00:00",
+      "attempt": 1,
+      "id": "017295c4391752c8",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 64.2,
+        "avg_sentence": 40.1,
+        "long_share": 0.125,
+        "max_paragraph": 132,
+        "paragraphs": 5,
+        "sentences": 8
+      },
+      "score": 100,
+      "source": "ntt-news",
+      "title": "2026年11月に発生した3件の「5G SA」サービスの障害に関する報告書を提出",
+      "warnings": [
+        "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）"
       ]
     }
   ],
