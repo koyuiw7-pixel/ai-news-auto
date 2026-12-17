@@ -6143,6 +6143,7 @@
     "b487a31f5e84bdd4c35769da6451cdf2ee665405": 2,
     "b496c017e860787c7643dfc9916c2346085ff5e9": 2,
     "b4aa39b54e7b68ee1fead5997dc41a753599c7af": 2,
+    "b4ad01603bca0948aab84ce62745e65217ccc5dc": 1,
     "b4bea5e3b35f5714b74f071f6bab066b54e29b88": 2,
     "b4c08462763856c31b4cf3b616a10df664155f10": 2,
     "b4d0179bc4cefa6fd6381adeaa7efc431be16e75": 2,
@@ -8185,6 +8186,7 @@
     "f3093a9684780bb08794652a434afa5ffa38996d": 2,
     "f30b461738895c222d97ee37f276a666dbc9afa5": 2,
     "f30fac905c3098ff197f133e3652f24f5d0a06fe": 2,
+    "f311f9f505c145e5e1bda51834a9c550ad160db3": 1,
     "f31868ee535d0896c82e6c4ac89bcb21276d548d": 2,
     "f31d38604fcbb03e8cf7999dbfe2a41acc4252be": 2,
     "f31e3502e6a15e3396ac53d1d057a57bcfb6b42e": 2,
@@ -8633,6 +8635,14 @@
       "tries": 1,
       "url": "https://www.soumu.go.jp/menu_news/s-news/01kiban09_02000607.html"
     },
+    "3b40c560393fc3fd": {
+      "first": "2026-12-17T00:15:39.717686+00:00",
+      "next": "2026-12-17T03:15:39.717686+00:00",
+      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "title": "年末年始における個人向けオンラインサービスの利用停止のお知らせ",
+      "tries": 1,
+      "url": "https://www.nenkin.go.jp/oshirase/taisetu/kojin/2026/202612/121702.html"
+    },
     "55e88072027e7074": {
       "first": "2026-12-14T06:44:44.364752+00:00",
       "next": "2026-12-14T09:44:44.364752+00:00",
@@ -8712,6 +8722,14 @@
       "title": "ICAN2026における各国交渉団との協議の結果について",
       "tries": 1,
       "url": "http://www.mlit.go.jp/report/press/kouku03_hh_000307.html"
+    },
+    "baacfe4e650eb83f": {
+      "first": "2026-12-17T00:14:37.573822+00:00",
+      "next": "2026-12-17T03:14:37.573822+00:00",
+      "reason": "「サイソクの見方」の章が無い・足りない（自動で足しても事実確認で残らなかった）: 「サイソクの見方」の章に読者の判断の目安が無い（「〜ならA、〜ならB」の形で、確かめる・申し込む・待つ・見送るを書く）",
+      "title": "「NIPPON防災資産」の第３回認定式を開催します～新たに４件を認定し、災害の記憶と教訓を未来へ～",
+      "tries": 1,
+      "url": "http://www.mlit.go.jp/report/press/mizukokudo03_hh_001378.html"
     },
     "c136dc136484fdbb": {
       "first": "2026-12-14T15:34:29.759635+00:00",
@@ -18739,6 +18757,12 @@
       "skipped": true,
       "url": "https://topics.smt.docomo.ne.jp/latestnews/keywords/25fdea8ceca97a5f7dbc68863d898e87253d16aceb09656e711b43dfc8aee2c0"
     },
+    "5e8f1aa45f89d4a7": {
+      "at": "2026-12-17T00:15:40.215564+00:00",
+      "reason": "dedupe: 見出しが類似（0.79）: 年末年始における個人向けオンラインサービスの利用停止のお知らせ",
+      "skipped": true,
+      "url": "https://www.nenkin.go.jp/oshirase/taisetu/jigyosho/2026/202612/121703.html"
+    },
     "5e91c8813fcb4180": {
       "at": "2026-12-04T07:21:46.053053+00:00",
       "costUsd": 0.0087,
@@ -25198,20 +25222,6 @@
       "skipped": true,
       "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/"
     },
-    "bbc7e2168b81d25c": {
-      "at": "2026-12-03T00:03:43.957452+00:00",
-      "costUsd": 0.0052,
-      "intent": "breaking",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "breach",
-      "safetyLane": true,
-      "score": 98,
-      "section": "public",
-      "slug": "tsumura-medical-site-data-leak",
-      "url": "https://www.tsumura.co.jp/news/topics/2026/202612011500.html"
-    },
     "bbcb3258803a7859": {
       "at": "2026-12-04T01:36:34.679178+00:00",
       "costUsd": 0.0523,
@@ -30445,102 +30455,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-11T20:55:45.894277+00:00",
-      "attempt": 0,
-      "id": "8719fd144af255c5",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 92.3,
-        "avg_sentence": 40.4,
-        "long_share": 0.125,
-        "max_paragraph": 138,
-        "paragraphs": 7,
-        "sentences": 16
-      },
-      "score": 93,
-      "source": "tepco",
-      "title": "東京電力ホールディングス株式会社 柏崎刈羽原子力発電所6、7号機における原子力施設事態即応センターに係る原子炉設置変更許可申請の補正書の提出について"
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T21:08:56.489285+00:00",
-      "attempt": 1,
-      "id": "0e8f69187cb70a18",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 102.4,
-        "avg_sentence": 55.2,
-        "long_share": 0.462,
-        "max_paragraph": 186,
-        "paragraphs": 7,
-        "sentences": 13
-      },
-      "score": 90,
-      "source": "tepco",
-      "title": "東京電力ホールディングス株式会社 柏崎刈羽原子力発電所の保安規定変更認可について",
-      "warnings": [
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 55.2字・60字超の文が 46% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T21:09:08.657719+00:00",
-      "attempt": 0,
-      "id": "0e8f69187cb70a18",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 指示文の見出しが本文に混ざった（# 今の原稿の数値）"
-      ],
-      "readability": {
-        "avg_paragraph": 102.4,
-        "avg_sentence": 55.2,
-        "long_share": 0.462,
-        "max_paragraph": 186,
-        "paragraphs": 7,
-        "sentences": 13
-      },
-      "score": 90,
-      "source": "tepco",
-      "title": "東京電力ホールディングス株式会社 柏崎刈羽原子力発電所の保安規定変更認可について",
-      "warnings": [
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 55.2字・60字超の文が 46% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T21:41:26.462505+00:00",
-      "attempt": 1,
-      "id": "6ace8fa7f85f543b",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 102.0,
-        "avg_sentence": 51.0,
-        "long_share": 0.214,
-        "max_paragraph": 242,
-        "paragraphs": 7,
-        "sentences": 14
-      },
-      "score": 92,
-      "source": "gov-online",
-      "title": "中司大臣記者会見(令和8年12月11日)",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 51.0字・60字超の文が 21% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 102.0字・最長 242字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-11T21:41:44.883431+00:00",
@@ -37820,6 +37734,102 @@
       "warnings": [
         "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（SMS）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T00:14:34.945202+00:00",
+      "attempt": 1,
+      "id": "baacfe4e650eb83f",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 147.5,
+        "avg_sentence": 63.2,
+        "long_share": 0.5,
+        "max_paragraph": 204,
+        "paragraphs": 6,
+        "sentences": 14
+      },
+      "score": 100,
+      "source": "mlit-press",
+      "title": "「NIPPON防災資産」の第３回認定式を開催します～新たに４件を認定し、災害の記憶と教訓を未来へ～",
+      "warnings": [
+        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
+        "初めて出たところで言い換えていない略語（NIPPON）",
+        "読みやすさ: 文が長い（1文の平均 63.2字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T00:14:37.573551+00:00",
+      "attempt": 0,
+      "id": "baacfe4e650eb83f",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 88.7,
+        "avg_sentence": 44.4,
+        "long_share": 0.05,
+        "max_paragraph": 124,
+        "paragraphs": 10,
+        "sentences": 20
+      },
+      "score": 100,
+      "source": "mlit-press",
+      "title": "「NIPPON防災資産」の第３回認定式を開催します～新たに４件を認定し、災害の記憶と教訓を未来へ～",
+      "warnings": [
+        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
+        "初めて出たところで言い換えていない略語（NIPPON）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T00:15:28.319890+00:00",
+      "attempt": 1,
+      "id": "3b40c560393fc3fd",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 133.2,
+        "avg_sentence": 60.5,
+        "long_share": 0.273,
+        "max_paragraph": 237,
+        "paragraphs": 5,
+        "sentences": 11
+      },
+      "score": 100,
+      "source": "nenkin",
+      "title": "年末年始における個人向けオンラインサービスの利用停止のお知らせ",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 60.5字・60字超の文が 27% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 133.2字・最長 237字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T00:15:39.713998+00:00",
+      "attempt": 0,
+      "id": "3b40c560393fc3fd",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 96.6,
+        "avg_sentence": 45.1,
+        "long_share": 0.2,
+        "max_paragraph": 147,
+        "paragraphs": 7,
+        "sentences": 15
+      },
+      "score": 100,
+      "source": "nenkin",
+      "title": "年末年始における個人向けオンラインサービスの利用停止のお知らせ",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 45.1字・60字超の文が 20% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
