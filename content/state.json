@@ -7289,6 +7289,7 @@
     "d7a3e54c13a85a9abfb3cc569114050de2b768e1": 2,
     "d7af823bf3aeec7978c04c733b9aaa12fdb0ac7b": 2,
     "d7b3d427ebddf2eb107c7092069a8b2e38322ca7": 2,
+    "d7bf228d0af0d7a2dbe2b2c546bef979e9dd79ea": 1,
     "d7c18b3625c95a3c5dfe0588987f1779abad7ace": 2,
     "d7c29d8473e13381ed46cb352a3b77e54776105f": 2,
     "d7d98779a3c9466ba1b6ca99c75fa335c4c4b0ae": 2,
@@ -8700,14 +8701,6 @@
       "title": "城内大臣記者会見(令和8年12月15日)",
       "tries": 1,
       "url": "https://www.gov-online.go.jp/press_conferences/minister_of_state/202612/video-328377.html"
-    },
-    "8d628a0b6031f599": {
-      "first": "2026-12-17T09:47:13.382026+00:00",
-      "next": "2026-12-17T12:47:13.382026+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（対象かどうかの確かめ方（型番・ロット・期間・確認のページ）が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
-      "title": "受託事業者が利用する研修プラットフォームへの不正アクセスによる個人情報の漏えいの可能性について",
-      "tries": 1,
-      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121741"
     },
     "9bc14b148e8032a7": {
       "first": "2026-12-14T15:21:55.509498+00:00",
@@ -21850,6 +21843,18 @@
       "skipped": true,
       "url": "https://www.jleague.jp/news/article/35556/?navicode=j1"
     },
+    "8d628a0b6031f599": {
+      "at": "2026-12-17T12:52:34.917582+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "neutral",
+      "mix": "alert",
+      "model": "gemini-3.5-flash-lite",
+      "score": 100,
+      "section": "public",
+      "slug": "tokyo-manaable-data-leak",
+      "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121741"
+    },
     "8d763537135b1955": {
       "at": "2026-12-03T17:40:15.832939+00:00",
       "model": "openai-api:gpt-6.1-terra",
@@ -30225,53 +30230,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-14T06:42:06.683420+00:00",
-      "attempt": 1,
-      "id": "c8e3678347a15eee",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 95.8,
-        "avg_sentence": 39.9,
-        "long_share": 0.042,
-        "max_paragraph": 206,
-        "paragraphs": 10,
-        "sentences": 24
-      },
-      "score": 100,
-      "source": "caa-recall",
-      "title": "中央冷藏「CR鶏炭火焼砂肝」（九州、中国で販売）のリコール（返金／回収）",
-      "warnings": [
-        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（CR・POP）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T06:42:35.709635+00:00",
-      "attempt": 1,
-      "id": "500bfd9c3e3d0d6f",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 79.1,
-        "avg_sentence": 32.7,
-        "long_share": 0.069,
-        "max_paragraph": 116,
-        "paragraphs": 12,
-        "sentences": 29
-      },
-      "score": 100,
-      "source": "caa-recall",
-      "title": "オタフクソース「特製いか天入り 天かす 天華120g、専門店の味いか天入り天かす天華50g」のリコール（返金／回収）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（QUO）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-14T06:44:18.447814+00:00",
       "attempt": 1,
       "id": "55e88072027e7074",
@@ -37476,6 +37434,56 @@
       "score": 100,
       "source": "tokyo-metro",
       "title": "「特別支援教育就学奨励事業、高等学校等就学支援金制度、東京都立高等学校等学び直し支援金事業及び東京都立学校等給付型奨学金事業に関する事務に係る特定個人情報保護評"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T12:52:13.990082+00:00",
+      "attempt": 1,
+      "id": "8d628a0b6031f599",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 121.8,
+        "avg_sentence": 49.8,
+        "long_share": 0.364,
+        "max_paragraph": 190,
+        "paragraphs": 9,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "tokyo-metro",
+      "title": "受託事業者が利用する研修プラットフォームへの不正アクセスによる個人情報の漏えいの可能性について",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（JPNA）",
+        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T12:52:27.393397+00:00",
+      "attempt": 0,
+      "id": "8d628a0b6031f599",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 103.9,
+        "avg_sentence": 47.2,
+        "long_share": 0.318,
+        "max_paragraph": 190,
+        "paragraphs": 10,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "tokyo-metro",
+      "title": "受託事業者が利用する研修プラットフォームへの不正アクセスによる個人情報の漏えいの可能性について",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（JPNA）",
+        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
+      ]
     }
   ],
   "short_text_retry": {},
