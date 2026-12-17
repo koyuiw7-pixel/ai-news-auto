@@ -21890,6 +21890,21 @@
       "skipped": true,
       "url": "https://cloud.google.com/blog/ja/products/data-analytics/a-data-simulator-to-test-agents/"
     },
+    "8df922d4111da1e5": {
+      "at": "2026-12-17T02:42:36.640299+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "kuzefuku-katsuo-tataki-recall",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036307"
+    },
     "8e2e3f0b3ad60803": {
       "at": "2026-12-09T18:17:11.434699+00:00",
       "costUsd": 0.014,
@@ -22925,12 +22940,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://machinelearning.apple.com/research/unified-framework-probability-estimation"
-    },
-    "9bdfbd78c6dcc04e2ea9ffddcb4150c3bab53c79": {
-      "at": "2026-12-03T02:37:56.283729+00:00",
-      "reason": "trend: 公式の発表で記事にした（japan-u15-womens-china-roster）",
-      "skipped": true,
-      "url": "https://news.yahoo.co.jp/articles/36da1ced3bf113da0611271bfa9d9284885f0e7c"
     },
     "9bedad0110cb7e05": {
       "at": "2026-12-05T06:22:56.988995+00:00",
@@ -27307,20 +27316,6 @@
       "skipped": true,
       "url": "https://www2.jpx.co.jp/disc/83060/081220260514533253_tse-acedjpsm-83060-20260515383060-ixbrl.htm"
     },
-    "d9c531b5d8651cf5": {
-      "at": "2026-12-03T02:37:56.283423+00:00",
-      "costUsd": 0.0144,
-      "intent": "query",
-      "kind": "trend",
-      "mix": "",
-      "model": "openai-api:gpt-6-luna",
-      "score": 100,
-      "section": "sports",
-      "slug": "japan-u15-womens-china-roster",
-      "trendKeyword": "中国 ニュース",
-      "trendLane": true,
-      "url": "https://www.jfa.jp/news/00037102/"
-    },
     "d9c86a244847e09b": {
       "at": "2026-12-05T06:24:20.311703+00:00",
       "costUsd": 0.01,
@@ -30398,63 +30393,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-12T00:22:01.106818+00:00",
-      "attempt": 0,
-      "id": "68e60a0ef2df36ec",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 94.3,
-        "avg_sentence": 40.4,
-        "long_share": 0.071,
-        "max_paragraph": 146,
-        "paragraphs": 6,
-        "sentences": 14
-      },
-      "score": 96,
-      "source": "radar-official",
-      "title": "docomo presents THE MUSIC STADIUM 2027",
-      "warnings": [
-        "見出しが68字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（MAX・FC・PARTY）",
-        "title の長さ（68字 / 目安 18〜64字）"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-12T01:09:06.463046+00:00",
-      "attempt": 1,
-      "id": "977146b9adbed124",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "リード『OpenAIは12月12日』→ 元記事の公開日時は不明で、本文・確認済み文脈のどこにも発表日の12月12日は書かれていない（12/12は当サイトの確認日）。日付の創作。",
-        "本文『追加の手続きなしで順次利用できる』→ 元記事は『順次提供』とだけ書いており、追加手続きの有無は言及がない。",
-        "本文『現在の契約や利用環境に応じて順次切り替わります』→ 元記事にない切り替え条件の説明。",
-        "かんたん版『ChatGPTのPlus、Pro、Business、Edu、Enterpriseの各プランにおいて、利用枠がこれまでの3倍に拡大』→ 元記事で3倍に拡大されるのはPlus、Pro、Businessのみ。Edu、Enterpriseを含めたのは対象者の取り違え。",
-        "『音や動画のフレームを直接処理できます』→ 元記事は音声を直接トークンとして処理し、動画は複数フレームをまとめてエンコードすると述べており、動画フレームを直接処理するという言い方は不正確。",
-        "かんたん版末尾の『判定: 提供状況=available 価格=Plus等は月額プランに準拠…』→ 記事の読者向け本文ではない内部メモが混入している。"
-      ],
-      "readability": {
-        "avg_paragraph": 166.5,
-        "avg_sentence": 58.8,
-        "long_share": 0.412,
-        "max_paragraph": 191,
-        "paragraphs": 6,
-        "sentences": 17
-      },
-      "score": 52,
-      "source": "radar-official",
-      "title": "GPT‑6.3 Astra のご紹介",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 58.8字・60字超の文が 41% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-12T01:09:33.387819+00:00",
@@ -37742,6 +37680,55 @@
       "score": 100,
       "source": "caa-recall",
       "title": "尾武「九州産きくらげ 15g」のリコール（交換／回収）"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T02:42:18.041791+00:00",
+      "attempt": 1,
+      "id": "8df922d4111da1e5",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 86.8,
+        "avg_sentence": 52.1,
+        "long_share": 0.15,
+        "max_paragraph": 225,
+        "paragraphs": 12,
+        "sentences": 20
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "ハマヤ「久世福商店 高知県藁焼き 鰹たたき」のリコール（返金／回収）",
+      "warnings": [
+        "見出しが49字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（HAT・FAX）",
+        "読みやすさ: 文が長い（1文の平均 52.1字・60字超の文が 15% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T02:42:25.730263+00:00",
+      "attempt": 0,
+      "id": "8df922d4111da1e5",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 68.3,
+        "avg_sentence": 41.0,
+        "long_share": 0.1,
+        "max_paragraph": 142,
+        "paragraphs": 12,
+        "sentences": 20
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "ハマヤ「久世福商店 高知県藁焼き 鰹たたき」のリコール（返金／回収）",
+      "warnings": [
+        "見出しが49字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（HAT・FAX）"
+      ]
     }
   ],
   "short_text_retry": {},
