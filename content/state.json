@@ -8726,6 +8726,14 @@
       "tries": 1,
       "url": "https://www.tsr-net.co.jp/data/detail/1203599_1527.html"
     },
+    "b1695df99801e2e2": {
+      "first": "2026-12-17T01:48:13.248739+00:00",
+      "next": "2026-12-17T04:48:13.248739+00:00",
+      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "title": "基幹インフラ制度における手続きについて更新しました。",
+      "tries": 1,
+      "url": "https://www.fsa.go.jp/common/shinsei/economicsecurity/infrastructure.html"
+    },
     "b1b240c81cc57835": {
       "first": "2026-12-16T10:25:37.740689+00:00",
       "next": "2026-12-16T13:25:37.740689+00:00",
@@ -18126,21 +18134,6 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://newsroom.kddi.com/news/detail/kddi_nr-1267_4853.html"
-    },
-    "5778431de994c38e": {
-      "at": "2026-12-03T01:38:41.039332+00:00",
-      "axisPass": true,
-      "costUsd": 0.0023,
-      "intent": "query",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "recall",
-      "safetyLane": true,
-      "score": 98,
-      "section": "lifestyle",
-      "slug": "senko-jm-enratado-slipper-recall",
-      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036228"
     },
     "577feb792cdefb44": {
       "at": "2026-12-05T00:21:43.416356+00:00",
@@ -30383,55 +30376,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-11T23:32:55.551810+00:00",
-      "attempt": 1,
-      "id": "0af3b11c794c5f6e",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 197.6,
-        "avg_sentence": 76.0,
-        "long_share": 0.692,
-        "max_paragraph": 304,
-        "paragraphs": 5,
-        "sentences": 13
-      },
-      "score": 85,
-      "source": "radar-official",
-      "title": "GPT-6 Astra System Card - OpenAI Deployment Safety Hub",
-      "warnings": [
-        "見出しが47字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 76.0字・60字超の文が 69% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 197.6字・最長 304字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-11T23:33:15.549693+00:00",
-      "attempt": 0,
-      "id": "0af3b11c794c5f6e",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 76.5,
-        "avg_sentence": 62.1,
-        "long_share": 0.5,
-        "max_paragraph": 114,
-        "paragraphs": 13,
-        "sentences": 16
-      },
-      "score": 86,
-      "source": "radar-official",
-      "title": "GPT-6 Astra System Card - OpenAI Deployment Safety Hub",
-      "warnings": [
-        "見出しが47字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "読みやすさ: 文が長い（1文の平均 62.1字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-11T23:34:05.270306+00:00",
       "attempt": 1,
       "id": "2851af510dc9fd1c",
@@ -37744,6 +37688,53 @@
       "score": 100,
       "source": "city-yokohama",
       "title": "【記者発表】５機の消防・防災ヘリコプターが集結！消防航空隊による大規模地震災害対応訓練を実施します！！"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T01:48:09.399359+00:00",
+      "attempt": 1,
+      "id": "b1695df99801e2e2",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 95.5,
+        "avg_sentence": 56.4,
+        "long_share": 0.409,
+        "max_paragraph": 196,
+        "paragraphs": 13,
+        "sentences": 22
+      },
+      "score": 100,
+      "source": "fsa",
+      "title": "基幹インフラ制度における手続きについて更新しました。",
+      "warnings": [
+        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
+        "読みやすさ: 文が長い（1文の平均 56.4字・60字超の文が 41% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T01:48:13.242413+00:00",
+      "attempt": 0,
+      "id": "b1695df99801e2e2",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 97.6,
+        "avg_sentence": 39.7,
+        "long_share": 0.125,
+        "max_paragraph": 204,
+        "paragraphs": 13,
+        "sentences": 32
+      },
+      "score": 100,
+      "source": "fsa",
+      "title": "基幹インフラ制度における手続きについて更新しました。",
+      "warnings": [
+        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く"
+      ]
     }
   ],
   "short_text_retry": {},
