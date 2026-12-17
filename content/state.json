@@ -6041,6 +6041,7 @@
     "b096fd1091dc038bed1177176275e1953fb9923a": 2,
     "b0ad19c706a911993805ff049dfc2fe4da723221": 2,
     "b0b1413bc5fa1fad4dd5ab1dd33d479671f27697": 2,
+    "b0b65d497e3101920cef93259fc1456ca8343391": 1,
     "b0b931b4cde5db7e1ed72debab6b869a4b02c905": 2,
     "b0bc256225d4ca5c17ee504ee4fe6a52eba9b237": 2,
     "b0be3ba65d49d61882f7bfc7a6714fea541d2cc0": 2,
@@ -8678,14 +8679,6 @@
       "title": "「特別支援教育就学奨励事業、高等学校等就学支援金制度、東京都立高等学校等学び直し支援金事業及び東京都立学校等給付型奨学金事業に関する事務に係る特定個人情報保護評価書（案）」に関する意見募集について",
       "tries": 1,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121717"
-    },
-    "7308d9e2a8d47037": {
-      "first": "2026-12-17T06:43:12.002787+00:00",
-      "next": "2026-12-17T09:43:12.002787+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
-      "title": "令和9年度畜産物価格の決定について",
-      "tries": 1,
-      "url": "https://www.maff.go.jp/j/press/chikusan/suisin/261217.html"
     },
     "78e7911d2eac18c7": {
       "first": "2026-12-14T15:18:25.183233+00:00",
@@ -20204,6 +20197,13 @@
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121707"
     },
+    "7308d9e2a8d47037": {
+      "at": "2026-12-17T10:16:30.108975+00:00",
+      "model": "gemini-3.8-flash",
+      "reason": "quality: 「サイソクの見方」の章が無い・足りない（自動で足しても事実確認で残らなかった）: 「サイソクの見方」の章に読者の判断の目安が無い（「〜ならA、〜ならB」の形で、確かめる・申し込む・待つ・見送るを書く）",
+      "skipped": true,
+      "url": "https://www.maff.go.jp/j/press/chikusan/suisin/261217.html"
+    },
     "732e40beb0f13259": {
       "at": "2026-12-05T16:45:41.045490+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（を掲載しました）",
@@ -30276,52 +30276,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-12-14T05:55:59.472472+00:00",
-      "attempt": 1,
-      "id": "a1337c52d3a4b3bd",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 59.6,
-        "avg_sentence": 33.5,
-        "long_share": 0.0,
-        "max_paragraph": 95,
-        "paragraphs": 9,
-        "sentences": 16
-      },
-      "score": 100,
-      "source": "caa-recall",
-      "title": "淡路島の恵み「冷凍オニオンリング」（吹き戻しの里で販売）のリコール（交換／返金）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（JAN）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T06:00:34.975361+00:00",
-      "attempt": 1,
-      "id": "9e7422a1f181ef25",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 77.4,
-        "avg_sentence": 36.2,
-        "long_share": 0.043,
-        "max_paragraph": 178,
-        "paragraphs": 22,
-        "sentences": 47
-      },
-      "score": 100,
-      "source": "fast",
-      "title": "「はてなブログ」の脆弱性を悪用した不正アクセスによる、当社サービスにおける情報漏えいおよびアカウントの不正利用に関するお詫びとご報告 - はてなの告知",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（IP）"
-      ]
-    },
-    {
       "accepted": false,
       "at": "2026-12-14T06:14:01.155878+00:00",
       "attempt": 1,
@@ -37530,6 +37484,49 @@
         "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
         "読みやすさ: 文が長い（1文の平均 47.2字・60字超の文が 22% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T10:16:26.107685+00:00",
+      "attempt": 1,
+      "id": "7308d9e2a8d47037",
+      "kind": "broad",
+      "model": "gemini-3.8-flash",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 72.3,
+        "avg_sentence": 52.2,
+        "long_share": 0.278,
+        "max_paragraph": 145,
+        "paragraphs": 13,
+        "sentences": 18
+      },
+      "score": 100,
+      "source": "maff",
+      "title": "令和9年度畜産物価格の決定について",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 52.2字・60字超の文が 28% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T10:16:30.108676+00:00",
+      "attempt": 0,
+      "id": "7308d9e2a8d47037",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 73.1,
+        "avg_sentence": 38.0,
+        "long_share": 0.04,
+        "max_paragraph": 148,
+        "paragraphs": 13,
+        "sentences": 25
+      },
+      "score": 100,
+      "source": "maff",
+      "title": "令和9年度畜産物価格の決定について"
     }
   ],
   "short_text_retry": {},
