@@ -80,9 +80,8 @@
     }
   ],
   "todayActions": [
-    "2025年1月24日〜2026年1月23日に引越し見積もりを依頼したか、依頼履歴を確認する",
-    "不明な点は、アットホームカスタマーセンター0120-337-189（9:00〜17:00、日祝休み）に問い合わせる",
-    "氏名や住所を知る相手を名乗る不審な電話やメールは、すぐに応じず内容を確かめる"
+    "2025年1月24日〜2026年1月23日に引越し見積もりを依頼したかどうか、自身の依頼履歴を確認する。",
+    "不明な点がある場合や不審な連絡があった場合に、カスタマーセンターへ問い合わせるか慎重に対応する。"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -143,5 +142,97 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/athome-moving-estimate-breach-figure-ea68d299.jpg"
-  }
+  },
+  "insight": [
+    {
+      "text": "漏えいの可能性があるのは2025年1月24日〜2026年1月23日に引越し見積もりを依頼した408件の利用者情報で、氏名や住所などが含まれます。",
+      "source": "https://www.athome.co.jp/corporate/news/topics/oshirase-202602/"
+    },
+    {
+      "text": "利用者の情報に口座情報は含まれておらず、口座情報が挙がっているのは加盟不動産会社315件の欄だけです。",
+      "source": "https://www.athome.co.jp/corporate/news/topics/oshirase-202602/"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "アットホームカスタマーセンター",
+      "url": "https://www.athome.co.jp/corporate/news/topics/oshirase-202602/",
+      "source": "https://www.athome.co.jp/corporate/news/topics/oshirase-202602/",
+      "phone": "0120-337-189",
+      "hours": "9:00〜17:00（日、祝、夏季・年末年始を除く）",
+      "note": "本件に関してご不明点がある場合にお問い合わせいただけます。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "2025年1月24日〜2026年1月23日に引越し見積もりを依頼したかどうか、自身の依頼履歴を確認する。",
+      "source": "https://www.athome.co.jp/corporate/news/topics/oshirase-202602/",
+      "steps": [
+        "アットホームの引越し見積もりを利用した時期を思い出すか、当時の控えを確認する",
+        "対象期間内の場合は、個別連絡が届くかどうかや窓口への問い合わせを検討する",
+        "期間外の場合は今回の漏えい対象外であることを確認する"
+      ],
+      "url": "https://www.athome.co.jp/corporate/news/topics/oshirase-202602/"
+    },
+    {
+      "action": "不明な点がある場合や不審な連絡があった場合に、カスタマーセンターへ問い合わせるか慎重に対応する。",
+      "source": "https://www.athome.co.jp/corporate/news/topics/oshirase-202602/",
+      "steps": [
+        "アットホームカスタマーセンター（0120-337-189）に電話で問い合わせる",
+        "氏名や住所を知る相手を名乗る不審な電話やメールにはすぐに応じない",
+        "相手の名乗りだけで判断せず内容を確かめる"
+      ],
+      "url": "https://www.athome.co.jp/corporate/news/topics/oshirase-202602/"
+    }
+  ],
+  "cause": {
+    "text": "「不動産情報サイト アットホーム」の「引越し見積もり」を管理する専用システムに対して、第三者による不正アクセスとログインがあったため、個人情報が外部へ漏えいした可能性があります。発生日は2026年1月22日です。",
+    "status": "stated",
+    "source": "https://www.athome.co.jp/corporate/news/topics/oshirase-202602/"
+  },
+  "worries": [
+    {
+      "q": "自分の口座情報も外部に漏れてしまったのでしょうか。",
+      "a": "利用者の情報に口座情報は含まれていません。口座情報が挙げられているのは加盟不動産会社315件の欄だけとされています。",
+      "source": "https://www.athome.co.jp/corporate/news/topics/oshirase-202602/",
+      "action": "念のため、ご自身の利用明細や口座に不審な動きがないか定期的に確認しておくとより安心です。"
+    },
+    {
+      "q": "期間外に見積もりを使ったのですが対象になりますか。",
+      "a": "対象となるのは2025年1月24日から2026年1月23日までに見積もりを依頼したお客さまの個人情報であり、この期間外に依頼した人の情報は対象に含まれていません。",
+      "source": "https://www.athome.co.jp/corporate/news/topics/oshirase-202602/",
+      "action": "念のため公式サイトのお知らせを再度確認し、自身の利用時期が対象期間に入っていないか確かめましょう。"
+    },
+    {
+      "q": "知らない番号からの電話やメールにはどう対応すべきですか。",
+      "a": "氏名や住所を知る相手を名乗る不審な電話やメールが届いたときは、相手の名乗りだけで判断せず、内容をしっかりと確かめてから応じる姿勢が安全です。",
+      "source": "https://www.athome.co.jp/corporate/news/topics/oshirase-202602/",
+      "action": "心当たりのない連絡に対しては安易に応じず、公式の窓口等で事実関係を確認するようにしてください。"
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "期間内に利用したか不明なときはどうする？",
+      "situation": "2025年1月24日〜2026年1月23日に使ったか曖昧",
+      "recommend": "窓口に問い合わせて確認する",
+      "reason": "対象期間内に依頼した利用者の件数は408件とされており、不明な点はアットホームカスタマーセンター（0120-337-189）で受け付けています。期間外であれば対象外となります。",
+      "source": "https://www.athome.co.jp/corporate/news/topics/oshirase-202602/"
+    },
+    {
+      "question": "不審な連絡が来たらどう対応すべき？",
+      "situation": "氏名や住所を知る相手からの不審な連絡がある",
+      "recommend": "すぐに応じず内容を確かめる",
+      "reason": "漏えいの可能性がある項目には氏名や住所が含まれています。相手の名乗りだけで判断せず、内容を確かめてから応じる姿勢が安全です。",
+      "source": "https://www.athome.co.jp/corporate/news/topics/oshirase-202602/"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "対象期間と件数、漏えいした情報の範囲",
+    "cause": "管理システムへの不正アクセスで何が起きたか",
+    "steps": "依頼時期の確認と窓口への問い合わせ",
+    "desk": "アットホームカスタマーセンターの連絡先",
+    "worries": "口座情報や対象期間、不審な連絡への不安",
+    "guide": "利用時期の確認や不審な連絡への対応の選び方"
+  },
+  "depthAt": "2026-12-17T23:30:17+00:00"
 }

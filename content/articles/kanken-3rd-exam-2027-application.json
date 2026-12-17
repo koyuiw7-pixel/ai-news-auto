@@ -79,9 +79,8 @@
     }
   ],
   "todayActions": [
-    "第3回（2027年2月14日）を受けるなら、1月10日23:59までに受検者マイページから申し込む",
-    "受検級が決まらない人は、「受検級の目安チェック」（全10問）と問題例のPDFで確認する",
-    "公式テキストを買う予定なら、書籍の出荷遅延のお知らせ（12月7日15時現在）を読み、届く時期を確かめる"
+    "第3回漢検を受けるために、受検者マイページから申し込む",
+    "受検級を決めるために目安チェックと問題例を確認する"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -143,5 +142,84 @@
     ],
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/kanken-3rd-exam-2027-application-figure-823ba68a.jpg"
-  }
+  },
+  "insight": [
+    {
+      "text": "漢検の第3回個人受検は、2027年1月10日23:59まで「先着順」で申し込めます。先着順のため締め切り前に受付が終わる場合があるかは公式ページで説明されていません。",
+      "source": "https://www.kanken.or.jp/kanken/"
+    },
+    {
+      "text": "合格基準は級によって異なり、満点200点に対して70％程度や80％程度のほか、150点満点で80％程度の級もあります。",
+      "source": "https://www.kanken.or.jp/kanken/grades/overview/"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "受検者マイページ",
+      "url": "https://ijuken.com/prod/user/kanken/public/",
+      "source": "https://www.kanken.or.jp/kanken/"
+    },
+    {
+      "name": "CBT-Solutions 受験サポートセンター",
+      "url": "https://cbt-s.com/examinee/examination/kanken-pbt.html",
+      "source": "https://www.kanken.or.jp/kanken/topics/2026/121415924.html",
+      "phone": "03-5209-0553",
+      "hours": "8:30〜17:30",
+      "note": "2026年12月28日から2027年1月4日は年末年始休業です。"
+    },
+    {
+      "name": "個人情報保護窓口",
+      "url": "https://www.kanken.or.jp/privacy/",
+      "source": "https://www.kanken.or.jp/kanken/"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "第3回漢検を受けるために、受検者マイページから申し込む",
+      "source": "https://www.kanken.or.jp/kanken/",
+      "steps": [
+        "受検者マイページを開く",
+        "2027年1月10日23:59までに手続きを完了させる"
+      ],
+      "url": "https://ijuken.com/prod/user/kanken/public/"
+    },
+    {
+      "action": "受検級を決めるために目安チェックと問題例を確認する",
+      "source": "https://www.kanken.or.jp/kanken/",
+      "steps": [
+        "受検級の目安チェックで全10問に答える",
+        "問題例のPDFで過去問題を確かめる"
+      ],
+      "url": "https://www.kanken.or.jp/kanken/grades/meyasucheck/"
+    }
+  ],
+  "cause": {
+    "text": "不正アクセスに関する調査結果に伴い、一部ページの再開と、書籍の出荷遅延等が発表されています。",
+    "status": "stated",
+    "source": "https://www.kanken.or.jp/kanken/"
+  },
+  "decisionGuide": [
+    {
+      "question": "受検級や申し込みをどう選ぶ？",
+      "situation": "受検級に迷っているとき",
+      "recommend": "目安チェックと問題例で確認する",
+      "reason": "全10問の目安チェックと問題例のPDFで確認することで、自分に合った受検級を調べることができます。",
+      "source": "https://www.kanken.or.jp/kanken/"
+    },
+    {
+      "question": "受検級や申し込みをどう選ぶ？",
+      "situation": "受検が決まっているとき",
+      "recommend": "受検者マイページから早めに申し込む",
+      "reason": "第3回の申込期間は2027年1月10日23:59までの先着順となっているため、早めの手続きが必要です。",
+      "source": "https://www.kanken.or.jp/kanken/"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "第3回の申込期限と先着順のルール",
+    "cause": "不正アクセスに伴うページ再開と出荷への影響",
+    "steps": "今すぐマイページから申し込む手順",
+    "desk": "受検者マイページと問い合わせ窓口",
+    "guide": "級の選び方と申し込みの判断"
+  },
+  "depthAt": "2026-12-17T23:30:11+00:00"
 }

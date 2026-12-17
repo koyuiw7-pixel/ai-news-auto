@@ -67,7 +67,7 @@
   "videoTitle": "コナミスタイルの情報流出に関するお知らせ",
   "publishedAt": "2026-12-16T15:00:00+00:00",
   "generatedAt": "2026-12-17T23:14:25.213257+00:00",
-  "thumbnail": "https://www.konami.com/games/s/jp/img/ogp_top.jpg",
+  "thumbnail": "https://ai-tech-express.jp/img/konami-style-data-leak-2026-figure-1faacedf.jpg",
   "model": "claude:sonnet",
   "affiliates": [],
   "newsType": "policy",
@@ -82,9 +82,9 @@
     }
   ],
   "todayActions": [
-    "コナミやコナミスタイルを名乗る電話・メール・SMSは、記載のURLを開かず返信もしない",
-    "過去の注文は注文履歴か「ご注文確認メール」で確認し、心当たりのない連絡と照らす",
-    "登録メールアドレスに届く個別の案内を見落とさないよう、迷惑メールフォルダも確認する"
+    "コナミスタイルや関連サービスを装った不審な連絡が来ても、記載されたURLへのアクセスや返信、個人情報の提供を避ける。",
+    "過去の購入内容は、公式の案内を参考に注文履歴やメールで確認する。",
+    "対象となるお客様への個別案内メールを待つ。"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -115,17 +115,136 @@
   "searchTitle": "コナミスタイルの情報流出、対象は？　最大約224万件",
   "layout": "noir",
   "summaryLine": "コナミスタイルの登録情報が最大約**224万件**、配送情報が最大約600万件流出した可能性があります",
-  "imageFocus": {
-    "x": 0.502,
-    "y": 0.658,
-    "box": [
-      0.188,
-      0.316,
-      0.816,
-      1.0
-    ],
-    "ar": 1.875,
-    "src": "https://www.konami.com/games/s/jp/img/ogp_top.jpg"
+  "discoverCandidate": true,
+  "insight": [
+    {
+      "text": "配送情報の件数は人数ではなく、配送伝票などの取引を処理した延べの件数であるため、1人で複数の取引がある場合も含まれます。",
+      "source": "https://www.konami.com/games/corporate/ja/news/notice/20261217/"
+    },
+    {
+      "text": "パスワードやクレジットカード情報は、今回の不正アクセスによる流出対象には含まれていないと説明されています。",
+      "source": "https://www.konami.com/games/corporate/ja/news/notice/20261217/"
+    },
+    {
+      "text": "ゲームのデジタルコードの一部も流出した可能性があり、販売済みのものも含まれるとされています。",
+      "source": "https://www.konami.com/games/corporate/ja/news/notice/20261217/"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "KONAMI お客様相談室",
+      "url": "https://ja-support1.konami.com/hc/ja/requests/new?ticket_form_id=900000143766",
+      "source": "https://www.konami.com/games/corporate/ja/news/notice/20261217/"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "コナミスタイルや関連サービスを装った不審な連絡が来ても、記載されたURLへのアクセスや返信、個人情報の提供を避ける。",
+      "source": "https://www.konami.com/games/corporate/ja/news/notice/20261217/",
+      "steps": [
+        "コナミやコナミスタイルを名乗る不審な電話やメール、SMSを確認する",
+        "メッセージ内のURLを開いたり返信したりしない"
+      ],
+      "url": "https://www.konami.com/games/corporate/ja/news/notice/20261217/"
+    },
+    {
+      "action": "過去の購入内容は、公式の案内を参考に注文履歴やメールで確認する。",
+      "source": "https://www.konami.com/games/corporate/ja/news/notice/20261217/",
+      "steps": [
+        "KONAMI IDで注文した場合はログイン後の注文履歴・配送状況を確認する",
+        "KONAMI IDを使わなかった場合はご注文確認メールを確認する"
+      ],
+      "url": "https://www.konami.com/games/corporate/ja/news/notice/20261217/"
+    },
+    {
+      "action": "対象となるお客様への個別案内メールを待つ。",
+      "source": "https://www.konami.com/games/corporate/ja/news/notice/20261217/",
+      "steps": [
+        "影響範囲の詳細が判明次第送られる個別案内を確認する",
+        "登録しているメールアドレスの受信箱を確認する"
+      ],
+      "url": "https://www.konami.com/games/corporate/ja/news/notice/20261217/"
+    }
+  ],
+  "cause": {
+    "text": "コナミスタイルにおいて第三者による不正アクセスが発生し、直ちに外部からのアクセスを遮断してサービスを停止し緊急メンテナンスが実施されました。現在、同社は原因と影響範囲の調査を開始しています。",
+    "status": "stated",
+    "source": "https://www.konami.com/games/corporate/ja/news/notice/20261217/"
   },
-  "discoverCandidate": true
+  "worries": [
+    {
+      "q": "クレジットカードの情報も流出したのですか？",
+      "a": "クレジットカード情報の流出はございませんでしたと説明されています。",
+      "source": "https://www.konami.com/games/corporate/ja/news/notice/20261217/",
+      "action": "クレジットカード情報は含まれていないためカード自体の停止などは不要ですが、不審な連絡には十分注意してください。"
+    },
+    {
+      "q": "自分が対象かどうかはどうすれば分かりますか？",
+      "a": "影響範囲の詳細が判明次第、対象のお客様にはご登録のメールアドレスへ個別に案内が送られます。",
+      "source": "https://www.konami.com/games/corporate/ja/news/notice/20261217/",
+      "action": "登録しているメールアドレスの受信箱を確認し、案内が届くまで待ちましょう。"
+    },
+    {
+      "q": "過去の購入履歴はどこで確認できますか？",
+      "a": "KONAMI IDで注文した場合はログイン後の注文履歴・配送状況から確認でき、使わなかった場合はご注文確認メールを見ます。",
+      "source": "https://www.konami.com/games/corporate/ja/news/notice/20261217/",
+      "action": "過去の注文履歴や確認メールを自分で照合して確認しておきましょう。"
+    },
+    {
+      "q": "不審な連絡が来た場合はどう対応すべきですか？",
+      "a": "記載されたURLへのアクセスや返信、個人情報の提供をしないよう注意が呼びかけられています。",
+      "source": "https://www.konami.com/games/corporate/ja/news/notice/20261217/",
+      "action": "電子メールやSMSに記載されているリンクは安易にクリックせず、公式サイトから確認するようにしましょう。",
+      "actionSource": "https://www.npa.go.jp/bureau/cyber/countermeasures/phishing.html",
+      "actionGeneral": true
+    }
+  ],
+  "decisionGuide": [
+    {
+      "question": "過去に利用したがメールが来ないときは？",
+      "situation": "2003年7月24日から2026年12月16日までに利用したがまだ案内がない",
+      "recommend": "個別案内を待つ",
+      "reason": "対象となるお客様には影響範囲の詳細が判明次第個別に案内が送られる予定となっており、時期はまだ発表されていないため、まずはメールの到着を待ちます。",
+      "source": "https://www.konami.com/games/corporate/ja/news/notice/20261217/"
+    },
+    {
+      "question": "不審な連絡や心当たりのない連絡が来たら？",
+      "situation": "コナミやコナミスタイルを名乗る連絡を受信した",
+      "recommend": "アクセスや返信を避ける",
+      "reason": "関連サービスを装った不審な電話やメール、SMSでは記載されたURLへのアクセスや返信、個人情報の提供を行わないよう注意が求められています。",
+      "source": "https://www.konami.com/games/corporate/ja/news/notice/20261217/"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "流出した可能性のある情報と対象件数のポイント",
+    "cause": "不正アクセスの発生と現在の状況",
+    "steps": "今すぐ行える確認と注意すべき対策",
+    "desk": "お問い合わせに関する公式の窓口",
+    "worries": "カードや対象範囲についての不安",
+    "guide": "連絡がないときや不審な連絡が来たときの判断"
+  },
+  "depthAt": "2026-12-17T23:30:22+00:00",
+  "imageCredit": {
+    "kind": "figure",
+    "imageKind": "cover",
+    "number": "",
+    "label": "コナミスタイルで情報流出の可能性",
+    "provider": "サイソクニュース",
+    "width": 1200,
+    "height": 630,
+    "aiCapped": true,
+    "at": "2026-12-17T23:31:30+00:00"
+  },
+  "imageFocus": {
+    "x": 0.493,
+    "y": 0.399,
+    "box": [
+      0.075,
+      0.048,
+      0.912,
+      0.75
+    ],
+    "ar": 1.9048,
+    "src": "https://ai-tech-express.jp/img/konami-style-data-leak-2026-figure-1faacedf.jpg"
+  }
 }
