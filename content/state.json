@@ -8734,6 +8734,14 @@
       "tries": 1,
       "url": "https://www.tsr-net.co.jp/data/detail/1203599_1527.html"
     },
+    "ac5190d3ff0cad47": {
+      "first": "2026-12-17T02:22:30.571126+00:00",
+      "next": "2026-12-17T05:22:30.571126+00:00",
+      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "title": "価格改定のお知らせ | 2026年 | プレスリリース・お知らせ | 株式会社 明治 - Meiji Co., Ltd.",
+      "tries": 1,
+      "url": "https://www.meiji.co.jp/corporate/pressrelease/2026/12_05/index.html?link=rss"
+    },
     "b1695df99801e2e2": {
       "first": "2026-12-17T01:48:13.248739+00:00",
       "next": "2026-12-17T04:48:13.248739+00:00",
@@ -12476,12 +12484,6 @@
       "section": "lifestyle",
       "slug": "mow-choco-milk-ice-cream",
       "url": "https://www.morinagamilk.co.jp/release/newsentry-4766.html"
-    },
-    "06cfd730bb66180d": {
-      "at": "2026-12-03T02:19:09.114046+00:00",
-      "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
-      "skipped": true,
-      "url": "https://openai.com/ja-JP/index/bringing-dots-to-more-people-in-chatgpt/"
     },
     "06d0489720fe64f4": {
       "at": "2026-12-10T04:11:41.168256+00:00",
@@ -30383,60 +30385,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-11T23:50:18.742758+00:00",
-      "attempt": 0,
-      "id": "4bf7283b08c881b0",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 92.5,
-        "avg_sentence": 50.1,
-        "long_share": 0.292,
-        "max_paragraph": 169,
-        "paragraphs": 13,
-        "sentences": 24
-      },
-      "score": 93,
-      "source": "kantei",
-      "title": "高市総理は｢安保関連三文書策定｣に向けた今後の対応についての会見を行いました",
-      "warnings": [
-        "見出しの書き方: 区切りの全角空白が2つ以上（補足は1つだけ）",
-        "見出しが55字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": false,
-      "at": "2026-12-12T00:21:03.913480+00:00",
-      "attempt": 1,
-      "id": "68e60a0ef2df36ec",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [
-        "本文冒頭「一般の音楽ファンや…ドコモの指定プラン契約者が対象となります」→ 元記事の申込対象は出演アーティストのFC会員とドコモ MAX／ドコモ ポイ活 MAX の契約者のみで、一般の音楽ファンは対象ではないため対象者の取り違え",
-        "判定行「価格=公演による」→ 元記事に価格の記載がなく、「公演による」という内容も根拠がないため創作",
-        "判定行「提供状況=soon」→ 元記事に提供状況の記載はなく、発売前の状態を示す判定として根拠がない"
-      ],
-      "readability": {
-        "avg_paragraph": 151.5,
-        "avg_sentence": 60.6,
-        "long_share": 0.3,
-        "max_paragraph": 229,
-        "paragraphs": 4,
-        "sentences": 10
-      },
-      "score": 60,
-      "source": "radar-official",
-      "title": "docomo presents THE MUSIC STADIUM 2027",
-      "warnings": [
-        "見出しが68字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（FC・PARTY・ROYAL）",
-        "title の長さ（68字 / 目安 18〜64字）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-12T00:21:45.084908+00:00",
       "attempt": 1,
       "id": "68e60a0ef2df36ec",
@@ -37734,6 +37682,55 @@
         "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
         "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
         "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T02:22:28.295118+00:00",
+      "attempt": 1,
+      "id": "ac5190d3ff0cad47",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 107.9,
+        "avg_sentence": 53.9,
+        "long_share": 0.286,
+        "max_paragraph": 162,
+        "paragraphs": 7,
+        "sentences": 14
+      },
+      "score": 100,
+      "source": "meiji",
+      "title": "価格改定のお知らせ | 2026年 | プレスリリース・お知らせ | 株式会社 明治 - Meiji Co., Ltd.",
+      "warnings": [
+        "見出しが51字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（LG）",
+        "読みやすさ: 文が長い（1文の平均 53.9字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T02:22:30.567162+00:00",
+      "attempt": 0,
+      "id": "ac5190d3ff0cad47",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 40.9,
+        "avg_sentence": 35.5,
+        "long_share": 0.067,
+        "max_paragraph": 162,
+        "paragraphs": 13,
+        "sentences": 15
+      },
+      "score": 100,
+      "source": "meiji",
+      "title": "価格改定のお知らせ | 2026年 | プレスリリース・お知らせ | 株式会社 明治 - Meiji Co., Ltd.",
+      "warnings": [
+        "見出しが51字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（LG）"
       ]
     }
   ],
