@@ -18024,6 +18024,13 @@
       "updated": "nitori-furniture-ranking-2026",
       "url": "https://www.nitorihd.co.jp/news/items/3a8fca2e101cab5c38fbbb69e628d493.pdf"
     },
+    "560da909a95ba0f8": {
+      "at": "2026-12-17T03:55:52.476205+00:00",
+      "model": "claude:sonnet",
+      "reason": "cap: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://www.lycorp.co.jp/ja/news/release/021063/"
+    },
     "56654a4182563d1a": {
       "at": "2026-12-10T16:06:40.322255+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（部会）",
@@ -30395,30 +30402,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-12-12T01:12:12.328912+00:00",
-      "attempt": 0,
-      "id": "61d83a3bdf9f3414",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 71.1,
-        "avg_sentence": 40.6,
-        "long_share": 0.036,
-        "max_paragraph": 117,
-        "paragraphs": 16,
-        "sentences": 28
-      },
-      "score": 92,
-      "source": "tdb",
-      "title": "倒産・休\u0000廃業 「旅行業」の倒産動向（2026年1-11月） 旅行業の倒産、前年の1.4倍に増加 中国客減、円安も打撃",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（OTA）",
-        "同じ数字が多い（「24件」が5回）"
-      ]
-    },
-    {
       "accepted": false,
       "at": "2026-12-12T01:25:31.687849+00:00",
       "attempt": 1,
@@ -37722,6 +37705,31 @@
       "title": "年末年始における個人向けオンラインサービスの利用停止のお知らせ",
       "warnings": [
         "読みやすさ: 段落が長い（平均 136.8字・最長 219字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T03:55:52.460134+00:00",
+      "attempt": 1,
+      "id": "560da909a95ba0f8",
+      "kind": "ai",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 87.6,
+        "avg_sentence": 38.9,
+        "long_share": 0.194,
+        "max_paragraph": 147,
+        "paragraphs": 16,
+        "sentences": 36
+      },
+      "score": 100,
+      "source": "lycorp-press",
+      "title": "LINEでAI機能を無料ユーザーの3倍使える！月額480円の「Agent i+ プラン」をLYPプレミアムで提供開始｜LINEヤフー株式会社",
+      "warnings": [
+        "見出しの書き方: 記号: かっこの直後に「、」",
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（JAPAN・WEB・LYP）"
       ]
     }
   ],
