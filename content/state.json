@@ -7112,6 +7112,7 @@
     "d339d693518b3bc481133f2031772d300aecfd3d": 2,
     "d33c847c7443688649b449b557d7cca642f30b18": 2,
     "d33cfc3d74c903c8587b8640dffba4ea503adeff": 2,
+    "d3442bbbab4b20356d5f668abb5330387affc4d0": 1,
     "d34c43ef89490e54c973f922058be229adccd3f8": 2,
     "d353cbd6fe82fef180cd9c416d8552d0cd4c5403": 2,
     "d355d23debc93559ad642fe74ed2c3c6c77c5118": 2,
@@ -13424,6 +13425,20 @@
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
       "skipped": true,
       "url": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu31/001/siryo/000019199_00023.htm"
+    },
+    "13da7a4e3e556aa2": {
+      "at": "2026-12-17T03:14:13.922020+00:00",
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "lopia-umesuisho-recall",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036308"
     },
     "142fdeff6b4dce69": {
       "at": "2026-12-04T20:47:02.902150+00:00",
@@ -19774,21 +19789,6 @@
       "skipped": true,
       "url": "https://www.cyberagent.co.jp/news/detail/id=34066"
     },
-    "6cff08af90772443": {
-      "at": "2026-12-03T03:09:14.432234+00:00",
-      "axisPass": true,
-      "costUsd": 0.0071,
-      "intent": "query",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "recall",
-      "safetyLane": true,
-      "score": 94,
-      "section": "lifestyle",
-      "slug": "toyosu-kunsei-kakitane-potato-recall",
-      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036229"
-    },
     "6d0b29bfc4532c00": {
       "at": "2026-12-11T06:10:45.947946+00:00",
       "costUsd": 0.0259,
@@ -20753,6 +20753,12 @@
       "reason": "prefilter: 価値の薄いお知らせ（セミナー）",
       "skipped": true,
       "url": "https://j-net21.smrj.go.jp/news/bt5puv0000013twb.html"
+    },
+    "7bbac75ba7a36d8a": {
+      "at": "2026-12-17T03:14:20.815291+00:00",
+      "reason": "prefilter: 価値の薄いお知らせ（会議）",
+      "skipped": true,
+      "url": "http://www.npa.go.jp/newlyarrived/2026/20261211002.html"
     },
     "7bede08253ad89cd": {
       "at": "2026-12-03T19:06:26.834846+00:00",
@@ -30394,55 +30400,6 @@
   },
   "quality_log": [
     {
-      "accepted": true,
-      "at": "2026-12-12T01:09:33.387819+00:00",
-      "attempt": 1,
-      "id": "977146b9adbed124",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 164.8,
-        "avg_sentence": 58.2,
-        "long_share": 0.412,
-        "max_paragraph": 217,
-        "paragraphs": 6,
-        "sentences": 17
-      },
-      "score": 88,
-      "source": "radar-official",
-      "title": "GPT‑6.3 Astra のご紹介",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 58.2字・60字超の文が 41% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-12T01:09:52.685130+00:00",
-      "attempt": 0,
-      "id": "977146b9adbed124",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 53.5,
-        "avg_sentence": 44.2,
-        "long_share": 0.13,
-        "max_paragraph": 77,
-        "paragraphs": 19,
-        "sentences": 23
-      },
-      "score": 88,
-      "source": "radar-official",
-      "title": "GPT‑6.3 Astra のご紹介",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
       "accepted": false,
       "at": "2026-12-12T01:11:16.504041+00:00",
       "attempt": 1,
@@ -37728,6 +37685,56 @@
       "warnings": [
         "見出しが49字（目安40字以内）。一覧・カードでは前半だけを出す",
         "初めて出たところで言い換えていない略語（HAT・FAX）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T03:14:06.647876+00:00",
+      "attempt": 1,
+      "id": "13da7a4e3e556aa2",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 84.8,
+        "avg_sentence": 35.3,
+        "long_share": 0.083,
+        "max_paragraph": 232,
+        "paragraphs": 10,
+        "sentences": 24
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "ロピア（関西30店舗）「梅水晶」のリコール（返金／回収）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（HAT・POP）",
+        "読みやすさ: 段落が長い（平均 84.8字・最長 232字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T03:14:11.431724+00:00",
+      "attempt": 0,
+      "id": "13da7a4e3e556aa2",
+      "kind": "broad",
+      "model": "",
+      "problems": [
+        "読みやすさ基準外のまま受理: 書き直し後の確認に不合格: 表示は「サメ軟骨100％」、実際は鶏軟骨が70％ → 元記事では原材料名の鶏軟骨やアレルゲン表示の欠落、割合についての記載はあるが「サメ軟骨100％」と書かれていたという記述は元記事に見当たらないため、一部事実が異なるか創作が含まれています。"
+      ],
+      "readability": {
+        "avg_paragraph": 84.8,
+        "avg_sentence": 35.3,
+        "long_share": 0.083,
+        "max_paragraph": 232,
+        "paragraphs": 10,
+        "sentences": 24
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "ロピア（関西30店舗）「梅水晶」のリコール（返金／回収）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（HAT・POP）",
+        "読みやすさ: 段落が長い（平均 84.8字・最長 232字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
       ]
     }
   ],
