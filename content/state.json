@@ -7911,7 +7911,7 @@
     "eb48447900e41ffc31dce843fd4fc74821ab311c": 2,
     "eb4cd49c110711b3ace2800e521b703ba9aef8bc": 2,
     "eb503abc653a10d035e14a31757982e5f4e62398": 2,
-    "eb5b46774929954fd976b5c0314deef2559238c8": 1,
+    "eb5b46774929954fd976b5c0314deef2559238c8": 2,
     "eb5bb10bd4ca9a4b2074dd1673173b01b4f66829": 2,
     "eb5bbb49a6bd48bbd8df4f16cf884a9f6bafa48a": 2,
     "eb5c18d957f023f01be7d4459ef1afba5405ab7e": 2,
@@ -8737,14 +8737,6 @@
       "title": "価格改定のお知らせ | 2026年 | プレスリリース・お知らせ | 株式会社 明治 - Meiji Co., Ltd.",
       "tries": 1,
       "url": "https://www.meiji.co.jp/corporate/pressrelease/2026/12_05/index.html?link=rss"
-    },
-    "b1695df99801e2e2": {
-      "first": "2026-12-17T01:48:13.248739+00:00",
-      "next": "2026-12-17T04:48:13.248739+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
-      "title": "基幹インフラ制度における手続きについて更新しました。",
-      "tries": 1,
-      "url": "https://www.fsa.go.jp/common/shinsei/economicsecurity/infrastructure.html"
     },
     "b1b240c81cc57835": {
       "first": "2026-12-16T10:25:37.740689+00:00",
@@ -17067,12 +17059,6 @@
       "skipped": true,
       "url": "https://www.kantei.go.jp/jp/pages/20261212choukan_rachisymposium.html"
     },
-    "472e764eb88a464d": {
-      "at": "2026-12-03T04:59:38.808862+00:00",
-      "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
-      "skipped": true,
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
-    },
     "4751d7bcd7e34619": {
       "at": "2026-12-04T15:48:17.104692+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -23783,12 +23769,6 @@
       "skipped": true,
       "url": "https://www.together.ai/blog/kimi-k3-1-pro-api"
     },
-    "a7ba952ed867e5a7": {
-      "at": "2026-12-03T04:59:38.793397+00:00",
-      "reason": "review: 海外の AI の発表は自動で記事にしない（読者の安全・お金の話とチームの指示だけ。台帳 A75・scripts/news_mix.py review_ai_blocks）",
-      "skipped": true,
-      "url": "https://openai.com/index/expanding-our-salesforce-partnership"
-    },
     "a7c55c69828282dc": {
       "at": "2026-12-16T07:07:11.016233+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -24372,6 +24352,13 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://gemini.google/us/subscriptions/?hl=en#entry-2026-12-12-bc4706"
+    },
+    "b1695df99801e2e2": {
+      "at": "2026-12-17T05:01:20.127457+00:00",
+      "model": "gemini-3.1-flash-lite",
+      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い）",
+      "skipped": true,
+      "url": "https://www.fsa.go.jp/common/shinsei/economicsecurity/infrastructure.html"
     },
     "b192e8a10eca46e1": {
       "at": "2026-12-04T15:19:40.875580+00:00",
@@ -28696,17 +28683,6 @@
       "skipped": true,
       "url": "https://www.redhat.com/en/blog/prove-it-region-run-it-enclave-4-questions-sovereign-ai"
     },
-    "ec72466f302ee721": {
-      "at": "2026-12-03T04:48:08.982860+00:00",
-      "costUsd": 0.0115,
-      "intent": "neutral",
-      "mix": "brand",
-      "model": "gemini-3.5-flash-lite",
-      "score": 98,
-      "section": "business",
-      "slug": "rakuten-travel-new-year-trends-2026",
-      "url": "https://corp.rakuten.co.jp/news/press/2026/1203_02.html"
-    },
     "ec8e9683e9d932e6": {
       "at": "2026-12-16T08:47:33.466947+00:00",
       "axisPass": true,
@@ -30401,62 +30377,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": false,
-      "at": "2026-12-12T10:26:01.643261+00:00",
-      "attempt": 1,
-      "id": "06f7423070f6926e",
-      "kind": "broad",
-      "model": "gemini-flash-latest",
-      "problems": [
-        "「タッグとしての連係を急速に高めてきました」→元記事にウルフ・オレッグ組の連係が高まったという記述はなく、創作にあたる",
-        "「ザック・セイバーJr.選手は関節技のスペシャリスト」→元記事・確認済みの文脈に無い人物評価で、根拠が示されていない",
-        "「タイチ選手は試合巧者」→元記事に無い評価",
-        "「持ち前の投げ技とパワーに加え、プロレスの試合展開にも順応を見せています」→元記事にない編集部の評価を事実のように書いている",
-        "「柔道東京五輪金メダリスト」→元記事は「柔道金メダリスト」とのみ書いており、東京五輪との限定は元記事・確認済みの文脈に無い",
-        "「プロレス界に転身したウルフ・アロン選手」→元記事に転身という記述は無く、「デビュー1年目」と書かれているのみ"
-      ],
-      "readability": {
-        "avg_paragraph": 101.9,
-        "avg_sentence": 48.7,
-        "long_share": 0.174,
-        "max_paragraph": 132,
-        "paragraphs": 11,
-        "sentences": 23
-      },
-      "score": 72,
-      "source": "radar-official",
-      "title": "ウルフ・アロン関連ニュース｜dメニューニュース（NTTドコモ）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（WTL・BEAST・FANG）",
-        "読みやすさ: 文が長い（1文の平均 48.7字・60字超の文が 17% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-12T10:26:59.355247+00:00",
-      "attempt": 1,
-      "id": "06f7423070f6926e",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 99.1,
-        "avg_sentence": 52.5,
-        "long_share": 0.294,
-        "max_paragraph": 132,
-        "paragraphs": 9,
-        "sentences": 17
-      },
-      "score": 92,
-      "source": "radar-official",
-      "title": "ウルフ・アロン関連ニュース｜dメニューニュース（NTTドコモ）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（WTL・BEAST・FANG）",
-        "work_money（「仕事・お金にどう活かせる？」欄）が無い",
-        "読みやすさ: 文が長い（1文の平均 52.5字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-12T10:27:25.669324+00:00",
@@ -37711,6 +37631,54 @@
       "warnings": [
         "初めて出たところで言い換えていない略語（SA・LTE）",
         "要点の1つ目がリードの文の写し。一番のニュースを、リードとは違う言い方で書く"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T05:01:16.556759+00:00",
+      "attempt": 1,
+      "id": "b1695df99801e2e2",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 144.6,
+        "avg_sentence": 76.5,
+        "long_share": 0.529,
+        "max_paragraph": 275,
+        "paragraphs": 9,
+        "sentences": 17
+      },
+      "score": 100,
+      "source": "fsa",
+      "title": "基幹インフラ制度における手続きについて更新しました。",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 76.5字・60字超の文が 53% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 144.6字・最長 275字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T05:01:20.120789+00:00",
+      "attempt": 0,
+      "id": "b1695df99801e2e2",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 112.3,
+        "avg_sentence": 56.1,
+        "long_share": 0.3,
+        "max_paragraph": 281,
+        "paragraphs": 10,
+        "sentences": 20
+      },
+      "score": 100,
+      "source": "fsa",
+      "title": "基幹インフラ制度における手続きについて更新しました。",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 56.1字・60字超の文が 30% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 112.3字・最長 281字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
       ]
     }
   ],
