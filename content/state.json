@@ -465,7 +465,7 @@
     "0ac1c55dabe5fd8317abf8ee6c05cffc8786427f": 2,
     "0ac498258d6441db50d74d2f30a3cd32c700b9af": 2,
     "0aedbaa112c005155eb5719a286bcd60eaea4682": 2,
-    "0af68d040fda8164fb8531b3a6ba7ae06f19d3b1": 1,
+    "0af68d040fda8164fb8531b3a6ba7ae06f19d3b1": 2,
     "0af89f1b9f11145b3b7a9ac9876ce64af2dc6e30": 2,
     "0afaa6b85f673ef1898d4e4087dad1a6b4ccb6a5": 2,
     "0b2cc300d51e01196694d29ac434b3531221a150": 2,
@@ -15496,12 +15496,6 @@
       "skipped": true,
       "url": "https://openai.com/chatgpt/pricing/#entry-2026-12-09-2528f9"
     },
-    "31a4da83dc4c4440": {
-      "at": "2026-12-03T05:54:16.274857+00:00",
-      "reason": "followup: 新しい事実なし（ghg-emissions-fy2024-results）",
-      "skipped": true,
-      "url": "https://www.env.go.jp/press/press_05887.html"
-    },
     "31c5d865249cc2b8149c8098e46c91da98fc7b28": {
       "at": "2026-12-03T22:00:06.711009+00:00",
       "reason": "trend: 公式の発表で記事にした（yen-rate-161-yen-december-2026）",
@@ -16893,17 +16887,6 @@
       "skipped": true,
       "url": "https://www.nao.ac.jp/news/events/2026/20260731-pokemon.html"
     },
-    "43ba5ebd94c1467c": {
-      "at": "2026-12-03T05:44:59.147290+00:00",
-      "costUsd": 0.0093,
-      "intent": "query",
-      "mix": "other",
-      "model": "gemini-3.5-flash-lite",
-      "score": 98,
-      "section": "public",
-      "slug": "ghg-emissions-fy2024-results",
-      "url": "https://www.meti.go.jp/press/2026/12/20261203002.html"
-    },
     "43bbd8684f7d32bd": {
       "at": "2026-12-13T17:44:14.575513+00:00",
       "model": "gemini-3.5-flash",
@@ -17470,6 +17453,21 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://www.mhlw.go.jp/stf/kouseiroudoushou/saiyou/ninkituki/ninki-ishikyouyoushikensenmonkan.html"
+    },
+    "4ddbd03204d33ccb": {
+      "at": "2026-12-17T05:54:19.188722+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "business",
+      "slug": "jeep-grand-cherokee-recall-brake-sensor",
+      "url": "http://www.mlit.go.jp/report/press/jidosha08_hh_005924.html"
     },
     "4dde51b2474a9c3f": {
       "at": "2026-12-08T18:08:10.070786+00:00",
@@ -20735,14 +20733,6 @@
       "reason": "prefilter: 価値の薄いお知らせ（募集）",
       "skipped": true,
       "url": "https://www.mhlw.go.jp/stf/newpage_77428.html"
-    },
-    "7b428e8861453aa0": {
-      "at": "2026-12-03T05:42:06.564272+00:00",
-      "costUsd": 0.0166,
-      "model": "gemini-3.5-flash-lite",
-      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続き（どこで・どうやって）が無い）",
-      "skipped": true,
-      "url": "https://www.nli-research.co.jp/topics_detail1/id=87413?site=nli"
     },
     "7b467ee777e9df43": {
       "at": "2026-12-12T00:51:55.612502+00:00",
@@ -25966,14 +25956,6 @@
       "skipped": true,
       "url": "https://cloud.google.com/blog/ja/topics/threat-intelligence/generative-ai-and-threat-intelligence-transforming-investigations-and-operations-2026/"
     },
-    "c7ac88eea06a782f": {
-      "at": "2026-12-03T05:43:40.291250+00:00",
-      "costUsd": 0.0146,
-      "model": "gemini-3.5-flash-lite",
-      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
-      "skipped": true,
-      "url": "https://www.nli-research.co.jp/topics_detail1/id=87417?site=nli"
-    },
     "c7ddf299ac6b9b64": {
       "at": "2026-12-08T22:05:23.590812+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（セミナー）",
@@ -30365,30 +30347,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-13T02:15:47.457813+00:00",
-      "attempt": 0,
-      "id": "179e2c9895a23b6b",
-      "kind": "broad",
-      "model": "anthropic-api:claude-haiku-5-5",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 78.0,
-        "avg_sentence": 40.7,
-        "long_share": 0.174,
-        "max_paragraph": 147,
-        "paragraphs": 12,
-        "sentences": 23
-      },
-      "score": 93,
-      "source": "fast",
-      "title": "【公式】その他の情報 | レゴランド・ジャパン・リゾート",
-      "warnings": [
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（SMS）"
-      ]
-    },
     {
       "accepted": false,
       "at": "2026-12-13T09:26:25.749068+00:00",
@@ -37656,6 +37614,30 @@
       "title": "リコールの届出について（メルセデス・ベンツ A180 セダン 他）",
       "warnings": [
         "初めて出たところで言い換えていない略語（WDD・MATIC・AMG）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-17T05:54:17.107710+00:00",
+      "attempt": 1,
+      "id": "4ddbd03204d33ccb",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 74.3,
+        "avg_sentence": 37.2,
+        "long_share": 0.056,
+        "max_paragraph": 162,
+        "paragraphs": 18,
+        "sentences": 36
+      },
+      "score": 100,
+      "source": "mlit-press",
+      "title": "リコールの届出について（ジープ グランドチェロキー）",
+      "warnings": [
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（FCA・ABS・DBA）"
       ]
     }
   ],
