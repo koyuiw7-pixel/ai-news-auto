@@ -8704,6 +8704,14 @@
       "tries": 1,
       "url": "https://www.gov-online.go.jp/press_conferences/minister_of_state/202612/video-328377.html"
     },
+    "b19da28858759e05": {
+      "first": "2026-12-18T01:55:52.636445+00:00",
+      "next": "2026-12-18T04:55:52.636445+00:00",
+      "reason": "題名で料金・価格を約束しているのに、本文に金額（円・ドル・無料など）が無い。元記事の金額を書くか、題名から料金の話を外す",
+      "title": "消費者物価（全国26年11月）－コアCPI上昇率は12月に3％台へ、年度末にかけてさらに加速",
+      "tries": 1,
+      "url": "https://www.nli-research.co.jp/topics_detail1/id=87630?site=nli"
+    },
     "b1b240c81cc57835": {
       "first": "2026-12-16T10:25:37.740689+00:00",
       "next": "2026-12-16T13:25:37.740689+00:00",
@@ -13754,6 +13762,12 @@
       "reason": "prefilter: 価値の薄いお知らせ（委員会）",
       "skipped": true,
       "url": "https://www.env.go.jp/press/press_05922.html"
+    },
+    "1cb4aa12fb586858": {
+      "at": "2026-12-18T01:55:52.671620+00:00",
+      "reason": "prefilter: お知らせ・統計の転載（statistics）",
+      "skipped": true,
+      "url": "https://www.pref.aichi.jp/soshiki/toukei/bukka.html"
     },
     "1cdb8b0ab8873c9f": {
       "at": "2026-12-08T22:15:03.430230+00:00",
@@ -21353,6 +21367,21 @@
       "skipped": true,
       "url": "https://toyotatimes.jp/toyota_news/roushi_2027/001.html?padid=ag478_from_newsroom"
     },
+    "963f51f86c9b1cf3": {
+      "at": "2026-12-18T01:55:23.872326+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "recall",
+      "safetyLane": true,
+      "score": 100,
+      "section": "lifestyle",
+      "slug": "minamijujisei-honey-recall",
+      "url": "https://www.recall.caa.go.jp/result/detail.php?rcl=00000036314"
+    },
     "96418818876e7607": {
       "at": "2026-12-10T16:00:11.012477+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（を開催）",
@@ -25449,6 +25478,21 @@
       "skipped": true,
       "url": "https://www2.jpx.co.jp/disc/83060/081220260514533253_tse-acedjpsm-83060-20260515383060-ixbrl.htm"
     },
+    "d963df37368468dc": {
+      "at": "2026-12-18T01:54:36.930354+00:00",
+      "breaking": true,
+      "costUsd": 0.0,
+      "intent": "query",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "disaster",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "aichi-landslide-warning-zones-dec2026",
+      "url": "https://www.pref.aichi.jp/soshiki/sabo/kohyo081218.html"
+    },
     "d9c86a244847e09b": {
       "at": "2026-12-05T06:24:20.311703+00:00",
       "costUsd": 0.01,
@@ -28127,108 +28171,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-14T15:20:50.292333+00:00",
-      "attempt": 1,
-      "id": "22c0c9aad7f9e259",
-      "kind": "ai",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 134.3,
-        "avg_sentence": 63.6,
-        "long_share": 0.737,
-        "max_paragraph": 255,
-        "paragraphs": 9,
-        "sentences": 19
-      },
-      "score": 100,
-      "source": "salesforce-jp",
-      "title": "【中小企業xデータ活用 】３年で粗利２倍！CRMとSlackとAIエージェントの進め方| Salesforce",
-      "warnings": [
-        "見出しが54字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（FAX・CRM）",
-        "本文の最初の文がリードのくり返し。本文はリードに無い新しい事実から始める"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T15:20:54.146952+00:00",
-      "attempt": 0,
-      "id": "22c0c9aad7f9e259",
-      "kind": "ai",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 73.1,
-        "avg_sentence": 37.7,
-        "long_share": 0.065,
-        "max_paragraph": 120,
-        "paragraphs": 16,
-        "sentences": 31
-      },
-      "score": 100,
-      "source": "salesforce-jp",
-      "title": "【中小企業xデータ活用 】３年で粗利２倍！CRMとSlackとAIエージェントの進め方| Salesforce",
-      "warnings": [
-        "見出しが54字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（FAX・CRM）",
-        "本文が見出しで始まっている（最初の段落は見出しなしで、だれに関係するか・関係しない人はどうかを書く）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T15:21:31.881684+00:00",
-      "attempt": 1,
-      "id": "9bc14b148e8032a7",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 159.5,
-        "avg_sentence": 58.0,
-        "long_share": 0.455,
-        "max_paragraph": 215,
-        "paragraphs": 4,
-        "sentences": 11
-      },
-      "score": 100,
-      "source": "nomura-re",
-      "title": "ヴィセラ・ジャパン株式会社 吸収分割による事業承継に関するお知らせ（野村不動産ホテルズ）",
-      "warnings": [
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "要点の1つ目がリードの文の写し。一番のニュースを、リードとは違う言い方で書く",
-        "読みやすさ: 文が長い（1文の平均 58.0字・60字超の文が 46% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T15:21:55.507938+00:00",
-      "attempt": 0,
-      "id": "9bc14b148e8032a7",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 読みやすさが改善しなかった（58.0→58.0字）"
-      ],
-      "readability": {
-        "avg_paragraph": 159.5,
-        "avg_sentence": 58.0,
-        "long_share": 0.455,
-        "max_paragraph": 215,
-        "paragraphs": 4,
-        "sentences": 11
-      },
-      "score": 100,
-      "source": "nomura-re",
-      "title": "ヴィセラ・ジャパン株式会社 吸収分割による事業承継に関するお知らせ（野村不動産ホテルズ）",
-      "warnings": [
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "要点の1つ目がリードの文の写し。一番のニュースを、リードとは違う言い方で書く",
-        "読みやすさ: 文が長い（1文の平均 58.0字・60字超の文が 46% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-14T15:23:09.156789+00:00",
@@ -35414,6 +35356,104 @@
       "title": "スマートウォッチなどを最大16,500円割引する「年末年始おトクキャンペーン」をau +1 collectionにて開催",
       "warnings": [
         "初めて出たところで言い換えていない略語（XH・XP・TORRAS）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T01:54:13.233763+00:00",
+      "attempt": 1,
+      "id": "d963df37368468dc",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 90.3,
+        "avg_sentence": 43.7,
+        "long_share": 0.226,
+        "max_paragraph": 206,
+        "paragraphs": 15,
+        "sentences": 31
+      },
+      "score": 100,
+      "source": "pref-aichi",
+      "title": "土砂災害防止法に基づく土砂災害警戒区域等の指定の解除及び指定について（2026年12月18日発表）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（WEB）",
+        "読みやすさ: 文が長い（1文の平均 43.7字・60字超の文が 23% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T01:54:36.902130+00:00",
+      "attempt": 0,
+      "id": "d963df37368468dc",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 75.4,
+        "avg_sentence": 39.9,
+        "long_share": 0.147,
+        "max_paragraph": 135,
+        "paragraphs": 18,
+        "sentences": 34
+      },
+      "score": 100,
+      "source": "pref-aichi",
+      "title": "土砂災害防止法に基づく土砂災害警戒区域等の指定の解除及び指定について（2026年12月18日発表）",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（WEB）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T01:55:12.051118+00:00",
+      "attempt": 1,
+      "id": "963f51f86c9b1cf3",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 65.9,
+        "avg_sentence": 37.1,
+        "long_share": 0.062,
+        "max_paragraph": 125,
+        "paragraphs": 9,
+        "sentences": 16
+      },
+      "score": 100,
+      "source": "caa-recall",
+      "title": "埼玉養蜂「南十字星純粋はちみつ」のリコール（返金／回収）",
+      "warnings": [
+        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（JAN）"
+      ]
+    },
+    {
+      "accepted": false,
+      "at": "2026-12-18T01:55:45.495768+00:00",
+      "attempt": 1,
+      "id": "b19da28858759e05",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [
+        "題名で料金・価格を約束しているのに、本文に金額（円・ドル・無料など）が無い。元記事の金額を書くか、題名から料金の話を外す"
+      ],
+      "readability": {
+        "avg_paragraph": 87.5,
+        "avg_sentence": 58.3,
+        "long_share": 0.417,
+        "max_paragraph": 124,
+        "paragraphs": 8,
+        "sentences": 12
+      },
+      "score": null,
+      "source": "nli-research",
+      "title": "消費者物価（全国26年11月）－コアCPI上昇率は12月に3％台へ、年度末にかけてさらに加速",
+      "warnings": [
+        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（CPI）",
+        "読みやすさ: 文が長い（1文の平均 58.3字・60字超の文が 42% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
