@@ -2305,6 +2305,7 @@
     "4216d7aba36c3399f4dea532ea498c51fbb75f8c": 2,
     "4218017ca14bab797056c85d4b1f56bc17f3002d": 2,
     "4228e479871448ff059e0bcfb513d900116ab401": 2,
+    "42306072d948a55b78b2c105be9496d6d41c2250": 1,
     "4234acf0f9c1022d743ef9923ca9c69d6a1aba0d": 2,
     "4234ede23e25bf31a85596494fcee5115875a999": 2,
     "423d73d7b9c1aa3c69f0aff43945e06efebd7d36": 2,
@@ -8458,7 +8459,7 @@
     "f9e0dafd8e1da48b448ca8e79327ce97b0913b7e": 2,
     "f9e9b4ca7a3e7cec77cde469f4d9408865c1e03e": 2,
     "f9ef650c5d0d3275f807ffedcd49685e8adff42a": 2,
-    "f9f39143122db366014c5e079492e861030778fe": 1,
+    "f9f39143122db366014c5e079492e861030778fe": 2,
     "fa048645e70cde209d8578e3f4e3d9e01af41603": 2,
     "fa0be4c9fdcb4c38715957617d24645cb8992cb2": 2,
     "fa0f6a3f6742167dac5aaf35023fb5dd99ffa5d6": 2,
@@ -18022,6 +18023,13 @@
       "slug": "gaitame-law-revision-transition-2026",
       "url": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/20261124114759.html"
     },
+    "5eea4e72598b9960": {
+      "at": "2026-12-18T00:50:03.892106+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "reason": "cap: 今日の30本に達したあとは、軸の記事で中身の門を全部通ったものだけ出す（軸の外・門の足りない記事は出さない）",
+      "skipped": true,
+      "url": "https://www.mext.go.jp/a_menu/shotou/career/detail/mext_00026.html"
+    },
     "5ef91082205a4ae7": {
       "at": "2026-12-09T18:13:30.688681+00:00",
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
@@ -22359,12 +22367,6 @@
       "skipped": true,
       "url": "https://www.mhlw.go.jp/bunya/roudoukijun/taisilyokukin_kyousai/kensetsu/"
     },
-    "a6ea768f1dc3fa297e043c0036dc5258facae6e9": {
-      "at": "2026-12-04T00:40:11.756894+00:00",
-      "reason": "trend: 重複: 同じ言葉の記事がある（rakuten-mobile-trade-in-maintenance-dec2）",
-      "skipped": true,
-      "url": "https://kabutan.jp/news/marketnews/?b=n202612040165"
-    },
     "a76475b9f7f11d67": {
       "at": "2026-12-04T00:59:29.281215+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（講座）",
@@ -23568,12 +23570,6 @@
       "section": "public",
       "slug": "nanshin-boeki-old-shop-breach-second-report",
       "url": "https://www.nanshin.co.jp/news/etc/3505"
-    },
-    "ba60da98f105ff87": {
-      "at": "2026-12-04T00:39:53.735545+00:00",
-      "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
-      "skipped": true,
-      "url": "https://gemini.google/us/subscriptions/?hl=en#entry-2026-12-04-0b7563"
     },
     "ba7b475beec1c544": {
       "at": "2026-12-10T04:11:36.578023+00:00",
@@ -28214,56 +28210,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-14T15:17:15.363033+00:00",
-      "attempt": 0,
-      "id": "5dd61e534a736924",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 137.2,
-        "avg_sentence": 51.4,
-        "long_share": 0.188,
-        "max_paragraph": 183,
-        "paragraphs": 6,
-        "sentences": 16
-      },
-      "score": 100,
-      "source": "nissan",
-      "title": "「スカイライン」を先行公開",
-      "warnings": [
-        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
-        "読みやすさ: 文が長い（1文の平均 51.4字・60字超の文が 19% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 137.2字・最長 183字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T15:18:20.968176+00:00",
-      "attempt": 1,
-      "id": "78e7911d2eac18c7",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 128.2,
-        "avg_sentence": 67.9,
-        "long_share": 0.529,
-        "max_paragraph": 236,
-        "paragraphs": 9,
-        "sentences": 17
-      },
-      "score": 100,
-      "source": "tsr",
-      "title": "「円安」進行、 企業の47.7％が「経営にマイナス」 希望為替レート「1ドル＝134.0円」との差が拡大",
-      "warnings": [
-        "同じ数字が多い（「1ドル」が6回）",
-        "読みやすさ: 文が長い（1文の平均 67.9字・60字超の文が 53% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 128.2字・最長 236字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-14T15:18:25.181142+00:00",
@@ -35502,6 +35448,56 @@
         "要点の1つ目がリードの文の写し。一番のニュースを、リードとは違う言い方で書く",
         "読みやすさ: 文が長い（1文の平均 70.1字・60字超の文が 54% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 151.8字・最長 224字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T00:50:00.851478+00:00",
+      "attempt": 1,
+      "id": "5eea4e72598b9960",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 71.9,
+        "avg_sentence": 71.9,
+        "long_share": 0.545,
+        "max_paragraph": 120,
+        "paragraphs": 11,
+        "sentences": 11
+      },
+      "score": 100,
+      "source": "mext",
+      "title": "文部科学省・経済産業省共同による「第15回キャリア教育推進連携表彰」の受賞団体を決定しました",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（NPO・PTA・BPO）",
+        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
+        "要点の1つ目がリードの文の写し。一番のニュースを、リードとは違う言い方で書く"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T00:50:03.876201+00:00",
+      "attempt": 0,
+      "id": "5eea4e72598b9960",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 73.7,
+        "avg_sentence": 45.1,
+        "long_share": 0.167,
+        "max_paragraph": 120,
+        "paragraphs": 11,
+        "sentences": 18
+      },
+      "score": 100,
+      "source": "mext",
+      "title": "文部科学省・経済産業省共同による「第15回キャリア教育推進連携表彰」の受賞団体を決定しました",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（NPO・PTA・BPO）",
+        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
+        "要点の1つ目がリードの文の写し。一番のニュースを、リードとは違う言い方で書く"
       ]
     }
   ],
