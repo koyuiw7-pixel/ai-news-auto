@@ -2045,6 +2045,7 @@
     "39c8aa1ae27b841283a8d436f6f92cd509db824f": 2,
     "39c9e3d51afc1bbabacc0cc65773e50d0b523ef1": 2,
     "39d22897087e2b6eedc165fc218a3893137eb238": 2,
+    "39e6276efd387e20ec71362ac70b7b516419ab2e": 1,
     "39f7d7f9727e606d28e03f15988475c5d19356f9": 2,
     "39f915321085690f1fb80dbe566a1cc95ae59aba": 2,
     "39f94ceeba2a6521d54e25c54c3acd3acaa6cee3": 2,
@@ -4232,7 +4233,7 @@
     "7acd4d94de2a8cbf9d893665b53a54ad1947ce8a": 2,
     "7acd68e8e6dce8869f5d9df0da0999dee500ffd8": 2,
     "7ad0ff1561c43e3620e2411e2764f61a029fabdc": 2,
-    "7ad48bf7305bd1fd8490989ae5172fe97da1e202": 1,
+    "7ad48bf7305bd1fd8490989ae5172fe97da1e202": 2,
     "7ad630aebbe1b91f932b6a4ce70b40089cefeb7f": 2,
     "7ad7c8248c43410c9a28a5023627e9877a8af6dd": 2,
     "7ae119918bfd1fedfbc821ba98567d3435ea2671": 2,
@@ -6371,7 +6372,7 @@
     "bac9167084f5b355ad49a91b8e9389b11fb9f8dc": 2,
     "bad9e487a5fdc9b3375fa749642dcd65696fcfbd": 2,
     "badcb5e8b9ad2aa0a4c7792584855e538a1213f9": 2,
-    "badeeaaa8af0ae282d410e95ef575e1f4e8f9028": 1,
+    "badeeaaa8af0ae282d410e95ef575e1f4e8f9028": 2,
     "bae0db94858cf4681a030a0c2f54431448a2279d": 2,
     "bafa539fecbe1c44198e9710984a895e5bda20f3": 2,
     "bb0855266627119bfbc43cd02d4adf0c7c2eb562": 2,
@@ -8019,6 +8020,7 @@
     "ecffdbc1cc170a6dd12e288e6e458f94b709033a": 2,
     "ed005c98e62d1e14668490dc49e370f8b2dc92a4": 2,
     "ed091ac97bf998ca54a1b3685f3b6798ef431f0f": 2,
+    "ed1875047cb9712d7994dd29e52985a8229fd528": 1,
     "ed1c35b94b3545198b0c66a10ac64a85cf3b2d07": 2,
     "ed25ccf9e1c337d6e3e64f4d1389d530f5a90406": 2,
     "ed26b79295fcce61926db2efcf9d10b63ba57eb5": 2,
@@ -8674,6 +8676,14 @@
       "tries": 1,
       "url": "https://www.chusho.meti.go.jp/koukai/hojyokin/saitaku/2026/261216001.html"
     },
+    "28da587f0f79de1b": {
+      "first": "2026-12-18T03:02:18.974328+00:00",
+      "next": "2026-12-18T06:02:18.974328+00:00",
+      "reason": "記事の基準に足りない（自動で手直ししても残った）: 3.自分の場合（早見の表・計算・判断の目安）（早見の表・式つきの計算・「〜の人は〜」の判断の目安が無い）",
+      "title": "日本銀行が保有する国債の銘柄別残高",
+      "tries": 1,
+      "url": "http://www.boj.or.jp/statistics/boj/other/mei/release/2026/mei261210.xlsx"
+    },
     "57cc1025084a7f81": {
       "first": "2026-12-16T05:16:17.974376+00:00",
       "next": "2026-12-16T08:16:17.974376+00:00",
@@ -8769,14 +8779,6 @@
       "title": "東京水道～企業の森（ネーミングライツ）協定締結先が決定しました！",
       "tries": 1,
       "url": "https://www.waterworks.metro.tokyo.lg.jp/information/press/r8/12/2026121502"
-    },
-    "fbc8f36b0333d6d3": {
-      "first": "2026-12-17T23:46:52.619293+00:00",
-      "next": "2026-12-18T02:46:52.619293+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
-      "title": "消費者物価指数（全国－2026年（令和8年）11月分）（2025年基準）",
-      "tries": 1,
-      "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html"
     }
   },
   "major_tries": {},
@@ -18861,6 +18863,13 @@
       "skipped": true,
       "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/"
     },
+    "6dc9cdbf87370e07": {
+      "at": "2026-12-18T03:04:06.379445+00:00",
+      "model": "gemini-3.1-flash-lite",
+      "reason": "cap: 今日の30本に達したあとは、軸の記事で中身の門を全部通ったものだけ出す（軸の外・門の足りない記事は出さない）",
+      "skipped": true,
+      "url": "https://www.pref.aichi.jp/press-release/aichi-mihama-tsunami-jishinbousaikunren.html"
+    },
     "6ddebceac1f19850": {
       "at": "2026-12-10T16:12:09.695117+00:00",
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
@@ -23515,6 +23524,12 @@
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026121118"
     },
+    "b9ac65820655b49e": {
+      "at": "2026-12-18T03:01:31.398160+00:00",
+      "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
+      "skipped": true,
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes#entry-2026-12-17"
+    },
     "b9b38f6ccf58de01": {
       "at": "2026-12-05T21:20:04.287648+00:00",
       "reason": "dedupe: 見出しが類似（1.00）: JRの窓口等で発売する磁気きっぷをQRきっぷに置き換えます！",
@@ -27631,6 +27646,13 @@
       "skipped": true,
       "url": "https://aws.amazon.com/blogs/machine-learning/monitor-aws-quick-and-kiro-usage-and-adoption-across-your-organization/"
     },
+    "fbc8f36b0333d6d3": {
+      "at": "2026-12-18T03:03:01.478792+00:00",
+      "model": "gemini-3.1-flash-lite",
+      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続き（どこで・どうやって）が無い）",
+      "skipped": true,
+      "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/index-z.html"
+    },
     "fbcc347e80d407d3": {
       "at": "2026-12-05T17:13:02.201446+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（新店）",
@@ -28150,157 +28172,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-14T15:26:09.582121+00:00",
-      "attempt": 0,
-      "id": "f2acf7728f0e07bf",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 83.8,
-        "avg_sentence": 39.4,
-        "long_share": 0.118,
-        "max_paragraph": 163,
-        "paragraphs": 8,
-        "sentences": 17
-      },
-      "score": 100,
-      "source": "tokyo-metro",
-      "title": "中学校英語スピーキングテスト（ESAT-J YEAR 3）（12月13日実施分）実施状況（12月13日18時00分現在速報）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（ESAT・YEAR）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T15:27:17.668046+00:00",
-      "attempt": 1,
-      "id": "0a4bbd428be519f0",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 131.2,
-        "avg_sentence": 65.6,
-        "long_share": 0.75,
-        "max_paragraph": 194,
-        "paragraphs": 6,
-        "sentences": 12
-      },
-      "score": 100,
-      "source": "tokyo-metro",
-      "title": "「オール東京女性活躍コネクト」を初開催",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 65.6字・60字超の文が 75% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 131.2字・最長 194字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T15:27:20.980745+00:00",
-      "attempt": 0,
-      "id": "0a4bbd428be519f0",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 読みやすさが改善しなかった（65.6→65.6字）"
-      ],
-      "readability": {
-        "avg_paragraph": 131.2,
-        "avg_sentence": 65.6,
-        "long_share": 0.75,
-        "max_paragraph": 194,
-        "paragraphs": 6,
-        "sentences": 12
-      },
-      "score": 100,
-      "source": "tokyo-metro",
-      "title": "「オール東京女性活躍コネクト」を初開催",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 65.6字・60字超の文が 75% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 131.2字・最長 194字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T15:28:08.988604+00:00",
-      "attempt": 1,
-      "id": "8248a2f4b96fe921",
-      "kind": "broad",
-      "model": "gemini-3.1-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 115.8,
-        "avg_sentence": 72.4,
-        "long_share": 0.625,
-        "max_paragraph": 189,
-        "paragraphs": 5,
-        "sentences": 8
-      },
-      "score": 100,
-      "source": "jrwest",
-      "title": "ICOCA・モバイルICOCAでJR西日本とJR四国をまたがる定期券 3月13日（土）サービススタート！",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（JR・ICOCA）",
-        "読みやすさ: 文が長い（1文の平均 72.4字・60字超の文が 62% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T15:28:24.781367+00:00",
-      "attempt": 0,
-      "id": "8248a2f4b96fe921",
-      "kind": "broad",
-      "model": "",
-      "problems": [
-        "読みやすさ基準外のまま受理: 読みやすさが改善しなかった（72.4→72.4字）"
-      ],
-      "readability": {
-        "avg_paragraph": 115.8,
-        "avg_sentence": 72.4,
-        "long_share": 0.625,
-        "max_paragraph": 189,
-        "paragraphs": 5,
-        "sentences": 8
-      },
-      "score": 100,
-      "source": "jrwest",
-      "title": "ICOCA・モバイルICOCAでJR西日本とJR四国をまたがる定期券 3月13日（土）サービススタート！",
-      "warnings": [
-        "見出しが43字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（JR・ICOCA）",
-        "読みやすさ: 文が長い（1文の平均 72.4字・60字超の文が 62% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T15:29:29.209738+00:00",
-      "attempt": 1,
-      "id": "40b7b92b68f85887",
-      "kind": "ai",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 113.5,
-        "avg_sentence": 56.8,
-        "long_share": 0.438,
-        "max_paragraph": 318,
-        "paragraphs": 8,
-        "sentences": 16
-      },
-      "score": 100,
-      "source": "brainpad-news",
-      "title": "ブレインパッド、FC今治高等学校 里山校の「里山未来創造探究ゼミ」にて、1年生を中心とする生徒69名に向けたAI講義を実施",
-      "warnings": [
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（FC・CSO）",
-        "faq の質問が疑問文になっていない（「FC今治高等学校里山校の探究ゼミの特徴は」）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-14T15:29:39.848428+00:00",
@@ -35418,6 +35289,147 @@
       "warnings": [
         "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
         "読みやすさ: 段落が長い（平均 127.0字・最長 225字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T03:02:16.055919+00:00",
+      "attempt": 1,
+      "id": "28da587f0f79de1b",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 124.0,
+        "avg_sentence": 56.4,
+        "long_share": 0.364,
+        "max_paragraph": 177,
+        "paragraphs": 5,
+        "sentences": 11
+      },
+      "score": 100,
+      "source": "boj",
+      "title": "日本銀行が保有する国債の銘柄別残高",
+      "warnings": [
+        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
+        "読みやすさ: 文が長い（1文の平均 56.4字・60字超の文が 36% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 124.0字・最長 177字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T03:02:18.972129+00:00",
+      "attempt": 0,
+      "id": "28da587f0f79de1b",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 119.6,
+        "avg_sentence": 54.4,
+        "long_share": 0.364,
+        "max_paragraph": 178,
+        "paragraphs": 5,
+        "sentences": 11
+      },
+      "score": 100,
+      "source": "boj",
+      "title": "日本銀行が保有する国債の銘柄別残高",
+      "warnings": [
+        "見出しの書き方: 発表文の題名の言い直し（「〇〇が△△を発表」）。読者にとって何が変わるか（だれの・何が・いつから・いくら）を書く",
+        "読みやすさ: 文が長い（1文の平均 54.4字・60字超の文が 36% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T03:02:57.781878+00:00",
+      "attempt": 1,
+      "id": "fbc8f36b0333d6d3",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 144.2,
+        "avg_sentence": 60.1,
+        "long_share": 0.5,
+        "max_paragraph": 278,
+        "paragraphs": 5,
+        "sentences": 12
+      },
+      "score": 100,
+      "source": "stat",
+      "title": "消費者物価指数（全国－2026年（令和8年）11月分）（2025年基準）",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 60.1字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 144.2字・最長 278字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T03:03:01.473809+00:00",
+      "attempt": 0,
+      "id": "fbc8f36b0333d6d3",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 83.8,
+        "avg_sentence": 41.9,
+        "long_share": 0.062,
+        "max_paragraph": 127,
+        "paragraphs": 8,
+        "sentences": 16
+      },
+      "score": 100,
+      "source": "stat",
+      "title": "消費者物価指数（全国－2026年（令和8年）11月分）（2025年基準）"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T03:03:58.884678+00:00",
+      "attempt": 1,
+      "id": "6dc9cdbf87370e07",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 112.1,
+        "avg_sentence": 56.1,
+        "long_share": 0.312,
+        "max_paragraph": 299,
+        "paragraphs": 8,
+        "sentences": 16
+      },
+      "score": 100,
+      "source": "pref-aichi",
+      "title": "令和8年度 愛知県・美浜町津波・地震防災訓練を実施します",
+      "warnings": [
+        "本文の最初の文がリードのくり返し。本文はリードに無い新しい事実から始める",
+        "読みやすさ: 文が長い（1文の平均 56.1字・60字超の文が 31% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 112.1字・最長 299字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T03:04:06.363528+00:00",
+      "attempt": 0,
+      "id": "6dc9cdbf87370e07",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 62.2,
+        "avg_sentence": 35.1,
+        "long_share": 0.087,
+        "max_paragraph": 125,
+        "paragraphs": 13,
+        "sentences": 23
+      },
+      "score": 100,
+      "source": "pref-aichi",
+      "title": "令和8年度 愛知県・美浜町津波・地震防災訓練を実施します",
+      "warnings": [
+        "本文が見出しで始まっている（最初の段落は見出しなしで、だれに関係するか・関係しない人はどうかを書く）"
       ]
     }
   ],
