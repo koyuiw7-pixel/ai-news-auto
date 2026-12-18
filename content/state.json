@@ -1656,6 +1656,7 @@
     "2ee5d0dd9ae5b090d324a562300c35c8c4b23c10": 2,
     "2ef0c7c671858afc1045eeb54f42228c0a524594": 2,
     "2ef39ccb97b7ab9a04ce2396b59c0deb7284dd20": 2,
+    "2ef5c7e3ca0ce89212be1b8f316393ce31f3eb59": 1,
     "2ef939038c46f38b07c3368241f23ea9da6096ee": 2,
     "2f0a3155fa1465e7605a0b5054052c6dc7f57702": 2,
     "2f0b2621d2e36dcaf056f7b50e98c50e7434b1fa": 2,
@@ -2045,7 +2046,7 @@
     "39c8aa1ae27b841283a8d436f6f92cd509db824f": 2,
     "39c9e3d51afc1bbabacc0cc65773e50d0b523ef1": 2,
     "39d22897087e2b6eedc165fc218a3893137eb238": 2,
-    "39e6276efd387e20ec71362ac70b7b516419ab2e": 1,
+    "39e6276efd387e20ec71362ac70b7b516419ab2e": 2,
     "39f7d7f9727e606d28e03f15988475c5d19356f9": 2,
     "39f915321085690f1fb80dbe566a1cc95ae59aba": 2,
     "39f94ceeba2a6521d54e25c54c3acd3acaa6cee3": 2,
@@ -8020,7 +8021,7 @@
     "ecffdbc1cc170a6dd12e288e6e458f94b709033a": 2,
     "ed005c98e62d1e14668490dc49e370f8b2dc92a4": 2,
     "ed091ac97bf998ca54a1b3685f3b6798ef431f0f": 2,
-    "ed1875047cb9712d7994dd29e52985a8229fd528": 1,
+    "ed1875047cb9712d7994dd29e52985a8229fd528": 2,
     "ed1c35b94b3545198b0c66a10ac64a85cf3b2d07": 2,
     "ed25ccf9e1c337d6e3e64f4d1389d530f5a90406": 2,
     "ed26b79295fcce61926db2efcf9d10b63ba57eb5": 2,
@@ -16643,17 +16644,6 @@
       "skipped": true,
       "url": "https://aws.amazon.com/blogs/machine-learning/governed-ai-at-scale-how-cnx-built-dwight-on-amazon-bedrock/"
     },
-    "49545d14e18686a4": {
-      "at": "2026-12-04T03:11:41.587087+00:00",
-      "costUsd": 0.0497,
-      "intent": "query",
-      "mix": "other",
-      "model": "openai-api:gpt-6.1-terra",
-      "score": 98,
-      "section": "real-estate",
-      "slug": "rental-energy-label-inquiry-study",
-      "url": "https://lifull.com/news/51503/"
-    },
     "4972fdea63474059": {
       "at": "2026-12-09T15:33:05.580480+00:00",
       "model": "openai-api:gpt-6.1-terra",
@@ -24393,6 +24383,18 @@
       "skipped": true,
       "url": "https://vercel.com/blog/the-state-of-production-ai-in-2026"
     },
+    "c8fd51516ede4dc2": {
+      "at": "2026-12-18T03:24:44.982844+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "query",
+      "mix": "money",
+      "model": "gemini-3.6-flash",
+      "score": 100,
+      "section": "business",
+      "slug": "japan-ocean-shipping-tax-reform-2026",
+      "url": "http://www.mlit.go.jp/report/press/kaiji02_hh_000303.html"
+    },
     "c90309e3f88be767": {
       "at": "2026-12-07T09:54:48.650060+00:00",
       "costUsd": 0.0032,
@@ -28178,56 +28180,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-14T15:29:39.848428+00:00",
-      "attempt": 0,
-      "id": "40b7b92b68f85887",
-      "kind": "ai",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 76.8,
-        "avg_sentence": 38.4,
-        "long_share": 0.125,
-        "max_paragraph": 171,
-        "paragraphs": 12,
-        "sentences": 24
-      },
-      "score": 100,
-      "source": "brainpad-news",
-      "title": "ブレインパッド、FC今治高等学校 里山校の「里山未来創造探究ゼミ」にて、1年生を中心とする生徒69名に向けたAI講義を実施",
-      "warnings": [
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（FC・CSO）",
-        "faq の質問が疑問文になっていない（「FC今治高等学校里山校の探究ゼミの特徴は」）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T15:30:30.409530+00:00",
-      "attempt": 1,
-      "id": "1353fdfa016fe13f",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 98.6,
-        "avg_sentence": 59.1,
-        "long_share": 0.4,
-        "max_paragraph": 165,
-        "paragraphs": 9,
-        "sentences": 15
-      },
-      "score": 100,
-      "source": "tokyo-metro",
-      "title": "「東京都若者応援空き家活用支援事業」の選定事業を決定しました",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（NPO）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 59.1字・60字超の文が 40% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-14T15:31:52.961175+00:00",
@@ -35436,6 +35388,53 @@
       "title": "令和8年度 愛知県・美浜町津波・地震防災訓練を実施します",
       "warnings": [
         "本文が見出しで始まっている（最初の段落は見出しなしで、だれに関係するか・関係しない人はどうかを書く）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T03:24:34.609356+00:00",
+      "attempt": 1,
+      "id": "c8fd51516ede4dc2",
+      "kind": "broad",
+      "model": "gemini-3.6-flash",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 117.8,
+        "avg_sentence": 54.3,
+        "long_share": 0.346,
+        "max_paragraph": 178,
+        "paragraphs": 12,
+        "sentences": 26
+      },
+      "score": 100,
+      "source": "mlit-press",
+      "title": "安定的な国際海上輸送の確保のために講ずべき施策をとりまとめました～「外航海運に関する制度及び税制の見直しに係る有識者検討会」中間とりまとめを公表します～",
+      "warnings": [
+        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
+        "読みやすさ: 文が長い（1文の平均 54.3字・60字超の文が 35% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T03:24:44.947636+00:00",
+      "attempt": 0,
+      "id": "c8fd51516ede4dc2",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 94.7,
+        "avg_sentence": 38.5,
+        "long_share": 0.094,
+        "max_paragraph": 146,
+        "paragraphs": 13,
+        "sentences": 32
+      },
+      "score": 100,
+      "source": "mlit-press",
+      "title": "安定的な国際海上輸送の確保のために講ずべき施策をとりまとめました～「外航海運に関する制度及び税制の見直しに係る有識者検討会」中間とりまとめを公表します～",
+      "warnings": [
+        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
       ]
     }
   ],
