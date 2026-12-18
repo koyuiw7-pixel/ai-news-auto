@@ -81,9 +81,8 @@
     }
   ],
   "todayActions": [
-    "心当たりのないメールは、本文のURLや添付ファイルを開かずに削除する",
-    "メルマガが不要なら、https://www.ntt-tp.co.jp/20261104_1/ のフォームで配信停止を申し込む",
-    "不審なSMSや電話は、警察相談専用電話「#9110」に相談する"
+    "心当たりのないメールや不審なメールを受信した場合の対処",
+    "メルマガの配信停止を希望する場合の手続き"
   ],
   "publicInterest": "breach",
   "incident": {
@@ -136,5 +135,62 @@
     "ar": 1.9048,
     "src": "https://ai-tech-express.jp/img/ntt-townpage-mail-magazine-resume-figure-3f0988ea.jpg"
   },
-  "discoverCandidate": true
+  "discoverCandidate": true,
+  "insight": [
+    {
+      "text": "NTTタウンページの委託先が使っていたメール配信サービス「repica」への不正アクセスに伴う情報流出について、従来のメール配信環境の利用が終了され、新たなメール配信サービスへの切り替えが完了しました。",
+      "source": "https://www.ntt-tp.co.jp/news/other-news/notice261217.html"
+    }
+  ],
+  "officialDesk": [
+    {
+      "name": "お問合わせフォーム",
+      "url": "https://www.ntt-tp.co.jp/20261104_1/",
+      "source": "https://www.ntt-tp.co.jp/news/other-news/notice261217.html",
+      "note": "メールマガジンの配信停止を希望する場合に知らせるためのお問合わせフォームです。"
+    }
+  ],
+  "todaySteps": [
+    {
+      "action": "心当たりのないメールや不審なメールを受信した場合の対処",
+      "source": "https://www.ntt-tp.co.jp/news/other-news/notice261217.html",
+      "steps": [
+        "本文中のURLにアクセスしない",
+        "添付ファイルを開封しない",
+        "メールを削除する"
+      ],
+      "url": "https://www.ntt-tp.co.jp/news/other-news/notice261217.html"
+    },
+    {
+      "action": "メルマガの配信停止を希望する場合の手続き",
+      "source": "https://www.ntt-tp.co.jp/news/other-news/notice261217.html",
+      "steps": [
+        "お問合わせフォームを開く",
+        "メールマガジン配信停止を希望する旨をお知らせする"
+      ],
+      "url": "https://www.ntt-tp.co.jp/20261104_1/"
+    }
+  ],
+  "cause": {
+    "text": "当社の委託先が利用するアララ株式会社提供のメール配信サービス「repica」への不正アクセスに伴い、情報流出が発生しました。",
+    "status": "stated",
+    "source": "https://www.ntt-tp.co.jp/news/other-news/notice261217.html"
+  },
+  "decisionGuide": [
+    {
+      "question": "再開されたメールマガジンが不要なときはどうする？",
+      "situation": "配信の再開を望まない場合",
+      "recommend": "配信停止を申し込む",
+      "reason": "お問合わせフォームからメールマガジン配信停止を希望する旨をお知らせすることで、配信停止を希望することができます。手数料や期限についての記載はありません。",
+      "source": "https://www.ntt-tp.co.jp/news/other-news/notice261217.html"
+    }
+  ],
+  "depthHeadings": {
+    "insight": "repicaの利用終了と新サービスへの切り替えが完了",
+    "cause": "委託先のメール配信サービスへの不正アクセス",
+    "steps": "不審メールの削除とメルマガ配信停止の手続き",
+    "desk": "NTTタウンページのお問合わせ窓口",
+    "guide": "メールマガジンの配信を止めたいときの選択肢"
+  },
+  "depthAt": "2026-12-18T00:34:46+00:00"
 }
