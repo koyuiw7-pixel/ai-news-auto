@@ -1253,6 +1253,7 @@
     "2220a9b11d1d8bc0f990b3e97f837ad713ea80ea": 2,
     "2221cab1bc4a093daf9ea84545924d9fdf07cfa8": 2,
     "2226d16036e818bb043b562d5952e3dfabcf18b2": 2,
+    "222c0127686a918515ad7eb8935820f5d8e3a735": 1,
     "222d20daf44a6a56ee9caf81adb78e7c97e7e2d8": 2,
     "222dbab703a2ee3c508ea5a2d744c2ee025555c9": 2,
     "22499abab05f9c051a159c989064309471e5af72": 2,
@@ -4009,6 +4010,7 @@
     "747f820b1fa725005c7d1b4970254d9b13eb5c3f": 2,
     "748433c2dce4d929ea57e1c89b4b61bc9b2ec00d": 2,
     "74a29915ee5ea820db88f4ed012fb0ed9c477b90": 2,
+    "74a99033207955347e66d590d723f6b937e58cdb": 1,
     "74b0b4c058c2f3497ccf2d724bd5b366af482fa7": 2,
     "74b5caa0f18036733ba5078094d39dbeaafb004b": 2,
     "74ba251a29ead270904ebea0ef5c5955702b31a1": 2,
@@ -8497,6 +8499,7 @@
     "fa96230c7060a63189b41feb5563abc3c306f923": 2,
     "fa974d9a33a100a6a43663b8432472e7c74a3c59": 2,
     "fa9e14d2a9104c06c426ca31c962fcf4abf1ae1a": 2,
+    "faaa6a2c36dba59fd306ff75f84fdb3737dce6ac": 1,
     "faaf11341786e89700111050c703743abdc1327c": 2,
     "face9070e2c75d801e82cf3ebfd6c3ea74c08d9f": 2,
     "fad972cbf30b7923bfa022aa38236ead97e515d2": 2,
@@ -8724,14 +8727,6 @@
       "title": "損害保険会社等の合併について公表しました。（AIG損害保険株式会社、アメリカンホーム医療・損害保険株式会社及びAIGジャパン・ホールディングス株式会社）",
       "tries": 1,
       "url": "https://www.fsa.go.jp/news/r8/hoken/20261215/20261215.html"
-    },
-    "b58339bdad381719": {
-      "first": "2026-12-18T01:07:06.078279+00:00",
-      "next": "2026-12-18T04:07:06.078279+00:00",
-      "reason": "あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
-      "title": "令和９年度及び令和10年度の飲食料品に係る消費税率の臨時的な引下げに関する政省令",
-      "tries": 1,
-      "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/shouhizei_seirei_syourei/index.html"
     },
     "baacfe4e650eb83f": {
       "first": "2026-12-17T00:14:37.573822+00:00",
@@ -17505,20 +17500,6 @@
       "skipped": true,
       "url": "https://www.metro.tokyo.lg.jp/information/press/2026/12/2026120326"
     },
-    "57dd202fe7a52e93": {
-      "at": "2026-12-04T03:59:11.558664+00:00",
-      "costUsd": 0.0065,
-      "intent": "neutral",
-      "major": true,
-      "mix": "alert",
-      "model": "claude:sonnet",
-      "publicInterest": "breach",
-      "safetyLane": true,
-      "score": 98,
-      "section": "business",
-      "slug": "mitsubishi-mc-net-unauthorized-access-57dd202f",
-      "url": "https://www.mitsubishi-motors.com/jp/newsroom/notice/notice20261102/index.html"
-    },
     "57f7e9a877846f06": {
       "at": "2026-12-11T01:07:06.200725+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（懇談会）",
@@ -19856,6 +19837,13 @@
       "reason": "scope: 暮らしとお金の外（スポーツ・エンタメ・AI・技術・科学など。2026-12-03 台帳 A81・scripts/your_number.py の scope_reason）",
       "skipped": true,
       "url": "https://povo.jp/important_news/newsrelease/20261208_01/"
+    },
+    "7e9473ded11d22e8": {
+      "at": "2026-12-18T04:13:10.028037+00:00",
+      "model": "gemini-3.1-flash-lite",
+      "reason": "cap: 今日の30本に達したあとは、軸の記事で中身の門を全部通ったものだけ出す（軸の外・門の足りない記事は出さない）",
+      "skipped": true,
+      "url": "https://j-net21.smrj.go.jp/special/recovery/20261218.html"
     },
     "7e9ad5fa4b6bf25d": {
       "at": "2026-12-05T02:32:45.955642+00:00",
@@ -23224,6 +23212,13 @@
       "reason": "prefilter: サイトの主題外（AI・お金・制度のお金の話・暮らしの交通/天気/値上げ/障害/給付/発売・日本のスポーツのどれでもない）",
       "skipped": true,
       "url": "https://www.nitorihd.co.jp/news/items/5611ffdd25b7fc6b309852980482a1cc.pdf"
+    },
+    "b58339bdad381719": {
+      "at": "2026-12-18T04:12:39.001689+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "reason": "quality: あなたの数字の門に足りない（自動で手直ししても残った）: a.あなたの数字（自分の場合が分かる表・計算の例・計算ページの案内が無い） / c.窓口・手続きと公式の URL（窓口・手続きの公式の URL が本文に無い）",
+      "skipped": true,
+      "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/shouhizei_seirei_syourei/index.html"
     },
     "b5b6ae539c1aefdc": {
       "at": "2026-12-10T03:06:23.063686+00:00",
@@ -28175,98 +28170,6 @@
     }
   },
   "quality_log": [
-    {
-      "accepted": true,
-      "at": "2026-12-14T18:22:22.078888+00:00",
-      "attempt": 1,
-      "id": "f0ea40afa69f5b5d",
-      "kind": "broad",
-      "model": "claude:sonnet",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 76.1,
-        "avg_sentence": 43.5,
-        "long_share": 0.179,
-        "max_paragraph": 146,
-        "paragraphs": 16,
-        "sentences": 28
-      },
-      "score": 100,
-      "source": "gov-online",
-      "title": "もうかるはずが、ダマされる!SNS型投資詐欺",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（NISA・IP・SOS）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T21:22:18.615216+00:00",
-      "attempt": 1,
-      "id": "ea5568284e23ba56",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 164.7,
-        "avg_sentence": 61.8,
-        "long_share": 0.438,
-        "max_paragraph": 208,
-        "paragraphs": 6,
-        "sentences": 16
-      },
-      "score": 100,
-      "source": "radar-official",
-      "title": "賃金",
-      "warnings": [
-        "読みやすさ: 文が長い（1文の平均 61.8字・60字超の文が 44% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 164.7字・最長 208字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T21:22:28.609231+00:00",
-      "attempt": 0,
-      "id": "ea5568284e23ba56",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 107.9,
-        "avg_sentence": 40.5,
-        "long_share": 0.125,
-        "max_paragraph": 187,
-        "paragraphs": 9,
-        "sentences": 24
-      },
-      "score": 100,
-      "source": "radar-official",
-      "title": "賃金"
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T21:23:34.096084+00:00",
-      "attempt": 1,
-      "id": "0f30cb6dec416fe5",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 120.9,
-        "avg_sentence": 56.9,
-        "long_share": 0.294,
-        "max_paragraph": 192,
-        "paragraphs": 8,
-        "sentences": 17
-      },
-      "score": 100,
-      "source": "radar-official",
-      "title": "5-1 時間当たり賃金(製造業)",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（JILPT）",
-        "読みやすさ: 文が長い（1文の平均 56.9字・60字超の文が 29% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
-        "読みやすさ: 段落が長い（平均 120.9字・最長 192字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
     {
       "accepted": true,
       "at": "2026-12-14T21:23:43.556664+00:00",
@@ -35429,6 +35332,104 @@
         "本文が見出しで始まっている（最初の段落は見出しなしで、だれに関係するか・関係しない人はどうかを書く）",
         "本文の最初の文がリードのくり返し。本文はリードに無い新しい事実から始める",
         "読みやすさ: 文が長い（1文の平均 56.7字・60字超の文が 35% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T04:12:32.951652+00:00",
+      "attempt": 1,
+      "id": "b58339bdad381719",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 201.2,
+        "avg_sentence": 83.8,
+        "long_share": 0.75,
+        "max_paragraph": 248,
+        "paragraphs": 5,
+        "sentences": 12
+      },
+      "score": 100,
+      "source": "mof",
+      "title": "令和９年度及び令和10年度の飲食料品に係る消費税率の臨時的な引下げに関する政省令",
+      "warnings": [
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "読みやすさ: 文が長い（1文の平均 83.8字・60字超の文が 75% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 201.2字・最長 248字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T04:12:38.994957+00:00",
+      "attempt": 0,
+      "id": "b58339bdad381719",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 140.6,
+        "avg_sentence": 49.2,
+        "long_share": 0.25,
+        "max_paragraph": 193,
+        "paragraphs": 7,
+        "sentences": 20
+      },
+      "score": 100,
+      "source": "mof",
+      "title": "令和９年度及び令和10年度の飲食料品に係る消費税率の臨時的な引下げに関する政省令",
+      "warnings": [
+        "見出しが41字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "読みやすさ: 文が長い（1文の平均 49.2字・60字超の文が 25% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 140.6字・最長 193字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T04:13:07.768015+00:00",
+      "attempt": 1,
+      "id": "7e9473ded11d22e8",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 134.4,
+        "avg_sentence": 49.5,
+        "long_share": 0.211,
+        "max_paragraph": 154,
+        "paragraphs": 7,
+        "sentences": 19
+      },
+      "score": 100,
+      "source": "jnet21",
+      "title": "改装1年で襲った地震被害 泊食分離で新しい旅館業目指す「奥田屋」",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 49.5字・60字超の文が 21% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 134.4字・最長 154字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T04:13:10.008518+00:00",
+      "attempt": 0,
+      "id": "7e9473ded11d22e8",
+      "kind": "broad",
+      "model": "gemini-3.1-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 131.7,
+        "avg_sentence": 46.1,
+        "long_share": 0.1,
+        "max_paragraph": 145,
+        "paragraphs": 7,
+        "sentences": 20
+      },
+      "score": 100,
+      "source": "jnet21",
+      "title": "改装1年で襲った地震被害 泊食分離で新しい旅館業目指す「奥田屋」",
+      "warnings": [
+        "読みやすさ: 文が長い（1文の平均 46.1字・60字超の文が 10% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 131.7字・最長 145字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
       ]
     }
   ],
