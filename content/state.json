@@ -4232,6 +4232,7 @@
     "7acd4d94de2a8cbf9d893665b53a54ad1947ce8a": 2,
     "7acd68e8e6dce8869f5d9df0da0999dee500ffd8": 2,
     "7ad0ff1561c43e3620e2411e2764f61a029fabdc": 2,
+    "7ad48bf7305bd1fd8490989ae5172fe97da1e202": 1,
     "7ad630aebbe1b91f932b6a4ce70b40089cefeb7f": 2,
     "7ad7c8248c43410c9a28a5023627e9877a8af6dd": 2,
     "7ae119918bfd1fedfbc821ba98567d3435ea2671": 2,
@@ -6370,6 +6371,7 @@
     "bac9167084f5b355ad49a91b8e9389b11fb9f8dc": 2,
     "bad9e487a5fdc9b3375fa749642dcd65696fcfbd": 2,
     "badcb5e8b9ad2aa0a4c7792584855e538a1213f9": 2,
+    "badeeaaa8af0ae282d410e95ef575e1f4e8f9028": 1,
     "bae0db94858cf4681a030a0c2f54431448a2279d": 2,
     "bafa539fecbe1c44198e9710984a895e5bda20f3": 2,
     "bb0855266627119bfbc43cd02d4adf0c7c2eb562": 2,
@@ -16073,6 +16075,13 @@
       "skipped": true,
       "url": "http://www.mlit.go.jp/report/press/sogo12_hh_000559.html"
     },
+    "408d1f076d01219c": {
+      "at": "2026-12-18T02:46:46.010889+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "reason": "cap: 今日の30本に達したあとは、軸の記事で中身の門を全部通ったものだけ出す（軸の外・門の足りない記事は出さない）",
+      "skipped": true,
+      "url": "http://www.boj.or.jp/about/release_2026/rel261216a.htm"
+    },
     "40a46b033f6942b3": {
       "at": "2026-12-09T06:06:02.984869+00:00",
       "reason": "prefilter: 価値の薄いお知らせ（データベース届出情報の更新）",
@@ -17945,17 +17954,6 @@
       "slug": "bleach-brave-souls-appdriver-leak",
       "url": "https://www.klab.com/jp/press/info/2026/1210/appdriver.html"
     },
-    "5dd2d401cfd5820b": {
-      "at": "2026-12-04T02:43:56.035543+00:00",
-      "costUsd": 0.0097,
-      "intent": "query",
-      "mix": "brand",
-      "model": "gemini-3.5-flash-lite",
-      "score": 100,
-      "section": "lifestyle",
-      "slug": "nitori-home-appliances-ranking-2026",
-      "url": "https://www.nitorihd.co.jp/news/items/fbaa9813b27a22742f443e2baa492a1c.pdf"
-    },
     "5dd61e534a736924": {
       "at": "2026-12-14T15:17:39.748450+00:00",
       "model": "gemini-3.5-flash-lite",
@@ -18092,6 +18090,13 @@
       "section": "business",
       "slug": "urban-transport-census-rail-bus",
       "url": "http://www.mlit.go.jp/report/press/sogo12_hh_000560.html"
+    },
+    "607c696674b20e7b": {
+      "at": "2026-12-18T02:47:21.006670+00:00",
+      "model": "gemini-3.5-flash-lite",
+      "reason": "cap: 今日の30本に達したあとは、軸の記事で中身の門を全部通ったものだけ出す（軸の外・門の足りない記事は出さない）",
+      "skipped": true,
+      "url": "https://j-net21.smrj.go.jp/news/e4uma1000000c1be.html"
     },
     "60973d8b1110c00a": {
       "at": "2026-12-06T08:18:18.911227+00:00",
@@ -28147,105 +28152,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-14T15:23:34.519792+00:00",
-      "attempt": 0,
-      "id": "ee8fbbe034680419",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 97.3,
-        "avg_sentence": 28.4,
-        "long_share": 0.021,
-        "max_paragraph": 157,
-        "paragraphs": 14,
-        "sentences": 48
-      },
-      "score": 100,
-      "source": "nli-research",
-      "title": "ロシアGDP（2026年7-9月期）－前年比1.0％、前期比0.1％と減速",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（GDP）",
-        "1つの文を2つに割っている（「ポイントがあります。継続する月次のGDP成長率や、現時点で未公表となっている需要」）。1文にまとめる"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T15:24:45.963251+00:00",
-      "attempt": 1,
-      "id": "b23290a9d59a980c",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 125.9,
-        "avg_sentence": 71.9,
-        "long_share": 0.571,
-        "max_paragraph": 205,
-        "paragraphs": 8,
-        "sentences": 14
-      },
-      "score": 100,
-      "source": "mlit-press",
-      "title": "ICAN2026における各国交渉団との協議の結果について",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（ICAO・ICAN）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T15:24:49.478729+00:00",
-      "attempt": 0,
-      "id": "b23290a9d59a980c",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 103.2,
-        "avg_sentence": 46.5,
-        "long_share": 0.2,
-        "max_paragraph": 173,
-        "paragraphs": 9,
-        "sentences": 20
-      },
-      "score": 100,
-      "source": "mlit-press",
-      "title": "ICAN2026における各国交渉団との協議の結果について",
-      "warnings": [
-        "見出しが42字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（ICAN・ICAO）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T15:25:55.342302+00:00",
-      "attempt": 1,
-      "id": "f2acf7728f0e07bf",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 91.9,
-        "avg_sentence": 56.5,
-        "long_share": 0.385,
-        "max_paragraph": 172,
-        "paragraphs": 8,
-        "sentences": 13
-      },
-      "score": 100,
-      "source": "tokyo-metro",
-      "title": "中学校英語スピーキングテスト（ESAT-J YEAR 3）（12月13日実施分）実施状況（12月13日18時00分現在速報）",
-      "warnings": [
-        "初めて出たところで言い換えていない略語（ESAT・YEAR）",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 56.5字・60字超の文が 38% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-14T15:26:09.582121+00:00",
       "attempt": 0,
       "id": "f2acf7728f0e07bf",
@@ -35416,6 +35322,103 @@
       "score": 100,
       "source": "fast",
       "title": "外部サービス「AppDriver」の当社の情報漏えいに関するお詫びとお知らせ"
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T02:46:35.174114+00:00",
+      "attempt": 1,
+      "id": "408d1f076d01219c",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 138.0,
+        "avg_sentence": 62.7,
+        "long_share": 0.545,
+        "max_paragraph": 191,
+        "paragraphs": 5,
+        "sentences": 11
+      },
+      "score": 100,
+      "source": "boj",
+      "title": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（FLEC）",
+        "読みやすさ: 文が長い（1文の平均 62.7字・60字超の文が 55% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 138.0字・最長 191字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T02:46:45.990474+00:00",
+      "attempt": 0,
+      "id": "408d1f076d01219c",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 84.1,
+        "avg_sentence": 42.1,
+        "long_share": 0.0,
+        "max_paragraph": 117,
+        "paragraphs": 7,
+        "sentences": 14
+      },
+      "score": 100,
+      "source": "boj",
+      "title": "中学生・高校生等を対象とするコンクールの日本銀行総裁賞が決まりました",
+      "warnings": [
+        "初めて出たところで言い換えていない略語（FLEC）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T02:47:17.879768+00:00",
+      "attempt": 1,
+      "id": "607c696674b20e7b",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 168.8,
+        "avg_sentence": 56.3,
+        "long_share": 0.389,
+        "max_paragraph": 227,
+        "paragraphs": 6,
+        "sentences": 18
+      },
+      "score": 100,
+      "source": "jnet21",
+      "title": "熊本地震で被災した小規模事業者支援「持続化補助金」第3次公募、2027年1月12日受付開始",
+      "warnings": [
+        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
+        "読みやすさ: 文が長い（1文の平均 56.3字・60字超の文が 39% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
+        "読みやすさ: 段落が長い（平均 168.8字・最長 227字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T02:47:20.997652+00:00",
+      "attempt": 0,
+      "id": "607c696674b20e7b",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 127.0,
+        "avg_sentence": 44.5,
+        "long_share": 0.1,
+        "max_paragraph": 225,
+        "paragraphs": 7,
+        "sentences": 20
+      },
+      "score": 100,
+      "source": "jnet21",
+      "title": "熊本地震で被災した小規模事業者支援「持続化補助金」第3次公募、2027年1月12日受付開始",
+      "warnings": [
+        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
+        "読みやすさ: 段落が長い（平均 127.0字・最長 225字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
     }
   ],
   "short_text_retry": {},
