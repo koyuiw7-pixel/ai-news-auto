@@ -13043,6 +13043,21 @@
       "skipped": true,
       "url": "https://www.jpcert.or.jp/at/2026/at260039.html"
     },
+    "116cef2d9ca01563": {
+      "at": "2026-12-18T00:18:26.224369+00:00",
+      "axisPass": true,
+      "costUsd": 0.0,
+      "intent": "breaking",
+      "major": true,
+      "mix": "alert",
+      "model": "claude:sonnet",
+      "publicInterest": "breach",
+      "safetyLane": true,
+      "score": 100,
+      "section": "public",
+      "slug": "ntt-townpage-mail-magazine-resume",
+      "url": "https://www.ntt-tp.co.jp/news/other-news/notice261217.html"
+    },
     "1189d61dcd0ac748": {
       "at": "2026-12-11T08:57:54.646120+00:00",
       "costUsd": 0.0174,
@@ -28197,56 +28212,6 @@
   "quality_log": [
     {
       "accepted": true,
-      "at": "2026-12-14T15:15:37.259276+00:00",
-      "attempt": 0,
-      "id": "a156e94d27cdba9f",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 123.5,
-        "avg_sentence": 37.0,
-        "long_share": 0.05,
-        "max_paragraph": 183,
-        "paragraphs": 6,
-        "sentences": 20
-      },
-      "score": 100,
-      "source": "tsr",
-      "title": "EVモーターズ、予想破産配当率は「0.00％」＝清算価値保障を巡り検討重ねる",
-      "warnings": [
-        "見出しが45字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "初めて出たところで言い換えていない略語（EV）",
-        "読みやすさ: 段落が長い（平均 123.5字・最長 183字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
-      "at": "2026-12-14T15:16:39.329721+00:00",
-      "attempt": 1,
-      "id": "d7f7b417ead4df23",
-      "kind": "broad",
-      "model": "gemini-3.5-flash-lite",
-      "problems": [],
-      "readability": {
-        "avg_paragraph": 155.0,
-        "avg_sentence": 64.6,
-        "long_share": 0.667,
-        "max_paragraph": 242,
-        "paragraphs": 5,
-        "sentences": 12
-      },
-      "score": 100,
-      "source": "tokyo-kantei",
-      "title": "賃料月別推移 2026年11月 東京23区は－0.1％の5,264円/㎡と僅かに反落、多くの築年帯では直近の最高値を下回る 三大都市圏・主要都市別／分譲マンショ",
-      "warnings": [
-        "見出しが44字（目安40字以内）。一覧・カードでは前半だけを出す",
-        "リードの1文目が「〇〇は×日、…を発表しました」の発表の言い直し。1文目は読者にとって何が変わるか（だれの・何が・いつから・いくら）、2文目にいちばん大事な数字か条件、3文目に今やることかまだ決まっていないことを書く",
-        "読みやすさ: 文が長い（1文の平均 64.6字・60字超の文が 67% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
-      ]
-    },
-    {
-      "accepted": true,
       "at": "2026-12-14T15:16:42.684306+00:00",
       "attempt": 0,
       "id": "d7f7b417ead4df23",
@@ -35481,6 +35446,56 @@
         "本文に煽りの言葉（「衝撃を」）。落ち着いた言葉で事実を書く",
         "読みやすさ: 文が長い（1文の平均 63.8字・60字超の文が 50% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）",
         "読みやすさ: 段落が長い（平均 114.8字・最長 292字 / 基準 平均120字以下・最長220字以下）。1段落は1〜3文にし、数字が3つ以上並ぶところは箇条書きにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T00:18:22.240174+00:00",
+      "attempt": 1,
+      "id": "116cef2d9ca01563",
+      "kind": "broad",
+      "model": "claude:sonnet",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 83.1,
+        "avg_sentence": 45.7,
+        "long_share": 0.3,
+        "max_paragraph": 151,
+        "paragraphs": 11,
+        "sentences": 20
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "当社が利用するメール配信サービスへの不正アクセスによる情報流出について（第2報）",
+      "warnings": [
+        "見出しが47字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SMS）",
+        "読みやすさ: 文が長い（1文の平均 45.7字・60字超の文が 30% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
+      ]
+    },
+    {
+      "accepted": true,
+      "at": "2026-12-18T00:18:25.102352+00:00",
+      "attempt": 0,
+      "id": "116cef2d9ca01563",
+      "kind": "broad",
+      "model": "gemini-3.5-flash-lite",
+      "problems": [],
+      "readability": {
+        "avg_paragraph": 65.3,
+        "avg_sentence": 45.7,
+        "long_share": 0.3,
+        "max_paragraph": 110,
+        "paragraphs": 14,
+        "sentences": 20
+      },
+      "score": 100,
+      "source": "fast",
+      "title": "当社が利用するメール配信サービスへの不正アクセスによる情報流出について（第2報）",
+      "warnings": [
+        "見出しが47字（目安40字以内）。一覧・カードでは前半だけを出す",
+        "初めて出たところで言い換えていない略語（SMS）",
+        "読みやすさ: 文が長い（1文の平均 45.7字・60字超の文が 30% / 基準 平均45字以下・60字超20%以下）。1文は50字以内を目安に2文に分け、1文に言いたいことは1つにする（内容と文字数は減らさない）"
       ]
     }
   ],
