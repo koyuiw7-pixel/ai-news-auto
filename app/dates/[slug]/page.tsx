@@ -150,7 +150,7 @@ export default async function MoneyDatePage({ params }: Props) {
         <section key={t.heading} aria-labelledby={`table-${i}`} className="mt-10">
           <QHeading id={`table-${i}`}>{t.heading}</QHeading>
           <AnswerTable table={t} />
-          <SourceLine sources={[t.source]} checked={checked} />
+          <SourceLine sources={[t.source, ...(t.moreSources ?? [])]} checked={checked} />
         </section>
       ))}
 

@@ -32,7 +32,7 @@ Module._resolveFilename = function (request, parent, ...rest) {
 const raw = read('content/money-dates.json');
 const { dates } = JSON.parse(raw);
 // 官公庁（go.jp・lg.jp）と、発表元の会社・団体の公式ドメインだけ（2026-11-12 ニッチの問いのページで発表元を追加）
-const OFFICIAL = /^https:\/\/([a-z0-9-]+\.)*(go\.jp|lg\.jp|japanpost\.jp|aboutamazon\.jp|docomo\.ne\.jp|bk\.mufg\.jp|giroj\.or\.jp|sompo-japan\.co\.jp|y-yokohama\.com|srigroup\.co\.jp|suntory\.co\.jp|fujiya-peko\.co\.jp|pietro\.co\.jp|otsukafoods\.co\.jp|pasconet\.co\.jp|housefoods-group\.com|ideco-koushiki\.jp)\//;
+const OFFICIAL = /^https:\/\/([a-z0-9-]+\.)*(go\.jp|lg\.jp|japanpost\.jp|aboutamazon\.jp|docomo\.ne\.jp|bk\.mufg\.jp|giroj\.or\.jp|sompo-japan\.co\.jp|y-yokohama\.com|srigroup\.co\.jp|suntory\.co\.jp|fujiya-peko\.co\.jp|pietro\.co\.jp|otsukafoods\.co\.jp|pasconet\.co\.jp|housefoods-group\.com|ideco-koushiki\.jp|rakuten-bank\.co\.jp)\//;
 
 test('日程ページのデータ: 出典は公式のページ、確認日あり、禁止の文字なし', () => {
   assert.ok(dates.length >= 6, '6ページ以上');
@@ -52,7 +52,7 @@ test('日程ページのデータ: 出典は公式のページ、確認日あり
       assert.ok(t.columns.length >= 2 && t.rows.length > 0, `${d.slug}: 表が空`);
       for (const row of t.rows) assert.equal(row.length, t.columns.length, `${d.slug}: 表の列の数が合わない ${row[0]}`);
     }
-    for (const t of d.tables ?? []) assert.match(t.source.url, OFFICIAL, `${d.slug}: 表の出典が公式でない`);
+    for (const t of d.tables ?? []) for (const s of [t.source, ...(t.moreSources ?? [])]) assert.match(s.url, OFFICIAL, `${d.slug}: 表の出典が公式でない`);
     for (const step of d.howToCheck ?? []) assert.ok(step.length > 10, `${d.slug}: 確かめ方が短すぎる`);
   }
 });
