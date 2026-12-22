@@ -83,6 +83,6 @@ test("[W51] 足もとの REFERENCE は用途ごとのまとまりを横に並べ
   assert.match(footer, /grid-cols-2[^"]*lg:grid-cols-4/);
   assert.doesNotMatch(footer, /REFERENCE_LINKS\.map/);
   // 会社・発信元は折り返して横に詰める
-  assert.match(footer, /COMPANIES<\/p>\s*<ul className="mt-4 flex flex-wrap/);
-  assert.match(footer, /SOURCES<\/p>\s*<ul className="mt-4 flex flex-wrap/);
+  assert.match(footer, /AIの会社<\/p>\s*<ul className="mt-4 flex flex-wrap/);
+  assert.match(footer, /情報源<\/p>\s*<ul className="mt-4 flex flex-wrap/);
 });

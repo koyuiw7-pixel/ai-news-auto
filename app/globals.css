@@ -26,7 +26,7 @@
 }
 
 /* --------------------------------------------------------------------- */
-/* カラートークン：報道ネイビー×速報レッド（A案・2026-10-28 採用）           */
+/* カラートークン：日めくりカレンダー（墨・日曜の赤・土曜の青。2026-12-22 作り直し） */
 /* 紺＝骨組み（ヘッダーの帯・リンク・ボタン・選択中でない強調）               */
 /* 赤＝速報・ライブ（--live）と、要の数字・選択中（--signal）だけ            */
 /* 白地＋青みのある灰の面、1px の罫線、影は1段だけ（--shadow / --shadow-lift） */
@@ -37,19 +37,19 @@
      Android では同じ名前の書体が無いので後ろの sans-serif（内蔵の Noto Sans CJK JP）になる */
   --font-noto: "Noto Sans JP";
   --paper: #ffffff;
-  --surface: #f3f5f8;
-  --surface-2: #e9edf3;
-  --ink: #0b1a33;
+  --surface: #f4f5f6;
+  --surface-2: #e9ebed;
+  --ink: #1b1d21;
   /* 記事本文。白地 11.6:1・面 10.6:1 */
-  --ink-soft: #2b3954;
+  --ink-soft: #3c4047;
   /* 補足・メタ情報。白地 7.9:1・面 7.2:1（docs/typography.md の「補足は 7:1 以上」） */
-  --muted: #465268;
-  --line: #dce2eb;
-  --line-strong: #bfc8d6;
+  --muted: #50555e;
+  --line: #e2e4e8;
+  --line-strong: #c3c7ce;
   /* リンク・ボタン・骨組みの紺（白地 8.7:1） */
-  --accent: #1d4a8f;
+  --accent: #1a56b0;
   --accent-ink: #ffffff;
-  --accent-soft: #e6ecf6;
+  --accent-soft: #e8f0fb;
   /* 要の数字・選択中の赤（白地 5.7:1） */
   --signal: #c8221a;
   --signal-ink: #ffffff;
@@ -66,10 +66,10 @@
   --go: #0b7344;
   --go-soft: #e3f2ea;
   /* ヘッダーの濃紺の帯 */
-  --mast: #0b1f45;
-  --mast-ink: #ffffff;
-  --mast-muted: #b4c0d8;
-  --mast-line: rgb(255 255 255 / 0.16);
+  --mast: #ffffff;
+  --mast-ink: #1b1d21;
+  --mast-muted: #50555e;
+  --mast-line: #e2e4e8;
   --shadow: 0 1px 2px rgb(11 26 51 / 0.06), 0 0 0 1px rgb(11 26 51 / 0.05);
   --shadow-lift: 0 14px 28px -14px rgb(11 26 51 / 0.32), 0 0 0 1px rgb(11 26 51 / 0.07);
   --glass: rgb(255 255 255 / 0.74);
@@ -83,18 +83,18 @@
 
 /* 既定は白。暗い画面は右上のボタンで選んだときだけ（OSのダーク設定には追従しない） */
 :root[data-theme="dark"] {
-  --paper: #08101f;
-  --surface: #0f1a2e;
-  --surface-2: #16233d;
-  --ink: #e8edf6;
-  --ink-soft: #c1cadb;
+  --paper: #15171a;
+  --surface: #1f2226;
+  --surface-2: #2a2e33;
+  --ink: #eff0f2;
+  --ink-soft: #cdd0d5;
   /* 紺地 8.3:1・面 7.6:1 */
-  --muted: #a0acc2;
-  --line: #1f2c46;
-  --line-strong: #34456a;
+  --muted: #adb2ba;
+  --line: #31353b;
+  --line-strong: #4b5058;
   --accent: #8fb3f0;
-  --accent-ink: #08101f;
-  --accent-soft: #16264a;
+  --accent-ink: #15171a;
+  --accent-soft: #22304a;
   --signal: #ff6a5c;
   /* 明るい赤地には白でなく紺（6.8:1） */
   --signal-ink: #08101f;
@@ -107,7 +107,7 @@
   --live-ink: #08101f;
   --go: #4fd18b;
   --go-soft: #0f2c22;
-  --mast: #0c1628;
+  --mast: #15171a;
   --mast-ink: #ffffff;
   --mast-muted: #a0acc2;
   --mast-line: rgb(255 255 255 / 0.1);
@@ -209,7 +209,6 @@ body {
   background-color: var(--paper);
   color: var(--ink);
   font-family: var(--font-sans);
-  font-feature-settings: "palt" 1;
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
 }
@@ -228,8 +227,8 @@ body {
 @layer components {
   .display {
     font-family: var(--font-sans);
-    font-weight: 900;
-    line-height: 1.35;
+    font-weight: 700;
+    line-height: 1.45;
     letter-spacing: -0.01em;
     font-feature-settings: "palt" 1;
     text-wrap: balance;
@@ -243,16 +242,16 @@ body {
   .t-h1 {
     font-family: var(--font-sans);
     font-size: 1.875rem; /* 30px */
-    font-weight: 900;
-    line-height: 1.35;
+    font-weight: 700;
+    line-height: 1.45;
     letter-spacing: -0.01em;
     font-feature-settings: "palt" 1;
     text-wrap: balance;
   }
   .t-h2 {
     font-size: 1.4375rem; /* 23px */
-    font-weight: 800;
-    line-height: 1.45;
+    font-weight: 700;
+    line-height: 1.5;
     letter-spacing: -0.005em;
     font-feature-settings: "palt" 1;
     text-wrap: balance;
@@ -423,7 +422,8 @@ mark {
   --ink-soft: var(--mast-muted);
   --muted: var(--mast-muted);
   --line: var(--mast-line);
-  --accent: #ffffff;
+  --accent: var(--mast-ink);
+  border-bottom: 1px solid var(--mast-line);
 }
 
 /* ジャンルのタブ（ヘッダーの帯の下。スクロールで流れる） */
@@ -1485,5 +1485,289 @@ mark {
   }
   .prose table[data-cards][data-cards][data-cards] td:first-child::before {
     content: none;
+  }
+}
+
+/* --------------------------------------------------------------------- */
+/* 日めくりのデザイン（2026-12-22 オーナー「フォントも微妙だし全部見づらい」）   */
+/* --------------------------------------------------------------------- */
+.seed {
+  font-family: "LINE Seed JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", var(--font-noto), sans-serif;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.sheet {
+  --tone: var(--ink);
+  display: inline-flex;
+  flex-direction: column;
+  align-items: center;
+  flex: none;
+  overflow: hidden;
+  border: 1.5px solid var(--tone);
+  border-radius: 8px;
+  background: var(--paper);
+  color: var(--tone);
+  font-family: "LINE Seed JP", "Hiragino Sans", var(--font-noto), sans-serif;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+.sheet.is-red {
+  --tone: var(--live);
+}
+.sheet.is-blue {
+  --tone: var(--accent);
+}
+.sheet-m {
+  width: 100%;
+  background: var(--tone);
+  color: var(--paper);
+  line-height: 1.6;
+}
+.sheet-d {
+  font-weight: 800;
+  line-height: 1;
+}
+.sheet-w {
+  line-height: 1.3;
+}
+.sheet-s {
+  width: 64px;
+  align-self: start;
+}
+.sheet-s .sheet-m {
+  font-size: 13px;
+}
+.sheet-s .sheet-d {
+  margin-top: 5px;
+  font-size: 27px;
+}
+.sheet-s .sheet-w {
+  padding: 2px 0 5px;
+  font-size: 13px;
+}
+.sheet-l {
+  width: 124px;
+  border-width: 2px;
+  border-radius: 14px;
+}
+.sheet-l .sheet-m {
+  font-size: 17px;
+  line-height: 1.9;
+}
+.sheet-l .sheet-d {
+  margin-top: 12px;
+  font-size: 72px;
+}
+.sheet-l .sheet-w {
+  padding: 6px 0 12px;
+  font-size: 15px;
+}
+.itsu-search {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 60px;
+  margin-top: 18px;
+  padding: 0 18px;
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: inset 0 0 0 2px var(--ink);
+}
+.itsu-search:focus-within {
+  box-shadow: inset 0 0 0 3px var(--accent);
+}
+.itsu-search input {
+  min-width: 0;
+  flex: 1;
+  background: transparent;
+  outline: none;
+  font-size: 20px;
+  font-weight: 700;
+}
+.itsu-search input::placeholder {
+  color: var(--muted);
+  font-weight: 400;
+}
+.itsu-search .seed {
+  flex: none;
+  font-size: 19px;
+}
+.itsu-asked,
+.itsu-cats {
+  display: flex;
+  gap: 8px;
+  margin: 12px -16px 0;
+  padding: 0 16px;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.itsu-asked button,
+.itsu-cats button {
+  flex: none;
+  min-height: 44px;
+  padding: 0 15px;
+  border-radius: 999px;
+  background: var(--surface);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.itsu-asked button {
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+.itsu-asked button[aria-pressed="true"],
+.itsu-cats button[aria-pressed="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+.itsu-cats {
+  margin-top: 36px;
+}
+.itsu-next {
+  margin-top: 24px;
+}
+.itsu-hero {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 16px;
+  align-items: center;
+}
+.itsu-left {
+  white-space: nowrap;
+  color: var(--ink-soft);
+  font-size: 13px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+.itsu-left b {
+  margin: 0 2px;
+  color: var(--ink);
+  font-size: 19px;
+  font-weight: 700;
+}
+.itsu-hero .itsu-left {
+  font-size: 16px;
+}
+.itsu-hero .itsu-left b {
+  color: var(--live);
+  font-size: 32px;
+  font-weight: 800;
+}
+.itsu-hero-name {
+  margin-top: 2px;
+  font-size: 20px;
+  line-height: 1.45;
+}
+.itsu-more {
+  margin-top: 20px;
+  border-top: 1px solid var(--line);
+}
+.itsu-row {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 0 14px;
+  padding: 16px 0 8px;
+  border-bottom: 1px solid var(--line);
+}
+.itsu-name {
+  text-wrap: pretty;
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 1.5;
+}
+.itsu-note {
+  margin-top: 2px;
+  color: var(--ink-soft);
+  font-size: 15px;
+  line-height: 1.65;
+}
+.itsu-acts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 14px;
+  margin-top: 2px;
+}
+.itsu-row .itsu-acts {
+  grid-column: 2 / -1;
+  gap: 0 20px;
+}
+.itsu-row .sheet {
+  grid-row: 1 / span 2;
+  margin-bottom: 8px;
+}
+.itsu-acts a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 40px;
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 600;
+}
+.itsu-acts a:hover {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+.itsu-month {
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--ink);
+  font-size: 26px;
+  line-height: 1.2;
+}
+.itsu-month span {
+  margin-left: 8px;
+  color: var(--muted);
+  font-size: 14px;
+}
+.itsu-sub {
+  margin-top: 40px;
+  padding: 24px 20px;
+  border-radius: 16px;
+  background: var(--accent-soft);
+}
+.itsu-sub h2 {
+  font-size: 20px;
+  line-height: 1.5;
+}
+.itsu-sub p {
+  margin-top: 6px;
+  color: var(--ink-soft);
+  font-size: 15px;
+  line-height: 1.7;
+}
+.itsu-sub div {
+  display: grid;
+  gap: 10px;
+  margin-top: 16px;
+}
+.itsu-sub a {
+  display: grid;
+  place-items: center;
+  min-height: 52px;
+  border-radius: 12px;
+  background: var(--paper);
+  color: var(--accent);
+  font-size: 16px;
+  font-weight: 700;
+}
+.itsu-sub a.is-main {
+  background: var(--accent);
+  color: var(--accent-ink);
+}
+@media (min-width: 640px) {
+  .itsu-sub div {
+    grid-template-columns: 1fr 1fr;
+  }
+  .itsu-hero {
+    gap: 28px;
+  }
+  .itsu-hero-name {
+    font-size: 26px;
+  }
+  .itsu-asked,
+  .itsu-cats {
+    margin-inline: 0;
+    padding: 0;
   }
 }

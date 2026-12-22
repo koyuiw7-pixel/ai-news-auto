@@ -39,7 +39,7 @@ html:has(.noir) body {
   --nr-green-bg: #ecf7f0;
   --nr-green-line: #b8e0c6;
   --nr-green: #0b6e3f;
-  --nr-display: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
+  --nr-display: "LINE Seed JP", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Noto Sans JP", sans-serif;
   --nr-body: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", sans-serif;
   --nr-num: "Inter", "Helvetica Neue", Arial, sans-serif;
 
@@ -219,7 +219,7 @@ html:has(.noir) body {
 }
 .noir .nr-head h1 {
   /* 2026-11-10 オーナー「題名が大きすぎ・4行は使いすぎ・字間が遠い」: スマホ 23px・PC 30px、詰め組み（palt）で字間を詰める（docs/typography.md の h1） */
-  font: 800 clamp(23px, 5.6vw, 30px) / 1.38 var(--nr-display);
+  font: 700 clamp(23px, 5.6vw, 30px) / 1.45 var(--nr-display);
   margin: 12px 0 0;
   text-wrap: pretty;
   letter-spacing: -0.01em;
@@ -234,7 +234,7 @@ html:has(.noir) body {
   gap: 2px 14px;
   flex-wrap: wrap;
   padding-bottom: 16px;
-  border-bottom: 3px solid var(--nr-text);
+  border-bottom: 1px solid var(--nr-rule);
 }
 .noir .nr-meta .nr-origin {
   font-weight: 700;
@@ -317,7 +317,7 @@ html:has(.noir) body {
   margin: 0 0 8px;
   padding-left: 10px;
   border-left: 4px solid var(--nr-red);
-  font: 800 16px/1.5 var(--nr-display);
+  font: 700 16px/1.5 var(--nr-display);
   color: var(--nr-text);
 }
 .noir .nr-answer .nr-prose > :first-child {
@@ -471,7 +471,7 @@ html:has(.noir) body {
 }
 .noir .nr-quick h2 {
   margin: 0 0 10px;
-  font: 800 20px/1.5 var(--nr-display);
+  font: 700 20px/1.5 var(--nr-display);
   color: var(--nr-text);
 }
 .noir .nr-quick ol {
@@ -658,7 +658,7 @@ html:has(.noir) body {
 .noir .nr-pop .nr-pop-h {
   margin: 0;
   padding: 12px 0 6px;
-  font: 800 16px/1.5 var(--nr-display);
+  font: 700 16px/1.5 var(--nr-display);
   color: var(--nr-text);
 }
 .noir .nr-pop ol {
@@ -710,7 +710,7 @@ html:has(.noir) body {
 /* 章の見出し: 左に赤い太い線、下に細い線（本文を章ごとに区切る） */
 .noir .nr-prose h2 {
   position: relative;
-  font: 900 22px/1.5 var(--nr-display);
+  font: 700 22px/1.5 var(--nr-display);
   color: var(--nr-text);
   margin: 48px 0 16px;
   text-wrap: pretty;
@@ -729,7 +729,7 @@ html:has(.noir) body {
   background: var(--nr-deep);
 }
 .noir .nr-prose h3 {
-  font: 800 17px/1.6 var(--nr-display);
+  font: 700 17px/1.6 var(--nr-display);
   color: var(--nr-text);
   margin: 30px 0 10px;
   padding-left: 10px;
@@ -838,7 +838,7 @@ html:has(.noir) body {
   border-left: 5px solid var(--nr-deep);
   border-radius: 0 6px 6px 0;
   background: var(--nr-redsoft);
-  font: 800 19px/1.65 var(--nr-display);
+  font: 700 19px/1.65 var(--nr-display);
   color: var(--nr-text);
   quotes: none;
 }
@@ -857,12 +857,12 @@ html:has(.noir) body {
   border-top: 1px solid var(--nr-rule);
 }
 .noir .nr-prose thead {
-  background: var(--nr-ink);
+  background: #eceef1;
   border-bottom: 0;
 }
 .noir .nr-prose th {
   font: 700 13px/1.5 var(--nr-body);
-  color: #ffffff;
+  color: var(--nr-text);
   padding: 10px 12px;
 }
 :root[data-theme="dark"] .noir .nr-prose thead {
@@ -1022,7 +1022,7 @@ html:has(.noir) body {
 
 /* 関連記事 */
 .noir .nr-h2 {
-  font: 900 22px/1.5 var(--nr-display);
+  font: 700 22px/1.5 var(--nr-display);
   color: var(--nr-text);
   margin: 56px 0 10px;
   padding-left: 16px;

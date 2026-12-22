@@ -39,7 +39,7 @@ export function genreNav(): NavItem[] {
  * 行き先は実在するページだけ（タグのページ・値上げの一覧・選び方と計算の一覧）。AI の定番ページはフッターから辿れる
  */
 export const MONEY_NAV: NavItem[] = [
-  { href: "/", label: "それ、いつ？" },
+  { href: "/", label: "日付をさがす" },
   { href: `/tags/${encodeURIComponent("年金")}`, label: "年金・給付金" },
   { href: `/tags/${encodeURIComponent("子育て支援")}`, label: "子育て" },
   { href: `/tags/${encodeURIComponent("税金")}`, label: "税金・年末調整" },

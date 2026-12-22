@@ -23,7 +23,7 @@ export default function LiveLine({ items, renderedAt, skipOnHome }: { items: Ite
   const [now, setNow] = useState(renderedAt);
   useEffect(() => setNow(Date.now()), []);
   // トップは日付の道具だけにする（2026-12-22）
-  if (!item || path === "/") return null;
+  if (!item || path === "/" || path.startsWith("/dates")) return null;
   const label = liveLabel(item, now);
   return (
     <div className="live-line">

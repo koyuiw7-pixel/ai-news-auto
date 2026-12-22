@@ -12,7 +12,7 @@ export default function AssetShell({ children, wide = false }: { children: React
   return (
     <div
       className={`mx-auto px-4 py-8 sm:px-8 sm:py-12 ${wide ? "max-w-[1120px]" : "max-w-[860px]"}`}
-      style={{ fontFamily: CALM_FONT, fontFeatureSettings: '"palt" 1' }}
+      style={{ fontFamily: CALM_FONT }}
     >
       {children}
     </div>
@@ -42,7 +42,7 @@ export function Crumbs({ items }: { items: { href?: string; label: string }[] })
 /** 疑問形の見出し（読みやすさの規則: 見出しは読者の問いにする） */
 export function QHeading({ id, children, note }: { id: string; children: ReactNode; note?: ReactNode }) {
   return (
-    <div className="mb-5 border-b border-line-strong pb-2.5">
+    <div className="mb-4">
       <h2 id={id} className="t-h2">
         {children}
       </h2>

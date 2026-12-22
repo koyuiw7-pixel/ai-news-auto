@@ -2,15 +2,15 @@
 
 import Link from "next/link";
 import { useEffect, useMemo, useState } from "react";
+import Sheet from "@/components/Sheet";
 import type { ItsuItem } from "@/lib/itsu";
 
 type Cat = { slug: string; label: string };
 const DAY = 86_400_000;
 const at = (d: string) => Date.parse(`${d}T00:00:00Z`);
 const jstToday = (now: number) => at(new Date(now + 9 * 3_600_000).toISOString().slice(0, 10));
-const WEEK = "日月火水木金土";
-const md = (d: string) => `${Number(d.slice(5, 7))}/${Number(d.slice(8, 10))}`;
-const dow = (d: string) => WEEK[new Date(at(d)).getUTCDay()];
+/** 検索窓の下に出す、よく調べられる言葉（検索から来た人の言葉から） */
+const ASKED = ["年金", "確定申告", "共通テスト", "値上げ", "祝日"];
 
 /** 「年金支給日」でも「年金の支給日」に当たるよう、「の」と記号の差をならす */
 const squash = (s: string) => s.normalize("NFKC").toLowerCase().replace(/[の・（）()、。]/g, "");
@@ -44,8 +44,8 @@ export default function ItsuBoard({ items, cats, builtAt, host }: { items: ItsuI
   }, [items, q, cat, today]);
 
   const plain = !q.trim() && !cat;
-  const next = plain ? shown.slice(0, 3) : [];
-  const rest = plain ? shown.slice(3) : shown;
+  const [first, ...others] = plain ? shown.slice(0, 4) : [];
+  const rest = plain ? shown.slice(4) : shown;
   const months = [...rest.reduce((m, i) => {
     const key = i.date.slice(0, 7);
     return m.set(key, [...(m.get(key) ?? []), i]);
@@ -55,105 +55,95 @@ export default function ItsuBoard({ items, cats, builtAt, host }: { items: ItsuI
 
   return (
     <section aria-label="日付をさがす">
-      <label className="mt-6 flex h-14 items-center gap-3 rounded-xl border-2 border-ink bg-paper px-4 focus-within:outline-2 focus-within:outline-offset-2 focus-within:outline-live">
+      <label className="itsu-search">
         <span className="sr-only">知りたい日付をさがす</span>
-        <input
-          type="search"
-          value={q}
-          onChange={(e) => setQ(e.target.value)}
-          placeholder="年金、確定申告…"
-          enterKeyHint="search"
-          className="min-w-0 flex-1 bg-transparent text-[18px] font-bold text-ink outline-none placeholder:font-normal placeholder:text-muted"
-        />
-        <span aria-hidden className="shrink-0 text-[17px] font-bold text-ink">はいつ？</span>
+        <input type="search" value={q} onChange={(e) => { setQ(e.target.value); setCat(null); }} placeholder="年金" enterKeyHint="search" />
+        <span aria-hidden className="seed">はいつ？</span>
       </label>
-
-      <div className="mt-4 flex flex-wrap gap-2" role="group" aria-label="種類でしぼる">
-        {[null, ...cats].map((c) => {
-          const on = (c?.slug ?? "") === (cat?.slug ?? "");
-          return (
-            <button key={c?.slug ?? "all"} type="button" aria-pressed={on} onClick={() => setCat(c)}
-              className={`min-h-11 rounded-full border px-4 text-note font-bold ${on ? "border-ink bg-ink text-paper" : "border-line-strong text-ink hover:border-ink"}`}>
-              {c?.label ?? "ぜんぶ"}
-            </button>
-          );
-        })}
+      <div className="itsu-asked" role="group" aria-label="よく調べられる日付">
+        {ASKED.map((w) => (
+          <button key={w} type="button" aria-pressed={q === w} onClick={() => { setQ(q === w ? "" : w); setCat(null); }}>{w}</button>
+        ))}
       </div>
 
-      {next.length > 0 && (
-        <>
-          <h2 className="mt-9 text-[17px] font-bold text-ink">もうすぐ</h2>
-          <ul className="mt-3 grid gap-3 sm:grid-cols-3">
-            {next.map((i) => {
-              const l = left(i, today);
-              return (
-                <li key={i.id} className="flex flex-col rounded-xl border border-line-strong p-4">
-                  <p className="font-bold leading-none text-live">
-                    <span className={`tabular-nums ${l.small ? "text-[44px]" : "text-[30px]"}`}>{l.big}</span>
-                    <span className="ml-1 text-[16px]">{l.small}</span>
-                  </p>
-                  <p className="mt-2 text-note font-bold tabular-nums text-ink-soft">{md(i.date)}（{dow(i.date)}）{i.end && `〜${md(i.end)}（${dow(i.end)}）`}</p>
-                  <p className="mt-1 text-[16.5px] font-bold leading-snug text-ink">{i.name}</p>
-                  {i.note && <p className="mt-1 text-note leading-relaxed text-ink-soft">{i.note}</p>}
-                  <Acts item={i} />
-                </li>
-              );
-            })}
+      {first && (
+        <div className="itsu-next">
+          <article className="itsu-hero">
+            <Sheet date={first.date} end={first.end} size="l" />
+            <div className="min-w-0">
+              <p className="itsu-left seed"><Left item={first} today={today} /></p>
+              <h2 className="seed itsu-hero-name">{first.name}</h2>
+              {first.note && <p className="itsu-note">{first.note}</p>}
+              <Acts item={first} />
+            </div>
+          </article>
+          <ul className="itsu-more">
+            {others.map((i) => <Row key={i.id} item={i} today={today} />)}
           </ul>
-        </>
+        </div>
       )}
 
+      <div className="itsu-cats" role="group" aria-label="種類でしぼる">
+        {[null, ...cats].map((c) => (
+          <button key={c?.slug ?? "all"} type="button" aria-pressed={(c?.slug ?? "") === (cat?.slug ?? "")} onClick={() => { setCat(c); setQ(""); }}>
+            {c?.label ?? "ぜんぶ"}
+          </button>
+        ))}
+      </div>
+
       {shown.length === 0 && (
-        <p className="mt-8 rounded-xl bg-surface p-5 text-desc leading-relaxed text-ink-soft">
+        <p className="mt-6 rounded-xl bg-surface p-5 text-desc leading-relaxed text-ink-soft">
           この言葉の日付はまだ載せていません。
           <Link href={`/search?q=${encodeURIComponent(q)}`} className="ml-1 font-bold text-ink underline underline-offset-4">記事からさがす</Link>
         </p>
       )}
 
       {months.map(([key, list]) => (
-        <section key={key} aria-labelledby={`m-${key}`} className="mt-9">
-          <h2 id={`m-${key}`} className="border-b-2 border-ink pb-1.5 text-[17px] font-bold text-ink">{Number(key.slice(0, 4))}年{Number(key.slice(5))}月</h2>
-          <ul className="divide-y divide-line">
-            {list.map((i) => {
-              const l = left(i, today);
-              return (
-                <li key={i.id} className="grid grid-cols-[4.2rem_minmax(0,1fr)_auto] gap-x-3 py-3.5">
-                  <p className="font-bold tabular-nums leading-tight text-ink">
-                    <span className="text-[20px]">{md(i.date)}</span>
-                    <span className="block text-meta text-muted">{dow(i.date)}{i.end && `〜${md(i.end)}`}</span>
-                  </p>
-                  <div className="min-w-0">
-                    <p className="text-[16px] font-bold leading-snug text-ink">{i.name}</p>
-                    {i.note && <p className="mt-0.5 text-note leading-relaxed text-ink-soft">{i.note}</p>}
-                    <Acts item={i} />
-                  </div>
-                  <p className="whitespace-nowrap text-note font-bold tabular-nums text-ink-soft">{l.small ? `あと${l.big}日` : l.big}</p>
-                </li>
-              );
-            })}
+        <section key={key} aria-labelledby={`m-${key}`} className="mt-8">
+          <h2 id={`m-${key}`} className="itsu-month seed">{Number(key.slice(5))}月<span>{key.slice(0, 4)}年</span></h2>
+          <ul className="itsu-list">
+            {list.map((i) => <Row key={i.id} item={i} today={today} />)}
           </ul>
         </section>
       ))}
 
-      <div className="mt-10 rounded-xl bg-surface p-5">
-        <h2 className="text-[18px] font-bold leading-snug text-ink">{cat ? `「${cat.label}」の日付` : "この日付"}を、スマホのカレンダーに入れる</h2>
-        <p className="mt-1.5 text-note leading-relaxed text-ink-soft">一度入れると、新しく載せた日付もあとから増えます。登録やメールアドレスはいりません。</p>
-        <div className="mt-4 flex flex-wrap gap-2.5">
-          <a href={feed} data-itsu="subscribe" className="inline-flex min-h-12 items-center rounded-lg bg-ink px-5 text-note font-bold text-paper">iPhone・Macに入れる</a>
-          <a href={google} target="_blank" rel="noopener noreferrer" data-itsu="google" className="inline-flex min-h-12 items-center rounded-lg border border-ink px-5 text-note font-bold text-ink">Googleカレンダーに入れる</a>
+      <div className="itsu-sub">
+        <h2 className="seed">{cat ? `「${cat.label}」の日付` : "この日付"}を、スマホのカレンダーに入れる</h2>
+        <p>一度入れると、新しく載せた日付もあとから増えます。会員登録はいりません。</p>
+        <div>
+          <a href={feed} data-itsu="subscribe" className="is-main">iPhone・Macに入れる</a>
+          <a href={google} target="_blank" rel="noopener noreferrer" data-itsu="google">Googleカレンダーに入れる</a>
         </div>
       </div>
     </section>
   );
 }
 
-function Acts({ item }: { item: ItsuItem }) {
-  const cls = "inline-flex min-h-9 items-center underline underline-offset-4 hover:text-ink";
+function Left({ item, today }: { item: ItsuItem; today: number }) {
+  const l = left(item, today);
+  return l.small ? <>あと<b>{l.big}</b>日</> : <b>{l.big}</b>;
+}
+
+function Row({ item, today }: { item: ItsuItem; today: number }) {
   return (
-    <p className="mt-1 flex flex-wrap gap-x-4 text-note font-semibold text-ink-soft">
-      {item.href && <Link href={item.href} className={cls}>くわしく</Link>}
-      <a href={`/calendar/${item.id}.ics`} className={cls}>予定に入れる</a>
-      <a href={item.source} target="_blank" rel="noopener noreferrer" className={cls}>公式</a>
+    <li className="itsu-row">
+      <Sheet date={item.date} end={item.end} />
+      <div className="min-w-0">
+        <p className="itsu-name">{item.name}</p>
+        {item.note && <p className="itsu-note">{item.note}</p>}
+      </div>
+      <p className="itsu-left"><Left item={item} today={today} /></p>
+      <Acts item={item} />
+    </li>
+  );
+}
+
+function Acts({ item }: { item: ItsuItem }) {
+  return (
+    <p className="itsu-acts">
+      {item.href && <Link href={item.href}>くわしく<span className="sr-only">（{item.name}）</span></Link>}
+      <a href={`/calendar/${item.id}.ics`}>予定に入れる<span className="sr-only">（{item.name}）</span></a>
+      <a href={item.source} target="_blank" rel="noopener noreferrer">公式<span className="sr-only">（{item.name}）</span></a>
     </p>
   );
 }

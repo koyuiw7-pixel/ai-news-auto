@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ItsuBoard from "@/components/ItsuBoard";
+import SeedFont from "@/components/SeedFont";
 import { getAllArticles } from "@/lib/articles";
 import { alsoCoveredSentence } from "@/lib/coverage";
 import { articleTitle } from "@/lib/headline";
@@ -10,6 +11,9 @@ import { pageShareImage } from "@/lib/page-share";
 import { siteConfig } from "@/site.config";
 
 export const revalidate = false;
+
+/** このページの .seed の見出しに出る文字（種類・日付の名前はデータから足す） */
+const SEED_TEXT = "気になるあの日、それ、いつ？はいつ？あと今日期間中0123456789年月日「」の日付をスマホのカレンダーに入れるこの日付のつぎは、いくら？暮らしの新しい知らせ";
 
 const TITLE = "それ、いつ？ 支給日・締切・値上げ・試験の日付がすぐ分かる";
 const DESCRIPTION = "年金の支給日、確定申告の締切、値上げ、共通テスト、祝日。知りたい日付だけを公式の発表で確かめて、あと何日かまで1画面で。スマホのカレンダーにもまとめて入れられます。";
@@ -33,24 +37,25 @@ export default function HomePage() {
   const all = getAllArticles();
   const headlines = preferFeatured(all, (pool) => pickHomeHeadlines(pool, new Set(), 6));
   return (
-    <div className="mx-auto max-w-[860px] px-5 pb-10 pt-8 sm:px-8 sm:pt-12">
-      <h1 className="font-black tracking-tight text-[clamp(2.6rem,11vw,4.5rem)] leading-none text-ink">それ、いつ？</h1>
-      <p className="mt-4 max-w-[34em] text-[16.5px] leading-[1.8] text-ink-soft">支給日も、締切も、値上げも。公式の発表で確かめた日付だけを載せています。</p>
+    <div className="mx-auto max-w-[820px] px-4 pb-10 pt-7 sm:px-8 sm:pt-12">
+      <SeedFont text={`${SEED_TEXT}${itsuItems.map((i) => i.name).join("")}${ITSU_CATS.map((c) => c.label).join("")}`} />
+      <h1 className="seed text-[28px] leading-[1.35] text-ink sm:text-[40px]">気になるあの日、<br className="sm:hidden" />それ、いつ？</h1>
+      <p className="mt-2 text-[15px] leading-[1.75] text-ink-soft sm:text-desc">支給日も、締切も、値上げも。公式の発表で確かめた日付だけ。</p>
 
       <ItsuBoard items={itsuItems} cats={ITSU_CATS} builtAt={Date.now()} host={new URL(siteConfig.url).host} />
 
       <nav aria-label="お金の計算" className="mt-12">
-        <h2 className="text-[17px] font-bold text-ink">日付のつぎは、いくら？</h2>
+        <h2 className="seed text-[20px] text-ink">日付のつぎは、いくら？</h2>
         <ul className="mt-3 grid gap-2.5 sm:grid-cols-3">
           {[["/tools/child-allowance", "児童手当の計算"], ["/tools/furusato-limit", "ふるさと納税の上限額"], ["/tools/bonus-tedori", "ボーナスの手取り"]].map(([href, label]) => (
-            <li key={href}><Link href={href} className="block rounded-xl border border-line-strong px-4 py-3.5 text-[16px] font-bold text-ink hover:border-ink">{label}</Link></li>
+            <li key={href}><Link href={href} className="block rounded-xl bg-surface px-4 py-4 text-[16px] font-bold text-ink hover:bg-surface-2">{label}</Link></li>
           ))}
         </ul>
       </nav>
 
       {headlines.length > 0 && (
         <section aria-labelledby="news-heading" className="mt-12">
-          <h2 id="news-heading" className="text-[17px] font-bold text-ink">暮らしの新しい知らせ</h2>
+          <h2 id="news-heading" className="seed text-[20px] text-ink">暮らしの新しい知らせ</h2>
           <ul className="mt-2 divide-y divide-line border-y border-line">
             {headlines.map((a) => (
               <li key={a.slug}><Link href={`/articles/${a.slug}`} className="block py-3 text-[15.5px] font-bold leading-snug text-ink hover:underline">{articleTitle(a)}</Link></li>

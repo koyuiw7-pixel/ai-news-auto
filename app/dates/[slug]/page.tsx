@@ -3,6 +3,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import AssetShell, { Crumbs, QHeading } from "@/components/assets/AssetShell";
+import DaysLeft from "@/components/DaysLeft";
+import SeedFont from "@/components/SeedFont";
+import Sheet from "@/components/Sheet";
 import ShareLinks from "@/components/assets/ShareLinks";
 import {
   currentAnswer,
@@ -18,6 +21,7 @@ import {
 import { authorJsonLd, publisherJsonLd } from "@/lib/publisher";
 import { siteConfig } from "@/site.config";
 import { withItemImage } from "@/lib/page-share-items";
+import { itsuItems } from "@/lib/itsu";
 import { Phrases } from "@/lib/highlight";
 import { faqPageJsonLd } from "@/lib/structured-data";
 
@@ -53,6 +57,7 @@ export default async function MoneyDatePage({ params }: Props) {
   const title = currentTitle(entry);
   const answer = currentAnswer(entry);
   const days = daysUntilKey(entry);
+  const calendarId = itsuItems.find((i) => i.href === `/dates/${entry.slug}` && i.date === entry.keyDate)?.id;
   const articles = moneyDateArticles(entry);
   const others = getAllMoneyDates().filter((d) => d.slug !== entry.slug);
   const url = `${siteConfig.url}/dates/${entry.slug}`;
@@ -91,21 +96,25 @@ export default async function MoneyDatePage({ params }: Props) {
       <script type="application/ld+json" suppressHydrationWarning dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <Crumbs items={[{ href: "/", label: "ホーム" }, { href: "/dates", label: "暮らしとお金の日程" }, { label: entry.name }]} />
 
+      <SeedFont text={`0123456789年月日火水木金土曜あと今日です終わりました${title}`} />
       <header className="mt-4">
-        <p className="text-meta font-bold text-ink-soft">
-          {entry.category}
-          {days !== null && (
-            <span className="ml-3 text-muted">
-              {Number(entry.keyDate?.slice(5, 7))}月{Number(entry.keyDate?.slice(8, 10))}日
-              {days === 0 ? "は今日です" : <>まで あと<span className="mx-0.5 tabular-nums">{days}</span>日</>}
-            </span>
-          )}
-        </p>
-        <h1 className="t-h1 mt-1.5"><Phrases text={title} /></h1>
+        <p className="text-note font-semibold text-muted">{entry.category}</p>
+        <h1 className="seed mt-1 text-[25px] leading-[1.45] text-ink sm:text-[34px]"><Phrases text={title} /></h1>
       </header>
 
-      {/* 答え（スマホの最初の画面に、出典と確認日といっしょに出す） */}
-      <section aria-label={answer.label} className="mt-4 rounded-xl border-2 border-ink px-4 py-3.5 sm:px-5 sm:py-4">
+      {/* 日めくり（これからの日付だけ）。同じ日が「それ、いつ？」の表にあれば、その予定をカレンダーに入れられる */}
+      {days !== null && entry.keyDate && (
+        <div className="mt-5 flex items-center gap-5">
+          <Sheet date={entry.keyDate} size="l" />
+          <div className="min-w-0">
+            <p className="seed text-[17px] text-ink"><DaysLeft date={entry.keyDate} initial={days} /></p>
+            {calendarId && <a href={`/calendar/${calendarId}.ics`} className="mt-3 inline-flex min-h-12 items-center rounded-xl bg-accent px-5 text-[15px] font-bold text-accent-ink">予定に入れる</a>}
+          </div>
+        </div>
+      )}
+
+      {/* 答え（出典と確認日といっしょに出す） */}
+      <section aria-label={answer.label} className="mt-6 rounded-2xl bg-surface px-4 py-4 sm:px-6 sm:py-5">
         <p className="text-meta font-bold text-muted">{answer.label}</p>
         <dl className="mt-1.5 grid gap-y-1.5">
           {answer.items.map((item) => (
@@ -117,7 +126,7 @@ export default async function MoneyDatePage({ params }: Props) {
         </dl>
         {answer.table && <AnswerTable table={answer.table} className="mt-3" />}
         {answer.note && <p className="mt-2 text-note leading-[1.7] text-ink-soft">{answer.note}</p>}
-        <p className="mt-2 text-meta leading-[1.7] text-muted">
+        <p className="mt-3 text-note leading-[1.7] text-muted">
           出典：
           <a href={answer.source.url} target="_blank" rel="noopener noreferrer" className="underline underline-offset-2 hover:text-ink">
             {answer.source.title}

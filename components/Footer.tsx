@@ -97,11 +97,11 @@ export default function Footer() {
   const companies = companyCounts(ai).slice(0, 8);
 
   return (
-    <footer data-funnel-pos="footer" className="mt-24 border-t-2 border-ink bg-surface">
+    <footer data-funnel-pos="footer" className="mt-24 bg-surface">
       <div className="mx-auto max-w-[1240px] px-5 py-12 sm:px-8 sm:py-14">
         <div className="grid gap-10 md:grid-cols-[1.3fr_1fr] md:gap-14">
           <div>
-            <p className="font-display text-2xl leading-none text-ink">
+            <p className="seed text-xl leading-none text-ink">
               {siteConfig.name}
             </p>
             <p className="mt-2 text-meta font-bold text-muted">
@@ -132,7 +132,7 @@ export default function Footer() {
           </div>
 
           <div>
-            <p className="eyebrow">GENRES</p>
+            <p className="eyebrow">ニュースの種類</p>
             <ul className="mt-4 grid grid-cols-2 gap-x-4 gap-y-2.5">
               {genres.map((link) => (
                 <li key={link.href}>
@@ -147,7 +147,7 @@ export default function Footer() {
 
         {/* 定番ページ（REFERENCE）: 用途ごとのまとまりを横に並べる。1列に縦に伸ばさない（2026-11-30） */}
         <nav aria-label="定番のページ" className="mt-12 border-t border-line pt-10">
-          <p className="eyebrow">REFERENCE</p>
+          <p className="eyebrow">よく使うページ</p>
           <div className="mt-5 grid grid-cols-2 gap-x-5 gap-y-8 lg:grid-cols-4 lg:gap-x-8">
             {REFERENCE_GROUPS.map((group) => (
               <div key={group.title} className="min-w-0">
@@ -168,9 +168,9 @@ export default function Footer() {
 
         {/* AI の会社・発信元の一覧。縦に1本ずつ並べず、横に詰めて折り返す（足もとが長く伸びないように。2026-11-30）。
             暮らしとお金の記事をスマホで読む人には長いだけなので、ノワールの記事ではスマホで隠す（components/noir/noir.css。2026-11-10 オーナー承認） */}
-        <div className="ft-ai mt-10 grid gap-8 border-t border-line pt-10 lg:grid-cols-[1fr_2fr] lg:gap-12">
+        <details className="ft-ai mt-10 border-t border-line pt-6"><summary className="cursor-pointer text-note font-bold text-ink">AIの会社と情報源の一覧</summary><div className="mt-6 grid gap-8 lg:grid-cols-[1fr_2fr] lg:gap-12">
           <div>
-            <p className="eyebrow">COMPANIES</p>
+            <p className="eyebrow">AIの会社</p>
             <ul className="mt-4 flex flex-wrap gap-x-5 gap-y-2.5">
               {companies.map(({ company, count }) => (
                 <li key={company.slug}>
@@ -189,7 +189,7 @@ export default function Footer() {
 
           {channels.length > 0 && (
             <div>
-              <p className="eyebrow">SOURCES</p>
+              <p className="eyebrow">情報源</p>
               <ul className="mt-4 flex flex-wrap gap-x-4 gap-y-2">
                 {channels.map((channel) => (
                   <li key={channel.slug}>
@@ -204,7 +204,7 @@ export default function Footer() {
               </ul>
             </div>
           )}
-        </div>
+        </div></details>
 
         {/* 2026-11-25 AdSense の点検: 足もとの「TOPICS」（記事の多いタグ＝生成AI・LLM・OpenAI…AWS）は、暮らしとお金の記事を含む全ページに
             AIの話題の札を並べ、サイトの軸と違って見えていたので出さない。タグは各記事の下（その記事のタグだけ）と /tags から見られる */}

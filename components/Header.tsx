@@ -1,12 +1,13 @@
 import Link from "next/link";
 import GenreTabs from "@/components/HeaderNav";
 import LiveLine from "@/components/LiveLine";
+import SeedFont from "@/components/SeedFont";
 import ThemeToggle from "@/components/ThemeToggle";
 import { getAllArticles, type ArticleSummary } from "@/lib/articles";
 import { isLifeMoneyStory, pickHomeLead } from "@/lib/home-lead";
 import { isFastNews } from "@/lib/cover-path";
 import { displayHeadline } from "@/lib/headline";
-import { genreNav, MONEY_NAV, UTILITY_NAV } from "@/lib/nav";
+import { MONEY_NAV } from "@/lib/nav";
 import { siteConfig } from "@/site.config";
 
 /** 虫めがねの線画（検索の入口） */
@@ -20,7 +21,7 @@ function SearchIcon({ className = "" }: { className?: string }) {
 }
 
 /**
- * 濃紺の帯（ロゴ・検索・定番ページ）と、その下のジャンルのタブ、速報の1行。
+ * 白い帯（ロゴ・検索）と、その下の入口のタブ、新着の1行（2026-12-22 作り直し。ジャンルの一覧はフッターへ）。
  * 帯だけ画面上に残し、タブと速報の1行はスクロールで流す（スマホで本文を押し下げすぎないため）。
  * 検索窓はただのフォーム（/search?q=…）なので、JS を読まなくても動く。
  */
@@ -40,24 +41,25 @@ export default function Header() {
 
   return (
     <>
+      <SeedFont text="それ、いつ？サイソクニュース" />
       <header className="site-header sticky top-0 z-50">
         <div className="mx-auto flex h-14 max-w-[1240px] items-center gap-6 px-4 sm:px-8">
-          <Link href="/" className="flex shrink-0 items-baseline gap-3">
-            <span className="font-display text-[1.35rem] leading-none text-mast-ink">{siteConfig.shortName}</span>
-            <span className="hidden text-meta font-bold text-mast-muted sm:inline md:hidden xl:inline">{siteConfig.tagline}</span>
+          <Link href="/" aria-label={`それ、いつ？ ${siteConfig.shortName}`} className="flex shrink-0 items-center gap-2.5">
+            <svg viewBox="0 0 32 32" aria-hidden="true" className="size-8">
+              <rect x="2" y="3" width="28" height="27" rx="6" fill="var(--paper)" stroke="var(--live)" strokeWidth="2.4" />
+              <path d="M2 11V9a6 6 0 0 1 6-6h16a6 6 0 0 1 6 6v2Z" fill="var(--live)" />
+              <path d="M12.6 17.3a3.5 3.5 0 1 1 5 3.1c-1.1.6-1.6 1.1-1.6 2.2" fill="none" stroke="var(--live)" strokeWidth="2.6" strokeLinecap="round" />
+              <circle cx="16" cy="26.4" r="1.6" fill="var(--live)" />
+            </svg>
+            <span className="grid">
+              <span className="seed text-[19px] leading-tight text-mast-ink">それ、いつ？</span>
+              <span className="text-meta font-semibold leading-tight text-mast-muted">{siteConfig.shortName}</span>
+            </span>
           </Link>
 
-          <nav aria-label="暮らしとお金の入口" className="ml-auto hidden items-center gap-4 lg:flex xl:gap-5">
-            {UTILITY_NAV.map((item) => (
-              <Link key={item.href} href={item.href} className="whitespace-nowrap text-meta font-bold text-mast-muted transition-colors hover:text-mast-ink">
-                {item.label}
-              </Link>
-            ))}
-          </nav>
-
-          <div className="ml-auto flex shrink-0 items-center gap-1.5 lg:ml-0">
+          <div className="ml-auto flex shrink-0 items-center gap-1.5">
             <form action="/search" method="get" role="search" className="hidden md:block">
-              <label className="flex h-9 w-56 items-center gap-2 rounded-md border border-white/25 bg-white/10 px-2.5 text-mast-muted focus-within:border-white focus-within:text-mast-ink">
+              <label className="flex h-9 w-56 items-center gap-2 rounded-md border border-transparent bg-surface px-2.5 text-mast-muted focus-within:border-accent focus-within:text-mast-ink">
                 <SearchIcon className="size-4 shrink-0" />
                 <span className="sr-only">記事を検索</span>
                 <input
@@ -72,7 +74,7 @@ export default function Header() {
             <Link
               href="/search"
               aria-label="記事を検索"
-              className="grid size-10 place-items-center rounded-md text-mast-ink transition-colors hover:bg-white/10 md:hidden"
+              className="grid size-10 place-items-center rounded-md text-mast-ink transition-colors hover:bg-surface md:hidden"
             >
               <SearchIcon className="size-[22px]" />
             </Link>
@@ -81,7 +83,7 @@ export default function Header() {
         </div>
       </header>
 
-      <GenreTabs items={genreNav()} lead={MONEY_NAV} />
+      <GenreTabs items={MONEY_NAV} />
 
       {latest && (
         <LiveLine

@@ -8,6 +8,7 @@ type Item = { href: string; label: string };
 
 /** 今いるページか。速報（/articles）は一覧とページ送りだけ（記事ページ /articles/◯◯ は含めない） */
 function isCurrent(href: string, path: string): boolean {
+  if (href === "/") return path === "/" || path.startsWith("/dates");
   if (href === "/articles") return path === "/articles" || path.startsWith("/articles/page/");
   return path === href || path.startsWith(`${href}/`);
 }
@@ -15,9 +16,8 @@ function isCurrent(href: string, path: string): boolean {
 /**
  * ヘッダーの下のジャンルのタブ（スマホは横にスクロール、PC は1列に並ぶ）。
  * 今いるジャンルは文字を濃くして赤い下線。高さ 44px（指で押しやすい大きさ）で固定し、表示後に動かない。
- * lead（暮らしとお金の入口）はスマホ・タブレットだけタブの先頭に出す（PC はヘッダーの帯の右に出している。2026-11-11 読者目線レビュー 14位）。
  */
-export default function GenreTabs({ items, lead }: { items: Item[]; lead: Item[] }) {
+export default function GenreTabs({ items }: { items: Item[] }) {
   const path = usePathname() ?? "/";
   const box = useRef<HTMLDivElement>(null);
 
@@ -31,12 +31,12 @@ export default function GenreTabs({ items, lead }: { items: Item[]; lead: Item[]
 
   const link = (item: Item) => {
     const current = isCurrent(item.href, path);
-    const idle = "font-bold text-ink-soft";
+    const idle = "font-semibold text-ink-soft";
     return (
       <Link
         href={item.href}
         aria-current={current ? "page" : undefined}
-        className={`relative flex h-full items-center whitespace-nowrap text-note transition-colors after:absolute after:inset-x-0 after:bottom-0 after:h-[3px] after:bg-live after:transition-opacity hover:text-ink ${
+        className={`relative flex h-full items-center whitespace-nowrap text-[15px] transition-colors after:absolute after:inset-x-0 after:bottom-0 after:h-[3px] after:bg-live after:transition-opacity hover:text-ink ${
           current ? "font-bold text-ink after:opacity-100" : `${idle} after:opacity-0 hover:after:opacity-50`
         }`}
       >
@@ -46,18 +46,12 @@ export default function GenreTabs({ items, lead }: { items: Item[]; lead: Item[]
   };
 
   return (
-    <nav aria-label="ジャンル" className="genre-tabs">
+    <nav aria-label="入口" className="genre-tabs">
       <div
         ref={box}
         className="mx-auto max-w-[1240px] overflow-x-auto [mask-image:linear-gradient(to_right,#000_88%,transparent)] [scrollbar-width:none] lg:[mask-image:none] [&::-webkit-scrollbar]:hidden"
       >
         <ul className="flex h-11 w-max items-stretch gap-5 px-4 sm:px-8 lg:gap-4 xl:gap-6">
-          {lead.map((item) => (
-            <li key={item.href} className="flex lg:hidden">
-              {link(item)}
-            </li>
-          ))}
-          {lead.length > 0 && <li aria-hidden="true" className="my-3 w-px bg-line-strong lg:hidden" />}
           {items.map((item) => (
             <li key={item.href} className="flex">
               {link(item)}
