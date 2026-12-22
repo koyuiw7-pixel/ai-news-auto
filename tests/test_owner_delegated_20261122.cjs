@@ -57,10 +57,8 @@ test("W49: ストーリーの丸から短い記事を外し、空の丸は出さ
   assert.deepEqual(out.map((b) => [b.key, b.items.map((i) => i.slug)]), [["a", ["long"]]]);
 });
 
-test("W49: トップのページが主な枠すべてで同じ判定を使う", () => {
-  const page = fs.readFileSync(path.join(root, "app/page.tsx"), "utf8");
-  for (const needle of ["pickHomeLead(all.filter(homeFeatureable))", "preferFeatured(all, (pool) => pickHomeHeadlines", "pickTrendingStrip(all.filter(homeFeatureable)",
-    "preferFeatured(all, (pool) => pickLifeMoney", "preferFeatured(ai,", "featuredBundles(getStoryRailBundles(), all)"]) assert.ok(page.includes(needle), needle);
+test("W49: トップの見出しの欄が同じ判定を使う", () => {
+  assert.ok(fs.readFileSync(path.join(root, "app/page.tsx"), "utf8").includes("preferFeatured(all, (pool) => pickHomeHeadlines"));
 });
 
 test("W48: 災害・事故の題名は保険の広告を止める。保険そのものの記事は止めない", () => {

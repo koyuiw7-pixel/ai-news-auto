@@ -78,7 +78,6 @@ test("写真の列: 話題の記事は暮らしとお金の分野でなくても
 test("索引は書き手（writer）を持つ（Muse の記事の判定に使う）", () => {
   const src = fs.readFileSync(path.join(root, "lib/article-index.mjs"), "utf8");
   assert.match(src, /writer: a\.writer \|\| \(a\.museFile \? "muse" : undefined\)/);
-  assert.match(fs.readFileSync(path.join(root, "app/page.tsx"), "utf8"), /pickHomeHeadlines\(pool, new Set\(\[lead\.slug\]\), 6\)/);
 });
 
 test("「いま話題」の欄: 話題の記事を1記事1行で新しい順に全部。上の欄に出た記事は重ねない。3本に満たない日は出さない", () => {
@@ -97,8 +96,6 @@ test("「いま話題」の欄: 話題の記事を1記事1行で新しい順に�
 });
 
 test("「いま話題」の欄は見出しの欄のすぐ下。リンクはサーバーで出す <a>（クライアントだけの部品にしない）", () => {
-  const page = fs.readFileSync(path.join(root, "app/page.tsx"), "utf8");
-  assert.match(page, /<HomeHeadlines[^\n]+\n\s*<HomeTrendingStrip articles=\{trendingStrip\} \/>/);
   const strip = fs.readFileSync(path.join(root, "components/HomeTrendingStrip.tsx"), "utf8");
   assert.doesNotMatch(strip, /"use client"/);
   assert.match(strip, /href=\{`\/articles\/\$\{article\.slug\}`\}/);
@@ -107,9 +104,6 @@ test("「いま話題」の欄は見出しの欄のすぐ下。リンクはサ�
 });
 
 test("見出しの欄の名前はいつも「暮らしとお金の主なニュース」。すぐ下の「いま話題」の欄と言葉を重ねない（2026-11-14）", () => {
-  const page = fs.readFileSync(path.join(root, "app/page.tsx"), "utf8");
   const headlines = fs.readFileSync(path.join(root, "components/HomeHeadlines.tsx"), "utf8");
-  assert.match(page, /<HomeHeadlines articles=\{headlines\} \/>/);
-  assert.doesNotMatch(page, /いま話題のニュース/);
   assert.match(headlines, /label = "暮らしとお金の主なニュース"/);
 });

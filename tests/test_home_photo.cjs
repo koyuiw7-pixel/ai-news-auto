@@ -38,8 +38,4 @@ test("トップの主役は暮らしとお金の記事・写真のある記事�
   assert.match(src, /LIFE_MONEY_GENRES\.has\(a\.genreSlug\)/);
   assert.match(src, /Boolean\(a\.photo\)/);
   assert.match(src, /!containPhoto\(a\.photo\)/);
-  const page = fs.readFileSync(path.join(root, "app/page.tsx"), "utf8");
-  assert.match(page, /pickHomeLead\(/);
-  // 暮らしとお金の列は AI の新着より上
-  assert.ok(page.indexOf("<NewsHub") < page.indexOf("latest-heading"), "暮らしとお金の列が AI の新着より下にある");
 });

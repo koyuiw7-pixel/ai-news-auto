@@ -116,29 +116,12 @@ test("話題 → 比較ページの対応（電気・家計 → 電気・ガス�
   assert.equal(unknownRule, undefined);
 });
 
-test("トップ: home-top と home-mid の PR の枠は今までの順。/choose/dify-hosting へのリンクは無く、お金の入口がある", async () => {
+test("トップ: 日付の道具だけにして PR の枠を置かない。お金の計算への入口がある（2026-12-22 作り直し）", async () => {
   const { home } = await renderAll();
-  const top = home.indexOf('data-aff-pos="home-top"');
-  const mid = home.indexOf('data-aff-pos="home-mid"');
-  assert.ok(top > 0 && mid > top, `${top} ${mid}`);
-  const body = home.includes("<footer") ? home.slice(0, home.indexOf("<footer")) : home;
-  const links = hrefs(body);
-  assert.ok(!links.some((h) => h.startsWith("/choose/dify-hosting")), "トップに /choose/dify-hosting が残っている");
-  assert.ok(!links.some((h) => h.startsWith("/choose/internet-for-ai")), "トップに /choose/internet-for-ai が残っている");
-  assert.ok(links.includes("/compare/hikari"));
-  // 10〜12月はふるさと納税の上限額の計算とサイトの比較（それ以外の月は電気・ガスの比較が先）
-  const month = new Date(Date.now() + 9 * 3600 * 1000).getUTCMonth() + 1;
-  if (month >= 10) {
-    assert.ok(links.includes("/tools/furusato-limit"));
-    assert.ok(links.includes("/compare/furusato-sites"));
-  } else {
-    assert.ok(links.includes("/compare/denki-gas"));
-  }
-  // 入口は PR の枠の間（上の枠より下、下の枠より上）
-  const entry = home.indexOf('data-funnel-pos="home-guides"');
-  assert.ok(top < entry && entry < mid);
-  // トップの PR の枠の数は今までどおり2つ
-  assert.equal((body.match(/data-aff-pos="home-(top|mid)"/g) ?? []).length, 2);
+  assert.doesNotMatch(home, /data-aff-pos=/);
+  assert.ok(home.indexOf("それ、いつ？") > 0);
+  assert.ok(hrefs(home).includes("/tools/furusato-limit"));
+  assert.ok(hrefs(home).includes("/tools/child-allowance"));
 });
 
 test("/choose: 一覧が表示され、/choose/* のすべてと比較ページ5本へリンクする。robots は /choose/* と同じ（指定なし）", async () => {

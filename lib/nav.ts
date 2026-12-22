@@ -10,17 +10,14 @@ export type NavItem = { href: string; label: string };
  * 「起業・副業」はジャンルのページが無い（記事も数本だけ）ので、ページができたらここに足す。
  * 科学・宇宙は読者像の外なので、タブには出さず /news の切り替えから辿る。
  */
-export const GENRE_NAV_ORDER = [
+export const GENRE_NAV_ORDER: readonly string[] = [
   "public",
   "lifestyle",
   "business",
   "investment",
   "real-estate",
-  "ai",
-  "tech-gadget",
-  "sports",
-  "entertainment",
-] as const;
+  // AI・ガジェット・スポーツ・エンタメは 2026-12-22 の作り直しでタブから外した（何のサイトか一目で分かるように。ページは残す）
+];
 
 /** ジャンル名。ジャンルのページ（/genres/<slug>）の見出しと同じ名前（記事の genre を優先し、無ければ幅広い話題の静的な名前） */
 export function genreLabel(slug: string): string {
@@ -42,6 +39,7 @@ export function genreNav(): NavItem[] {
  * 行き先は実在するページだけ（タグのページ・値上げの一覧・選び方と計算の一覧）。AI の定番ページはフッターから辿れる
  */
 export const MONEY_NAV: NavItem[] = [
+  { href: "/", label: "それ、いつ？" },
   { href: `/tags/${encodeURIComponent("年金")}`, label: "年金・給付金" },
   { href: `/tags/${encodeURIComponent("子育て支援")}`, label: "子育て" },
   { href: `/tags/${encodeURIComponent("税金")}`, label: "税金・年末調整" },
