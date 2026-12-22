@@ -46,7 +46,7 @@ export type MoneyDate = {
   /** 自分が当たるかの確かめ方（手順）。答えのすぐ後に出す */
   howToCheck?: string[];
   /** 答えの欄のほかの一覧（全部の型番・料金表など）。出典つき */
-  tables?: (DateTable & { heading: string; source: DateSource })[];
+  tables?: (DateTable & { heading: string; source: DateSource; moreSources?: DateSource[] })[];
   facts: { label: string; value: string }[];
   answers: { q: string; a: string; sources?: DateSource[] }[];
   notes?: string[];
