@@ -1,5 +1,5 @@
 {
- "checkedAt": "2026-12-28T01:58:11+09:00",
+ "checkedAt": "2026-12-28T06:26:14+09:00",
  "ok": false,
  "alerts": [
   {
@@ -9,18 +9,6 @@
   {
    "kind": "tests_failed",
    "message": "main のテスト（All tests） の最新の回が失敗しています（12/22 18:19 開始・failure）: https://github.com/koyuiw7-pixel/ai-news-auto/actions/runs/51020609720"
-  },
-  {
-   "kind": "sns_missed_threads",
-   "message": "threads の枠 00:45 を30分以上過ぎても投稿がありません"
-  },
-  {
-   "kind": "sns_missed_bluesky",
-   "message": "bluesky の枠 00:45 を30分以上過ぎても投稿がありません"
-  },
-  {
-   "kind": "sns_missed_x",
-   "message": "x の枠 00:30 を30分以上過ぎても投稿がありません"
   }
  ],
  "log": [
@@ -3057,6 +3045,17 @@
     "threads の枠 00:45 を30分以上過ぎても投稿がありません",
     "bluesky の枠 00:45 を30分以上過ぎても投稿がありません",
     "x の枠 00:30 を30分以上過ぎても投稿がありません"
+   ]
+  },
+  {
+   "at": "2026-12-28T06:26:14+09:00",
+   "kinds": [
+    "deploy_failed",
+    "tests_failed"
+   ],
+   "messages": [
+    "公開（Deploy to Cloudflare Workers） の最新の回が失敗しています（12/27 02:45 開始・failure）: https://github.com/koyuiw7-pixel/ai-news-auto/actions/runs/51984689039",
+    "main のテスト（All tests） の最新の回が失敗しています（12/22 18:19 開始・failure）: https://github.com/koyuiw7-pixel/ai-news-auto/actions/runs/51020609720"
    ]
   }
  ]
